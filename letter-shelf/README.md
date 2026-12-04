@@ -12,6 +12,21 @@ npm run check        # maths tests: shelf, springs, fold geometry and paint orde
 npm run export       # proves the iOS bundle builds
 ```
 
+## Two parts
+
+- **The Expo prototype** is this folder (`App.js`, `src/`, `assets/`). It reaches phones through
+  Expo Go (`npm run share`), never Vercel.
+- **The labs** are `studio/`: the browser studio, the Stamp Lab and its Board (the field of every
+  stamp, in a sunflower and the other arrangements).
+  - **On this Mac** they run on the studio's own server (`npm run dev` there) and save to David's
+    files.
+  - **Hosted** (Vercel, a project with Root Directory `studio`) it's the Board alone, view only.
+    Visitors move round, change arrangements and Stamps / Envelopes / Mixed, open any stamp and play
+    with its dials, and Download it (or its envelope) as a PNG. Nothing is kept, and a reload starts
+    from the snapshot. The Studio, Save and adding works stay on this Mac.
+  - **Building it:** `npm run build:host`, with the collection baked in by `node scripts/host-snapshot.mjs`;
+    `studio/vercel.json` builds and serves only that.
+
 ## Share it
 
 The `npm start` QR only opens on **your** iPhone: Expo Go on a physical iPhone opens a development

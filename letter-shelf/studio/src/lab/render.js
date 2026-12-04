@@ -195,7 +195,7 @@ function toCanvas(surf, W, H) {
  * as the shelf shows it. Null without WebGL.
  */
 export const PRINT_PAD = { stamp: 4, envelope: 3 }
-export function printedStampCanvas(mail, design, k) {
+export function printedStampCanvas(mail, design, k, big = false) {
   const { Skia } = env
   const { w, h } = stampSizeOf(mail, design)
   const pad = PRINT_PAD.stamp
@@ -206,10 +206,15 @@ export function printedStampCanvas(mail, design, k) {
   setRasterSurface((ww, hh) => env.gpuSurface(thumbGL.main, ww, hh))
   const c = surf.getCanvas()
   c.clear(Skia.Color([0, 0, 0, 0]))
-  const lib = { ...env.lib, art: { ...env.lib.art, ...env.board } }
+  // (the board's middle-size images; a download, the big ones the stage has)
+  const lib = big ? env.lib : { ...env.lib, art: { ...env.lib.art, ...env.board } }
   drawPrinted(c, mail, { ...design, rotation: 0 }, pad * k, pad * k, k, 1, lib)
   surf.flush()
   return toCanvas(surf, W, H)
+}
+/** The stamp as it is, crisp enough to keep (about 1600 px), or on its envelope: a canvas. */
+export function printForDownload(mail, design, view) {
+  return view === 'envelope' ? printedEnvelopeCanvas(mail, design, 4) : printedStampCanvas(mail, design, 20, true)
 }
 export function printedEnvelopeCanvas(mail, design, k) {
   const { Skia } = env

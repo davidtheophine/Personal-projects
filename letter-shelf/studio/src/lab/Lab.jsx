@@ -20,7 +20,7 @@ import { addArtworks, artwork, creditLine, fullCredit, titleOf } from '@app/src/
 import { ARTWORK_PARAMS, BACKINGS, BACKING_LABELS, DEEP_INKS, INK_BLACK, PAPER, PROCESS_LABELS, PROCESS_ORDER, RISO_BLACK, RISO_INKS, RISO_PAIRS, TEXT_LABELS, TEXT_MODES, TONE_INKS, inksFor, ownPalette, wholeOf } from '@app/src/look/posterArtworks.js'
 import { countryOf, rateOf, senderFor } from '@app/src/look/art/places.js'
 import { clampCrop, windowOf } from '@app/src/look/art/analyse.js'
-import { ENVELOPE_SIZE, artGeometry, artReady, boardReady, boot, drawPreview, envelopeOf, loadArt, makePreview, onArt, printedThumb, setEnvelopes, stampSizeOf, thumb } from './render.js'
+import { ENVELOPE_SIZE, artGeometry, artReady, boardReady, boot, drawPreview, envelopeOf, loadArt, makePreview, onArt, printForDownload, printedThumb, setEnvelopes, stampSizeOf, thumb } from './render.js'
 import { ASPECTS, FORMAT_LABELS, PERFS, aspectOf, artTemplates, heroOf, keyOf, nameOf, suggest, templateKeyOf, withAspect } from './vary.js'
 import Sidebar from '../explorer/Sidebar.jsx'
 import Suggestions from '../explorer/Suggestions.jsx'
@@ -29,7 +29,7 @@ import StampField, { FIELD_LOOK, STAGE_INSET, TURNS, TURNS_ENVELOPES } from './F
 import FieldPanel from './FieldPanel.jsx'
 import { ARRANGEMENTS } from '@app/src/lib/arrange.js'
 import { ENVELOPE_TYPES } from '@app/src/look/envelopeTypes.js'
-import { HOSTED, artUrl, hostedGet, hostedPost } from './hosted.js'
+import { HOSTED, artUrl, downloadCanvas, hostedGet, hostedPost } from './hosted.js'
 
 const byId = Object.fromEntries(MAIL.map((m) => [m.id, m]))
 const NESTED = ['palette', 'params', 'texture', 'perf']
@@ -823,6 +823,18 @@ export default function Lab() {
     undoFloor.current = null
   }
   const setFieldPatch = (patch) => setField((f) => ({ ...f, ...patch }))
+  // (hosted) the open stamp as it is now, crisp, or on its envelope, as a PNG
+  const download = () => {
+    const d = docRef.current.current
+    if (!isArt(d)) return
+    try {
+      const cv = printForDownload(mailOf(d, byId[previewAs]), d, view === 'envelope' ? 'envelope' : 'stamp')
+      if (cv) downloadCanvas(cv, `${nameOf(d)}${view === 'envelope' ? ' on its envelope' : ''}`)
+    } catch (e) {
+      console.error('[lab] download failed', e)
+      setStatus('Couldn’t make the download')
+    }
+  }
   // (for the headless checks: the field's state, and the lab's mode and filter)
   useEffect(() => {
     window.__lab = {
@@ -908,7 +920,7 @@ export default function Lab() {
           else return
         } else if (dirs[e.key]) {
           if (fld && (!F || F.phase === 'open')) fld.step(...dirs[e.key])
-        } else if (F && e.key.toLowerCase() === 's') k.save()
+        } else if (F && e.key.toLowerCase() === 's' && !HOSTED) k.save()
         else if (!F && (e.key === 'Enter' || e.key === ' ')) fld && fld.openFocused()
         else if (!F && e.key === 'Home') fld && fld.home()
         else if (!F && /^[1-6]$/.test(e.key)) k.setArrangement(ARRANGEMENTS[Number(e.key) - 1].key)
@@ -1213,10 +1225,10 @@ export default function Lab() {
           <header className="x-top">
             <div className="x-title">
               <h1>Stamp Lab</h1>
-              <Segmented options={MODES} value={mode} onChange={setMode} small />
+              {HOSTED ? null : <Segmented options={MODES} value={mode} onChange={setMode} small />}
               {mode === 'board' ? (
                 <>
-                  <Segmented
+                  {HOSTED ? null : <Segmented
                     options={[
                       ['all', `All · ${allCount}`],
                       ['works', `Works · ${picks.length}`],
@@ -1225,7 +1237,7 @@ export default function Lab() {
                     value={boardFilter}
                     onChange={setBoardFilter}
                     small
-                  />
+                  />}
                   <Segmented options={SHOWS} value={field.show} onChange={(v) => setFieldPatch({ show: v })} small />
                 </>
               ) : null}
@@ -1293,21 +1305,32 @@ export default function Lab() {
                         ) : null}
                       </div>
                       <Segmented options={VIEWS.slice(0, 2)} value={view === 'sheet' ? 'stamp' : view} onChange={setView} small />
-                      <button
-                        type="button"
-                        className="x-button"
-                        onClick={() => {
-                          closed()
-                          setMode('studio')
-                        }}
-                        title="Work on it in the Studio, with its suggestions"
-                      >
-                        Open in Studio
-                      </button>
-                      <button type="button" className={match ? 'x-save on' : 'x-save'} onClick={save} title={match ? 'Saved — click to unsave (S)' : 'Add it to Saved (S)'} aria-pressed={!!match}>
-                        <SaveMark on={!!match} />
-                        {match ? 'Saved' : 'Save'}
-                      </button>
+                      {HOSTED ? null : (
+                        <button
+                          type="button"
+                          className="x-button"
+                          onClick={() => {
+                            closed()
+                            setMode('studio')
+                          }}
+                          title="Work on it in the Studio, with its suggestions"
+                        >
+                          Open in Studio
+                        </button>
+                      )}
+                      {HOSTED ? (
+                        <button type="button" className="x-save" onClick={download} title={view === 'envelope' ? 'Download it on its envelope, as a PNG' : 'Download the stamp, as a PNG'}>
+                          <svg width="12" height="13" viewBox="0 0 12 13" aria-hidden="true">
+                            <path d="M6 1.5v7M2.8 5.6 6 8.8l3.2-3.2M1.5 11.5h9" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+                          </svg>
+                          Download
+                        </button>
+                      ) : (
+                        <button type="button" className={match ? 'x-save on' : 'x-save'} onClick={save} title={match ? 'Saved — click to unsave (S)' : 'Add it to Saved (S)'} aria-pressed={!!match}>
+                          <SaveMark on={!!match} />
+                          {match ? 'Saved' : 'Save'}
+                        </button>
+                      )}
                     </div>
                   </div>
                 ) : null}

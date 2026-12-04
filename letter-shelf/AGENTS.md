@@ -198,6 +198,22 @@ opens it in place with the Studio's own controls.
   - Before the film takes over the clock, poll with `page.evaluate`, never `waitForFunction`: its
     poller runs on the page's own timers.
 
+## The hosted Stamp Lab (Vercel, view only; his ask, 2026-12-04)
+
+- **The parts:** the Expo app is this folder and ships through Expo. The labs are `studio/`. Vercel
+  hosts `studio/` only (Root Directory `letter-shelf/studio`, `studio/vercel.json`); it installs the
+  app's packages because the lab prints with the app's own look code and Skia.
+- **The build:** `npm run build:host` has `VITE_HOSTED=1` and builds `lab.html` only, into
+  `dist-host/`. `src/lab/hosted.js` reads `public/host/data/*.json`, writes nothing, and serves the
+  images from `public/host/art/`.
+- **View only:**
+  - no Board/Studio switch, no All/Works/Saved filter, no Save (S does nothing) and no Open in
+    Studio; adding works is hidden;
+  - Download (`render.js printForDownload`: 20 px/pt from the big image, or the envelope at 4 px/pt)
+    gives a transparent PNG.
+- **Updating it:** `node scripts/host-snapshot.mjs` (his picks, saved stamps, his lab opening on
+  Board · All · Sunflower, and 29 MB of images), then commit and push to `main`.
+
 ## Sharing it: a published update, never the dev-server QR
 
 On a physical iPhone, Expo Go opens a project from a **development server** only when it's signed
