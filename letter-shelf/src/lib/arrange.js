@@ -32,7 +32,9 @@ export const ARRANGE_DIALS = {
   sunflower: {
     angle: { label: 'Angle', min: 130, max: 145, step: 0.01, default: GOLDEN_DEG },
     spacing: { label: 'Spacing', min: 0.85, max: 1.6, step: 0.01, default: 1 },
-    room: { label: 'Centre room', min: 0, max: 8, step: 0.1, default: 2.3 },
+    // below about 1.8 the first seeds crowd the middle — at 0 the one in focus and its neighbour
+    // are half a tile apart, and their stamps overlap — so that's where the dial starts
+    room: { label: 'Centre room', min: 1.8, max: 8, step: 0.1, default: 2.3 },
   },
   rings: { spacing: { label: 'Spacing', min: 0.85, max: 1.6, step: 0.01, default: 1 } },
   honeycomb: { spacing: { label: 'Spacing', min: 0.85, max: 1.6, step: 0.01, default: 1 } },
@@ -728,7 +730,34 @@ export function arrangement(kind, given = {}, items = null) {
   a.round = ROUND.has(k)
   a.key = `${k}|${Object.values(o).join(',')}${k === 'masonry' && items ? `|${items.map((it) => (it.aspect || 0).toFixed(3)).join(',')}` : ''}`
   a.spacing = o.spacing
+  a.gapAt = a.box ? () => 1 : gapper(a)
   return a
+}
+
+/**
+ * The room a seed has: how far (tiles) its nearest other seed is, worked out once per seed and
+ * kept. An item is drawn to fit in it, so however tight the dials are set — Spacing below 1, a
+ * sunflower with no Centre room, where the seeds nearest the middle crowd — two of them can never
+ * reach each other. (Masonry deals its own slots and gutters: its room is always its slot.)
+ */
+function gapper(a) {
+  const kept = new Map()
+  return (n) => {
+    const hit = kept.get(n)
+    if (hit !== undefined) return hit
+    const [x, y] = a.at(n)
+    const R = 2.2 * (a.spacing || 1)
+    let best = Infinity
+    for (const m of a.inRect(x - R, y - R, x + R, y + R)) {
+      if (m === n) continue
+      const [px, py] = a.at(m)
+      const d = Math.hypot(px - x, py - y)
+      if (d < best) best = d
+    }
+    if (!Number.isFinite(best)) best = a.spacing || 1
+    kept.set(n, best)
+    return best
+  }
 }
 
 /** The first `count` seeds of an arrangement, fitted to a w × h box (for its little diagram). */

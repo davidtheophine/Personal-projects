@@ -254,7 +254,7 @@ const Field = forwardRef(function Field(props, ref) {
   }
   // an item's drawn size (CSS px, its print's room included) in its box: `S` px a tile, and the
   // seed's own box (masonry's, in tiles) if it has one
-  const itemSize = (it, Spx, box = null) => {
+  const itemSize = (it, Spx, box = null, rot = 0) => {
     const L = live.current
     const pad = it.kind === 'envelope' ? PRINT_PAD.envelope : PRINT_PAD.stamp
     let ptK
@@ -264,6 +264,18 @@ const Field = forwardRef(function Field(props, ref) {
       if (it.kind !== 'envelope' && L.show === 'mixed') ptK *= Math.max(0.5, L.look.mixStamp + 0.2)
     } else if (it.kind === 'envelope') ptK = (Spx * L.stretch * 0.96) / it.pt.w
     else ptK = (Spx * (L.show === 'mixed' ? L.look.mixStamp : 1)) / (L.arr.round ? STAMP_DIAG : STAMP_MAX)
+    // nothing reaches the next: turned as it is, it has to stay inside the room its seed has
+    // (Spx across, and the plane's stretch wider, as the field is stretched for envelopes). A
+    // format longer than the usual one — a square, an oval, a turned envelope — shrinks to fit
+    // rather than sticking out of it.
+    if (!box) {
+      const c = Math.abs(Math.cos(rot))
+      const s = Math.abs(Math.sin(rot))
+      const w0 = it.pt.w * ptK
+      const h0 = it.pt.h * ptK
+      const over = Math.max((w0 * c + h0 * s) / (Spx * (it.kind === 'envelope' ? L.stretch : 1)), (w0 * s + h0 * c) / Spx)
+      if (over > 1) ptK /= over
+    }
     return { w: (it.pt.w + 2 * pad) * ptK, h: (it.pt.h + 2 * pad) * ptK, cw: it.pt.w * ptK, ch: it.pt.h * ptK, ptK }
   }
   // every seed in view, where and how big it's drawn
@@ -288,13 +300,12 @@ const Field = forwardRef(function Field(props, ref) {
       const it = IT[D.itemAt(n)]
       if (!it) continue
       // its box: the field's own size there, and (in the middle) the focus's own on top
-      // (masonry: px a tile is its brick's)
-      const Spx = (A.box ? pitch : base * z) * p.scale + extra * p.w * p.w
+      // (masonry: px a tile is its brick's), cut to the room this seed has if its neighbours are
+      // nearer than a tile (A.gapAt), so tight dials pack the field without stamps touching
+      const Spx = ((A.box ? pitch : base * z) * p.scale + extra * p.w * p.w) * Math.min(1, A.gapAt(n))
       const box = A.box ? A.box(n) : null
-      const sz = itemSize(it, Spx, box)
       const sx = view.cx + p.x
       const sy = view.cy + p.y
-      if (sx + sz.w / 2 < 0 || sx - sz.w / 2 > g.W || sy + sz.h / 2 < 0 || sy - sz.h / 2 > g.H) continue
       // the foot of the field fades out under the caption (no band: the stamps just go)
       const foot = 1 - smooth01((sy - (g.H - FOOT.from)) / (FOOT.from - FOOT.to))
       const alpha = p.alpha * foot
@@ -313,6 +324,8 @@ const Field = forwardRef(function Field(props, ref) {
         // and full size at the centre), and turns back as it leaves, at every zoom
         rot *= 1 - p.w
       }
+      const sz = itemSize(it, Spx, box, rot)
+      if (sx + sz.w / 2 < 0 || sx - sz.w / 2 > g.W || sy + sz.h / 2 < 0 || sy - sz.h / 2 > g.H) continue
       out.push({ n, it, x: sx, y: sy, ...sz, Spx, box, alpha, d: p.d, rot })
     }
     if (A.box && g.grow > 0) part(out, g)
@@ -483,9 +496,11 @@ const Field = forwardRef(function Field(props, ref) {
       const from = openEntry || st.openFrom
       st.openFrom = from
       const it = st.openItem || from.it
-      const sz = itemSize(it, from.Spx, from.box)
+      // (sized for the turn it's at, as it rights itself: the same size as in its place)
+      const rot = lerp(from.rot || 0, 0, o)
+      const sz = itemSize(it, from.Spx, from.box, rot)
       const to = closeRect(it, g.W, g.H)
-      const e = { ...from, ...sz, it, key: printJob(it).key, rot: lerp(from.rot || 0, 0, o) }
+      const e = { ...from, ...sz, it, key: printJob(it).key, rot }
       const kx = to.w / sz.w
       const ky = to.h / sz.h
       drawEntry(ctx, e, lerp(from.alpha, 1, o), { x: lerp(from.x, to.x, o), y: lerp(from.y, to.y, o), w: sz.w * lerp(1, kx, o), h: sz.h * lerp(1, ky, o), cw: sz.cw * lerp(1, kx, o), ch: sz.ch * lerp(1, ky, o), noLean: true })

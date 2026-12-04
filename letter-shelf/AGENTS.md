@@ -179,6 +179,21 @@ opens it in place with the Studio's own controls.
     panel hides their Turn, and Masonry's Lens.
   - H (or the top bar's Hide all) shows the field alone for filming it; H or Esc brings the bars
     back. P still toggles just the panel.
+- **Nothing reaches the next** (his ask, 2026-12-04: "sometimes there's a bit of an overlap
+  between stamps"). Two things made stamps touch, both in the sunflower as he had it set
+  (Spacing 0.86, Centre room 0):
+  - **The middle was crushed.** With no centre room, seed 1 sits 0.52 tiles from seed 0 (Vogel's
+    r = c√(n + room), c = 0.6 × spacing), and the two biggest stamps on the board overlapped by
+    about a quarter. The `room` dial now starts at 1.8, where the first seeds are a tile apart like
+    the rest; `settingsOf` clamps, so his saved 0 comes in as 1.8 (the default is 2.3).
+  - **An item could be bigger than its room.** `arrange.js gapAt(n)` (worked out once per seed and
+    kept) is how far a seed's nearest neighbour is, in tiles; `Field.jsx layout` cuts the item's
+    size to it, so Spacing below 1 packs the field without stamps touching. `itemSize` then holds
+    each one inside its room *as it is turned* — the extent of a turned rectangle, against Spx
+    (and the plane's stretch across, for envelopes) — so a square, an oval or a turned envelope
+    shrinks to fit instead of sticking out. That's why the turn is worked out before the size.
+  - **Checked, not eyeballed:** `field-flow.mjs` tests every pair of rectangles on screen with the
+    separating-axis test, in every arrangement at three zooms.
 - **The panel's chevron** (his ask, 2026-12-04): a tab on the seam between the field and the panel
   (`.x-panel-tab`, in `.x-board` at `right: 0`, so it lands on the panel's edge or the screen's),
   turning round when the panel is hidden. It replaced the top bar's Panel button; P still works, and

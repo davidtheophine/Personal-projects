@@ -187,6 +187,49 @@ await settled()
 const nearFrames = await page.evaluate(() => window.__field.frames())
 check(p95(nearFrames) <= 4, `panning at 1×: p95 ${p95(nearFrames).toFixed(2)} ms a frame (≤ 4)`)
 
+// Does any stamp on screen reach another? Each is a turned rectangle: two of them touch when no
+// axis of either separates them (the separating-axis test). The depth is given as a share of the
+// smaller one's short side, so a hairline from rounding doesn't count as an overlap.
+const overlapIn = (page) =>
+  page.evaluate(() => {
+    const corners = (e) => {
+      const c = Math.cos(e.rot || 0)
+      const s = Math.sin(e.rot || 0)
+      const hw = e.w / 2
+      const hh = e.h / 2
+      return [[-hw, -hh], [hw, -hh], [hw, hh], [-hw, hh]].map(([x, y]) => [e.x + x * c - y * s, e.y + x * s + y * c])
+    }
+    const axes = (e) => {
+      const c = Math.cos(e.rot || 0)
+      const s = Math.sin(e.rot || 0)
+      return [[c, s], [-s, c]]
+    }
+    const depth = (a, b) => {
+      const ca = corners(a)
+      const cb = corners(b)
+      let min = Infinity
+      for (const ax of [...axes(a), ...axes(b)]) {
+        const pa = ca.map(([x, y]) => x * ax[0] + y * ax[1])
+        const pb = cb.map(([x, y]) => x * ax[0] + y * ax[1])
+        const o = Math.min(Math.max(...pa), Math.max(...pb)) - Math.max(Math.min(...pa), Math.min(...pb))
+        if (o <= 0) return 0
+        if (o < min) min = o
+      }
+      return min
+    }
+    const list = window.__field.list().filter((e) => e.w > 6)
+    let worst = 0
+    let n = 0
+    for (let i = 0; i < list.length; i++)
+      for (let j = i + 1; j < list.length; j++) {
+        const d = depth(list[i], list[j])
+        if (d <= 1) continue
+        n++
+        worst = Math.max(worst, d / Math.min(list[i].w, list[i].h, list[j].w, list[j].h))
+      }
+    return { n, worst: +worst.toFixed(3), of: list.length }
+  })
+
 // every arrangement keeps the stamp in focus (keys 1–5), and none puts a stamp beside a copy of
 // itself or another print of its work
 await page.keyboard.press('Home')
@@ -204,6 +247,21 @@ for (const [key, kind] of [['2', 'rings'], ['3', 'honeycomb'], ['4', 'spiral'], 
   check(same === 0, `${kind}: no stamp beside a copy of itself (${pairs.length} neighbours)`)
   const turned = await page.evaluate(() => Math.max(...window.__field.list().map((e) => Math.abs(e.rot || 0))))
   check(turned <= Math.PI / 2 + 1e-9, `${kind}: nothing upside down`)
+  // nothing touches the next, at the closest zoom, at rest and far out (his ask, 2026-12-04)
+  let over = { n: 0, worst: 0, of: 0 }
+  let seen = 0
+  for (const z of [1, 0.62, 1.8]) {
+    await page.evaluate((zz) => window.__field.setCamera(0, 0, zz), z)
+    await wait(160)
+    await settled()
+    const o = await overlapIn(page)
+    seen += o.of
+    if (o.worst > over.worst) over = o
+  }
+  check(over.n === 0, `${kind}: no stamp reaches another (${seen} tested over three zooms${over.n ? `, ${over.n} touching, worst ${(over.worst * 100).toFixed(0)}%` : ''})`)
+  await page.evaluate(() => window.__field.setCamera(0, 0, 1))
+  await wait(120)
+  await settled()
   await page.screenshot({ path: `${dir}/arrange-${kind}.png` })
   void works
 }

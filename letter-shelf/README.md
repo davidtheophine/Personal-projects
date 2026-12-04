@@ -118,8 +118,10 @@ bar switches between two views:
       turns are Upright, Outward, Along and Tossed, and envelopes stand upright until he turns them.
     - A turn is never more than 90°: a stamp is turned the other way along its line rather than
       upside down.
-    - In the round arrangements a stamp is fitted by its diagonal, so turned any way it can't reach
-      the next.
+    - **Nothing reaches the next.** Each stamp is fitted into the room its own seed has — how far
+      its nearest neighbour is — and, turned, by the extent it covers turned that way, so a square,
+      an oval or a turned envelope shrinks to fit rather than sticking out. Tight dials pack the
+      field; they never make stamps touch.
     - **Masonry** is a Pinterest-like wall without end. Its columns are of different widths, some
       far wider (their stamps far bigger), each stamp at its own shape. It deals row by row, so no
       stamp sits beside a copy of itself. It lies flat: the one in focus grows in its slot and the
