@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Letter Shelf",
+    "slug": "letter-shelf",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0B0C",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "CADisableMinimumFrameDurationOnPhone": true
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "eeed6c3e-36a0-4df8-a6b2-48be52604386"
+      }
+    },
+    "owner": "davidtheophine",
+    "updates": {
+      "url": "https://u.expo.dev/eeed6c3e-36a0-4df8-a6b2-48be52604386"
+    }
+  }
+}

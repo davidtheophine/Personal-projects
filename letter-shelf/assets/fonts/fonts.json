@@ -1,0 +1,54 @@
+{
+  "inter": {
+    "variable": "inter-variable.ttf"
+  },
+  "instrumentsans": {
+    "variable": "instrumentsans-variable.ttf"
+  },
+  "spacegrotesk": {
+    "variable": "spacegrotesk-variable.ttf"
+  },
+  "fraunces": {
+    "variable": "fraunces-variable.ttf"
+  },
+  "ebgaramond": {
+    "variable": "ebgaramond-variable.ttf"
+  },
+  "instrumentserif": {
+    "italic": "instrumentserif-italic.ttf",
+    "regular": "instrumentserif-regular.ttf"
+  },
+  "librecaslontext": {
+    "variable": "librecaslontext-variable.ttf"
+  },
+  "dmserifdisplay": {
+    "regular": "dmserifdisplay-regular.ttf"
+  },
+  "ibmplexmono": {
+    "medium": "ibmplexmono-medium.ttf",
+    "regular": "ibmplexmono-regular.ttf",
+    "semibold": "ibmplexmono-semibold.ttf"
+  },
+  "specialelite": {
+    "regular": "specialelite-regular.ttf"
+  },
+  "courierprime": {
+    "bold": "courierprime-bold.ttf",
+    "regular": "courierprime-regular.ttf"
+  },
+  "oswald": {
+    "variable": "oswald-variable.ttf"
+  },
+  "caveat": {
+    "variable": "caveat-variable.ttf"
+  },
+  "homemadeapple": {
+    "regular": "homemadeapple-regular.ttf"
+  },
+  "reeniebeanie": {
+    "regular": "reeniebeanie-regular.ttf"
+  },
+  "mrssaintdelafield": {
+    "regular": "mrssaintdelafield-regular.ttf"
+  }
+}

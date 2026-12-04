@@ -1,0 +1,174 @@
+/* The few rules this page adds to the kit. Colours, type, radii and spacing come from the kit's
+   tokens; the only new numbers are layout (columns, widths) and a phone screen's corner shape. */
+
+/* a pane a segmented control has hidden stays hidden (the kit's `.kit img { display: block }`
+   would otherwise show it) */
+.kit [hidden] { display: none !important; }
+
+/* a code panel scrolls its own lines into view: measured from the panel, not the figure */
+.kit .code pre { position: relative; }
+
+/* the kit's .btn and .tog lose to `.kit button { font: inherit }`: give them the kit's control type */
+.kit .btn, .kit .tog { font: 400 13px/1.3 var(--sans); }
+
+/* a phone screen: the display's own rounded corners (62 pt on a 402 × 874 pt screen) */
+.phone { display: block; width: 100%; height: auto; aspect-ratio: 1206 / 2622; object-fit: cover; border-radius: 15.4% / 7.1%; background: #0b0b0c; }
+
+/* ---- hero: the shelf, annotated; Watch it plays the open in the same frame ------------------ */
+.hero { flex-direction: column; align-items: center; gap: 22px; }
+.hero .frame { width: min(780px, 100%); }
+.hero .phone-wrap { position: relative; width: min(300px, 62%); margin: 0 auto; }
+.hero .phone-wrap video { position: absolute; inset: 0; opacity: 0; transition: opacity 0.35s var(--ease-out); }
+.hero.playing .phone-wrap video { opacity: 1; }
+.hero.playing .ann { opacity: 0; }
+.hero .ann { transition: opacity 0.3s var(--ease-out); }
+
+/* ---- the two homes: two flows and the code they share --------------------------------------- */
+.lanes { display: grid; gap: 6px; padding: 26px 22px; }
+.lanes .lane { display: grid; grid-template-columns: 110px 1fr; align-items: center; }
+.lanes .lane-k { font-size: 13px; color: var(--ink-2); }
+.lanes .flow { padding: 14px 0; }
+.lanes .shared-box { border: 1.5px dashed var(--flow-line); border-radius: var(--radius-view); padding: 12px 16px; font: 12.5px/1.5 var(--mono); color: var(--ink-2); text-align: center; margin: 0 8px; }
+.lanes .shared-box b { color: var(--ink); font-weight: 500; }
+.lanes .shared-box span { margin: 0 8px; color: var(--ink-3); }
+
+/* ---- images on a plate: two side by side, or one, with a caption under each ---------------- */
+.kit .asset > img { width: 100%; height: auto; border-radius: var(--radius-view); }
+.kit .asset:has(> img) { padding: 22px; margin: 26px 0 0; }
+.asset.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; padding: 34px 68px 26px; margin: 26px 0 0; }
+.asset.pair.wide { grid-template-columns: 1fr 1.45fr; padding: 22px; align-items: start; }
+.asset.pair figure, .stocks figure, .clips figure, .rounds figure, .rigs figure { margin: 0; }
+.asset.pair img { width: 100%; height: auto; border-radius: var(--radius-view); }
+.asset.pair:not(.wide) img { border-radius: 15.4% / 7.1%; }
+.asset figcaption, .stocks figcaption, .clips figcaption, .rounds figcaption { font-size: 14px; line-height: 1.5; color: var(--ink-2); margin-top: 10px; }
+.asset figcaption b, .stocks figcaption b, .clips figcaption b { color: var(--ink); font-weight: var(--strong-weight); }
+
+/* ---- the envelope's parts: a segmented switch over annotated frames -------------------------- */
+.asset.views { padding: 22px 22px 30px; margin: 26px 0 0; display: grid; justify-items: center; gap: 18px; overflow: visible; }
+.asset.views .frame { position: relative; width: min(420px, 100%); }
+.asset.views .frame img { width: 100%; height: auto; border-radius: var(--radius-view); }
+.stamp-frame, .lab-frame { position: relative; margin: 0 auto; }
+.stamp-frame { width: min(420px, 70%); }
+.stamp-frame img, .lab-frame img { width: 100%; height: auto; border-radius: var(--radius-view); }
+.lab-frame { width: 100%; margin-top: 18px; margin-bottom: 30px; }
+
+.stocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 22px 0 8px; }
+.stocks figure { background: var(--card); border-radius: var(--radius-card); padding: 12px 12px 14px; }
+.stocks img { width: 100%; height: auto; border-radius: 8px; }
+
+/* ---- letters: one big page and what it's set in ------------------------------------------- */
+.asset.letters { padding: 22px; margin: 26px 0 0; display: grid; gap: 22px; justify-items: center; }
+.letter-row { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 300px); gap: 36px; align-items: center; justify-content: center; }
+.letter-img img { width: 100%; height: auto; border-radius: var(--radius-view); }
+.faces .t { color: var(--ink); font-size: 18px; margin: 0 0 8px; }
+.faces p { font-size: 16px; line-height: 1.6; margin: 0; }
+
+/* ---- the interactions: four phones in a row ------------------------------------------------- */
+.clips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 26px 0 0; }
+.clips figure { background: var(--card); border-radius: var(--radius-plate); padding: 16px 16px 18px; }
+.clips .shreds { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+
+/* ---- the timeline: the recording beside its phases ----------------------------------------- */
+.demo .stage.timeline { grid-template-columns: 220px minmax(0, 1fr); align-items: center; gap: 28px; }
+.tl-right { display: grid; gap: 14px; }
+svg.tl { width: 100%; height: auto; display: block; }
+.tl .tl-grp { font: 12px var(--mono); fill: var(--ink-2); }
+.tl .tl-name { font: 12.5px var(--sans); fill: var(--ink); }
+.tl .tl-bar { fill: var(--flow-bg); stroke: var(--flow-line); stroke-width: 1.2; }
+.tl .tl-bar.finger { fill: none; stroke-dasharray: 3 3; }
+.tl .tl-tick { font: 11px var(--mono); fill: var(--ink-3); }
+.tl .tl-axis { stroke: var(--line); stroke-width: 1; }
+.tl .tl-head { stroke: var(--ink); stroke-width: 1.5; }
+
+/* ---- categories: the recording beside the side-on poses ---------------------------------- */
+.stackrow { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 12px; align-items: stretch; margin-top: 26px; }
+.stackrow .clip-one { margin: 0; background: var(--card); border-radius: var(--radius-plate); padding: 22px; display: grid; align-items: center; }
+.stackrow .demo { margin: 0; }
+
+/* ---- the dial's rounds ---------------------------------------------------------------------- */
+.rounds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 22px 0 8px; }
+.rounds figure { background: var(--card); border-radius: var(--radius-card); padding: 12px 12px 16px; }
+.rounds img { width: 100%; height: auto; border-radius: 8px; }
+.rounds figcaption i { font-style: normal; color: var(--ink); margin-right: 6px; }
+.rounds figure.now { background: var(--good-bg); }
+.rounds figure.now figcaption { color: var(--good-ink); }
+
+/* ---- the rigs ------------------------------------------------------------------------------ */
+.rigs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 22px 0 8px; }
+.rigs .rig { background: var(--card); border-radius: var(--radius-plate); padding: 14px 14px 18px; }
+.rigs .rig img { width: 100%; height: auto; border-radius: 10px; }
+.rigs .rig img.rig-phone { width: 38%; margin: 0 auto; border-radius: 15.4% / 7.1%; }
+.rigs figcaption { padding: 12px 4px 0; }
+.rigs figcaption .t { color: var(--ink); font-size: 16px; margin: 0 0 4px; }
+.rigs figcaption p { font-size: 15px; line-height: 1.55; margin: 0; }
+.stats .num { font: var(--h1); letter-spacing: var(--h1-track); color: var(--ink); margin: 0 0 6px; }
+
+/* ---- credits and the footer -------------------------------------------------------------- */
+details.credits { margin: 18px 0 0; background: var(--card); border-radius: var(--radius-card); padding: 16px 20px; font-size: 15px; color: var(--ink-2); }
+details.credits summary { cursor: pointer; color: var(--ink); }
+.credit-list { margin-top: 12px; display: grid; gap: 6px; font-size: 14px; line-height: 1.5; }
+.credit-list a { color: var(--ink-2); }
+.kit footer .qr { display: grid; justify-items: end; align-content: center; }
+.kit footer .qr img { width: 160px; height: 160px; border-radius: var(--radius-view); background: var(--surface); padding: 10px; }
+
+/* ---- the live figures ------------------------------------------------------------------- */
+.demo .view .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 0.4s var(--ease-out); pointer-events: none; }
+.demo .view.is-live .poster { opacity: 0; }
+.demo .readout { margin-left: auto; font: 12px/1.3 var(--mono); color: var(--ink-2); }
+/* the before/after line through a figure: a hairline, so the two sides read as one page */
+.demo .split-handle { border-left: 1px solid var(--surface); }
+.demo .view:has(svg) { background: var(--surface); }
+svg.geo { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* the side-on drawings: strips and cards in the kit's flow colours */
+.geo .g-strip { stroke-width: 6; stroke-linecap: round; }
+.geo .g-pa { stroke: var(--flow-line); fill: var(--flow-line); }
+.geo .g-pb { stroke: var(--flow-ink); fill: var(--flow-ink); }
+.geo .g-anchor { stroke: var(--ink); fill: var(--ink); }
+.geo .g-face { stroke: none; }
+.geo .g-ff { fill: var(--card); }
+.geo .g-fa { fill: var(--card-2); }
+.geo .g-fb { fill: var(--flow-bg); }
+.geo .g-text { stroke: var(--ink-3); stroke-width: 2.2; }
+.geo .g-axis { stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 6 6; }
+.geo .g-eye { stroke: var(--ink-3); stroke-width: 1.5; stroke-dasharray: 3 4; }
+.geo .g-label { font: 20px var(--sans); fill: var(--ink-2); }
+.geo .g-end { text-anchor: end; }
+.geo .g-mid { text-anchor: middle; }
+.geo .g-body { stroke: var(--ink); stroke-width: 6; stroke-linecap: round; }
+.geo .g-rigid { stroke: var(--ink-3); stroke-width: 4; stroke-dasharray: 8 7; stroke-linecap: round; }
+.geo .g-flap { stroke-width: 8; stroke-linecap: round; }
+.geo .g-guide { fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 2 8; }
+.geo .g-joint { fill: var(--surface); stroke: var(--ink); stroke-width: 1.2; }
+.geo .g-card { fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.geo .g-card.g-focus { stroke-width: 9; }
+.geo .g-drum { fill: none; stroke: var(--flow-line); stroke-width: 1.5; stroke-dasharray: 5 7; }
+/* paint order, light (painted first) to dark (last) */
+.geo .g-ord { stroke: var(--flow-ink); fill: var(--flow-ink); }
+.geo .g-ord-0 { opacity: 0.12 !important; } .geo .g-ord-1 { opacity: 0.2 !important; } .geo .g-ord-2 { opacity: 0.28 !important; }
+.geo .g-ord-3 { opacity: 0.36 !important; } .geo .g-ord-4 { opacity: 0.45 !important; } .geo .g-ord-5 { opacity: 0.54 !important; }
+.geo .g-ord-6 { opacity: 0.64 !important; } .geo .g-ord-7 { opacity: 0.74 !important; } .geo .g-ord-8 { opacity: 0.86 !important; }
+.geo .g-ord-9 { opacity: 1 !important; }
+
+@media (max-width: 900px) {
+  .asset.pair { padding: 22px; }
+  .asset.pair.wide { grid-template-columns: 1fr; }
+  .lanes .lane { grid-template-columns: 1fr; gap: 6px; }
+  .clips { grid-template-columns: 1fr 1fr; }
+  .rigs { grid-template-columns: 1fr; }
+  .stocks, .rounds { grid-template-columns: 1fr 1fr; }
+  .letter-row { grid-template-columns: 1fr; justify-items: center; }
+  .demo .stage.timeline { grid-template-columns: 1fr; justify-items: center; }
+  .tl-phone { width: 200px; }
+  .stackrow { grid-template-columns: 1fr; }
+  .stackrow .clip-one { width: 240px; justify-self: center; }
+}
+@media (max-width: 560px) {
+  .clips { grid-template-columns: 1fr 1fr; }
+  .stocks, .rounds { grid-template-columns: 1fr 1fr; }
+  /* four boxes in two rows rather than three and one */
+  .lanes .flow, .plate > .flow { grid-template-columns: repeat(2, 1fr); }
+  /* the dial taller, so the foot of the phone is as wide as the screen */
+  #lab-dial .view { --aspect: 1 / 1 !important; aspect-ratio: 1 / 1; }
+  .rigs .rig img.rig-phone { width: 52%; }
+}

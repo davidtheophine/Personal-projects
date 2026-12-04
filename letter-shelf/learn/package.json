@@ -1,0 +1,11 @@
+{
+  "name": "letter-shelf-learn",
+  "private": true,
+  "type": "module",
+  "description": "How Letter Shelf is made: an interactive explainer that runs the app's own drawing code in the browser",
+  "scripts": {
+    "dev": "node ../studio/node_modules/vite/bin/vite.js",
+    "build": "node ../studio/node_modules/vite/bin/vite.js build",
+    "preview": "node ../studio/node_modules/vite/bin/vite.js preview"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Letter Shelf",
+  "tagline": "Your inbox as real paper mail",
+  "description": "An inbox where every email is a paper envelope with its own poster stamp, shelved above and below the one in focus. Drag up and down to flip through them, tap the one in the middle to turn it over, then drag its flap up to pull out the letter; pull down from the top of the letter to put it back. Swipe an envelope sideways to shred it, with Undo.",
+  "needs": [],
+  "webUrl": null,
+  "sdk": 58,
+  "runtimeVersion": "exposdk:58.0.0",
+  "channel": "preview",
+  "projectId": "eeed6c3e-36a0-4df8-a6b2-48be52604386",
+  "expoGoUrl": "exp://u.expo.dev/eeed6c3e-36a0-4df8-a6b2-48be52604386?runtime-version=exposdk%3A58.0.0&channel-name=preview",
+  "qr": "https://qr.expo.dev/eas-update?projectId=eeed6c3e-36a0-4df8-a6b2-48be52604386&runtimeVersion=exposdk%3A58.0.0&channel=preview",
+  "publishedAt": "2026-11-27T01:52:52.313Z"
+}

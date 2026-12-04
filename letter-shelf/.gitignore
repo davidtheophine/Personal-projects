@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
+
+# portraits fetched for the studio (third-party photos: never commit)
+.cache/
+studio/node_modules/
+dist-host/
+studio/public/host/canvaskit/
+.context/

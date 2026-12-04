@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd .. && npm ci --no-audit --no-fund && cd studio && npm install --no-audit --no-fund --no-package-lock",
+  "buildCommand": "npm run build:host",
+  "outputDirectory": "dist-host",
+  "rewrites": [{ "source": "/", "destination": "/lab.html" }],
+  "headers": [{ "source": "/host/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }]
+}

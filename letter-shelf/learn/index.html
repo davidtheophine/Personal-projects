@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How Letter Shelf is made · David Theophine</title>
+<meta name="description" content="An inbox where every email is a letter in a paper envelope: how its paper, envelopes, stamps, dial and gestures are drawn, and the browser rigs I explored them in." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='8' width='26' height='16' rx='2' fill='%23EEE5D2'/%3E%3Cpath d='M3 9l13 9 13-9' fill='none' stroke='%23A8242C' stroke-width='2'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="./kit/kit.css" />
+<link rel="stylesheet" href="./kit/skin-field.css" id="skin" />
+<link rel="stylesheet" href="./src/page.css" />
+</head>
+<body class="kit">
+
+<div class="topbar">
+  <div class="mark">Letter Shelf<em>How it's made</em></div>
+  <div>Expo · React Native Skia · CanvasKit</div>
+</div>
+
+<main>
+
+<h1>How Letter Shelf is made</h1>
+
+<div class="asset hero" id="hero">
+  <div class="frame">
+    <div class="phone-wrap">
+      <img class="phone" src="./media/rest.jpg" width="600" height="1305" alt="Letter Shelf on an iPhone: kraft envelopes on a shelf above, Amara Osei's cream envelope with an art stamp in focus, cream envelopes below, and the category dial at the foot of the screen." />
+      <video class="phone" data-hero muted loop playsinline preload="none" poster="./media/hero.jpg" aria-label="The envelope in focus turns over, its flap lifts, the letter slides out and unfolds, then folds back into its envelope."><source src="./media/hero.mp4" type="video/mp4" /></video>
+    </div>
+    <div class="ann" data-x="37.4" data-y="54" data-lx="25" data-ly="57" data-side="l"><div class="label">The envelope in focus</div></div>
+    <div class="ann" data-x="62" data-y="44.5" data-lx="75" data-ly="44.5" data-side="r"><div class="label">An art stamp <span>· a museum print</span></div></div>
+    <div class="ann" data-x="60" data-y="14" data-lx="75" data-ly="13" data-side="r"><div class="label">Kraft <span>· Promotions</span></div></div>
+    <div class="ann" data-x="38.5" data-y="19.6" data-lx="25" data-ly="23" data-side="l"><div class="label">Sender and subject</div></div>
+    <div class="ann" data-x="40" data-y="74" data-lx="25" data-ly="77" data-side="l"><div class="label">The shelves <span>· turned like files</span></div></div>
+    <div class="ann" data-x="51" data-y="92.5" data-lx="75" data-ly="88" data-side="r"><div class="label">The category dial</div></div>
+  </div>
+  <button class="btn hero-play" type="button" data-play>Watch it open</button>
+</div>
+
+<div class="meta">
+  <div><div class="k">Project</div><div class="v">Letter Shelf<br />a mail prototype for iPhone</div></div>
+  <div><div class="k">Timeline</div><div class="v">Nov 17 – Dec 1, 2026<br />ten working days</div></div>
+  <div><div class="k">Stack</div><div class="v">Expo SDK 58, React Native Skia<br />Reanimated 4, CanvasKit</div></div>
+  <div><div class="k">Made of</div><div class="v">~31,000 lines, 143 tests<br />built with Claude Code</div></div>
+</div>
+
+<section data-title="In short">
+  <div class="eyebrow">In short</div>
+  <h2>Email as paper you can hold</h2>
+  <p>Letter Shelf is an inbox where every email arrives as a letter in an envelope. The envelopes sit on two shelves, above and below the one in focus, like files in a cabinet. You turn an envelope over, lift its flap, and the letter slides out and unfolds along its creases.</p>
+  <p>Nothing on screen is a photo of paper. <b>Every surface is drawn as you look at it</b>: the stock and its fibres, the ink pressed into it, the stamp's print. I explored all of it in a browser studio that runs the app's own drawing code, then felt it on the phone. The figures on this page run that code too.</p>
+</section>
+
+<section data-title="What it's made of">
+  <div class="eyebrow">What it's made of</div>
+  <h2>One drawing codebase, two homes</h2>
+  <p>On the phone, everything is drawn into a <b>single Skia canvas</b>, redrawn every frame on the UI thread, so a drag never waits for React. The same drawing modules also run in a browser on CanvasKit, which is Skia compiled to WebAssembly. That second home is where I explored.</p>
+  <div class="plate lanes">
+    <div class="lane"><div class="lane-k">On the phone</div>
+      <div class="flow" style="--n:4">
+        <div class="node"><div class="box">Your finger</div><ul><li>Gesture Handler</li><li>drags, holds, taps</li></ul></div>
+        <div class="node"><div class="box">A worklet</div><ul><li>Reanimated</li><li>on the UI thread</li></ul></div>
+        <div class="node"><div class="box">One canvas</div><ul><li>React Native Skia</li><li>re-recorded each frame</li></ul></div>
+        <div class="node"><div class="box">The GPU</div><ul><li>Metal</li><li>60 fps</li></ul></div>
+      </div>
+    </div>
+    <div class="lane shared"><div class="lane-k">Shared</div><div class="shared-box"><b>src/lib</b> geometry and motion <span>·</span> <b>src/look</b> paper, envelopes, stamps, type</div></div>
+    <div class="lane"><div class="lane-k">In the browser</div>
+      <div class="flow" style="--n:4">
+        <div class="node"><div class="box">Dials</div><ul><li>DialKit, sliders</li><li>saved looks</li></ul></div>
+        <div class="node"><div class="box">The studio</div><ul><li>Vite + React</li><li>desks and labs</li></ul></div>
+        <div class="node"><div class="box">The same canvas</div><ul><li>CanvasKit</li><li>WebAssembly</li></ul></div>
+        <div class="node"><div class="box">The GPU</div><ul><li>WebGL</li><li>this page too</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div class="table-plate"><table>
+    <tr><th>Library</th><th>What it does here</th></tr>
+    <tr><td>Expo SDK 58</td><td>Runs the app in Expo Go on an iPhone, no build needed. Friends get it as a published update.</td></tr>
+    <tr><td>React Native Skia</td><td>The one canvas everything is drawn into, and the shaders: small programs that colour every pixel.</td></tr>
+    <tr><td>Reanimated 4</td><td>Runs the motion and the drawing on the UI thread, as worklets.</td></tr>
+    <tr><td>Gesture Handler 3</td><td>Every drag, flick, hold and tap, racing each other to decide what the finger means.</td></tr>
+    <tr><td>CanvasKit</td><td>The same Skia in the browser, for the studio, the Stamp Lab and this page.</td></tr>
+    <tr><td>Node's test runner</td><td>143 tests on the geometry, the timelines and the print maths, run in seconds.</td></tr>
+  </table></div>
+</section>
+
+<section data-title="Paper in strips">
+  <div class="eyebrow">Paper in strips</div>
+  <h2>3D without a 3D engine</h2>
+  <p>Every move in the app turns about one axis: the shelves' tilt, the turn-over, the flap, every crease. So paper never needs a 3D engine. It's cut into thin <b>flat strips</b>, each placed with an exact perspective matrix, then painted back to front. Text stays as sharp as print, and the maths is exact.</p>
+  <div class="asset pair">
+    <figure><img src="./media/unfold.jpg" width="600" height="1114" loading="lazy" alt="The letter half way out of its accordion fold, its creases shaded." /><figcaption><b>Unfolding</b> · each crease a rounded bend of strips</figcaption></figure>
+    <figure><img src="./media/read-fold.jpg" width="600" height="1305" loading="lazy" alt="A long letter scrolled: its top panel folds back over a soft roll." /><figcaption><b>Reading</b> · the top folds back at its crease</figcaption></figure>
+  </div>
+  <figure class="demo" id="lab-fold" data-lab>
+    <div class="stage">
+      <div class="view" style="--aspect: 1200 / 900"><svg viewBox="0 0 1200 900" class="geo" role="img" aria-label="A letter folding, seen side on and from the front"></svg></div>
+      <div class="controls">
+        <div class="sliders">
+          <label class="ctl" data-k="fold"><span class="lab"><span>Fold</span><b></b></span><input type="range" min="0" max="1" step="0.005" value="0.55" /></label>
+          <label class="ctl" data-k="flex"><span class="lab"><span>Speed (paper bows)</span><b></b></span><input type="range" min="0" max="1" step="0.01" value="0" /></label>
+        </div>
+        <div class="bar">
+          <div class="seg" data-k="order"><button type="button" value="exact" class="on">Back to front</button><button type="button" value="naive">Top to bottom</button></div>
+          <div class="seg" data-k="panels"><button type="button" value="2">2 panels</button><button type="button" value="3">3</button><button type="button" value="4">4</button><button type="button" value="5" class="on">5</button></div>
+          <div class="seg" data-k="colour"><button type="button" value="panels" class="on">Panels</button><button type="button" value="order">Paint order</button></div>
+          <span class="readout" data-readout></span>
+        </div>
+      </div>
+    </div>
+    <div class="codewrap"><div class="code tall"><div class="file"><span>src/lib/fold.js · paintOrder</span><span>who overlaps whom, decided on screen</span></div><pre></pre></div></div>
+    <figcaption class="cap"><div class="t">The app's fold, drawn from its own layout and paint order</div><p>Drag <b>Fold</b> and watch the side view close like bellows round the middle panel, which never moves. Then pick <b>Top to bottom</b>: panels that are behind get painted over the ones in front.</p></figcaption>
+  </figure>
+  <div class="takeaway"><div class="t">If everything turns about one axis, use strips</div><p>Flat strips need no depth buffer and blur nothing. Deciding what's in front becomes a 2D question: which strips overlap on screen, and which is nearer there.</p></div>
+</section>
+
+<section data-title="The paper">
+  <div class="eyebrow">The paper</div>
+  <h2>One shader, every paper</h2>
+  <p>There are no paper textures in the app. One shader draws every stock: its clouds of pulp (<b>formation</b>), its fibres, the tiny hills of its surface (<b>tooth</b>), laid lines, flecks and grain, under a low light so the relief reads.</p>
+  <p><b>Ink is printed into the paper, not laid on top.</b> The shader reads the type as coverage. Its edge wanders with the fibres, the tooth's hollows stay bare, the film mottles, and no ink is ever solid black.</p>
+  <figure class="demo" id="lab-paper" data-lab>
+    <div class="stage">
+      <div class="view" style="--aspect: 828 / 520" data-pointer>
+        <canvas></canvas>
+        <img class="poster" src="./media/poster-paper.jpg" alt="" />
+        <div class="split-handle"></div>
+        <div class="split-tag" style="left:12px">Laid on top</div>
+        <div class="split-tag" style="right:12px">Printed into it</div>
+        <div class="hint">Drag to move the light · drag the line to compare</div>
+      </div>
+      <div class="controls">
+        <div class="bar"><div class="seg" data-k="stock"><button type="button" value="own" class="on">As sent</button><button type="button" value="laid">Cotton laid</button><button type="button" value="kraft">Kraft</button><button type="button" value="washi">Washi</button><button type="button" value="recycled">Recycled</button><button type="button" value="watercolour">Watercolour</button></div></div>
+        <div class="bar">
+          <button class="tog on" type="button" data-layer="formation">Formation</button>
+          <button class="tog on" type="button" data-layer="fibres">Fibres</button>
+          <button class="tog on" type="button" data-layer="tooth">Tooth</button>
+          <button class="tog on" type="button" data-layer="laid">Laid lines</button>
+          <button class="tog on" type="button" data-layer="flecks">Flecks</button>
+          <button class="tog on" type="button" data-layer="grain">Grain</button>
+          <button class="tog on" type="button" data-layer="relief">Relief light</button>
+          <button class="tog on" type="button" data-layer="impression">Impression</button>
+        </div>
+        <div class="bar">
+          <label class="ctl" data-k="zoom" style="min-width:220px"><span class="lab"><span>Loupe</span><b></b></span><input type="range" min="1" max="6" step="0.1" value="1" /></label>
+          <span class="sep"></span>
+          <div class="seg" data-k="spot"><button type="button" value="title" class="on">Title</button><button type="button" value="hand">Handwriting</button><button type="button" value="body">Body</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="codewrap"><div class="code tall"><div class="file"><span>src/look/material.js · the paper shader, all of it</span><span>lines light up as you use a control</span></div><pre></pre></div></div>
+    <figcaption class="cap"><div class="t">Amara's letter on her stationery, through the app's own paper shader</div><p>Zoom in on the title and drag the line across it: on the left the type sits on the paper, on the right it's printed into it. Turn layers off one at a time (Option-click a chip to see it alone), and drag low across the page to rake the light over the tooth.</p></figcaption>
+  </figure>
+  <div class="takeaway"><div class="t">Treat ink as coverage, not colour</div><p>A paper shader that knows where the ink is can break it up the way printing does. The same shader prints the envelopes' addresses and every stamp.</p></div>
+</section>
+
+<section data-title="The envelope">
+  <div class="eyebrow">The envelope</div>
+  <h2>Every part is its own paper</h2>
+  <p>Each envelope is drawn as parts cut from one stock: the face with its address and stamp, the back's pocket and flap, the liner, backstamps struck across the flap's point, and an edge 3 pt thick that shows as it turns.</p>
+  <div class="asset views">
+    <div class="seg" data-seg="env"><button type="button" value="front" class="on">Front</button><button type="button" value="back">Back</button><button type="button" value="flap">Flap up</button><button type="button" value="out">Letter out</button></div>
+    <div class="frame" data-pane="env:front"><img src="./media/env-front.jpg" width="720" height="932" loading="lazy" alt="The front of Amara Osei's envelope with its art stamp." />
+      <div class="ann" data-x="81" data-y="42" data-lx="104" data-ly="33" data-side="r"><div class="label">The stamp <span>· on its own paper</span></div></div>
+      <div class="ann" data-x="22" data-y="41" data-lx="-4" data-ly="33" data-side="l"><div class="label">The address <span>· printed into the face</span></div></div>
+      <div class="ann" data-x="95" data-y="59" data-lx="104" data-ly="66" data-side="r"><div class="label">The edge <span>· rolled, 3.2 pt</span></div></div>
+    </div>
+    <div class="frame" data-pane="env:back" hidden><img src="./media/env-back.jpg" width="720" height="932" loading="lazy" alt="The back of the envelope: a red-edged flap, a round postmark and a RECEIVED backstamp." />
+      <div class="ann" data-x="48" data-y="50" data-lx="104" data-ly="40" data-side="r"><div class="label">The flap <span>· its edge printed red</span></div></div>
+      <div class="ann" data-x="59" data-y="53" data-lx="104" data-ly="56" data-side="r"><div class="label">A postmark</div></div>
+      <div class="ann" data-x="21" data-y="61" data-lx="-4" data-ly="68" data-side="l"><div class="label">A backstamp <span>· struck across the flap</span></div></div>
+    </div>
+    <div class="frame" data-pane="env:flap" hidden><img src="./media/env-back-flap.jpg" width="720" height="932" loading="lazy" alt="The flap lifted, the letter's title showing in the pocket." />
+      <div class="ann" data-x="50" data-y="33" data-lx="104" data-ly="27" data-side="r"><div class="label">The flap <span>· 14 strips, bending</span></div></div>
+      <div class="ann" data-x="46" data-y="44" data-lx="-4" data-ly="40" data-side="l"><div class="label">The letter <span>· waiting in the pocket</span></div></div>
+    </div>
+    <div class="frame" data-pane="env:out" hidden><img src="./media/env-out.jpg" width="720" height="932" loading="lazy" alt="The letter has slid straight up out of the envelope, which has dropped below it with its flap open." />
+      <div class="ann" data-x="50" data-y="20" data-lx="104" data-ly="16" data-side="r"><div class="label">The letter <span>· straight up and out</span></div></div>
+      <div class="ann" data-x="55" data-y="49" data-lx="104" data-ly="48" data-side="r"><div class="label">The open flap</div></div>
+      <div class="ann" data-x="25" data-y="80" data-lx="-4" data-ly="80" data-side="l"><div class="label">The envelope <span>· dropping away</span></div></div>
+    </div>
+  </div>
+  <div class="cap"><div class="t">The real app, its envelope in focus</div><p>Switch views to see each part on its own. Every one is drawn by the same paper shader as the letter, from the envelope's stock.</p></div>
+
+  <h3>Six stocks, four of them categories</h3>
+  <div class="stocks">
+    <figure><img src="./media/type-2.jpg" width="600" height="290" loading="lazy" alt="Archive cream envelope back." /><figcaption><b>Archive</b> · cream, edged in red. Primary.</figcaption></figure>
+    <figure><img src="./media/type-7.jpg" width="600" height="290" loading="lazy" alt="Smoke glassine envelope back." /><figcaption><b>Smoke glassine</b> · see-through. Social.</figcaption></figure>
+    <figure><img src="./media/type-6.jpg" width="600" height="290" loading="lazy" alt="Sky vellum envelope back." /><figcaption><b>Sky vellum</b> · see-through. Updates.</figcaption></figure>
+    <figure><img src="./media/type-4.jpg" width="600" height="290" loading="lazy" alt="Kraft envelope back." /><figcaption><b>Parcel post</b> · kraft. Promotions.</figcaption></figure>
+    <figure><img src="./media/type-3.jpg" width="600" height="290" loading="lazy" alt="Amber glassine envelope back with a pressed monogram." /><figcaption><b>Amber glassine</b> · a pressed monogram</figcaption></figure>
+    <figure><img src="./media/type-5.jpg" width="600" height="290" loading="lazy" alt="Blush vellum envelope back." /><figcaption><b>Blush vellum</b> · the brightest</figcaption></figure>
+  </div>
+
+  <p>Glassine and vellum are see-through, and at first the letter inside showed through them as sharp, readable print. Now each see-through layer <b>blurs what's already under it</b> as it's drawn: a backdrop blur, clipped to the layer's own outline, mottled by the paper's own clouds.</p>
+  <div class="asset"><img src="./media/frost.jpg" width="1150" height="1292" loading="lazy" alt="Before and after: on the left the letter's title reads sharply through glassine and vellum; on the right it is frosted." /></div>
+  <div class="cap"><div class="t">Before and after the frost</div><p>Left: plain transparency. Right: the same stocks frosting what's under them, still translucent, with their own texture.</p></div>
+
+  <h3>The flap is paper, not a hinge</h3>
+  <p>A flap lifted by its tip arcs: it bends most near the crease and runs straight at the tip, like a strip of paper held at one end. Laid open it keeps a little of its crease. Moved quickly, its tip trails behind.</p>
+  <figure class="demo" id="lab-flap" data-lab>
+    <div class="stage">
+      <div class="view" style="--aspect: 1100 / 520"><svg viewBox="0 0 1100 520" class="geo" role="img" aria-label="An envelope's flap seen side on, bending as it lifts"></svg></div>
+      <div class="controls">
+        <div class="sliders">
+          <label class="ctl" data-k="lift"><span class="lab"><span>Lift</span><b></b></span><input type="range" min="0" max="1" step="0.005" value="0.5" /></label>
+          <label class="ctl" data-k="give"><span class="lab"><span>Give</span><b></b></span><input type="range" min="-1" max="1" step="0.01" value="0" /></label>
+          <label class="ctl" data-k="bend"><span class="lab"><span>Bend</span><b></b></span><input type="range" min="0" max="2" step="0.01" value="1" /></label>
+        </div>
+        <div class="bar"><div class="seg" data-k="rigid"><button type="button" value="on" class="on">Show the hinge it replaced</button><button type="button" value="off">Paper only</button></div><span class="readout" data-readout></span></div>
+      </div>
+    </div>
+    <div class="codewrap"><div class="code tall"><div class="file"><span>src/lib/flapBend.js · flapAngle</span><span>the turn at each point along it</span></div><pre></pre></div></div>
+    <figcaption class="cap"><div class="t">The app's flap, 14 strips, side on</div><p>Lift it half way and compare it with the dashed hinge. Push <b>Give</b> left (held by its tip: the crease lags) or right (moving on its own: the tip trails).</p></figcaption>
+  </figure>
+</section>
+
+<section data-title="The letter">
+  <div class="eyebrow">The letter</div>
+  <h2>Real stationery, not an email template</h2>
+  <p>My first letters looked generated: an avatar, grey labels, one sans for everything. So each sender's mail now copies a real kind of stationery, with <b>typefaces that each have one job</b>.</p>
+  <div class="asset letters">
+    <div class="seg" data-seg="letter"><button type="button" value="stationery" class="on">Stationery</button><button type="button" value="typed">Typed letter</button><button type="button" value="receipt">Receipt</button><button type="button" value="letterhead">Letterhead</button><button type="button" value="newsletter">Newsletter</button></div>
+    <div class="letter-row">
+      <div class="letter-img">
+        <img data-pane="letter:stationery" src="./media/letter-stationery.jpg" width="600" height="1250" loading="lazy" alt="Amara's letter: SUNDAY MARKET, 9AM? in red serif capitals, TO and FROM filled in by hand, a round Toronto date stamp." />
+        <img data-pane="letter:typed" hidden src="./media/letter-typed.jpg" width="600" height="1250" loading="lazy" alt="Theo's typed letter: a spaced-capital masthead, typewriter type, an underlined Re: line." />
+        <img data-pane="letter:receipt" hidden src="./media/letter-receipt.jpg" width="600" height="1250" loading="lazy" alt="A Juniper Air receipt: a condensed wordmark, mono type, dashed rules and a barcode." />
+        <img data-pane="letter:letterhead" hidden src="./media/letter-letterhead.jpg" width="600" height="1250" loading="lazy" alt="A Larkspur Bank letterhead statement with a table of balances." />
+        <img data-pane="letter:newsletter" hidden src="./media/letter-newsletter.jpg" width="600" height="1250" loading="lazy" alt="A Kettle and Co. newsletter: a masthead between rules and an italic headline." />
+      </div>
+      <div class="faces">
+        <div data-pane="letter:stationery"><div class="t">Stationery</div><p>A title in DM Serif Display, the body in EB Garamond, TO and FROM filled in by hand in Mrs Saint Delafield, and a round date stamp. One coloured ink.</p></div>
+        <div data-pane="letter:typed" hidden><div class="t">Typed letter</div><p>A spaced-capital masthead in Libre Caslon, Courier Prime struck by a typewriter's press, "Re:" underlined, signed in pen.</p></div>
+        <div data-pane="letter:receipt" hidden><div class="t">Receipt</div><p>An Oswald wordmark, IBM Plex Mono, dashed rules, totals in a table and a barcode.</p></div>
+        <div data-pane="letter:letterhead" hidden><div class="t">Letterhead</div><p>A Libre Caslon wordmark with the address in the corner, Instrument Sans, an ink rule.</p></div>
+        <div data-pane="letter:newsletter" hidden><div class="t">Newsletter</div><p>An Instrument Serif masthead between rules, an issue line, an italic headline and a standfirst.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="cap"><div class="t">Five styles, 28 letters, 20 open-licence font files</div><p>Each sender gets a style, a paper tint, an ink and an edge: scalloped like a stamp, pinked, notched or straight.</p></div>
+</section>
+
+<section data-title="The stamps">
+  <div class="eyebrow">The stamps</div>
+  <h2>Museum prints, printed like stamps</h2>
+  <p>The stamps had three lives. First the sender's photo, printed as an engraving. Then bright vector posters: lively, but generic. Then <b>old public-domain artworks</b> that I picked one by one from four museums' open collections, printed the ways real stamps are printed.</p>
+  <div class="asset pair wide">
+    <figure><img src="./media/stamps-posters.jpg" width="1200" height="1023" loading="lazy" alt="A sheet of vector poster stamps: suns, mountains, swallows and snowflakes in flat colours." /><figcaption><b>Round two</b> · vector posters</figcaption></figure>
+    <figure><img src="./media/stamps-all.jpg" width="1744" height="1161" loading="lazy" alt="All 22 art stamps as the app prints them, each on its envelope." /><figcaption><b>Now</b> · museum prints, each on its envelope</figcaption></figure>
+  </div>
+  <p>Every print is drawn at its true size. <b>A screen finer than a few device pixels prints as the tone it makes</b>, so a stamp at arm's length is smooth, and under a loupe it turns into gravure cells or a rosette of dots, as a real one does.</p>
+  <figure class="demo" id="lab-print" data-lab>
+    <div class="stage">
+      <div class="view" style="--aspect: 828 / 520"><canvas></canvas><img class="poster" src="./media/poster-print.jpg" alt="" /></div>
+      <div class="controls">
+        <div class="bar"><div class="seg" data-k="stamp">
+          <button type="button" value="amara" class="on">Krishna</button>
+          <button type="button" value="marco">Two Sisters</button>
+          <button type="button" value="felix">The bowl</button>
+          <button type="button" value="fieldnote">Sainte-Victoire</button>
+          <button type="button" value="larkspur">The Pantheon</button>
+          <button type="button" value="mum">The peacock</button>
+        </div></div>
+        <div class="bar"><div class="seg" data-k="process">
+          <button type="button" value="saved" class="on">As I saved it</button>
+          <button type="button" value="0">Gravure</button>
+          <button type="button" value="1">Offset</button>
+          <button type="button" value="5">Engraved</button>
+          <button type="button" value="6">One ink</button>
+          <button type="button" value="4">Duotone</button>
+          <button type="button" value="2">Screen</button>
+          <button type="button" value="3">Riso</button>
+        </div></div>
+        <div class="bar">
+          <div class="seg" data-k="frame"><button type="button" value="saved" class="on">Its frame</button><button type="button" value="full">Full</button><button type="button" value="place">Place</button><button type="button" value="clean">Clean</button><button type="button" value="gallery">Gallery</button></div>
+          <div class="seg" data-k="ground"><button type="button" value="light" class="on">Light</button><button type="button" value="kraft">Kraft</button><button type="button" value="black">Black</button></div>
+        </div>
+        <div class="bar">
+          <label class="ctl" data-k="zoom" style="min-width:260px"><span class="lab"><span>From arm's length to a loupe</span><b></b></span><input type="range" min="0" max="1" step="0.005" value="0.35" /></label>
+          <span class="readout" data-readout></span>
+        </div>
+      </div>
+    </div>
+    <div class="codewrap"><div class="code tall"><div class="file"><span>src/look/artPrint.js · the print shader, all of it</span><span data-credit></span></div><pre></pre></div></div>
+    <figcaption class="cap"><div class="t">Six of my saved stamps, printed by the app's own shaders</div><p>Slide toward the loupe, then pick <b>Offset</b> to see the rosette, or <b>Engraved</b> for lines. Slide back to arm's length: the dots melt into tone. Each process's lines light up in the shader.</p></figcaption>
+  </figure>
+
+  <h3>The words are the sender's</h3>
+  <p>A stamp never names the painting. It says where its sender posted it from, their name, that country's letter rate, and the artist's credit, tiny, the way art stamps credit it. Where the picture won't carry small type, it's softened under the words: blurred a little and eased, feathered so no edge shows.</p>
+  <div class="asset" style="padding:34px"><div class="frame stamp-frame"><img src="./media/stamp-amara.jpg" width="690" height="570" loading="lazy" alt="Amara's stamp: TORONTO in capitals, $1.24, her name in italic, a credit line." />
+    <div class="ann" data-x="31" data-y="65" data-lx="4" data-ly="56" data-side="l"><div class="label">Her city</div></div>
+    <div class="ann" data-x="25" data-y="22" data-lx="4" data-ly="14" data-side="l"><div class="label">Canada's letter rate</div></div>
+    <div class="ann" data-x="33" data-y="76" data-lx="4" data-ly="86" data-side="l"><div class="label">Her name <span>· in italic</span></div></div>
+    <div class="ann" data-x="74" data-y="22" data-lx="96" data-ly="14" data-side="r"><div class="label">The artist's credit <span>· tiny</span></div></div>
+  </div></div>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>The rule</i>Public domain, checked in code</div><p>A work can become a stamp only if the museum's own data says it's public domain, it was made by 1930, and its artist died by 1955 or is unknown. A link that fails says why.</p></div>
+  </div>
+  <details class="credits"><summary>The 27 artworks on the stamps</summary><div class="credit-list" data-credits></div></details>
+</section>
+
+<section data-title="The interactions">
+  <div class="eyebrow">The interactions</div>
+  <h2>Every gesture is a spring, a timeline or a bend</h2>
+  <p>Each move is one of three things: a <b>spring</b> that settles where the finger left it, a <b>timeline</b> of overlapping phases, or paper <b>bending</b> as it goes.</p>
+  <div class="clips">
+    <figure><video class="phone" src="./media/scrub.mp4" poster="./media/scrub.jpg" muted loop playsinline preload="none" data-auto aria-label="The shelf stepping through envelopes."></video><figcaption><b>Scrub and throw</b> · it follows your finger 1:1; a flick moves two at most, then a critically damped spring settles in 0.62 s.</figcaption></figure>
+    <figure><video class="phone" src="./media/lift.mp4" poster="./media/lift.jpg" muted loop playsinline preload="none" data-auto aria-label="The flap lifting under a finger and falling shut."></video><figcaption><b>Lift the flap</b> · its tip follows your finger. Let go past 38% and it opens; short of that it falls shut.</figcaption></figure>
+    <figure><video class="phone" src="./media/open.mp4" poster="./media/open.jpg" muted loop playsinline preload="none" data-auto aria-label="A letter opening, scrolling and closing."></video><figcaption><b>Unfold and read</b> · it springs open from the middle; scrolled, its top folds back. Pull down past the top to put it away.</figcaption></figure>
+    <figure><div class="shreds"><img class="phone" src="./media/swipe.jpg" loading="lazy" alt="The envelope swiped aside, Delete behind it." /><img class="phone" src="./media/shred-2.jpg" loading="lazy" alt="The envelope tearing into scraps." /></div><figcaption><b>Swipe to shred</b> · 72 scraps, each a closed-form fall: gravity, drag, flutter, spin. Undo puts it back.</figcaption></figure>
+  </div>
+  <figure class="demo" id="lab-timeline" data-lab>
+    <div class="stage timeline">
+      <div class="tl-phone"><video class="phone" src="./media/timeline.mp4" poster="./media/timeline.jpg" muted playsinline preload="metadata" aria-label="The open and close, frame by frame."></video></div>
+      <div class="tl-right">
+        <svg class="tl" viewBox="0 0 560 330" role="img" aria-label="The phases of the open and the close on a time line"></svg>
+        <div class="controls">
+          <label class="ctl" data-k="t"><span class="lab"><span>Time</span><b></b></span><input type="range" min="0" max="6.9" step="0.0333" value="0" /></label>
+          <div class="bar"><button class="btn" type="button" data-play>Play</button><span class="readout" data-readout></span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption class="cap"><div class="t">The real app, frame by frame, against its own timings</div><p>Scrub through the recording. The bars are the app's phase timings (<code>sheetOutTimes</code>, <code>sheetCloseTimes</code>), placed where the recording shows each move begin. The phases overlap, so the whole open takes under a second.</p></figcaption>
+  </figure>
+</section>
+
+<section data-title="Categories">
+  <div class="eyebrow">Categories</div>
+  <h2>A stack that turns</h2>
+  <p>Mail comes in four categories, each in its own envelope. Switching category, every envelope tips into the stack the shelves already are, the stack turns on a gentle drum, and the next category's first envelope tips back up. On the way the envelopes <b>curl in the air</b>: each free end trails on a spring, swings a little past, and settles flat.</p>
+  <div class="stackrow">
+    <figure class="clip-one"><video class="phone" src="./media/switch.mp4" poster="./media/switch.jpg" muted loop playsinline preload="none" data-auto aria-label="The shelf switching categories: the envelopes tip into a stack, turn, and tip back up."></video></figure>
+    <figure class="demo" id="lab-stack" data-lab>
+      <div class="stage">
+        <div class="view" style="--aspect: 560 / 640"><svg viewBox="160 40 560 640" class="geo" role="img" aria-label="The envelopes seen side on, moving from shelves into a stack"></svg></div>
+        <div class="controls">
+          <div class="sliders">
+            <label class="ctl" data-k="zoom"><span class="lab"><span>Into the stack</span><b></b></span><input type="range" min="0" max="1" step="0.005" value="0" /></label>
+            <label class="ctl" data-k="turn"><span class="lab"><span>Turn</span><b></b></span><input type="range" min="0" max="4" step="0.01" value="0" /></label>
+            <label class="ctl" data-k="curl"><span class="lab"><span>Curl</span><b></b></span><input type="range" min="0" max="1.2" step="0.01" value="0" /></label>
+          </div>
+          <div class="bar"><span class="readout" data-readout></span></div>
+        </div>
+      </div>
+      <figcaption class="cap"><div class="t">The envelopes side on, from the app's own poses</div><p>Slide <b>Into the stack</b>, then <b>Turn</b> it, then add <b>Curl</b>.</p></figcaption>
+    </figure>
+  </div>
+  <div class="code"><div class="file"><span>src/lib/cylinder.js · stackPose</span><span>the spine bent round a 760 pt drum</span></div><pre data-excerpt="stack-pose"></pre></div>
+</section>
+
+<section data-title="The dial">
+  <div class="eyebrow">The dial</div>
+  <h2>A ruler you can hold</h2>
+  <p>The dial is an arc of fine lines at the foot of the screen, the categories set along it letter by letter. Drag along it for the next category. <b>Hold it and it zooms in</b>: the lines spread apart, one per envelope, and finer ones grow in between, a ruler you can scrub through every envelope with.</p>
+  <figure class="demo" id="lab-dial" data-lab>
+    <div class="stage">
+      <div class="view" style="--aspect: 828 / 470" data-pointer><canvas></canvas><img class="poster" src="./media/poster-dial.jpg" alt="" /><div class="hint">Drag along the dial · hold it, then slide</div></div>
+      <div class="controls">
+        <div class="bar">
+          <div class="seg" data-k="shape"><button type="button" value="0" class="on">Arc</button><button type="button" value="1">Corner</button></div>
+          <div class="seg" data-k="ground"><button type="button" value="dark" class="on">Dark</button><button type="button" value="light">Light</button></div>
+          <span class="sep"></span>
+          <button class="btn" type="button" data-act="prev">Previous</button>
+          <button class="btn" type="button" data-act="next">Next</button>
+          <span class="readout" data-readout></span>
+        </div>
+      </div>
+    </div>
+    <div class="codewrap"><div class="code tall"><div class="file"><span>src/lib/dial.js · rulerTicks</span><span>lights up while you hold it</span></div><pre></pre></div></div>
+    <figcaption class="cap"><div class="t">The dial, running the app's own drawing code</div><p>Drag along the arc and let go. Then hold it still for a moment, keep holding, and slide: it scrubs through every envelope, faster when you're fast. Try the <b>Corner</b> shape too. The envelope above is a flat stand-in.</p></figcaption>
+  </figure>
+  <div class="code"><div class="file"><span>src/render/dial.js · curvedName</span><span>each letter turned to the curve where it sits</span></div><pre data-excerpt="dial-curved"></pre></div>
+  <h3>Five rounds to get here</h3>
+  <div class="rounds">
+    <figure><img src="./media/round-1.jpg" width="600" height="547" loading="lazy" alt="A disc in the corner with the category in a pill." /><figcaption><i>1</i> A disc in the corner. Its labels looked rotated, not set on a dial.</figcaption></figure>
+    <figure><img src="./media/round-2.jpg" width="600" height="547" loading="lazy" alt="A semicircle at the foot of the screen." /><figcaption><i>2</i> A semicircle at the foot: too much empty space in the middle.</figcaption></figure>
+    <figure><img src="./media/round-3.jpg" width="600" height="547" loading="lazy" alt="A wide, shallow arc of lines with a white pin." /><figcaption><i>3</i> A wide, shallow arc. No disc, no pill: lines rising toward a white pin.</figcaption></figure>
+    <figure><img src="./media/round-4.jpg" width="600" height="547" loading="lazy" alt="The held ruler with gaps between categories." /><figcaption><i>4</i> Held, a ruler with clear gaps between categories.</figcaption></figure>
+    <figure class="now"><img src="./media/round-5.jpg" width="600" height="547" loading="lazy" alt="The held ruler as one continuous run, finer lines between." /><figcaption><i>5</i> Now: one continuous ruler that zooms in as you hold it.</figcaption></figure>
+    <figure><img src="./media/round-6.jpg" width="600" height="547" loading="lazy" alt="The corner dial, made with the same care." /><figcaption><i>+</i> And the corner again, done properly, as an option.</figcaption></figure>
+  </div>
+</section>
+
+<section data-title="The rigs">
+  <div class="eyebrow">The rigs</div>
+  <h2>Explore in the browser, build on the phone</h2>
+  <p>I didn't explore in the app. For each element I had a rig in the browser running the app's own drawing code, so <b>a look I liked there was exactly what the phone would draw</b>. I'd explore, save the ones I liked with one tap, and the app read the saved file.</p>
+  <div class="plate" style="padding:0">
+    <div class="flow" style="--n:5">
+      <div class="node"><div class="box">Explore</div><ul><li>a rig in the browser</li><li>dials, suggestions</li></ul></div>
+      <div class="node"><div class="box">Save</div><ul><li>one tap</li><li>no names</li></ul></div>
+      <div class="node"><div class="box">A file</div><ul><li>savedStamps.json</li><li>saved.json</li></ul></div>
+      <div class="node"><div class="box">The app</div><ul><li>reads the file</li><li>bakes the looks</li></ul></div>
+      <div class="node"><div class="box">The phone</div><ul><li>feel it</li><li>back to a rig</li></ul></div>
+    </div>
+  </div>
+  <div class="rigs">
+    <figure class="rig"><img src="./media/rig-studio.jpg" width="1600" height="1000" loading="lazy" alt="The studio: a library of envelopes with colourways, the desk, and a panel of dials." /><figcaption><div class="t">The studio</div><p>Envelopes, letters and stamps from a library of looks, five colourways each, and 88 dials in plain words. Each dial knows where it shows: move one that can't be seen in this view, and the studio switches to one where it can.</p></figcaption></figure>
+    <figure class="rig"><img src="./media/rig-motion.jpg" width="1600" height="1000" loading="lazy" alt="The open and close explorer: a phone frame, a scrubber and the named phases." /><figcaption><div class="t">Open &amp; close</div><p>The whole choreography on a scrubbable timeline, frame by frame, with its phases named, before a line of it was in the app.</p></figcaption></figure>
+    <figure class="rig"><img src="./media/rig-shelf.jpg" width="1600" height="1000" loading="lazy" alt="The shelf playground: a phone shelf and its tuning sliders." /><figcaption><div class="t">The shelf</div><p>Drag, flick and tap a real shelf while tuning its turn, depth and spring, then copy the numbers out for the app.</p></figcaption></figure>
+    <figure class="rig"><img src="./media/rig-board.jpg" width="1600" height="1000" loading="lazy" alt="The Stamp Lab's board: stamps at their real size on black." /><figcaption><div class="t">The Stamp Lab · board</div><p>Every stamp at its real size on an endless board, the way you'd lay them out on a desk. Click one to work on it.</p></figcaption></figure>
+    <figure class="rig"><img src="./media/rig-lab.jpg" width="1600" height="1000" loading="lazy" alt="The Stamp Lab's studio view: works, the stamp on its envelope, suggestions and aspect controls." /><figcaption><div class="t">The Stamp Lab · studio</div><p>A work, eight suggested looks under it, and one section per aspect, each with a lock and From…, to take that aspect from a saved stamp.</p></figcaption></figure>
+    <figure class="rig"><img src="./media/panel.jpg" width="600" height="1305" loading="lazy" class="rig-phone" alt="The app's own tuning panel on the phone." /><figcaption><div class="t">The phone's panel</div><p>Twenty controls on the device itself. Closing it prints the values, ready to paste back in as defaults.</p></figcaption></figure>
+  </div>
+  <div class="cards four stats">
+    <div class="card"><div class="num">31</div><p>artworks picked from four museums</p></div>
+    <div class="card"><div class="num">23</div><p>stamps saved in the Stamp Lab</p></div>
+    <div class="card"><div class="num">111</div><p>automatic backups of the exploration</p></div>
+    <div class="card"><div class="num">22</div><p>scripts that drive the rigs and check them</p></div>
+  </div>
+  <p>It changed what I could decide. I could try twenty envelopes in a minute and keep the ones I liked with a tap. When the stamps felt generic, I didn't tweak them in the app. I built a lab around artworks and had the 23 I liked in two days. And headless scripts drove every rig, so each change was checked before I looked.</p>
+  <div class="asset"><img src="./media/rig-harness.jpg" width="1744" height="307" loading="lazy" alt="A headless filmstrip of the category switch drawn with flat cards: the shelf tips into a stack, turns, and tips back out." /></div>
+  <div class="cap"><div class="t">A headless preview, before the app had it</div><p>The category switch as flat cards, drawn in Node from the app's own maths. I chose between shapes from strips like this one, then built the winner.</p></div>
+</section>
+
+<section data-title="Reuse it">
+  <div class="eyebrow">Reuse it</div>
+  <h2>Patterns for the next one</h2>
+  <p>The Stamp Lab became my template for exploring any visual asset: stamps, envelopes, cards, icons.</p>
+  <div class="asset" style="padding:34px"><div class="frame lab-frame"><img src="./media/rig-lab.jpg" width="1600" height="1000" loading="lazy" alt="The Stamp Lab, annotated as a template." />
+    <div class="ann" data-x="5" data-y="8.3" data-lx="1" data-ly="-5" data-side="r"><div class="label">Works <span>· the only picker</span></div></div>
+    <div class="ann" data-x="13" data-y="8.3" data-lx="27" data-ly="-5" data-side="r"><div class="label">Saved <span>· every one you keep</span></div></div>
+    <div class="ann" data-x="46" data-y="44" data-lx="36" data-ly="60" data-side="l"><div class="label">The asset, big, in context</div></div>
+    <div class="ann" data-x="72" data-y="80" data-lx="78" data-ly="69" data-side="r"><div class="label">Save <span>· the one commitment</span></div></div>
+    <div class="ann" data-x="47" data-y="92" data-lx="38" data-ly="106" data-side="r"><div class="label">Suggestions <span>· curated looks</span></div></div>
+    <div class="ann" data-x="94.6" data-y="51.6" data-lx="99" data-ly="106" data-side="l"><div class="label">An aspect <span>· with a lock and From…</span></div></div>
+  </div></div>
+  <div class="rows numbered">
+    <div class="row-card"><div class="t"><i>1</i>Give the product a twin in the browser</div><p>Run the same drawing code in both. Explore in the twin, where saving, comparing and reloading are instant, and build in the product.</p></div>
+    <div class="row-card"><div class="t"><i>2</i>Cut 3D into strips when it turns about one axis</div><p>Flat strips with exact perspective are crisper and cheaper than a 3D engine, and their paint order is a 2D question.</p></div>
+    <div class="row-card"><div class="t"><i>3</i>Print into the material</div><p>Give the surface shader the ink as coverage and let the paper break it up. Real printing never lays a perfect vector on top.</p></div>
+    <div class="row-card"><div class="t"><i>4</i>Draw structure at its true size</div><p>A screen, a fibre or an engraved line drawn at its real size fades to the tone it makes when it's too fine to see, so small things look right without a special case.</p></div>
+    <div class="row-card"><div class="t"><i>5</i>Name every dial for what it changes</div><p>Plain words, grouped by the part they change, and each dial knows where it shows. "I can't tell if it's slow or the wrong dial" stops happening.</p></div>
+    <div class="row-card"><div class="t"><i>6</i>Save, don't name; hand off with files</div><p>One tap to save, a list to browse, and a saved file the product reads. Nothing gets retyped.</p></div>
+    <div class="row-card"><div class="t"><i>7</i>Suggest looks, not jitter</div><p>Suggestions should be whole, restrained combinations that already look good. Random dial values make no sense to anyone.</p></div>
+    <div class="row-card"><div class="t"><i>8</i>Give every motion a way to freeze it</div><p>Links that hold a pose or loop a demo let you check motion frame by frame, on a simulator, without a finger.</p></div>
+  </div>
+</section>
+
+<section data-title="Glossary">
+  <div class="eyebrow">Glossary</div>
+  <h2>The words, in plain English</h2>
+  <dl class="gloss">
+    <dt>Skia</dt><dd>The 2D graphics engine inside Chrome and Android. React Native Skia brings it to the app.</dd>
+    <dt>CanvasKit</dt><dd>Skia compiled to WebAssembly, so the same drawing runs in a browser.</dd>
+    <dt>Shader</dt><dd>A small program the GPU runs for every pixel. Skia's are written in SkSL.</dd>
+    <dt>UI thread, worklet</dt><dd>The thread that draws the screen, and a JavaScript function that runs on it, so motion never waits for the rest of the app.</dd>
+    <dt>Homography</dt><dd>A 3×3 matrix that maps a flat shape into perspective exactly.</dd>
+    <dt>Paint order</dt><dd>Which strip is drawn last, so that the nearest one ends up on top.</dd>
+    <dt>Formation</dt><dd>The cloudiness of paper: how evenly its pulp settled.</dd>
+    <dt>Tooth</dt><dd>The tiny hills and hollows of a paper's surface, which catch a low light and the ink.</dd>
+    <dt>Laid lines</dt><dd>Fine ribs left by the wire mould laid paper is made on, crossed by chain lines.</dd>
+    <dt>Emboss, deboss</dt><dd>A design pressed up out of the paper, or down into it.</dd>
+    <dt>Glassine, vellum</dt><dd>Smooth, see-through papers.</dd>
+    <dt>Backdrop blur</dt><dd>Blurring what's already been drawn behind something, inside its outline: here, the frost.</dd>
+    <dt>Halftone, rosette</dt><dd>Printing tone as dots of varying size. Four inks at four angles make a rosette.</dd>
+    <dt>Gravure</dt><dd>Printing from tiny engraved cells that hold more or less ink: smooth tone, a fine grid up close.</dd>
+    <dt>Riso, duotone</dt><dd>Two-ink printing: a risograph's grainy spot colours, or a dark ink and a tone ink.</dd>
+    <dt>Critically damped spring</dt><dd>A spring that settles as fast as it can without overshooting.</dd>
+    <dt>RSXform</dt><dd>A rotation and position for each glyph, which is how the dial sets its names on the curve.</dd>
+    <dt>Expo Go</dt><dd>An app that runs Expo projects on a phone without building them first.</dd>
+  </dl>
+</section>
+
+<section data-title="Keep learning">
+  <div class="eyebrow">Keep learning</div>
+  <h2>Where to go next</h2>
+  <div class="rows links">
+    <div class="row-card"><div class="t"><a href="https://shopify.github.io/react-native-skia/" target="_blank" rel="noopener">React Native Skia</a></div><p>The canvas, shaders, pictures and text the app is built on.</p></div>
+    <div class="row-card"><div class="t"><a href="https://skia.org/docs/user/modules/canvaskit/" target="_blank" rel="noopener">CanvasKit</a> and <a href="https://skia.org/docs/user/sksl/" target="_blank" rel="noopener">SkSL</a></div><p>Skia in the browser, and the shading language the paper and the prints are written in.</p></div>
+    <div class="row-card"><div class="t"><a href="https://docs.swmansion.com/react-native-reanimated/" target="_blank" rel="noopener">Reanimated</a> and <a href="https://docs.swmansion.com/react-native-gesture-handler/" target="_blank" rel="noopener">Gesture Handler</a></div><p>Motion on the UI thread, and gestures that race each other.</p></div>
+    <div class="row-card"><div class="t">The open collections the Stamp Lab takes links from</div><p><a href="https://www.metmuseum.org/hubs/open-access" target="_blank" rel="noopener">The Met</a>, the <a href="https://www.artic.edu/open-access" target="_blank" rel="noopener">Art Institute of Chicago</a>, the <a href="https://www.clevelandart.org/open-access" target="_blank" rel="noopener">Cleveland Museum of Art</a>, the <a href="https://www.rijksmuseum.nl/en/research/conduct-research/data" target="_blank" rel="noopener">Rijksmuseum</a> and <a href="https://open.smk.dk/" target="_blank" rel="noopener">SMK</a>.</p></div>
+    <div class="row-card"><div class="t">Reading the code</div><p>Start at <code>src/config.js</code>, where every number lives. <code>src/lib</code> is the geometry and motion, pure and tested; <code>src/look</code> is the paper, envelopes, stamps and type; <code>studio/</code> holds the rigs.</p></div>
+  </div>
+</section>
+
+<footer><div class="box">
+  <div><h2>Try it on an iPhone</h2><p>Letter Shelf runs in Expo Go, free on the App Store. Point your Camera at the code and open it in Expo Go.</p><p>Designed and directed by David Theophine, built with Claude Code.</p></div>
+  <div class="qr"><img src="https://qr.expo.dev/eas-update?projectId=eeed6c3e-36a0-4df8-a6b2-48be52604386&amp;runtimeVersion=exposdk%3A58.0.0&amp;channel=preview" width="160" height="160" loading="lazy" alt="A QR code that opens Letter Shelf in Expo Go." /></div>
+</div></footer>
+
+</main>
+<script src="./kit/kit.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
