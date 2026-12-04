@@ -179,6 +179,10 @@ opens it in place with the Studio's own controls.
     panel hides their Turn, and Masonry's Lens.
   - H (or the top bar's Hide all) shows the field alone for filming it; H or Esc brings the bars
     back. P still toggles just the panel.
+- **The panel's chevron** (his ask, 2026-12-04): a tab on the seam between the field and the panel
+  (`.x-panel-tab`, in `.x-board` at `right: 0`, so it lands on the panel's edge or the screen's),
+  turning round when the panel is hidden. It replaced the top bar's Panel button; P still works, and
+  `isLight(ground)` gives it its light skin over the Light ground.
 - **Checks:** `studio/scripts/field-flow.mjs` (about 50) and `art-flow.mjs` (27) need the studio running;
   pass `BASE=` for another port. The test hooks are `window.__field`, `window.__lab` and
   `window.__fieldDone`.
@@ -213,6 +217,33 @@ opens it in place with the Studio's own controls.
     gives a transparent PNG.
 - **Updating it:** `node scripts/host-snapshot.mjs` (his picks, saved stamps, his lab opening on
   Board · All · Sunflower, and 29 MB of images), then commit and push to `main`.
+- **Starting fast** (his ask, 2026-12-04: "it loads the stamps really slowly"). The first visit was
+  10 MB and showed nothing for seconds; it's 6 MB now, and the board is on screen in about half a
+  second. Four things, all of them worth keeping:
+  - **The board doesn't wait for Skia.** `Lab.jsx` has `ready` (his files are in: the board deals
+    and asks for its pictures) apart from `skiaUp` (CanvasKit is here: it can print). Nothing opens
+    (`openInFocus`) and no preview draws before `skiaUp`; `prints.js` holds every print until
+    `skiaReady()`. `render.js loadArt` fetches a picture's bytes without Skia and decodes them when
+    it arrives (`whenSkia`), so three megabytes of CanvasKit and the pictures come down together.
+  - **The type comes face by face.** `initSkia({ defer: true })` awaits only Inter and Instrument
+    Serif (every stamp's type); `env.fonts.want(ids)` fetches a family when something needs it, and
+    `prints.js` won't print a design until its own face is in — a print is kept, so one made in the
+    fallback face would stay wrong. An envelope waits for every face (its direction picks any), so
+    Envelopes and Mixed ask for all of them. A face that fails to load is counted as here, so it
+    falls back instead of waiting for ever. Deferring is the lab's own: the other studio pages still
+    call `initSkia()` and get all twenty up front.
+  - **Pictures nearest the middle first,** `FETCH_AT_ONCE` (3) at a time in `prints.js`. Asking for
+    every one at once means they all land at the end and nothing prints until then.
+  - **The hosted board never loads what it doesn't show:** no bulk of small images at startup (a
+    thumbnail fetches its own, in `useThumb`), and the 1600 px image only when a stamp is open (the
+    stage and Download), never for the board.
+  - `studio/vercel.json` caches `/assets/*` for a year (Vite hashes their names), CanvasKit for a
+    week and the art for a day: a second visit is about a second, cold.
+  - The numbers, over a 9 Mbit line (`node studio/scripts/board-perf.mjs 4g`, which serves
+    `dist-host` as Vercel does and drives Chrome headless; `warm` for a second visit, a URL for the
+    hosted one):
+    board on screen 5.4 s → 0.6 s, every stamp in view printed 8.9 s → 6.0 s, 9.7 MB → 6.1 MB.
+    What's left is mostly CanvasKit itself (2.9 MB, and `bin/full` is only 0.3 MB more than `bin`).
 
 ## Sharing it: a published update, never the dev-server QR
 

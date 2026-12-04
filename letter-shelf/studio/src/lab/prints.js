@@ -5,7 +5,7 @@
 // A print is a synchronous GPU draw of 30–150 ms, so prints are made only while the field is at
 // rest (setPaused), one per turn of the event loop, the one nearest the middle first: the field
 // says what it wants every frame (want), and nothing it no longer wants is printed.
-import { artReady, boardReady, loadArt, onArt, printedEnvelopeCanvas, printedStampCanvas } from './render.js'
+import { artReady, boardReady, fontsIn, fontsOf, loadArt, onArt, onFont, onSkia, printedEnvelopeCanvas, printedStampCanvas, skiaReady } from './render.js'
 
 const LIMIT = 420 * 1048576 // bytes of prints kept (least recently drawn go first)
 const cache = new Map() // key → { levels, k, bytes, kind }
@@ -70,20 +70,28 @@ function halvings(cv) {
   return levels
 }
 
-// an artwork's image must be in before it prints (else it prints as its mosaic)
+// an artwork's image and the design's faces must be in before it prints (else it prints as its
+// mosaic, or in the fallback face, and that print is kept)
 const ready = (job) => {
-  const art = job.design && job.design.motif === 'artwork' ? job.design.art : null
+  if (!skiaReady()) return false
+  // an envelope is set in the type its direction picked, so it waits for every face
+  if (!fontsIn(job.kind === 'envelope' ? 'all' : fontsOf(job.design))) return false
+  const art = artOf(job)
   if (!art) return true
-  if (job.kind === 'envelope') {
-    if (artReady(art)) return true
-    loadArt(art, 'sm')
-    return false
-  }
-  if (boardReady(art)) return true
-  loadArt(art, 'md')
-  return false
+  return job.kind === 'envelope' ? artReady(art) : boardReady(art)
+}
+const artOf = (job) => (job.design && job.design.motif === 'artwork' ? job.design.art : null)
+// How many pictures are fetched at a time. They share the line, so asking for all of them at once
+// means they all land at the end and nothing prints until then; a few at a time, nearest the
+// middle first, the stamps come in one after another from much sooner.
+const FETCH_AT_ONCE = 3
+const fetchFor = (job) => {
+  const art = artOf(job)
+  if (art) loadArt(art, job.kind === 'envelope' ? 'sm' : 'md')
 }
 onArt(() => pump())
+onFont(() => pump())
+onSkia(() => pump())
 
 function pump() {
   if (pumping || paused || !wanted.size) return
@@ -93,15 +101,22 @@ function pump() {
 function step() {
   pumping = false
   if (paused || !wanted.size) return
-  // the nearest the middle whose picture is in
+  // in order, nearest the middle first: the first whose picture and faces are in prints, and the
+  // first few that are still waiting have their pictures fetched
+  const order = [...wanted.entries()].sort((a, b) => a[1].priority - b[1].priority)
   let best = null
   let bestKey = null
-  for (const [key, w] of wanted) {
-    if (!ready(w.job)) continue
-    if (!best || w.priority < best.priority) {
-      best = w
-      bestKey = key
-    }
+  let fetching = 0
+  for (const [key, w] of order) {
+    if (ready(w.job)) {
+      if (!best) {
+        best = w
+        bestKey = key
+      }
+    } else if (fetching < FETCH_AT_ONCE) {
+      fetchFor(w.job)
+      fetching++
+    } else if (best) break
   }
   if (!best) return // (waiting on pictures: onArt pumps again)
   wanted.delete(bestKey)

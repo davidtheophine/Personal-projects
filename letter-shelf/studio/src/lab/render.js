@@ -17,10 +17,18 @@ import { FilterMode, MipmapMode, TileMode } from '@app/src/look/enums.js'
 import { HOSTED, artUrl } from './hosted.js'
 
 let env = null
+// Skia takes a few megabytes to arrive (CanvasKit, then the type). Everything that only needs
+// bytes — the artworks' images — is fetched without waiting for it, and decoded once it's here.
+let skiaUp = null
+const whenSkia = new Promise((r) => (skiaUp = r))
+/** Whether Skia is here (nothing draws before it is). */
+export const skiaReady = () => !!env
+/** Called once Skia is here (what was waiting on it goes on). */
+export const onSkia = (f) => void whenSkia.then(f)
 
 export async function boot() {
   if (env) return env
-  env = await initSkia()
+  env = await initSkia({ defer: true })
   // the artworks' images: the small one for the CPU thumbnails (flat) and, until the big one
   // comes, for the stage too; the big ones for the stage, a few at a time (WebAssembly memory)
   env.lib = { kit: env.kit, portraitEffect: env.portraitEffect, material: env.material, images: {}, art: {}, artEffect: env.artEffect }
@@ -29,8 +37,35 @@ export async function boot() {
   env.lookKey = 'null' // (the mixed deal: setEnvelopes)
   env.bases = {}
   env.board = {} // the board's middle-size images, by id
+  skiaUp(env)
   return env
 }
+
+// --- the type ----------------------------------------------------------------------------------
+// Every face is 70 KB to 860 KB, and twenty of them are three megabytes: only the ones about to
+// print are fetched. A stamp's own face (`design.font`), and the two every stamp's type uses, are
+// asked for as the field deals; the rest when something wants them (the dials, the envelopes).
+const CORE_FONTS = ['inter', 'instrumentserif']
+/** The faces a design prints with. */
+export const fontsOf = (design) => (design && design.font ? [design.font, ...CORE_FONTS] : CORE_FONTS)
+/** Ask for faces (a list of ids, or 'all'); they load in the background. */
+export function wantFonts(ids) {
+  if (!env) {
+    whenSkia.then(() => wantFonts(ids))
+    return
+  }
+  env.fonts.want(ids)
+}
+/** Whether every face in `ids` is here (what isn't is asked for). */
+export function fontsIn(ids) {
+  if (!env) return false
+  return env.fonts.want(ids)
+}
+/** Called each time a face arrives (what was waiting on it redraws). */
+export function onFont(f) {
+  whenSkia.then(() => env.fonts.onFont(f))
+}
+export const fontVersion = () => (env ? env.fonts.version() : 0)
 
 // --- artworks' images --------------------------------------------------------------------------
 const BIG_KEEP = 6
@@ -48,10 +83,10 @@ const SCRATCH = typeof location !== 'undefined' && new URLSearchParams(location.
 
 /** An artwork's image, `size` 'sm' (thumbnails) or 'big' (the stage), fetched once. */
 export function loadArt(id, size = 'sm') {
-  if (!env || !id) return Promise.resolve(null)
-  if (size === 'sm' && env.flat.art[id]) return Promise.resolve(env.flat.art[id])
-  if (size === 'md' && env.board[id]) return Promise.resolve(env.board[id])
-  if (size === 'big' && big.has(id)) {
+  if (!id) return Promise.resolve(null)
+  if (env && size === 'sm' && env.flat.art[id]) return Promise.resolve(env.flat.art[id])
+  if (env && size === 'md' && env.board[id]) return Promise.resolve(env.board[id])
+  if (env && size === 'big' && big.has(id)) {
     const img = big.get(id)
     big.delete(id)
     big.set(id, img)
@@ -65,7 +100,9 @@ export function loadArt(id, size = 'sm') {
       if (!r.ok || !String(r.headers.get('content-type')).startsWith('image/')) throw new Error(`${url}: ${r.status}`)
       return r.arrayBuffer()
     })
-    .then((buf) => {
+    // the bytes are fetched straight away; decoding waits for Skia
+    .then(async (buf) => {
+      if (!env) await whenSkia
       const img = env.Skia.Image.MakeImageFromEncoded(env.Skia.Data.fromBytes(new Uint8Array(buf)))
       if (!img) throw new Error(`couldn’t decode ${url}`)
       if (size === 'md') env.board[id] = img

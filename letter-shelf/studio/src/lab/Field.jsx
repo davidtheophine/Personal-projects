@@ -70,7 +70,7 @@ const clamp = (x, a, b) => Math.min(b, Math.max(a, x))
 const lerp = (a, b, t) => a + (b - a) * t
 const ease = (t) => 1 - (1 - clamp(t, 0, 1)) ** 4
 const baseFocus = (w, h) => clamp(0.3 * Math.min(w, h), 170, 290)
-const isLight = (hex) => {
+export const isLight = (hex) => {
   const v = parseInt(String(hex || '#000').slice(1), 16)
   return (((v >> 16) & 255) * 0.299 + ((v >> 8) & 255) * 0.587 + (v & 255) * 0.114) / 255 > 0.6
 }

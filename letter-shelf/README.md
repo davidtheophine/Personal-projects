@@ -133,7 +133,8 @@ bar switches between two views:
     - Drag 1:1 and throw: it glides, only slowing, and lands with a stamp dead centre.
     - Two fingers slide it; pinch or ⌘-scroll zooms (0.12–2×).
     - The arrows step to the next stamp that way, Enter opens, Home goes back to the middle, and
-      P hides the panel.
+      P hides the panel — so does the chevron on the seam between the field and the panel, which
+      turns round to bring it back.
   - **What's on it:** All, Works or Saved; and Stamps, Envelopes (each stamp on its sender's
     envelope, in the envelopes the panel picks) or Mixed (every stamp both ways, never beside its
     own envelope). No stamp sits beside a copy of itself or another print of its work.
