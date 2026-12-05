@@ -729,6 +729,9 @@ export default function Lab() {
   const design = doc.current || {}
   const art = isArt(design) ? artwork(design.art) : null
   const P = useMemo(() => posterFor(mail, design), [mail, design, picks])
+  // the face the stamp in the middle is set in (the stage draws live, in the fallback face until
+  // it's here, and redraws as it arrives)
+  useEffect(() => void wantFonts(fontsOf(design)), [design.font])
   // the big image is for the stage only: the board never needs it (it prints from the middle size)
   useEffect(() => {
     if (!skiaUp || !isArt(design) || (mode === 'board' && !focus)) return
