@@ -1,0 +1,703 @@
+/* Placeprint, the release page: the print big on a card, the few controls beside it. Geist, as on
+   davidtheophine.com. Dark by default (the prints glow on it); light is white with #f2f2f2 cards. */
+:root {
+  --radius: 22px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  /* light */
+  --bg: #fff;
+  --ink: #0b0b0c;
+  --grey: #6b6b6f;
+  --line: #e4e4e6;
+  --card: #f2f2f2;
+  --raised: #fff; /* chips and the picked side of a switch */
+  --raised-hover: #fafafa;
+  --seg: #e6e6e6; /* a switch sitting on the card */
+  --on-ink: #fff; /* words on the black button */
+  --tint: 11, 11, 12; /* the ink as rgb, for fills */
+  --edge: rgba(0, 0, 0, 0.08);
+  --frame: #141414; /* the picture frame */
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #0a0a0b;
+  --ink: #f4f4f5;
+  --grey: #8e8e94;
+  --line: #222225;
+  --card: #141416;
+  --raised: #2a2a2e;
+  --raised-hover: #323237;
+  --seg: #1f1f22;
+  --on-ink: #0a0a0b;
+  --tint: 244, 244, 245;
+  --edge: rgba(255, 255, 255, 0.08);
+  --frame: #2c2c30; /* a black frame on a dark wall: a shade lighter, so its edge shows */
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 14px/1.45 'Geist', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+.pl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 12px;
+  height: 100%;
+  padding: 12px;
+}
+
+/* --- the print --- */
+.pl-stage {
+  position: relative;
+  min-height: 0;
+  border-radius: var(--radius);
+  background: var(--card);
+  padding: 44px;
+  overflow: hidden;
+}
+.pl-stage .pp-zoom {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: var(--grey);
+}
+.pl-wait {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: var(--grey);
+}
+/* framed: the print behind glass in a thin black frame with a white mount, hung on the card */
+.pl-wall {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+.pl-frame {
+  /* as big as fits: the frame and mount add about a sixth to the print's 2:3 */
+  height: min(100cqh, calc(100cqw * 1.42));
+  aspect-ratio: 1 / 1.42;
+  padding: 3.2cqh;
+  background: #fbfbf9;
+  border: max(6px, 1.1cqh) solid var(--frame);
+  box-shadow:
+    0 1px 1px rgba(0, 0, 0, 0.12),
+    0 10px 22px rgba(0, 0, 0, 0.14),
+    0 26px 48px -18px rgba(0, 0, 0, 0.28);
+  display: grid;
+  place-items: center;
+}
+.pl-frame .pp-print {
+  width: 100%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+/* --- the controls --- */
+.pl-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px 14px 0 10px;
+}
+/* (nothing in it squeezes to fit: it scrolls instead) */
+.pl-panel > * {
+  flex-shrink: 0;
+}
+.pl-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 12px;
+  align-items: start;
+}
+.pl-head p {
+  grid-column: 1 / -1;
+}
+/* Dark | Light, small, beside the name */
+.pl-theme {
+  width: 108px;
+}
+.pl-theme button {
+  height: 26px;
+  font-size: 12px;
+}
+.pl-head h1 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.pl-head p {
+  margin: 0;
+  color: var(--grey);
+}
+
+.pl-find {
+  position: relative;
+}
+.pl-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 6px 0 14px;
+  border-radius: 12px;
+  background: var(--card);
+}
+.pl-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+.pl-search input::placeholder {
+  color: var(--grey);
+}
+.pl-search button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--raised);
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.pl-search button:hover {
+  background: var(--raised-hover);
+}
+.pl-found {
+  position: absolute;
+  z-index: 5;
+  top: 50px;
+  left: 0;
+  right: 0;
+  display: grid;
+  padding: 6px;
+  border-radius: 12px;
+  background: var(--raised);
+  box-shadow: 0 0 0 1px var(--line), 0 12px 30px rgba(0, 0, 0, 0.14);
+}
+.pl-found button {
+  display: grid;
+  text-align: left;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+.pl-found button:hover {
+  background: var(--card);
+}
+.pl-found small {
+  color: var(--grey);
+  font-size: 12px;
+}
+
+.pl-now {
+  display: grid;
+  gap: 2px;
+}
+.pl-now strong {
+  font-weight: 500;
+}
+.pl-now span,
+.pl-now em {
+  color: var(--grey);
+  font-style: normal;
+  font-size: 13px;
+}
+.pl-now em {
+  color: var(--ink);
+}
+
+.pl-row {
+  display: grid;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.pl-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.pl-value {
+  color: var(--grey);
+  font-variant-numeric: tabular-nums;
+}
+.pl-note {
+  margin: 0;
+  color: var(--grey);
+  font-size: 13px;
+}
+
+/* the sliders: the lab's dials (src/explorer/dials.jsx), in the page's light tokens */
+.pl-panel {
+  --dk-surface: var(--card);
+  --dk-surface-hover: rgba(var(--tint), 0.06);
+  --dk-fill: rgba(var(--tint), 0.08);
+  --dk-fill-active: rgba(var(--tint), 0.13);
+  --dk-border: var(--line);
+  --dk-text: var(--ink);
+  --dk-label: var(--grey);
+  --dk-dim: rgba(var(--tint), 0.4);
+  --dk-row: 44px;
+  --dk-radius: 12px;
+  --dk-sans: 'Geist', system-ui, sans-serif;
+  --dk-mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+.pl-panel .dk-dial .dk-label {
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--ink);
+}
+.pl-panel .dk-dial .dk-value {
+  font: 400 13px/1 var(--dk-sans);
+  font-variant-numeric: tabular-nums;
+}
+.pl-panel .dk-dial.active .dk-ticks i {
+  background: rgba(var(--tint), 0.14);
+}
+
+/* colourways and layouts: the print itself, small, in each (a grid of five across) */
+.pl-tiles {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.pl-tiles button {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--card);
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  transition: transform 160ms var(--dk-ease, ease);
+}
+.pl-tiles button .pp-print,
+.pl-tile-wait {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.pl-tiles button:hover {
+  transform: translateY(-2px);
+}
+.pl-tiles button.on {
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--ink);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pl-tiles button {
+    transition: none;
+  }
+  .pl-tiles button:hover {
+    transform: none;
+  }
+}
+
+/* Download stays in reach at the foot of the panel, whatever's above it */
+.pl-act {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  gap: 8px;
+  margin: 0 -14px 0 -10px;
+  padding: 12px 14px 14px 10px;
+  background: var(--bg);
+  box-shadow: 0 -1px 0 var(--line);
+  z-index: 2;
+}
+
+.pl-seg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3px;
+  border-radius: 12px;
+  background: var(--card);
+}
+/* Print | Framed sits on the stage, top right */
+.pl-stage > .pl-seg {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 168px;
+  background: var(--seg);
+  z-index: 2;
+}
+.pl-seg button {
+  height: 34px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--grey);
+  cursor: pointer;
+}
+.pl-seg button.on {
+  background: var(--raised);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.pl-download {
+  height: 48px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--on-ink);
+  font-weight: 500;
+  cursor: pointer;
+}
+.pl-download:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.pl-small {
+  margin: -8px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--grey);
+}
+.pl-credits {
+  margin-top: auto;
+  padding-bottom: 14px;
+  font-size: 12px;
+  color: var(--grey);
+}
+
+/* --- the levels: the print in 3D, what it's made of opened out under it (Levels.jsx) --- */
+.pl-flat {
+  height: 100%;
+  transition: opacity 180ms var(--ease-out);
+}
+.pl-flat.covered {
+  opacity: 0;
+  pointer-events: none;
+}
+/* the print itself goes at once (its 3D twin is exactly over it); a frame round it fades */
+.pl-flat.covered .pp-art,
+.pl-flat.covered .pl-frame .pp-print {
+  visibility: hidden;
+}
+.lv {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.lv canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+.lv:not(.on) canvas {
+  cursor: default;
+}
+.lv canvas.over {
+  cursor: pointer;
+}
+.lv canvas.dragging {
+  cursor: grabbing;
+}
+/* each level's name and what it is, beside it (placed every frame by the view) */
+.lv-names {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.lv-name {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  margin-left: -8px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  pointer-events: auto;
+  visibility: hidden;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+/* its words come out to the right with its level (moved by the view); the name itself stays put, with
+   room to its right for them, so it never moves out from under the pointer */
+.lv-name::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 100%;
+  width: 28px;
+}
+.lv-words {
+  display: grid;
+  gap: 1px;
+  will-change: transform;
+}
+.lv-name b {
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--ink);
+  transition: color 160ms ease;
+}
+.lv-words span {
+  font-size: 12.5px;
+  color: var(--grey);
+}
+/* the drawing's flat part: the leaders and the sizes (drawn each frame by the view) */
+.lv canvas.lv-ink {
+  pointer-events: none;
+}
+.lv-names.some .lv-name:not(.on) b {
+  color: var(--grey);
+}
+.lv-name:focus-visible {
+  outline: 1.5px solid var(--ink);
+}
+.lv-hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 20px;
+  margin: 0;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--grey);
+  opacity: 0;
+  transition: opacity 300ms ease;
+  pointer-events: none;
+}
+.lv-hint.on {
+  opacity: 1;
+  transition-delay: 700ms;
+}
+/* one level on its own: its name (with the levels over and under it) and what it is, under it */
+.lv-caption {
+  position: absolute;
+  left: calc(50% + var(--front-x, 0px)); /* under the level on its own (a little left, its data beside it) */
+  bottom: 22px;
+  width: min(540px, calc(100% - 48px));
+  transform: translate(-50%, 6px);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 200ms var(--ease-out);
+}
+.lv-caption.on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+  transition-delay: 320ms; /* as the level turns to you */
+}
+.lv-step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.lv-step h2 {
+  min-width: 7.5em;
+  margin: 0;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+.lv-step button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.lv-step button:hover {
+  background: rgba(var(--tint), 0.08);
+}
+.lv-step button:disabled {
+  opacity: 0.25;
+  cursor: default;
+  background: transparent;
+}
+/* what a level on its own is made from: beside it (placed each frame by the view), or under its words
+   in the caption where there's no room beside it */
+.lv-data {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 232px;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+.lv-rows {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+}
+.lv-rows div {
+  display: grid;
+  gap: 1px;
+}
+.lv-rows dt {
+  font-size: 12.5px;
+  color: var(--grey);
+}
+.lv-rows dd {
+  margin: 0;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.lv-rows .from {
+  margin-top: 4px;
+  padding-top: 11px;
+  border-top: 0.75px solid rgba(var(--tint), 0.22);
+}
+.lv-caption .lv-rows {
+  display: none;
+}
+.lv-tight .lv-data {
+  display: none;
+}
+/* (the words over the rows set as one block with them: as wide, left-aligned, under the centred name) */
+.lv-tight .lv-caption {
+  --lv-block: min(420px, 100%);
+}
+.lv-tight .lv-caption p {
+  width: var(--lv-block);
+  margin: 6px auto 0;
+  text-align: left;
+}
+.lv-tight .lv-caption .lv-rows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+  width: var(--lv-block);
+  margin: 14px auto 0;
+  text-align: left;
+}
+.lv-tight .lv-caption .lv-rows .from {
+  grid-column: 1 / -1;
+}
+.lv-caption p {
+  margin: 4px 0 0;
+  color: var(--grey);
+  font-size: 13.5px;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+/* Show me the levels: top left of the stage, as Print | Framed is top right */
+.pl-levels {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--seg);
+  color: var(--ink);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 160ms ease;
+}
+.pl-levels:hover {
+  background: var(--raised);
+}
+.pl-levels:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.pl-levels svg {
+  flex: none;
+}
+.pl-stage > .pl-seg {
+  transition: opacity 180ms var(--ease-out);
+}
+.pl-stage > .pl-seg.gone {
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lv {
+    animation: lv-in 200ms ease-out;
+    transition: opacity 200ms ease-out;
+  }
+  .lv:not(.on) {
+    opacity: 0;
+  }
+  .lv-caption,
+  .lv-caption.on {
+    transform: translate(-50%, 0);
+  }
+}
+@keyframes lv-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* phones: the print on top, the controls under it */
+@media (max-width: 860px) {
+  .pl {
+    display: block;
+    height: auto;
+  }
+  .pl-stage {
+    height: 78vh;
+    padding: 22px;
+  }
+  .pl-panel {
+    overflow: visible;
+    padding: 20px 6px 24px;
+  }
+  .pl-act {
+    margin: 0 -6px;
+    padding: 12px 6px calc(12px + env(safe-area-inset-bottom));
+  }
+}

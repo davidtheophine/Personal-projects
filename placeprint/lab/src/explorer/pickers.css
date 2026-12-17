@@ -1,0 +1,542 @@
+/* Controls that show what a choice looks like (pickers.jsx, colour.jsx), on the dials' tokens
+   (dials.css): the same surfaces, corners and type; the one that's on is white, the rest grey. */
+
+/* --- a group: a head over its body, on one surface --- */
+.dk-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  min-width: 0;
+  padding: 9px 10px 10px;
+  border-radius: var(--dk-radius);
+  background: var(--dk-surface);
+}
+.dk-group.bare {
+  padding: 5px;
+}
+.dk-group.off {
+  opacity: 0.4;
+  pointer-events: none;
+}
+.dk-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 16px;
+}
+.dk-head .dk-label,
+.dk-spot-words .dk-label {
+  flex: 0 0 auto;
+  font: 500 13px/1.25 var(--dk-sans);
+  color: var(--dk-label);
+}
+.dk-head-value {
+  min-width: 0;
+  margin-left: auto;
+  overflow: hidden;
+  font: 500 12.5px/1.25 var(--dk-sans);
+  color: var(--dk-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 120ms ease;
+}
+/* hovering another option: its name, a step dimmer than the one that's on */
+.dk-head-value.peek {
+  color: var(--dk-label);
+}
+.dk-head-tools {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 2px;
+  margin: -4px -5px -4px 0;
+}
+.dk-head > .dk-label + .dk-head-tools {
+  margin-left: auto;
+}
+.dk-icon {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--dk-dim);
+  cursor: pointer;
+  transition:
+    color 120ms ease,
+    background-color 120ms ease;
+}
+.dk-icon:hover {
+  color: var(--dk-text);
+  background: var(--dk-surface-hover);
+}
+.dk-icon.on {
+  color: var(--dk-text);
+}
+.dk-icon:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+/* --- a carousel of thumbnails --- */
+.dk-stripgroup {
+  padding-right: 0;
+  padding-left: 0;
+}
+.dk-stripgroup .dk-head {
+  padding: 0 10px;
+}
+.dk-strip {
+  --tile-w: 52px;
+  --fl: 0px;
+  --fr: 0px;
+  position: relative;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: none; /* a trackpad swipe past the end never turns into the browser's Back */
+  scroll-snap-type: x proximity;
+  scroll-padding: 0 10px;
+  padding: 3px 10px 4px;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 var(--fl), #000 calc(100% - var(--fr)), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 var(--fl), #000 calc(100% - var(--fr)), transparent 100%);
+}
+.dk-strip::-webkit-scrollbar {
+  display: none;
+}
+/* more to that side: the edge fades, so there's plainly more */
+.dk-strip.fade-l {
+  --fl: 20px;
+}
+.dk-strip.fade-r {
+  --fr: 30px;
+}
+.dk-strip.dragging,
+.dk-strip.coasting {
+  scroll-snap-type: none;
+}
+.dk-strip.dragging {
+  cursor: grabbing;
+}
+.dk-strip.dragging .dk-tile {
+  pointer-events: none;
+}
+/* See them all: the tiles wrap in the panel */
+.dk-strip.all {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--tile-w), 1fr));
+  overflow: visible;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.dk-tile {
+  position: relative;
+  flex: 0 0 var(--tile-w);
+  width: var(--tile-w);
+  aspect-ratio: var(--ar, 1);
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: var(--dk-fill);
+  scroll-snap-align: start;
+  cursor: pointer;
+  outline: none;
+  transition:
+    transform 200ms var(--dk-ease),
+    box-shadow 160ms ease,
+    opacity 160ms ease;
+}
+.dk-strip.all .dk-tile {
+  width: auto;
+}
+/* as DialKit's image grid: a faint ring on hover, a clear one at a small gap for the one that's on */
+@media (hover: hover) {
+  .dk-tile:hover:not(.on) {
+    box-shadow:
+      0 0 0 2px var(--dk-panel),
+      0 0 0 3px rgba(255, 255, 255, 0.15);
+  }
+}
+.dk-tile:active {
+  transform: scale(0.97);
+}
+.dk-tile.on {
+  box-shadow:
+    0 0 0 2px var(--dk-panel),
+    0 0 0 3px var(--dk-label);
+}
+.dk-tile:focus-visible:not(.on) {
+  box-shadow:
+    0 0 0 2px var(--dk-panel),
+    0 0 0 3px rgba(255, 255, 255, 0.42);
+}
+.dk-tile-art {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.dk-tile-art > * {
+  width: 100%;
+  height: 100%;
+}
+.dk-tile-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* a small mark along a tile's foot (a colourway's palette under its print) */
+.dk-tile-badge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 0 0 5px 5px;
+  pointer-events: none;
+}
+.dk-tile-badge > * {
+  flex: 1;
+}
+/* options with no picture: their word, as a tile */
+.dk-tile.word {
+  flex: 0 0 auto;
+  width: auto;
+  height: 28px;
+  aspect-ratio: auto;
+  padding: 0 10px;
+}
+.dk-tile-word {
+  font: 500 12px/1 var(--dk-sans);
+  color: var(--dk-label);
+  white-space: nowrap;
+}
+.dk-tile.word.on .dk-tile-word {
+  color: var(--dk-text);
+}
+/* a drawn preview's own pieces (an adapter's samples): a word set in a face, a palette */
+.dk-sample {
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--dk-text);
+}
+.dk-bands {
+  display: flex;
+  flex-direction: column;
+}
+.dk-bands.row {
+  flex-direction: row;
+}
+.dk-bands > i {
+  flex: 1;
+}
+
+/* --- a position grid: the asset's shape, a mark for each place it can go --- */
+.dk-spotgroup {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 12px;
+}
+.dk-spot-words {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 5px;
+  min-width: 0;
+}
+.dk-spot-words .dk-head-value {
+  margin-left: 0;
+  white-space: normal;
+}
+.dk-spot-words .dk-chip-btn {
+  margin-top: 4px;
+}
+.dk-spot {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+  width: var(--spot-w, 62px); /* (a wide asset's grid is wider, so its cells stay a size to hit) */
+  padding: 4px;
+  border-radius: 6px;
+  background: var(--dk-surface);
+  box-shadow: inset 0 0 0 1px var(--dk-border);
+}
+.dk-spot-cell {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  padding: 3px 2px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--dk-dim);
+  cursor: pointer;
+  outline: none;
+}
+.dk-spot-cell i {
+  display: block;
+  width: 3px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--dk-dim);
+  transition:
+    width 180ms var(--dk-ease),
+    height 180ms var(--dk-ease),
+    background-color 120ms ease;
+}
+.dk-spot-cell:hover i {
+  width: 10px;
+  background: var(--dk-label);
+}
+.dk-spot-cell.on i {
+  width: 12px;
+  height: 5px;
+  background: var(--dk-text);
+}
+.dk-spot-cell:focus-visible {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.42);
+}
+.dk-spot-cell.empty {
+  cursor: default;
+  font-size: 10px;
+}
+
+/* --- chips: a few words at once; the one that's on is white --- */
+.dk-chipset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.dk-chip-btn {
+  height: 26px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--dk-surface);
+  color: var(--dk-label);
+  font: 500 12.5px/1 var(--dk-sans);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease,
+    transform 140ms var(--dk-ease);
+}
+.dk-chip-btn:hover:not(.on) {
+  background: var(--dk-surface-hover);
+  color: var(--dk-text);
+}
+.dk-chip-btn:active {
+  transform: scale(0.97);
+}
+/* the one that's on: as DialKit's segmented pill (a lighter surface, white words), not a white fill */
+.dk-chip-btn.on {
+  background: var(--dk-fill-active);
+  color: var(--dk-text);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+.dk-chip-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+/* --- ordered choices: the fill grows to the stop that's on --- */
+.dk-stepsgroup {
+  gap: 7px;
+}
+.dk-steps {
+  position: relative;
+  display: flex;
+  height: 30px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: inset 0 0 0 1px var(--dk-subtle);
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+  outline: none;
+}
+.dk-steps:focus-visible {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.42);
+}
+.dk-steps-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--dk-fill-active);
+  pointer-events: none;
+  transition: width 280ms var(--dk-ease);
+}
+.dk-steps.held .dk-steps-fill {
+  transition-duration: 120ms;
+}
+.dk-steps-stop {
+  position: relative;
+  display: grid;
+  flex: 1 1 0;
+  place-items: center;
+  min-width: 0;
+  overflow: hidden;
+  font: 500 12px/1 var(--dk-sans);
+  color: var(--dk-dim);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 160ms ease;
+}
+.dk-steps-stop + .dk-steps-stop::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  bottom: 9px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.dk-steps-stop.in {
+  color: var(--dk-label);
+}
+.dk-steps-stop.on {
+  color: var(--dk-text);
+}
+
+/* --- a tick ruler --- */
+.dk-rulergroup {
+  gap: 2px;
+  padding-bottom: 4px;
+}
+.dk-ruler {
+  position: relative;
+  min-width: 0;
+  height: 40px;
+  overflow: hidden;
+  color: var(--dk-text);
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+  outline: none;
+  border-radius: 6px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.dk-ruler svg {
+  display: block;
+  width: 100%;
+}
+.dk-ruler text {
+  font-family: var(--dk-sans);
+  font-weight: 500;
+}
+.dk-ruler-pin {
+  stroke: var(--dk-text);
+}
+.dk-ruler:focus-visible {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+/* --- two small rows side by side --- */
+.dk-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px;
+}
+.dk-pair .dk-dial .dk-label {
+  font-size: 12.5px;
+}
+
+/* --- colour: the row --- */
+.dk-colour {
+  gap: 9px;
+}
+.dk-colour-now {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 24px;
+  margin: -4px -5px -4px auto;
+  padding: 0 4px 0 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--dk-text);
+  font: 500 12px/1 var(--dk-sans);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+.dk-colour-now:hover,
+.dk-colour.open .dk-colour-now {
+  background: var(--dk-surface-hover);
+}
+/* the colour itself, as DialKit's swatch (a rounded square over a check, for see-through ones): it
+   opens DialKit's picker */
+.dk-colour-now i {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background:
+    linear-gradient(var(--c), var(--c)),
+    repeating-conic-gradient(#aaa 0% 25%, #eee 0% 50%) 0 / 8px 8px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transition: transform 150ms ease;
+}
+.dk-colour-now:hover i {
+  transform: scale(1.08);
+}
+.dk-colour-now span.hex {
+  font: 400 12px/1 var(--dk-mono);
+  color: rgba(255, 255, 255, 0.6);
+}
+.dk-colour-now span {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* lighter or darker, in place */
+.dk-tone {
+  position: relative;
+  height: 18px;
+  border-radius: 9px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  cursor: ew-resize;
+  touch-action: none;
+  outline: none;
+}
+.dk-tone i {
+  position: absolute;
+  top: 3px;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2px #fff,
+    0 1px 3px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+.dk-tone:focus-visible {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dk-tile,
+  .dk-steps-fill,
+  .dk-spot-cell i,
+  .dk-chip-btn {
+    transition: none;
+  }
+}

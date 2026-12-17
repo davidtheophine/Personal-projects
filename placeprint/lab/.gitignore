@@ -1,0 +1,6 @@
+node_modules/
+dist/
+# the lab's working files: Claude's inbox, backups of David's files, scratch copies for tests
+.lab/
+# his lab's saved and state files stay on this Mac (they hold where he is; the repo is public)
+data/

@@ -1,0 +1,40 @@
+/* The few rules this page adds to the kit. Colours, type and radii come from the kit's tokens; the
+   new numbers are layout only (how big a poster sits on its plate). */
+
+/* a pane a caption step has hidden stays hidden */
+.kit [hidden] { display: none !important; }
+
+/* a code panel scrolls its own lines into view: measured from the panel, not the figure */
+.kit .code pre { position: relative; }
+
+/* the kit's controls lose to `.kit button { font: inherit }`: give them the kit's control type */
+.kit .btn, .kit .tog, .kit .seg button { font: 400 13px/1.3 var(--sans); }
+
+/* quotes in running text: David's words */
+.kit q { quotes: '“' '”'; color: var(--ink); }
+
+/* a paragraph straight after a figure: the figures' own gap */
+.kit section > :is(.plate, .demo, .table-plate, .asset) + p { margin-top: 26px; }
+
+/* ---- the hero: one poster, drawn live, with room round it for the labels ---------------------- */
+.kit .hero { padding: 40px 34px; }
+.kit .hero .frame { width: min(360px, 100%); }
+.hero-poster { position: relative; width: 100%; aspect-ratio: 2 / 3; }
+
+/* ---- a poster in a figure: the lab's own stage, filling its view ------------------------------ */
+.demo .view.poster-view { aspect-ratio: 5 / 6; }
+.demo .poster-host { position: absolute; inset: 0; padding: 22px; }
+.demo .bar.top { margin-bottom: 16px; }
+.demo.side .controls .seg { justify-self: start; }
+.learn-wait { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; font-size: 13px; color: var(--ink-2); }
+
+/* ---- some of the templates, as the lab prints them -------------------------------------------- */
+.cards.prints { gap: 12px; }
+.prints .print-host { aspect-ratio: 2 / 3; margin: 0 0 14px; }
+.prints .print-host .pp-print { width: 100%; height: 100%; }
+.prints .print-host .pp-print > img { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 8px 18px rgba(0, 0, 0, 0.14); }
+.prints .card p { font-size: 14.5px; line-height: 1.55; }
+
+/* ---- the screenshot of the lab ---------------------------------------------------------------- */
+.kit .asset.shot { padding: 22px; margin: 26px 0 0; }
+.kit .asset.shot img { width: 100%; height: auto; border-radius: var(--radius-view); }

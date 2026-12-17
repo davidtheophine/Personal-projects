@@ -1,0 +1,578 @@
+/* Controls in the style of DialKit (dials.jsx): its dark glass, 34 px rows, 8 px corners, a fill
+   for the value and the value in mono. Tokens on :root so menus and cards portalled to the body
+   share them; the colours are DialKit 3's (3.0.1, 2026-12-15): solid text and icons, never an
+   opacity, so overlapping strokes never show. */
+:root {
+  --dk-panel: #202021;
+  --dk-raised: #2a2a2a;
+  --dk-surface: #ffffff0e;
+  --dk-surface-hover: rgba(255, 255, 255, 0.1);
+  --dk-fill: rgba(255, 255, 255, 0.11);
+  --dk-fill-active: rgba(255, 255, 255, 0.16);
+  --dk-subtle: rgba(255, 255, 255, 0.06);
+  --dk-border: #ffffff1b;
+  --dk-text: #f7f7f7;
+  --dk-label: rgba(255, 255, 255, 0.7);
+  --dk-secondary: #aaa9ac;
+  --dk-icon: #d9d9d9;
+  --dk-dim: rgba(255, 255, 255, 0.44);
+  --dk-row: 34px;
+  --dk-radius: 8px;
+  --dk-sans: system-ui, -apple-system, 'Inter Lab', sans-serif;
+  --dk-mono: ui-monospace, 'SF Mono', 'IBM Plex Mono', Menlo, monospace;
+  --dk-bent: #e8a0ae;
+  --dk-ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --dk-spring: cubic-bezier(0.34, 1.36, 0.64, 1);
+}
+
+.dk-item {
+  display: grid;
+  min-width: 0;
+}
+
+/* --- a dial (and a range): scrub anywhere on the row --- */
+.dk-dial {
+  position: relative;
+  height: var(--dk-row);
+  border-radius: var(--dk-radius);
+  background: var(--dk-surface);
+  overflow: hidden;
+  cursor: ew-resize;
+  user-select: none;
+  touch-action: none;
+  outline: none;
+  transition:
+    transform 320ms var(--dk-spring),
+    width 320ms var(--dk-spring);
+}
+.dk-dial.dragging {
+  transition: none;
+}
+.dk-dial:focus-visible {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+.dk-dial.off {
+  opacity: 0.4;
+  cursor: default;
+}
+.dk-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--dk-fill);
+  pointer-events: none;
+  transition:
+    width 340ms var(--dk-ease),
+    left 340ms var(--dk-ease),
+    background-color 150ms ease;
+}
+.dk-dial.dragging .dk-fill,
+.dk-dial.dragging .dk-handle {
+  transition: none;
+}
+.dk-dial.active .dk-fill {
+  background: var(--dk-fill-active);
+}
+.dk-ticks i {
+  position: absolute;
+  top: 50%;
+  width: 1px;
+  height: 8px;
+  border-radius: 1px;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  transition: background-color 200ms ease;
+}
+.dk-dial.active .dk-ticks i {
+  background: rgba(255, 255, 255, 0.15);
+}
+/* the real value (what the real thing has, mark={…}): a notch at the foot */
+.dk-mark {
+  position: absolute;
+  bottom: 0;
+  width: 2px;
+  height: 7px;
+  transform: translateX(-50%);
+  border-radius: 1px 1px 0 0;
+  background: rgba(255, 255, 255, 0.5);
+  pointer-events: none;
+}
+.dk-handle {
+  position: absolute;
+  top: 50%;
+  width: 3px;
+  height: 18px;
+  border-radius: 2px;
+  background: var(--dk-text);
+  opacity: 0;
+  transform: translateY(-50%) scaleX(0.3);
+  pointer-events: none;
+  transition:
+    left 340ms var(--dk-ease),
+    opacity 150ms ease,
+    transform 240ms var(--dk-spring);
+}
+.dk-dial.active .dk-handle {
+  opacity: 0.5;
+  transform: translateY(-50%) scaleX(1);
+}
+.dk-dial.dragging .dk-handle {
+  opacity: 0.9;
+}
+.dk-dial.dodge:not(.dk-range) .dk-handle {
+  opacity: 0.12;
+}
+.dk-range .dk-handle.held {
+  opacity: 0.95;
+}
+.dk-dial .dk-label {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(calc(-50% - 0.5px));
+  font: 500 13px/1 var(--dk-sans);
+  color: var(--dk-label);
+  white-space: nowrap;
+  pointer-events: none;
+  transition: color 150ms ease;
+}
+.dk-dial .dk-value {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(calc(-50% + 0.5px));
+  font: 500 12px/1 var(--dk-mono);
+  color: var(--dk-label);
+  white-space: nowrap;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 1px;
+  transition:
+    color 150ms ease,
+    border-color 150ms ease;
+}
+.dk-dial.active .dk-label,
+.dk-dial.active .dk-value {
+  color: var(--dk-text);
+}
+.dk-value.editable {
+  border-bottom-color: var(--dk-label);
+  cursor: text;
+}
+.dk-edit {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8ch;
+  padding: 0 0 1px;
+  border: 0;
+  border-bottom: 1px solid var(--dk-label);
+  background: transparent;
+  color: var(--dk-text);
+  font: 500 12px var(--dk-mono);
+  text-align: right;
+  outline: none;
+}
+
+/* --- rows: a label and a control --- */
+.dk-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: var(--dk-row);
+  padding: 2px 2px 2px 10px;
+  border: 0;
+  border-radius: var(--dk-radius);
+  background: var(--dk-surface);
+  color: inherit;
+  font: inherit;
+  min-width: 0;
+}
+.dk-row > .dk-label {
+  font: 500 13px/1.25 var(--dk-sans);
+  color: var(--dk-label);
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.dk-segrow.bare {
+  padding: 2px;
+}
+.dk-seg {
+  position: relative;
+  display: flex;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.dk-segrow.bare .dk-seg {
+  flex: 1 1 auto;
+}
+.dk-segrow.bare .dk-seg button {
+  flex: 1 1 0;
+  padding: 0 4px;
+}
+.dk-seg button {
+  position: relative;
+  z-index: 1;
+  height: 28px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--dk-label);
+  font: 500 12.5px/1 var(--dk-sans);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 150ms ease;
+}
+.dk-seg button.on {
+  color: var(--dk-text);
+}
+.dk-seg button:hover:not(.on):not(:disabled) {
+  color: var(--dk-text);
+}
+.dk-seg button:disabled {
+  opacity: 0.32;
+  cursor: default;
+}
+.dk-pill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 6px;
+  background: var(--dk-fill);
+  pointer-events: none;
+  transition:
+    transform 260ms var(--dk-ease),
+    width 260ms var(--dk-ease);
+}
+
+/* a picker */
+.dk-pick {
+  width: 100%;
+  padding-right: 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+.dk-pick:hover,
+.dk-pick.open {
+  background: var(--dk-surface-hover);
+}
+.dk-pick-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 500 13px/1.25 var(--dk-sans);
+  color: var(--dk-text);
+  text-align: right;
+}
+.dk-pick-value svg {
+  flex: 0 0 auto;
+  opacity: 0.55;
+  transition: transform 200ms var(--dk-ease);
+}
+.dk-pick.open .dk-pick-value svg {
+  transform: rotate(180deg);
+}
+.dk-pick.compact {
+  width: auto;
+  min-height: 30px;
+  background: transparent;
+}
+.dk-pick.compact:hover,
+.dk-pick.compact.open {
+  background: var(--dk-surface);
+}
+.dk-pick.compact .dk-label {
+  color: var(--dk-dim);
+}
+.dk-menu {
+  position: fixed;
+  z-index: 1000;
+  display: grid;
+  gap: 2px;
+  max-height: 64vh;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--dk-border);
+  border-radius: 10px;
+  background: var(--dk-raised);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  animation: dk-pop 170ms var(--dk-ease);
+  transform-origin: top center;
+}
+.dk-menu button {
+  display: grid;
+  gap: 3px;
+  padding: 7px 9px 8px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--dk-label);
+  font: 500 13px/1.25 var(--dk-sans);
+  text-align: left;
+  cursor: pointer;
+}
+.dk-menu button:hover {
+  background: var(--dk-surface-hover);
+  color: var(--dk-text);
+}
+.dk-menu button.on {
+  background: var(--dk-fill);
+  color: var(--dk-text);
+}
+.dk-menu small {
+  font: 400 11.5px/1.4 var(--dk-sans);
+  color: var(--dk-dim);
+}
+@keyframes dk-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(-3px);
+  }
+}
+
+/* a shortcut's key on a label (DialKit's pill): 'G+Scroll' on a dial, 'G' on a switch; lit while held */
+.dk-key {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--dk-subtle);
+  color: rgba(255, 255, 255, 0.4);
+  font: 600 10px/16px var(--dk-sans);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  vertical-align: middle;
+  transition:
+    color 150ms ease,
+    background-color 150ms ease;
+}
+.dk-key.lit {
+  color: var(--dk-text);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* the inks: one line of chips, each up to 18 px, smaller when the panel is narrow (--n: how many) */
+.dk-chips {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 8), minmax(0, 18px));
+  gap: 5px;
+  min-width: 0;
+}
+.dk-chip {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  transition:
+    transform 160ms var(--dk-ease),
+    box-shadow 160ms ease;
+}
+.dk-chip:hover {
+  transform: scale(1.08);
+}
+.dk-chip.on {
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.12),
+    0 0 0 2px var(--dk-panel),
+    0 0 0 3.5px var(--dk-text);
+}
+/* words, typed in place */
+.dk-text {
+  gap: 12px;
+  padding-right: 10px;
+  cursor: text;
+  transition: background-color 150ms ease;
+}
+.dk-text:hover,
+.dk-text:focus-within {
+  background: var(--dk-surface-hover);
+}
+.dk-text > .dk-label {
+  flex: 0 0 auto;
+}
+.dk-text textarea {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 28px;
+  /* grows with the words (Chrome, Safari); elsewhere one line that scrolls */
+  field-sizing: content;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: var(--dk-text);
+  font: 400 13px/16px var(--dk-sans);
+  text-align: right;
+  resize: none;
+  overflow: hidden;
+  outline: none;
+}
+.dk-text textarea::placeholder {
+  color: var(--dk-dim);
+}
+
+/* --- folders --- */
+.dk-folder {
+  border-top: 1px solid var(--dk-subtle);
+}
+.dk-folder:first-child {
+  border-top: 0;
+}
+.dk-folder-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+.dk-folder-toggle {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  row-gap: 1px;
+  padding: 11px 0 10px 16px;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  position: relative;
+}
+.dk-folder-toggle .dk-chev {
+  position: absolute;
+  left: 0;
+  top: 14px;
+  color: var(--dk-dim);
+  transition: transform 220ms var(--dk-ease);
+}
+.dk-folder.shut .dk-chev {
+  transform: rotate(-90deg);
+}
+.dk-folder-toggle h3 {
+  margin: 0;
+  font: 600 13px/1.25 var(--dk-sans);
+  letter-spacing: -0.01em;
+  color: var(--dk-label);
+  transition: color 150ms ease;
+}
+.dk-folder.open .dk-folder-toggle h3,
+.dk-folder-toggle:hover h3 {
+  color: var(--dk-text);
+}
+.dk-folder-sum {
+  min-width: 0;
+  overflow-wrap: anywhere; /* a summary that's one long word breaks, clear of the lock */
+  font: 400 12px/1.35 var(--dk-sans);
+  color: var(--dk-dim);
+}
+.dk-folder .x-section-tools {
+  padding-top: 7px;
+}
+.dk-folder-body {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 280ms var(--dk-ease);
+}
+.dk-folder.shut .dk-folder-body {
+  grid-template-rows: 0fr;
+}
+.dk-folder-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+.dk-folder-pad {
+  display: grid;
+  gap: 6px;
+  padding: 0 0 12px;
+}
+
+/* words among the controls */
+.dk-line {
+  margin: 4px 4px 2px 10px;
+  font: 400 11.5px/1.4 var(--dk-sans);
+  color: var(--dk-dim);
+}
+.dk-note {
+  margin: 2px 4px 2px 10px;
+  font: 400 12px/1.45 var(--dk-sans);
+  color: var(--dk-dim);
+}
+.dk-note b {
+  font-weight: 500;
+  color: var(--dk-label);
+}
+.dk-note.bent,
+.dk-note .bent {
+  color: var(--dk-bent);
+}
+
+/* --- the explanation card, beside the panel --- */
+.dk-card {
+  position: fixed;
+  z-index: 1001;
+  width: 300px;
+  padding: 12px 14px 13px;
+  border: 1px solid var(--dk-border);
+  border-radius: 12px;
+  background: var(--dk-raised);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  color: var(--dk-label);
+  font: 400 12.5px/1.5 var(--dk-sans);
+  pointer-events: none;
+  animation: dk-pop 180ms var(--dk-ease);
+}
+.dk-card header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.dk-card h4 {
+  margin: 0;
+  font: 600 13px/1.3 var(--dk-sans);
+  color: var(--dk-text);
+}
+.dk-tag {
+  flex: 0 0 auto;
+  font: 500 11.5px/1.3 var(--dk-sans);
+  color: var(--dk-dim);
+}
+.dk-tag.bent {
+  color: var(--dk-bent);
+}
+.dk-card p {
+  margin: 0 0 7px;
+}
+.dk-card p:last-child {
+  margin: 0;
+}
+.dk-card b {
+  font-weight: 500;
+  color: var(--dk-text);
+}
+.dk-card .dk-card-real {
+  color: var(--dk-dim);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dk-dial,
+  .dk-fill,
+  .dk-handle,
+  .dk-pill,
+  .dk-folder-body,
+  .dk-track i,
+  .dk-chip {
+    transition: none;
+  }
+}

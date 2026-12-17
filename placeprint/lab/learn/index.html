@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How Placeprint works</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="./kit/kit.css" />
+<link rel="stylesheet" href="./kit/skin-field.css" id="skin" />
+<link rel="stylesheet" href="./learn.css" />
+</head>
+<body class="kit">
+
+<div class="topbar">
+  <div class="mark">Placeprint<em>How it works</em></div>
+  <div>WebGL2 · Open-Meteo · Mapzen Terrain Tiles</div>
+</div>
+
+<main>
+
+<h1>How Placeprint works</h1>
+
+<div class="asset hero">
+  <div class="frame">
+    <div id="hero-poster" class="hero-poster"></div>
+    <div class="ann" data-x="62" data-y="24" data-lx="104" data-ly="14" data-side="r"><div class="label">Strands <span>· the wind at that hour</span></div></div>
+    <div class="ann" data-x="77" data-y="8" data-lx="104" data-ly="4" data-side="r"><div class="label">The streak <span>· that hour's light</span></div></div>
+    <div class="ann" data-x="50" data-y="49" data-lx="104" data-ly="32" data-side="r"><div class="label">The mark <span>· the place, at the middle</span></div></div>
+    <div class="ann" data-x="26" data-y="36" data-lx="-4" data-ly="30" data-side="l"><div class="label">The map under <span>· the height and the air</span></div></div>
+    <div class="ann" data-x="42" data-y="58" data-lx="-4" data-ly="64" data-side="l"><div class="label">Bent by the hills</div></div>
+    <div class="ann" data-x="80" data-y="92.4" data-lx="104" data-ly="90" data-side="r"><div class="label">The legend <span>· what drew it</span></div></div>
+  </div>
+</div>
+
+<div class="meta">
+  <div><div class="k">Project</div><div class="v">Placeprint Lab<br />posters made from a place</div></div>
+  <div><div class="k">Timeline</div><div class="v">December 10–14, 2026<br />seven rounds</div></div>
+  <div><div class="k">Stack</div><div class="v">WebGL2 shaders, React, Vite<br />the exploration-lab harness</div></div>
+  <div><div class="k">Made of</div><div class="v">~6,500 lines, one shader<br />checked headless on the GPU</div></div>
+</div>
+
+<section data-title="In short">
+  <div class="eyebrow">In short</div>
+  <h2>A place at one hour, printed in strands</h2>
+  <p>Type a place. Pick how much ground to take round it, from a walk to 500 km of sky, and an hour in the next two days. Placeprint fetches the height of the ground and the weather at that hour, then prints them as a poster of fine strands combed by the wind.</p>
+  <p><b>Every mark answers to a number.</b> Which way a strand runs is the wind. Where the streak of light lands is the sun or the moon, and how sharp it is depends on the cloud. Nothing is there for decoration. The figures on this page run the lab's own code (its engine, fields and words) on the same saved weather, so what you see here is what the lab prints.</p>
+</section>
+
+<section data-title="One craft">
+  <div class="eyebrow">The question</div>
+  <h2>Make it art, not a chart</h2>
+  <p>The brief was to keep pushing: <q>making it even more beautiful and reactive to various factors in the weather and place data.</q> One treatment, the Column, drew the air above the place ring by ring. It went: <q>it doesn't seem like an artistic visualization like the other ones.</q> A survey map went later, to keep to the strands. So the print borrows one real craft, brushed thread, and every mark in it has a job: fine strands combed along the wind over the place's colours, with one streak where the sun or moon catches them.</p>
+  <p>The templates are variations of the strands: Fine, Deep, Frost, Polished, Fibre, Satin and Big number, each at a place that suits it. Three of them:</p>
+  <div class="cards prints">
+    <div class="card"><div class="print-host" data-print="fine"></div><div class="t">Fine</div><p>Many fine strands and a gentle texture, the name and the weather on one line, a star in glass at the middle.</p></div>
+    <div class="card"><div class="print-host" data-print="frost"></div><div class="t">Frost</div><p>Above the freezing level the strands turn white a thread at a time. The colours show the warm and cold air.</p></div>
+    <div class="card"><div class="print-host" data-print="numeral"></div><div class="t">Big number</div><p>The temperature set big at the foot, the name beside it.</p></div>
+  </div>
+</section>
+
+<section data-title="The data">
+  <div class="eyebrow">The data</div>
+  <h2>Two free services, and the sky worked out on the spot</h2>
+  <p>Every poster starts from a square of ground centred on the place, north up. The <b>reach</b> sets its size: Walk is 6 km across, City 30 km, Region 120 km, Sky 500 km. Every number below becomes a grid over that same square, so a print can mix any of them.</p>
+  <div class="table-plate"><table>
+    <tr><th>What</th><th>From</th><th>How much</th><th>What it drives</th></tr>
+    <tr><td>The height of the ground and the sea floor</td><td>Mapzen Terrain Tiles on AWS (SRTM, GMTED2010, ETOPO1, 3DEP)</td><td>768 × 768 heights over the square</td><td>The colours, how the strands bend round the hills, how the height shows</td></tr>
+    <tr><td>Temperature, wind, gusts, cloud, chance of rain, rain, weather</td><td>Open-Meteo forecast</td><td>4 × 4 points (Walk) to 10 × 10 (Sky), every hour for 48 hours</td><td>Where the strands run, the fray, the rain, the colours</td></tr>
+    <tr><td>The air above: temperature, humidity, cloud and wind at 13 heights</td><td>Open-Meteo, pressure levels</td><td>One column over the place</td><td>Strands' frost, which starts at the freezing level</td></tr>
+    <tr><td>Where the sun and moon are, and how much of the moon is lit</td><td>Worked out in the page (an almanac)</td><td>One of each, for that hour</td><td>The streak on the strands, and the light in the mark at the middle</td></tr>
+  </table></div>
+  <p>Open-Meteo counts every point of a grid as a call (600 a minute, 10,000 a day per visitor), so the grids stay small. The weather models are 1.5 to 25 km across anyway. The places on this page have their weather saved with them, so they draw without asking Open-Meteo.</p>
+</section>
+
+<section data-title="The fields">
+  <div class="eyebrow">The fields</div>
+  <h2>64 forecasts become one smooth field</h2>
+  <p>The forecast comes as a few dozen numbers, one per point. A shader needs a value at every pixel. So each number is resampled onto a fine grid over the square (128 × 128, smoothly) and handed to the GPU as a texture of floats.</p>
+  <p>The wind needs one more step. A shader can't follow arrows, but it can draw the level lines of one number. So the wind becomes its <b>stream function</b>, ψ: a field whose level lines run along the wind and crowd together where it's faster. Contours of ψ are the wind's stream lines, and the code that draws height contours draws them too.</p>
+  <figure class="demo" id="fig-fields">
+    <div class="stage">
+      <div class="view" style="--aspect: 3 / 2"><canvas></canvas></div>
+      <div class="controls">
+        <div class="bar">
+          <div class="seg" data-mode><button type="button" value="ground" class="on">The ground</button><button type="button" value="points">The points</button><button type="button" value="field">The field</button><button type="button" value="lines">Stream lines</button><button type="button" value="bent">Bent by the hills</button></div>
+          <span class="sep"></span>
+          <div class="seg" data-place><button type="button" value="vancouver-sky" class="on">Vancouver</button><button type="button" value="ushuaia-region">Ushuaia</button><button type="button" value="tromso-region">Tromsø</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="codewrap"><div class="code tall"><div class="file"><span></span><span>The wind, as one number per point</span></div><pre></pre></div></div>
+    <figcaption class="cap">
+      <div data-step="ground" class="on"><div class="t">The ground</div><p>768 × 768 heights from the terrain tiles, lit from the north-west, with the sea pale. The dashed box is what the poster prints: the middle two thirds of the square, its whole height.</p></div>
+      <div data-step="points"><div class="t">The points</div><p>The forecast at each point, corner to corner of the square, as an arrow the way the wind blows. Longer is faster. At Sky that's 10 × 10 = 100 forecasts; at Region, 8 × 8 = 64.</p></div>
+      <div data-step="field"><div class="t">The field</div><p>The same winds, resampled smoothly to 128 × 128 cells. Darker is faster. The arrows are now everywhere, and they turn smoothly round the hills.</p></div>
+      <div data-step="lines"><div class="t">Stream lines</div><p>Level lines of ψ. They run along the wind and crowd where it's faster. Real wind also converges and spreads, which no ψ can hold, so this is the closest fit to it.</p></div>
+      <div data-step="bent"><div class="t">Bent by the hills</div><p>Strands moves each stream line sideways, across the wind, by the height under it (here its own amount), so the lines swing round the hills and run straight over the sea. That's how the coast shows through the wind. If the push would fold the lines over, it's eased off until they don't.</p></div>
+    </figcaption>
+  </figure>
+  <div class="takeaway"><div class="t">Turn every flow into one number per point</div><p>Height and wind both become a scalar field. One way of drawing level lines then works for both, at any zoom.</p></div>
+</section>
+
+<section data-title="The engine">
+  <div class="eyebrow">The engine</div>
+  <h2>One canvas, one program</h2>
+  <p>The lab draws with WebGL2, one fragment shader for the strands. Each pixel of the poster works out where it is on the square, reads the height, the wind and the sky there, and decides its colour. A poster is one pass over its pixels, so it draws at any size and any zoom.</p>
+  <div class="plate" style="padding:0">
+    <div class="flow" style="--n:5">
+      <div class="node"><div class="box">The design</div><ul><li>a template and its look</li><li>a place, a reach</li><li>the hour's weather</li></ul></div>
+      <div class="node"><div class="box">paramsFor</div><ul><li>line spacing, rounded</li><li>colour ramps</li><li>the sun or moon</li></ul></div>
+      <div class="node"><div class="box">Textures</div><ul><li>height, blurred height</li><li>wind and ψ, sky, sea</li><li>the strands' own</li></ul></div>
+      <div class="node"><div class="box">The shader</div><ul><li>once per pixel</li><li>any size, any zoom</li></ul></div>
+      <div class="node"><div class="box">The words</div><ul><li>from the same numbers</li><li>white or black, just enough</li></ul></div>
+    </div>
+  </div>
+  <p><b>Lines are drawn from <code>fract(f)</code> and its slope.</b> For any field f (the height, or the wind's ψ), a line sits wherever f crosses a whole number. Divide the distance to it by how fast f changes per pixel and you have the distance in pixels. So every line is a hairline of the same width at any zoom. Where lines crowd closer than about two pixels, they fade into their average tone instead of shimmering.</p>
+  <div class="code" data-cut="src/render/shaders.js|// level lines of f at the integers|=}">
+    <div class="file"><span></span><span>Every line on every poster</span></div><pre></pre>
+  </div>
+</section>
+
+<section data-title="Strands">
+  <div class="eyebrow">Strands</div>
+  <h2>The wind combs the strands, the sun makes the streak</h2>
+  <p>It began as a record, which was the wrong idea. What was wanted was the texture of vinyl up close: thousands of fine strands, one shiny streak where they catch the light, and <q>those strands put on top of a map that responds to the various data points.</q></p>
+  <ul>
+    <li><b>Where they run:</b> the level lines of the wind's ψ at that hour, closer where it's faster. The hills push them sideways, so they swing round the high ground and run straight over the sea.</li>
+    <li><b>The streak:</b> a strand highlight (Kajiya-Kay) lit by the real sun or moon. A clear sky gives a sharp glint, and an overcast one a broad sheen.</li>
+    <li><b>Gusts fray them</b> where the gusts outrun the wind: the strands waver and part.</li>
+    <li><b>Rain breaks them:</b> where rain is likely, the strands come and go more often.</li>
+  </ul>
+  <p><b>Each strand is a thread.</b> Sharpness sets how much. Soft, the strands are hairlines blending into a sheen. Sharp, each one is round: lit on the side toward the light, with a fine dark gap beside it and a line of light along it where it turns to the eye. Strands come in sets, each twice as fine as the last, and the finest set that's resolved leads, so they stay thin at any zoom. A few strands catch the light more than the rest, like a scratch on lacquer catching a lamp. They're brightest where the shine is.</p>
+  <p><b>The colours under them say one thing, or all of it.</b> They're mixed in OKLab, so a gradient's middle stays as bright and as coloured as its ends.</p>
+  <ul>
+    <li><b>The height</b> of the ground, low to high.</li>
+    <li><b>The warmth</b> of the air 2 m up, cold to warm.</li>
+    <li><b>Warm &amp; cold air:</b> the height's colours, tinted pink where the wind brings warmer air and blue where it brings colder. That's the wind carrying the temperature across the ground (−u·∇θ). θ is the temperature brought to sea level (T + 6.5 °C per km of ground), so air going up a hill isn't called colder. It's smoothed, and measured against its 95th centile over the print, so the strongest few per cent take the full tint.</li>
+    <li><b>All of it:</b> the height and the warmth together, the same tints, and deeper colours where rain is likely, as cloth darkens wet.</li>
+  </ul>
+  <p><b>The height shows besides the colours</b>, in one of a few ways. Raised: the higher the ground, the more each strand stands out, satin over the sea and deep threads on the mountains. Frost: above the freezing level from the air column, the strands turn white a thread at a time, so its edge is threads. Height lines: a few fine threads along the ground's big shapes. Shimmer: the shine turns from cyan through violet to pink as the ground climbs. Relief: the light falls on the big slopes under the strands.</p>
+  <p><b>The middle is marked.</b> Every print is centred on its place, and with Here that's where you are. The mark is a small thing in the print, lit by the same light and coloured by what's round it: a star caught in a glass bead, which it starts as; a silver sparkle cut like a star, its facets catching the sun; a glass lens or a dew drop the strands are seen through, larger, with the light they gather falling bright on the far side; hologram foil in a star's shape; or a prism splitting the streak into colour.</p>
+  <figure class="demo side" id="fig-strands">
+    <div class="bar top">
+      <div class="seg" data-place><button type="button" value="vancouver-region" class="on">Vancouver</button><button type="button" value="ushuaia-region">Ushuaia</button><button type="button" value="everest-region">Everest</button><button type="button" value="tromso-region">Tromsø</button></div>
+      <span class="sep"></span>
+      <div class="seg" data-key="colour" data-tags="colour"><button type="button" value="height">The height</button><button type="button" value="warmth">The warmth</button><button type="button" value="winds">Warm &amp; cold air</button><button type="button" value="all">All of it</button></div>
+    </div>
+    <div class="stage">
+      <div class="view poster-view"><div class="poster-host"></div></div>
+      <div class="controls">
+        <div class="sliders">
+          <label class="ctl" data-zoom data-tags="zoom"><span class="lab"><span>Zoom</span><b></b></span><input type="range" min="0" max="4" step="0.05" value="0" /></label>
+          <label class="ctl" data-key="lines" data-fmt="approx" data-tags="lines"><span class="lab"><span>Strands</span><b></b></span><input type="range" min="150" max="1000" step="10" value="460" /></label>
+          <label class="ctl" data-key="crisp" data-fmt="pct" data-tags="crisp"><span class="lab"><span>Sharpness</span><b></b></span><input type="range" min="0" max="1" step="0.05" value="0.6" /></label>
+          <label class="ctl" data-key="ground" data-fmt="n2"><span class="lab"><span>Ground</span><b></b></span><input type="range" min="0" max="1" step="0.01" value="0.25" /></label>
+          <label class="ctl" data-key="sheen" data-fmt="n2" data-tags="shine"><span class="lab"><span>Shine</span><b></b></span><input type="range" min="0" max="1" step="0.02" value="0.8" /></label>
+        </div>
+        <div class="bar">
+          <button type="button" class="tog on" data-key="index" data-tags="fray">Gusts fray them</button>
+          <button type="button" class="tog on" data-key="dashes" data-tags="rain">Rain breaks them</button>
+        </div>
+      </div>
+    </div>
+    <div class="codewrap"><div class="code tall"><div class="file"><span></span><span>Lines light up as you use a control</span></div><pre></pre></div></div>
+    <figcaption class="cap"><div class="t">Zoom in</div><p>The streak sits where the sun is at that hour, the way brushed metal catches a lamp. At 16× finer strands have grown in between, so it's still a field of strands. Take Sharpness up and each strand turns into a round thread. Switch between the colours to see the pink and blue of the air the wind brings come and go. On Everest the gusts outrun the wind by 25 to 100 km/h, so the strands fray. Find the star in glass at the middle: zoom in and it catches the same light.</p></figcaption>
+  </figure>
+</section>
+
+<section data-title="The words">
+  <div class="eyebrow">The words</div>
+  <h2>The legend says what drew it</h2>
+  <p>The words are printed on the picture, never on a band. Under them the lines ease off in a quiet zone, feathered so no edge shows. The ink is white or black, at only the opacity it needs to read on what's actually under the words, measured on the drawn print. The temperature can also be set big, in any corner or at the top or foot, at a size you pick. The legend is written from the same numbers the shader used, so if it says "a thread every 500 m of height", there's a thread every 500 m.</p>
+  <div class="code" data-cut="src/asset/words.jsx|if (design.kind === 'strands') {|=}">
+    <div class="file"><span></span><span>Strands' legend</span></div><pre></pre>
+  </div>
+</section>
+
+<section data-title="The lab">
+  <div class="eyebrow">The lab</div>
+  <h2>Explored in the exploration lab</h2>
+  <p>The strands live in the exploration-lab harness. The templates, all variations of them, are on the left, the poster is in the middle with curated suggestions under it, and there's a folder per part of the look on the right (Place, Lines, Inks, Light, Words). Saving keeps a variant. The views show the poster Alone (live, zoom to 16×), In use (framed on a wall) or as a Sheet (the same look at six other places).</p>
+  <div class="asset shot"><img src="./media/lab.jpg" width="1600" height="1000" alt="The Placeprint Lab: the templates on the left, a Strands poster of Ushuaia in the middle with suggestions under it, and the Place, Lines, Inks, Light and Words folders on the right." /></div>
+</section>
+
+<section data-title="Versions">
+  <div class="eyebrow">Versions</div>
+  <h2>How it got here</h2>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>Round 1</i>Five treatments</div><p>Groove (a record on a sleeve), Contour, the Column and two more, in the exploration lab, with baked examples so the templates draw at once.</p></div>
+    <div class="row-card"><div class="t"><i>Round 2</i>"Those strands put on top of a map"</div><p>The record was deleted completely: it was the texture that was meant, not the object. Strands took its place.</p></div>
+    <div class="row-card"><div class="t"><i>Round 3</i>The new harness</div><p>The lab moved onto the newest exploration-lab shell: its slider and panel styling.</p></div>
+    <div class="row-card"><div class="t"><i>Round 4</i>"Not an artistic visualization"</div><p>The Column went. Its air-above data stayed: the freezing level is where Strands' frost starts.</p></div>
+    <div class="row-card"><div class="t"><i>Round 5</i>Further, and more reactive</div><p>More treatments were tried, Strands took on gusts that fray it, and this page was written.</p></div>
+    <div class="row-card"><div class="t"><i>Round 6</i>Two, and deeper</div><p>Only Strands and Contour stayed. Strands took on its sharpness, its bright strands, colours that can say the warm and cold air, the ways the height shows, and the mark at the middle.</p></div>
+    <div class="row-card now"><div class="t"><i>Round 7</i>Only the strands</div><p>Contour was dropped, to keep to the strands. The templates became variations of them, the mark at the middle became a star in glass, and the temperature can be set big in any corner, at the top or at the foot.</p></div>
+  </div>
+</section>
+
+<section data-title="Gotchas">
+  <div class="eyebrow">Gotchas</div>
+  <h2>What only the real data could teach</h2>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>1</i>A backwards smoothstep breaks on iPhone GPUs</div><p><code>smoothstep(b, a, x)</code> with b above a is undefined. It looks fine in browsers on a Mac and prints garbage on Apple's mobile GPUs. Every one here is written <code>1.0 - smoothstep(a, b, x)</code>, and <code>npm run check</code> now looks for them.</p></div>
+    <div class="row-card"><div class="t"><i>2</i>The terrain tiles are wrong round Fiji</div><p>Either side of the date line, the finer zooms invent land or lose islands. In that box, land and sea come from zoom 7 and the heights on land from zoom 9. 39 other island places agree with the finer zooms.</p></div>
+    <div class="row-card"><div class="t"><i>3</i>No ψ can hold all of the wind</div><p>Real wind converges and spreads, and a stream function can only turn. ψ is fitted by least squares (conjugate gradients on the grid), so its lines are the closest stream lines there are.</p></div>
+    <div class="row-card"><div class="t"><i>4</i>Gusts were too weak to see</div><p>The first fray grew with the square of how far the gusts outran the wind, and was full only at 9 m/s (32 km/h) over it, so it barely showed anywhere. It now ramps from 5 to 30 km/h over the wind, and also deepens the contrast between neighbouring strands. Everest frays, and Ushuaia's calm middle doesn't.</p></div>
+    <div class="row-card"><div class="t"><i>5</i>One data check still fails</div><p>At thumbnail zooms, Tromsø's coast makes up land: 4 of Open-Meteo's 5 sea points there are land in ours. It's reported, not fixed.</p></div>
+  </div>
+</section>
+
+<section data-title="The stack">
+  <div class="eyebrow">The stack</div>
+  <h2>What's doing the work</h2>
+  <div class="table-plate"><table>
+    <tr><th>Part</th><th>What it does here</th></tr>
+    <tr><td>WebGL2</td><td>One fragment shader for the strands, float textures for every field</td></tr>
+    <tr><td>Open-Meteo</td><td>The forecast, the air column, the sea and the place search, free with no key (CC BY 4.0)</td></tr>
+    <tr><td>Mapzen Terrain Tiles</td><td>Heights as PNGs, height = R·256 + G + B/256 − 32768 m</td></tr>
+    <tr><td>BigDataCloud</td><td>The name of the place you're standing in, for Here</td></tr>
+    <tr><td>React and Vite</td><td>The lab around the posters, and this page</td></tr>
+    <tr><td>The exploration-lab harness</td><td>Templates, suggestions, folders, saving, undo</td></tr>
+    <tr><td>Puppeteer on the Mac's GPU</td><td><code>npm run check</code> and the screenshot scripts, headless</td></tr>
+  </table></div>
+</section>
+
+<section data-title="Lessons">
+  <div class="eyebrow">Lessons</div>
+  <h2>Patterns worth reusing</h2>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>1</i>Give every mark a job</div><p>A line's direction, spacing, break, colour and shine can each carry a different number. That's what makes it read as a picture of a place rather than a chart of one.</p></div>
+    <div class="row-card"><div class="t"><i>2</i>Borrow a real craft</div><p>Brushed thread comes with rules for how it looks: a thread is round, lit on one side, with a fine dark gap beside it. Follow the rules and the look holds together.</p></div>
+    <div class="row-card"><div class="t"><i>3</i>Write the legend from the drawing's numbers</div><p>paramsFor returns what it drew, and the words are written from that, so the legend can't go stale.</p></div>
+    <div class="row-card"><div class="t"><i>4</i>Check it on the GPU, headless, at the extremes</div><p>The strands are shot headless on eight places (<code>npm run shots</code>), and again close up. The bugs were all in the edge cases: Tromsø's coast, Everest's snow, Fiji's tiles.</p></div>
+  </div>
+</section>
+
+<section data-title="Glossary">
+  <div class="eyebrow">Glossary</div>
+  <h2>The words, in plain English</h2>
+  <dl class="gloss">
+    <dt>Reach</dt><dd>How much ground round the place a poster takes: Walk, City, Region or Sky.</dd>
+    <dt>Field</dt><dd>A grid of one number over the square, like height or temperature, sampled smoothly between its cells.</dd>
+    <dt>Stream function (ψ)</dt><dd>A number whose level lines run along a flow and crowd where it's faster.</dd>
+    <dt>Level line</dt><dd>Where a field crosses a whole number of steps: a contour.</dd>
+    <dt>Fragment shader</dt><dd>A small program the GPU runs once for every pixel, all at once.</dd>
+    <dt>Kajiya-Kay</dt><dd>A way to light hair or fine strands: the shine runs across them as a streak.</dd>
+    <dt>Freezing level</dt><dd>The height where the air reaches 0 °C. Strands' frost starts about there.</dd>
+    <dt>Pressure levels</dt><dd>Heights in the air named by their pressure, from 1000 hPa near the ground to 150 hPa near the jet stream.</dd>
+    <dt>OKLab</dt><dd>A way of writing colours so that equal steps look equal to the eye. Gradients mixed in it keep their middles bright.</dd>
+    <dt>Advection</dt><dd>A flow carrying something along with it: here, the wind carrying warmer or colder air across the ground.</dd>
+    <dt>Quiet zone</dt><dd>The feathered patch under the words where the lines ease off.</dd>
+  </dl>
+</section>
+
+<section data-title="Keep learning">
+  <div class="eyebrow">Keep learning</div>
+  <h2>Where to go next</h2>
+  <ul>
+    <li><a href="https://open-meteo.com/en/docs">Open-Meteo's forecast API</a>, and its <a href="https://open-meteo.com/en/docs/marine-weather-api">marine API</a>: every variable used here, hour by hour.</li>
+    <li><a href="https://github.com/tilezen/joerd/blob/master/docs/formats.md">The terrain tiles' formats</a>, including Terrarium's height in a PNG.</li>
+    <li><a href="https://en.wikipedia.org/wiki/Stream_function">Stream function</a>: why its level lines are the stream lines.</li>
+    <li><a href="https://bottosson.github.io/posts/oklab/">Björn Ottosson's OKLab</a>: the colour space the strands' colours are mixed in.</li>
+  </ul>
+  <p>To read the code, start with <code>STRANDS</code> in <code>src/render/shaders.js</code>: the strands' shader, with a comment on what each part does. Then <code>src/render/params.js</code> for what each shader is given, <code>src/fields/</code> for the grids, and <code>src/place/</code> for the fetching.</p>
+</section>
+
+<footer><div class="box"><div><h2>Go and make some</h2><p>Run <code>npm run dev</code> in <code>placeprint/lab</code>. The lab is at its root, and this page is at <code>/learn/</code>.</p></div><div><p>Weather and place search: Open-Meteo.com (CC BY 4.0). Terrain: Mapzen Terrain Tiles on AWS Open Data (SRTM, GMTED2010, ETOPO1, 3DEP and others). Here: BigDataCloud.</p></div></div></footer>
+
+</main>
+
+<script src="./kit/kit.js"></script>
+<script type="module" src="./learn.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+/* DialKit's controls (dialkit.jsx) in the lab's material: its tokens are set from the lab's, so a
+   picker is the same glass, rows and corners as the rest, and its numbers are in the lab's mono
+   (it asks for Geist Mono, which the lab never fetches). */
+.dialkit-root {
+  --dial-glass-bg: var(--dk-panel);
+  --dial-dropdown-bg: var(--dk-raised);
+  --dial-surface: var(--dk-surface);
+  --dial-surface-hover: var(--dk-surface-hover);
+  --dial-surface-active: var(--dk-fill);
+  --dial-surface-subtle: var(--dk-subtle);
+  --dial-border: var(--dk-border);
+  --dial-text-label: var(--dk-label);
+  --dial-text-section: var(--dk-label);
+  --dial-text-primary: var(--dk-text);
+  --dial-text-secondary: var(--dk-secondary);
+  --dial-text-tertiary: var(--dk-dim);
+  --dial-icon: var(--dk-icon);
+  --dial-radius: var(--dk-radius);
+  --dial-row-height: var(--dk-row);
+  font-family: var(--dk-sans);
+}
+.dialkit-root :is(.dialkit-pad-value, .dialkit-color-value, .dialkit-color-css-input, .dialkit-slider-value) {
+  font-family: var(--dk-mono);
+}
+
+/* the popover a picker opens in: only where it sits (the picker inside is DialKit's own glass) */
+.dkx-pop {
+  position: fixed;
+  z-index: 1002;
+}
+.dkx-host {
+  min-width: 0;
+}
+/* while a picker is open the hover cards, which sit in the same place, wait */
+body:has(.dkx-pop) .dk-card {
+  display: none;
+}
+
+/* the rows that open one: the value, then its swatch or thumbnail */
+.dkx-color .dk-pick-value,
+.dkx-image .dk-pick-value {
+  min-width: 0;
+  gap: 8px;
+}
+.dkx-value {
+  min-width: 0;
+  font: 500 12px/1.3 var(--dk-mono);
+  color: var(--dk-text);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.dkx-swatch {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.dkx-thumb {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: var(--dk-subtle);
+  box-shadow: inset 0 0 0 1px var(--dk-border);
+  overflow: hidden;
+}
+.dkx-thumb img {
+  width: 100%;
+  height: 100%;
+  padding: 2px;
+  object-fit: contain;
+}
+
+/* the pad: as wide as the panel, in the shape it places things on */
+.dkx-pad .dialkit-pad-surface {
+  aspect-ratio: var(--pad-aspect, 1);
+}
+
+/* an image is shown whole in its tile (a stamp, a logo: nothing cropped) */
+.dkx-pop .dialkit-image-option-preview .dialkit-image-img {
+  object-fit: contain;
+  padding: 6px;
+}
+
+/* motion: its name and Play, the curve, then the type and its dials */
+.dkx-motion {
+  gap: 6px;
+}
+.dkx-curve-head {
+  padding-right: 4px;
+}
+.dkx-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 10px 0 9px;
+  border: 0;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--dk-text);
+  font: 500 12px/1 var(--dk-sans);
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    transform 160ms var(--dk-ease);
+}
+.dkx-play:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+.dkx-play:active {
+  transform: scale(0.96);
+}

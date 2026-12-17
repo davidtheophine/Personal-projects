@@ -1,0 +1,313 @@
+/* Placeprint's own: the stage's views, the prints, the Place folder. The lab's look (explorer.css,
+   shell.css, dials.css) is left alone; the Place folder uses its tokens (--dk-*). */
+
+/* --- the stage --- */
+.pp-fill {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+.pp-art {
+  position: relative;
+  isolation: isolate; /* the words' blend meets the print and nothing past it */
+}
+.pp-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+/* a poster on the ground: paper lies flat, so its shadow is short */
+.pp-art .pp-canvas {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.22), 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+.pp-words {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+/* dark words: plus-lighter between two white difference layers takes light away (plus-darker) */
+.pp-invert {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+.pp-plus {
+  mix-blend-mode: plus-lighter;
+}
+.pp-wait {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+  padding: 20px;
+  mix-blend-mode: difference;
+}
+/* the words he can size: an outline round the piece under the pointer (dashed) and the picked one
+   (solid), in the words' own ink (white, or black on a pale print: never a tint); its dial floats
+   beside it, in DialKit's glass */
+.pp-picks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.pp-picks rect {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.pp-picks rect.hover {
+  stroke-opacity: 0.5;
+  stroke-dasharray: 3 3;
+}
+.pp-picks rect.on {
+  stroke-opacity: 0.85;
+}
+.pp-size-pop {
+  position: absolute;
+  z-index: 3;
+  box-sizing: border-box;
+  padding: 5px;
+  border-radius: 13px;
+  background: var(--dk-panel);
+  border: 1px solid var(--dk-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  color: var(--dk-text);
+  font-family: var(--dk-sans);
+  animation: pp-pop-in 160ms var(--dk-ease);
+}
+@keyframes pp-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-3px) scale(0.98);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pp-size-pop {
+    animation: none;
+  }
+}
+.pp-zoom {
+  position: absolute;
+  left: 50%;
+  bottom: -28px;
+  transform: translateX(-50%);
+  font-size: 11px;
+  color: #fff;
+  opacity: 0.55;
+  mix-blend-mode: difference;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* --- a print drawn off screen --- */
+.pp-print {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  isolation: isolate;
+}
+.pp-print > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.pp-print-wait {
+  width: 100%;
+  height: 100%;
+  background: rgba(127, 127, 127, 0.12);
+}
+.pp-print-wait.failed {
+  background: repeating-linear-gradient(45deg, rgba(127, 127, 127, 0.1) 0 4px, transparent 4px 8px);
+}
+.pp-thumb {
+  /* as wide as its tile (the library's and the strip's, shaped by thumbAspect); 2:3 tall */
+  width: 100%;
+  height: auto;
+}
+.pp-thumb > img {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* --- In use: framed on a wall --- */
+.pp-wall {
+  width: 100%;
+  height: 100%;
+  container-type: size;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6cqw;
+  border-radius: 14px;
+  background-color: #e4e4e1;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>");
+}
+.pp-frame {
+  padding: 0.9cqh;
+  background: #1b1b1d;
+  box-shadow: 8px 18px 30px rgba(20, 22, 26, 0.26), 1px 3px 4px rgba(20, 22, 26, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+.pp-frame.big .pp-print {
+  height: 80cqh;
+}
+.pp-frame.small .pp-print {
+  height: 54cqh;
+}
+.pp-frame .pp-print > img {
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.4);
+}
+
+/* --- Sheet: the same look at six places --- */
+.pp-sheet {
+  width: 100%;
+  height: 100%;
+  container-type: size;
+  display: grid;
+  place-items: center;
+}
+.pp-sheet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 4cqh 3.4cqw;
+}
+/* three across, two down: all six in view at once */
+.pp-sheet-tall > * {
+  height: 43cqh;
+}
+.pp-sheet-tall > .pp-print > img {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.22), 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.pp-sheet-tall > .pp-print-wait {
+  aspect-ratio: 1 / 1.5;
+}
+
+/* --- the Place folder, in the lab's rows --- */
+/* the reach: a stepped slider, each stop named under its notch */
+.pp-reach {
+  display: grid;
+  gap: 2px;
+}
+.pp-reach-stops {
+  position: relative;
+  height: 18px;
+  margin: 0 12px;
+}
+.pp-reach-stops button {
+  position: absolute;
+  top: 0;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  font: 400 11px/18px var(--dk-sans);
+  color: var(--dk-dim);
+  cursor: pointer;
+}
+.pp-reach-stops button.on,
+.pp-reach-stops button:hover {
+  color: var(--dk-text);
+}
+.pp-place {
+  display: grid;
+  gap: 6px;
+}
+.pp-place-now {
+  display: grid;
+  gap: 2px;
+  margin: 0 4px 4px 10px;
+}
+.pp-place-now strong {
+  font: 500 13px/1.35 var(--dk-sans);
+  color: var(--dk-text);
+}
+.pp-place-now span {
+  font: 400 12px/1.4 var(--dk-sans);
+  color: var(--dk-dim);
+}
+.pp-search {
+  gap: 6px;
+  padding-right: 3px;
+  cursor: text;
+  transition: background-color 150ms ease;
+}
+.pp-search:hover,
+.pp-search:focus-within {
+  background: var(--dk-surface-hover);
+}
+.pp-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--dk-text);
+  font: 400 13px/16px var(--dk-sans);
+}
+.pp-search input::placeholder {
+  color: var(--dk-dim);
+}
+.pp-here {
+  flex: 0 0 auto;
+  height: 28px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--dk-fill);
+  color: var(--dk-text);
+  font: 500 12px/1 var(--dk-sans);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+.pp-here:hover {
+  background: var(--dk-fill-active);
+}
+.pp-here:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.pp-found {
+  display: grid;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--dk-border);
+  border-radius: 10px;
+  background: var(--dk-raised);
+}
+.pp-found button {
+  display: grid;
+  justify-items: start;
+  gap: 1px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dk-text);
+  font: 400 13px/1.3 var(--dk-sans);
+  text-align: left;
+  cursor: pointer;
+}
+.pp-found button:hover {
+  background: var(--dk-surface-hover);
+}
+.pp-found small {
+  font-size: 11.5px;
+  color: var(--dk-dim);
+}
