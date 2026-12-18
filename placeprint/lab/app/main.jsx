@@ -53,6 +53,8 @@ const LAYOUTS = [
   { key: 'monument', label: 'Monument', words: { arrange: 'monument' } },
   { key: 'sentence', label: 'Sentence', words: { arrange: 'sentence', nameSize: 0.75 } },
 ]
+// it opens on the sentence
+const FIRST_LAYOUT = LAYOUTS.findIndex((l) => l.key === 'sentence')
 const REACH_KEYS = Object.keys(REACHES)
 const REACH_WORDS = {
   walk: 'The streets round it, as far as you’d walk',
@@ -120,7 +122,7 @@ function App() {
   const [hour, setHour] = useState(0)
   const [snap, setSnap] = useState(null)
   const [colour, setColour] = useState(FIRST)
-  const [layout, setLayout] = useState(0)
+  const [layout, setLayout] = useState(FIRST_LAYOUT)
   const [framed, setFramed] = useState(false)
   const [status, setStatus] = useState('Finding where you are…')
   const [busy, setBusy] = useState(false)
