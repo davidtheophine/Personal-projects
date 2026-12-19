@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>FORME</title>
+    <style>
+      :root {
+        /* Editorial minimal: warm off-white ground, one deep ink, one muted clay accent. */
+        --bg: #efeae2;
+        --ink: #1a1712;
+        --muted: #9a9287;
+        --accent: #a8583c;
+        font: 100%/1.5 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html, body, #root { height: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        overflow: hidden;
+        touch-action: none;
+        -webkit-font-smoothing: antialiased;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
