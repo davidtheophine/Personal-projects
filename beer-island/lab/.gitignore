@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# the lab's working files: Claude's inbox, backups of David's files, scratch copies for tests
+.lab/

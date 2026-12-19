@@ -1,0 +1,283 @@
+/* The bottle's parts of the lab: its stage views, thumbnails and two sections. The shell's
+   explorer.css does the rest; this uses its tokens (--muted, --faint, --line, --ease-out). */
+
+/* --- thumbnails (and the lineup's shots): the bottle on the island's black --- */
+.b-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 12%;
+  overflow: hidden;
+  background: #000;
+}
+/* in the sidebar the bottle stands in a portrait slot (a centred crop of the square still), so the
+   shapes are bigger side by side; the suggestions keep the lab's square */
+.x-item-thumb {
+  height: 140px;
+}
+.x-item-thumb .b-thumb {
+  width: 100px;
+  height: 140px;
+  border-radius: 12px;
+}
+.x-suggest-row .b-thumb {
+  width: 84px;
+  height: 84px;
+}
+.x-from-preview .b-thumb {
+  width: 22px;
+  height: 30px;
+  border-radius: 4px;
+}
+.x-item-thumb .b-thumb img,
+.x-from-preview .b-thumb img {
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+}
+.b-thumb img,
+.b-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: opacity 160ms ease;
+}
+.fade img {
+  animation: b-in 220ms var(--ease-out) both;
+}
+.stale img {
+  opacity: 0.55;
+}
+@keyframes b-in {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade img {
+    animation: none;
+  }
+}
+
+/* --- the stage: it fills the lab's stage, past its padding --- */
+.b-stage {
+  position: absolute;
+  inset: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.b-stage.b-live {
+  cursor: grab;
+  touch-action: pan-y;
+}
+.b-stage.grabbing,
+.b-stage.grabbing * {
+  cursor: grabbing;
+}
+
+/* Alone: the live bottle, big, on black */
+.b-center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.b-tile {
+  position: relative;
+  background: #000;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* In the island: the home screen at true size, the open island on it */
+.b-scroll {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  padding: 28px 24px 44px;
+}
+.b-phone {
+  position: relative;
+  flex: none;
+  margin: 0 auto;
+  width: 402px;
+  height: 874px;
+  border-radius: 62px;
+  overflow: hidden;
+  background-color: #000;
+  background-position: 0 0;
+  background-size: 402px 874px;
+  background-repeat: no-repeat;
+}
+.b-island {
+  position: absolute;
+  background: #000;
+  overflow: hidden;
+}
+.b-gl {
+  position: absolute;
+}
+.b-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  white-space: nowrap;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Every state: two compass roses of stills */
+.b-sheet {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: safe center;
+  justify-content: safe center;
+  gap: 12px;
+  padding: 28px;
+}
+.b-roses {
+  display: flex;
+  gap: var(--between);
+}
+.b-rose {
+  display: grid;
+  grid-template-columns: repeat(3, var(--c));
+  gap: var(--gap);
+}
+.b-cell {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.b-cell-art {
+  position: relative;
+  width: var(--c);
+  height: var(--c);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+.b-cell-art canvas {
+  width: 100%;
+  height: 100%;
+}
+.b-cell figcaption {
+  height: 16px;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--b-faint);
+  font-variant-numeric: tabular-nums;
+}
+.b-rose-mid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: var(--c);
+  text-align: center;
+}
+.b-rose-mid strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--b-ink);
+}
+.b-rose-mid span {
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--b-faint);
+}
+.b-note {
+  margin: 0;
+  font-size: 11px;
+  color: var(--b-faint);
+}
+
+/* Every bottle: the look on each kind, upright, in a row */
+.b-lineup-scroll {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  display: flex;
+  align-items: safe center;
+  justify-content: safe center;
+  padding: 28px;
+}
+.b-lineup {
+  display: grid;
+  column-gap: 10px;
+  row-gap: 18px;
+}
+.b-bottle {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.b-bottle-art {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #000;
+}
+.b-shot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--d);
+  height: var(--d);
+  transform: translate(-50%, -50%);
+}
+.b-bottle figcaption {
+  max-width: 100%;
+  min-height: 26px;
+  font-size: 11.5px;
+  line-height: 13px;
+  text-align: center;
+  color: var(--b-faint);
+}
+.b-bottle.on figcaption {
+  color: var(--b-ink);
+}
+
+/* --- the panel's choices, sized to their words and wrapping: a long name (Diamond band) is never
+   cut off, whatever look.js calls things next --- */
+.x-panel .x-choices {
+  display: flex;
+  flex-wrap: wrap;
+}
+.x-panel .x-choices button {
+  flex: 1 1 40%; /* two to a line… */
+  min-width: max-content; /* …unless a name needs the line to itself */
+  text-overflow: clip;
+}
+
+/* --- the sections that draw themselves --- */
+.b-caps {
+  align-items: center;
+}
+.b-cap-name {
+  margin-left: 6px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+.b-acts {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 2px;
+}
+.b-acts .x-button {
+  padding: 0 4px;
+}
+.x-slider.b-tilt {
+  grid-template-columns: 108px minmax(0, 1fr) 48px;
+}

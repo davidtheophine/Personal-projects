@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Beer Island",
+    "slug": "beer-island",
+    "scheme": "beerisland",
+    "version": "1.0.0",
+    "runtimeVersion": { "policy": "sdkVersion" },
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#000000",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "CADisableMinimumFrameDurationOnPhone": true,
+        "NSLocationWhenInUseUsageDescription": "Beer Island uses your location to point the bottle at the nearest bar.",
+        "NSMotionUsageDescription": "Beer Island uses motion so the beer moves with your phone."
+      }
+    },
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": [
+      ["expo-location", { "locationWhenInUsePermission": "Beer Island uses your location to point the bottle at the nearest bar." }]
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API (test fixture)",
+  "_note": "Hand-made test fixture in Overpass's JSON shape: real Toronto bars from OpenStreetMap (ODbL) plus synthetic edge cases (ids 26000001, 900000001 and 7000000xxx are made up).",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T22:00:00Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    { "type": "node", "id": 401521685, "lat": 43.649049, "lon": -79.395904, "tags": { "amenity": "pub", "name": "Horseshoe Tavern" } },
+    { "type": "node", "id": 3637354605, "lat": 43.648046, "lon": -79.395758, "tags": { "amenity": "pub", "name": "Wings & Beer Sports Bar" } },
+    { "type": "node", "id": 1616012068, "lat": 43.647611, "lon": -79.395621, "tags": { "amenity": "pub", "name": "Wide Open" } },
+    { "type": "node", "id": 4036638096, "lat": 43.648612, "lon": -79.397582, "tags": { "amenity": "pub", "name": "Cameron House" } },
+    { "type": "node", "id": 4431124089, "lat": 43.648887, "lon": -79.393307, "tags": { "amenity": "pub", "name": "Bar Hop Brewco", "craft": "brewery" } },
+    { "type": "way", "id": 900000001, "center": { "lat": 43.64891, "lon": -79.39335 }, "nodes": [1, 2, 3, 4, 1], "tags": { "building": "yes", "craft": "brewery", "name": "Bar Hop BrewCo" } },
+    { "type": "way", "id": 26000001, "center": { "lat": 43.649601, "lon": -79.393261 }, "nodes": [5, 6, 7, 8, 5], "tags": { "amenity": "pub", "name": "The Black Bull", "outdoor_seating": "yes" } },
+    { "type": "node", "id": 3370253300, "lat": 43.645614, "lon": -79.393583, "tags": { "amenity": "bar", "name": "Bar Hop" } },
+    { "type": "node", "id": 595987870, "lat": 43.648806, "lon": -79.391036, "tags": { "amenity": "bar", "name": "Vivid" } },
+    { "type": "node", "id": 1141328156, "lat": 43.649475, "lon": -79.391087, "tags": { "amenity": "pub", "name": "The Friar and Firkin" } },
+    { "type": "node", "id": 618138105, "lat": 43.648957, "lon": -79.390475, "tags": { "amenity": "pub", "name": "The Ballroom" } },
+    { "type": "node", "id": 5120625022, "lat": 43.647811, "lon": -79.401579, "tags": { "amenity": "bar", "name": "Tequila Bookworm" } },
+    { "type": "node", "id": 5165151021, "lat": 43.644943, "lon": -79.398397, "tags": { "amenity": "pub", "name": "Belfast Love Public House" } },
+    { "type": "node", "id": 5095444912, "lat": 43.647494, "lon": -79.390418, "tags": { "amenity": "pub", "name": "The Fox & Fiddle" } },
+    { "type": "node", "id": 2968683358, "lat": 43.648173, "lon": -79.390203, "tags": { "amenity": "pub", "name": "The Office Pub" } },
+    { "type": "node", "id": 7000000001, "lat": 43.6489, "lon": -79.3961, "tags": { "amenity": "bar" } },
+    { "type": "node", "id": 7000000002, "lat": 43.6488, "lon": -79.3962, "tags": { "amenity": "pub", "name": "   " } },
+    { "type": "node", "id": 7000000003, "lat": 43.6487, "lon": -79.3959, "tags": { "amenity": "cafe", "name": "Not A Bar Espresso" } },
+    { "type": "way", "id": 7000000004, "nodes": [9, 10, 11, 9], "tags": { "amenity": "pub", "name": "Pub Without A Centre" } },
+    { "type": "relation", "id": 7000000005, "center": { "lat": 43.6418, "lon": -79.3856 }, "members": [], "tags": { "craft": "brewery", "name": "Steam Whistle Brewing" } },
+    { "type": "node", "id": 7000000006, "lat": 43.6472, "lon": -79.4198, "tags": { "craft": "brewery", "name": "Bellwoods Brewery" } },
+    { "type": "node", "id": 7000000007, "lat": 43.64362, "lon": -79.40019, "tags": { "amenity": "pub", "name": "The Wheat Sheaf Tavern" } },
+    { "type": "node", "id": 7000000008, "lat": 43.6413, "lon": -79.3858, "tags": { "amenity": "biergarten", "name": "Steam Whistle Biergarten" } }
+  ]
+}
