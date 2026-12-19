@@ -1,0 +1,20 @@
+{
+  "name": "forme-tryon",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "FORME: swipe real Zara pieces onto a person with free AI try-on.",
+  "scripts": {
+    "catalog": "node scripts/build-catalog.mjs",
+    "dev": "vite --port 5190",
+    "build": "vite build",
+    "shot": "node scripts/shot.mjs"
+  },
+  "dependencies": {
+    "@gradio/client": "2.7.2"
+  },
+  "devDependencies": {
+    "puppeteer-core": "25.16.0",
+    "vite": "6.0.7"
+  }
+}

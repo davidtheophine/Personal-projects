@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>cutout check</title><style>
+  body { margin: 0; background: #3f3a36; font: 11px system-ui; color: #eee; }
+  .grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 10px; padding: 14px; }
+  figure { margin: 0; text-align: center; } img { width: 100%; aspect-ratio: 2/3; object-fit: contain; }
+</style></head><body><div class="grid"></div>
+<script type="module">
+  import { cutout } from '/src/cutouts.js'
+  const c = await (await fetch('/catalog.json')).json()
+  const all = Object.values(c.rows).flat()
+  const grid = document.querySelector('.grid')
+  await Promise.all(all.map(async (p) => {
+    const f = document.createElement('figure')
+    f.innerHTML = `<img src="${await cutout(p)}"><figcaption>${p.kind}: ${p.colour}</figcaption>`
+    grid.append(f)
+  }))
+  window.__ready = true
+</script></body></html>

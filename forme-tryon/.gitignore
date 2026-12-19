@@ -1,0 +1,6 @@
+# Retailer data and the stand-in photo stay local (this repo is public).
+node_modules/
+dist/
+public/catalog.json
+public/person/
+.DS_Store

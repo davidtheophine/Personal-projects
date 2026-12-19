@@ -1,0 +1,170 @@
+:root {
+  --bg: #ebebea; /* Zara's product-photo grey, so cards and person sit on one canvas */
+  --ink: #1c1917;
+  --muted: #78716c;
+  --card-bg: #f1f1f0;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); overflow: hidden;
+  font: 15px/1.4 -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; }
+
+/* ---------------------------------------------------------------- header */
+.top { position: fixed; inset: 0 0 auto 0; z-index: 5; display: flex; align-items: center; justify-content: flex-end;
+  padding: 18px 28px; pointer-events: none; }
+.top > * { pointer-events: auto; }
+.brand { display: flex; flex-direction: column; gap: 2px; padding-right: 18px; margin-right: 2px; border-right: 1px solid rgba(28, 25, 23, 0.1); }
+.wordmark { font-weight: 650; font-size: 13px; letter-spacing: 0.34em; }
+.season { font-size: 12px; color: var(--muted); letter-spacing: 0.02em; }
+.actions { display: flex; align-items: center; gap: 12px; }
+.who { font-size: 12px; color: var(--muted); }
+.use-photo { border: 1px solid rgba(28, 25, 23, 0.14); background: rgba(250, 250, 249, 0.7); border-radius: 999px;
+  padding: 8px 14px; font-size: 13px; font-weight: 550; cursor: pointer; backdrop-filter: blur(12px); }
+.use-photo:active, .tryon-btn:active { transform: scale(0.97); }
+.tryon-btn { border: 1px solid transparent; background: var(--ink); color: #fafaf9; border-radius: 999px; padding: 8px 14px;
+  font-size: 13px; font-weight: 550; cursor: pointer; }
+.tryon-btn.is-on { background: rgba(250, 250, 249, 0.7); color: var(--ink); border-color: rgba(28, 25, 23, 0.14); backdrop-filter: blur(12px); }
+.tryon-btn.is-on::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #16a34a; margin-right: 7px; vertical-align: 1px; }
+
+/* ---------------------------------------------------------------- stage */
+.stage { position: fixed; inset: 0; }
+.rows { position: absolute; inset: 0; }
+.person { position: absolute; z-index: 2; pointer-events: none; }
+.person .layer { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; user-select: none; }
+.person .next { opacity: 0; }
+.person .next.on { opacity: 1;
+  -webkit-mask-image: linear-gradient(var(--dir, to right), #000 calc(var(--p, 0%) - 7%), transparent calc(var(--p, 0%) + 7%));
+          mask-image: linear-gradient(var(--dir, to right), #000 calc(var(--p, 0%) - 7%), transparent calc(var(--p, 0%) + 7%)); }
+.person .next.on.fade { -webkit-mask-image: none; mask-image: none; animation: fade-in 220ms ease-out both; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* The seam: a soft line of light riding the reveal edge, on the body only. */
+.person .seam { position: absolute; inset: 0; opacity: 0; mix-blend-mode: screen;
+  background: linear-gradient(90deg, transparent calc(var(--seam, 0%) - 2.2%), rgba(255, 246, 228, 0.9) var(--seam, 0%), transparent calc(var(--seam, 0%) + 2.2%));
+  -webkit-mask: var(--next-mask) center / 100% 100% no-repeat; mask: var(--next-mask) center / 100% 100% no-repeat; }
+.person.wiping .seam { opacity: 1; }
+
+/* While a piece is being tried on: light moving over that part of the body. */
+.person .shimmer { position: absolute; inset: 0; opacity: 0; transition: opacity 300ms ease; mix-blend-mode: soft-light;
+  clip-path: inset(calc(var(--z0, 0) * 100%) 0 calc((1 - var(--z1, 1)) * 100%) 0);
+  background: linear-gradient(100deg, transparent 38%, rgba(255, 255, 255, 0.95) 50%, transparent 62%) 0 0 / 260% 100%;
+  -webkit-mask: var(--person-mask) center / 100% 100% no-repeat; mask: var(--person-mask) center / 100% 100% no-repeat; }
+.person .shimmer.on { opacity: 1; animation: sweep 1.5s ease-in-out infinite; }
+@keyframes sweep { from { background-position: 100% 0; } to { background-position: -60% 0; } }
+
+/* ---------------------------------------------------------------- rows */
+.row { position: absolute; left: 0; right: 0; z-index: 1; transition: opacity 240ms ease; }
+body[data-hover-row='hats'] .row:not([data-row='hats']),
+body[data-hover-row='tops'] .row:not([data-row='tops']),
+body[data-hover-row='bottoms'] .row:not([data-row='bottoms']),
+body[data-hover-row='shoes'] .row:not([data-row='shoes']) { opacity: 0.5; }
+.row-label { position: absolute; left: 28px; bottom: calc(100% + 6px); display: flex; gap: 10px; align-items: baseline;
+  font-size: 12px; white-space: nowrap; pointer-events: none; }
+.row-name { font-size: 10.5px; font-weight: 650; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.row-pick { color: var(--ink); font-weight: 520; }
+.track { display: flex; align-items: center; gap: calc(var(--card-w) * 0.2); height: calc(var(--card-h) * 1.12);
+  overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain;
+  padding-inline: calc(50% - var(--card-w) / 2); outline: none; cursor: grab; }
+.track::-webkit-scrollbar { display: none; }
+.track.dragging { scroll-snap-type: none; cursor: grabbing; }
+/* Garments float: cut-outs with a soft shadow that deepens as they near the body. */
+.card { --near: 0; flex: 0 0 var(--card-w); height: var(--card-h); position: relative; overflow: visible; padding: 0; border: 0;
+  background: none; scroll-snap-align: center; cursor: pointer;
+  transform: scale(calc(0.9 + 0.12 * var(--near))); opacity: var(--alpha, 0.78); }
+.card img { width: 100%; height: 100%; object-fit: contain; transform: scale(1.08); pointer-events: none;
+  filter: drop-shadow(0 calc(4px + 8px * var(--near)) calc(6px + 8px * var(--near)) rgba(28, 25, 23, calc(0.1 + 0.1 * var(--near)))); }
+.card .orig-crop { position: absolute; inset: 0; background-repeat: no-repeat; filter: drop-shadow(0 6px 8px rgba(28, 25, 23, 0.12)); }
+.card .kind { position: absolute; left: 50%; bottom: -2%; transform: translateX(-50%); white-space: nowrap; font-size: clamp(8px, calc(var(--card-w) * 0.075), 11px); font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); background: rgba(250, 250, 249, 0.82);
+  padding: 3px 7px; border-radius: 999px; backdrop-filter: blur(6px); }
+.card.original .kind { background: var(--ink); color: #fafaf9; }
+.card:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* ---------------------------------------------------------------- status */
+.status { position: fixed; z-index: 6; left: 50%; top: 64px; transform: translate(-50%, -6px); opacity: 0; pointer-events: none;
+  background: rgba(28, 25, 23, 0.84); color: #fafaf9; font-size: 12.5px; padding: 8px 14px; border-radius: 999px;
+  transition: opacity 200ms ease, transform 260ms var(--ease-out); backdrop-filter: blur(10px); white-space: nowrap; }
+.status.on { opacity: 1; transform: translate(-50%, 0); }
+.status[data-kind='error'] { background: rgba(127, 29, 29, 0.92); white-space: normal; max-width: min(520px, 90vw); text-align: center; }
+
+/* ---------------------------------------------------------------- bottom bar */
+.bar { position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: 84px; padding: 0 28px calc(env(safe-area-inset-bottom));
+  display: flex; align-items: center; gap: 20px; background: rgba(250, 250, 249, 0.72);
+  backdrop-filter: blur(20px) saturate(1.6); -webkit-backdrop-filter: blur(20px) saturate(1.6);
+  border-top: 1px solid rgba(255, 255, 255, 0.7); box-shadow: 0 -10px 30px rgba(28, 25, 23, 0.05); }
+.thumbs { display: flex; gap: 6px; min-width: 0; }
+.thumbs img { width: 40px; height: 52px; object-fit: contain; }
+.total { display: flex; flex-direction: column; }
+.total-label { font-size: 10.5px; font-weight: 650; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.total-value { font-size: 22px; font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.shop-btn { margin-left: auto; border: 0; background: var(--ink); color: #fafaf9; padding: 14px 22px; border-radius: 999px;
+  font-size: 14px; font-weight: 600; cursor: pointer; transition: transform 120ms ease; }
+.shop-btn:active { transform: scale(0.97); }
+
+/* ---------------------------------------------------------------- sheets */
+.sheet, .photo-sheet, .hf-sheet { position: fixed; z-index: 8; inset: 0; display: grid; place-items: center; background: rgba(28, 25, 23, 0.26);
+  opacity: 0; pointer-events: none; transition: opacity 220ms ease; }
+.sheet.open, .photo-sheet.open, .hf-sheet.open { opacity: 1; pointer-events: auto; }
+.sheet-card { width: min(520px, 94vw); max-height: 86vh; overflow: auto; background: #fafaf9; border-radius: 20px; padding: 22px 22px 18px;
+  box-shadow: 0 30px 80px rgba(28, 25, 23, 0.25); transform: translateY(14px) scale(0.98); transition: transform 280ms var(--ease-out); }
+.open .sheet-card { transform: none; }
+.sheet-card header { display: flex; justify-content: space-between; align-items: center; }
+.sheet-card h2 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+.sheet-card .close { border: 0; background: none; font-size: 26px; line-height: 1; cursor: pointer; color: var(--muted); }
+.lines { list-style: none; margin: 16px 0 10px; padding: 0; display: grid; gap: 12px; }
+.lines li { display: grid; grid-template-columns: 52px 1fr auto auto; gap: 14px; align-items: center; }
+.lines li.empty { display: block; color: var(--muted); }
+.lines img { width: 52px; height: 68px; object-fit: contain; }
+.lines div { display: flex; flex-direction: column; min-width: 0; }
+.line-kind { font-size: 10.5px; font-weight: 650; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.line-name { font-weight: 560; }
+.line-colour { font-size: 12.5px; color: var(--muted); }
+.line-price { font-variant-numeric: tabular-nums; font-weight: 600; }
+.lines a { font-size: 13px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.sheet-card footer { display: flex; justify-content: space-between; border-top: 1px solid rgba(28, 25, 23, 0.1); padding-top: 12px; font-size: 16px; }
+.fine { font-size: 12px; color: var(--muted); margin: 10px 0 0; }
+.photo-sheet p, .hf-sheet p { margin: 10px 0 0; }
+.hf-sheet .steps { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+.hf-sheet .steps a { color: var(--ink); text-underline-offset: 3px; }
+.hf-input { width: 100%; margin-top: 14px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(28, 25, 23, 0.18);
+  font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; background: #fff; }
+.hf-input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.hf-error { color: #b91c1c; font-size: 13px; min-height: 0; }
+.hf-error:empty { display: none; }
+.photo-sheet .buttons, .hf-sheet .buttons { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; }
+.photo-sheet .cancel, .photo-sheet .choose, .hf-sheet .cancel, .hf-sheet .remove, .hf-sheet .save { border-radius: 999px; padding: 11px 18px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.photo-sheet .cancel, .hf-sheet .cancel, .hf-sheet .remove { border: 1px solid rgba(28, 25, 23, 0.16); background: none; }
+.photo-sheet .choose, .hf-sheet .save { background: var(--ink); color: #fafaf9; border: 0; }
+
+/* ---------------------------------------------------------------- small screens */
+@media (max-width: 720px) {
+  .top { padding: 14px 16px; }
+  .season, .who { display: none; }
+  .row-label { left: 14px; font-size: 11px; }
+  .row-pick { max-width: 60vw; overflow: hidden; text-overflow: ellipsis; }
+  .bar { height: 76px; padding: 0 14px; gap: 12px; }
+  .thumbs img { width: 28px; height: 36px; border-radius: 6px; }
+  .total-value { font-size: 18px; }
+  .shop-btn { padding: 12px 16px; font-size: 13px; }
+}
+
+/* Stacked rows sit under the person, so nothing is absorbed into the body. */
+body.stacked .row-label { bottom: calc(100% + 2px); }
+body.stacked .track { gap: calc(var(--card-w) * 0.14); }
+body.stacked .card .kind { display: none; }
+body.stacked.stub::after { bottom: auto; top: 18px; right: auto; left: 14px; }
+body.stacked .card.worn::after { content: ''; position: absolute; left: 32%; right: 32%; bottom: -5px; height: 2px; border-radius: 2px; background: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .person .shimmer.on { animation: none; background-position: 50% 0; }
+  .card { transition: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .bar, .use-photo, .status { backdrop-filter: none; background: #fafaf9; }
+  .status { background: var(--ink); }
+}
+
+body.stub::after { content: 'STUB ENGINE · no uploads'; position: fixed; z-index: 9; right: 12px; bottom: 92px; font-size: 10px;
+  font-weight: 700; letter-spacing: 0.1em; color: #b91c1c; background: #fff1f2; padding: 4px 8px; border-radius: 6px; }

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FORME · Try-on</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header class="top">
+      <div class="actions"><span class="who"></span><button type="button" class="tryon-btn">Turn on try-on</button><button type="button" class="use-photo">Use my photo</button></div>
+    </header>
+
+    <main class="stage">
+      <div class="rows"></div>
+      <div class="person" aria-label="The person wearing your outfit"></div>
+    </main>
+
+    <div class="status" role="status" aria-live="polite"></div>
+    <footer class="bar"></footer>
+    <div class="sheet"></div>
+
+    <div class="photo-sheet">
+      <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="photo-title">
+        <h2 id="photo-title">Try it on yourself</h2>
+        <p>Use one full-length photo: facing the camera, on a plain background, arms a little away from your sides.</p>
+        <p class="fine">Try-ons run on free public AI demos (FASHN and Qwen on Hugging Face), so your photo is sent there to make each look. It's stored in this browser and nowhere else.</p>
+        <div class="buttons">
+          <button type="button" class="cancel">Not now</button>
+          <label class="choose">Choose photo<input type="file" accept="image/*" hidden /></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="hf-sheet">
+      <form class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="hf-title">
+        <h2 id="hf-title">Turn on try-on</h2>
+        <p>Try-on runs on Hugging Face's free GPUs, which need a free account. Anonymous use is capped, and on a shared network like an office it's usually already spent.</p>
+        <ol class="steps">
+          <li>Sign up or log in at <a href="https://huggingface.co/join" target="_blank" rel="noopener">huggingface.co</a></li>
+          <li><a href="https://huggingface.co/settings/tokens/new?tokenType=read" target="_blank" rel="noopener">Create a Read token</a></li>
+          <li>Paste it here</li>
+        </ol>
+        <input class="hf-input" type="password" placeholder="hf_…" autocomplete="off" spellcheck="false" aria-label="Hugging Face token" />
+        <p class="hf-error" role="alert"></p>
+        <p class="fine">Saved in this browser only, and only ever sent to Hugging Face. A free account gets a small daily GPU allowance.</p>
+        <div class="buttons">
+          <button type="button" class="cancel">Not now</button>
+          <button type="button" class="remove" hidden>Remove token</button>
+          <button type="submit" class="save">Turn on</button>
+        </div>
+      </form>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
