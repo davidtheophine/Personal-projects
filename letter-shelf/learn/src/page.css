@@ -56,6 +56,12 @@
 .stocks figure { background: var(--card); border-radius: var(--radius-card); padding: 12px 12px 14px; }
 .stocks img { width: 100%; height: auto; border-radius: 8px; }
 
+/* the envelopes explored, beside the four kept */
+.asset.pair.envelopes-pair { grid-template-columns: 0.75fr 1.25fr; align-items: center; }
+.stocks.kept { grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; }
+.stocks.kept img { border-radius: 8px; }
+.asset.pair.lab-pair { grid-template-columns: 1fr 1fr; }
+
 /* ---- letters: one big page and what it's set in ------------------------------------------- */
 .asset.letters { padding: 22px; margin: 26px 0 0; display: grid; gap: 22px; justify-items: center; }
 .letter-row { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 300px); gap: 36px; align-items: center; justify-content: center; }
@@ -172,3 +178,142 @@ svg.geo { position: absolute; inset: 0; width: 100%; height: 100%; }
   #lab-dial .view { --aspect: 1 / 1 !important; aspect-ratio: 1 / 1; }
   .rigs .rig img.rig-phone { width: 52%; }
 }
+
+/* ==== the control panel ===================================================================
+   Every figure's controls sit on one white panel under it, in the light theme of DialKit's
+   panel: rows 36 tall, 8 round, a faint tint for each, 6 apart. Sliders are DialKit's (the row
+   is the track); segmented controls and switches are Mint's (a sunken track with a raised white
+   pill; a switch whose knob squishes as it travels); buttons are Mint's pills. Colour is ink only:
+   the panel stays as quiet as the page. */
+.kit {
+  --row-h: 36px;
+  --row-r: 8px;
+  --row-tint: rgba(0, 0, 0, 0.04);
+  --row-tint-hover: rgba(0, 0, 0, 0.06);
+  --row-fill: rgba(0, 0, 0, 0.07);
+  --row-fill-on: rgba(0, 0, 0, 0.1);
+  --row-label: rgba(0, 0, 0, 0.6);
+  --track-sunken: rgba(0, 0, 0, 0.06);
+  --track-indent: inset 0 0.5px 0 rgba(0, 0, 0, 0.08), 0 1px 0 #fff;
+  --pill-raised: 0 1px 3px rgba(0, 0, 0, 0.12), 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+  --spring-out: cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+
+.kit .demo .controls {
+  display: grid; gap: 6px; margin-top: 14px; padding: 8px;
+  background: var(--surface); border-radius: 14px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.kit .demo .tl-right .controls { margin-top: 0; }
+.kit .demo .bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.kit .demo .bar .sep { display: none; }
+.kit .demo .sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 6px; }
+
+/* a labelled row: the name on the left, the control filling the rest */
+.kit .demo .row { display: grid; grid-template-columns: 104px minmax(0, 1fr); align-items: center; gap: 10px; min-height: var(--row-h); }
+.kit .demo .row-k { padding-left: 10px; font: 500 13px/1.3 var(--sans); color: var(--row-label); }
+.kit .demo .readout { margin-left: auto; padding: 0 10px; font: 12px/1.3 var(--mono); color: var(--ink-2); }
+
+/* ---- sliders: the row is the track (DialKit) -------------------------------------------- */
+.kit .demo .ctl {
+  --t: 0;
+  position: relative; display: block; height: var(--row-h); min-width: 0;
+  border-radius: var(--row-r); background: var(--row-tint); overflow: hidden;
+  font: 500 13px/1.3 var(--sans); color: var(--row-label); cursor: ew-resize;
+  transition: background-color 0.15s;
+}
+.kit .demo .ctl:hover { background: var(--row-tint-hover); }
+.kit .demo .ctl .ctl-fill { position: absolute; top: 0; bottom: 0; left: 0; width: calc(var(--t) * 100%); background: var(--row-fill); pointer-events: none; transition: background-color 0.15s; }
+.kit .demo .ctl[data-origin] .ctl-fill { left: min(calc(var(--t) * 100%), calc(var(--o) * 100%)); width: calc(max(var(--t), var(--o)) * 100% - min(var(--t), var(--o)) * 100%); }
+.kit .demo .ctl[data-origin='0.5'] { --o: 0.5; }
+.kit .demo .ctl .ctl-handle { position: absolute; top: 50%; left: clamp(6px, calc(var(--t) * 100%), calc(100% - 6px)); width: 3px; height: 18px; margin: -9px 0 0 -1.5px; border-radius: 999px; background: var(--ink); opacity: 0; pointer-events: none; transition: opacity 0.15s, height 0.15s var(--spring-out), margin 0.15s var(--spring-out); }
+.kit .demo .ctl:hover .ctl-handle, .kit .demo .ctl:active .ctl-handle, .kit .demo .ctl:focus-within .ctl-handle { opacity: 0.85; }
+.kit .demo .ctl .ctl-marks i { position: absolute; top: 50%; width: 1px; height: 8px; margin-top: -4px; border-radius: 1px; background: transparent; transition: background-color 0.2s; }
+.kit .demo .ctl:active .ctl-marks i, .kit .demo .ctl:focus-within .ctl-marks i { background: rgba(0, 0, 0, 0.14); }
+.kit .demo .ctl:active .ctl-fill, .kit .demo .ctl:focus-within .ctl-fill { background: var(--row-fill-on); }
+.kit .demo .ctl:active .ctl-handle { height: 22px; margin-top: -11px; }
+.kit .demo .ctl .lab { position: absolute; inset: 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; }
+.kit .demo .ctl .lab > span { white-space: nowrap; }
+.kit .demo .ctl .lab b { font: 500 12px/1 var(--mono); color: var(--row-label); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kit .demo .ctl:active .lab b, .kit .demo .ctl:focus-within .lab b { color: var(--ink); }
+.kit .demo .ctl input[type='range'] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; -webkit-appearance: none; appearance: none; background: none; }
+.kit .demo .ctl input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; width: 1px; height: 36px; }
+.kit .demo .ctl input[type='range']::-moz-range-thumb { width: 1px; height: 36px; border: 0; }
+.kit .demo .ctl:has(input:focus-visible) { outline: 2px solid var(--ink); outline-offset: 1px; }
+.kit .demo .ctl.off { opacity: 0.4; }
+
+/* ---- segmented: Mint's inset track, one raised pill that travels ------------------------ */
+.kit .seg {
+  position: relative; isolation: isolate; display: inline-flex; flex-wrap: wrap; gap: 0;
+  padding: 3px; border-radius: 10px; background: var(--track-sunken); box-shadow: var(--track-indent);
+}
+.kit .demo .row > .seg, .kit .demo .pair > .seg.fill { display: flex; }
+.kit .demo .row > .seg button, .kit .demo .pair > .seg.fill button { flex: 1 0 auto; }
+.kit .seg .seg-pill { position: absolute; z-index: 0; border-radius: 7px; background: #fff; box-shadow: var(--pill-raised); pointer-events: none; }
+.kit .seg button {
+  position: relative; z-index: 1; height: 30px; padding: 0 12px; border: 0; border-radius: 7px; background: none; box-shadow: none;
+  font: 500 13px/1 var(--sans); color: var(--ink-2); white-space: nowrap; cursor: pointer; transition: color 0.12s;
+}
+.kit .seg button:hover { color: var(--ink); }
+.kit .seg button.on { color: var(--ink); background: none; box-shadow: none; }
+.kit .seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+
+/* ---- switches: a row with Mint's switch at its end, for each layer ---------------------- */
+.kit .demo .switches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.kit .tog {
+  position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  height: var(--row-h); padding: 0 8px 0 12px; border: 0; border-radius: var(--row-r);
+  background: var(--row-tint); box-shadow: none; color: var(--row-label); cursor: pointer;
+  font: 500 13px/1.2 var(--sans); text-align: left; transition: background-color 0.15s, color 0.15s;
+}
+.kit .tog:hover { background: var(--row-tint-hover); }
+.kit .tog.on { background: var(--row-tint); color: var(--ink); }
+/* the track */
+.kit .tog::after {
+  content: ''; flex: none; width: 34px; height: 20px; border-radius: 999px;
+  background: rgba(0, 0, 0, 0.12); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+  transition: background-color 0.3s;
+}
+.kit .tog.on::after { background: var(--ink); box-shadow: none; }
+/* the knob: it squishes as it leaves, glides past and settles (Mint's switch) */
+.kit .tog::before {
+  content: ''; position: absolute; top: 50%; right: 24px; width: 16px; height: 16px; margin-top: -8px;
+  border-radius: 999px; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  transform: translateX(0);
+}
+.kit .tog.on::before { transform: translateX(14px); }
+.kit .tog.moving::before { animation: tog-off 0.36s both; }
+.kit .tog.on.moving::before { animation-name: tog-on; }
+@keyframes tog-on { 0% { transform: translateX(0) scaleX(1); } 40% { transform: translateX(7px) scaleX(1.5); } 75% { transform: translateX(14px) scaleX(0.9); } 100% { transform: translateX(14px) scaleX(1); } }
+@keyframes tog-off { 0% { transform: translateX(14px) scaleX(1); } 40% { transform: translateX(7px) scaleX(1.5); } 75% { transform: translateX(0) scaleX(0.9); } 100% { transform: translateX(0) scaleX(1); } }
+.kit .tog:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+
+/* ---- buttons: Mint's pills ---------------------------------------------------------------- */
+.kit .btn {
+  display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 16px; border: 0;
+  border-radius: 999px; background: var(--row-fill); box-shadow: none; color: var(--ink);
+  font: 500 13px/1 var(--sans); cursor: pointer; transition: background-color 0.12s, transform 0.12s var(--spring-out);
+}
+.kit .btn:hover { background: var(--row-fill-on); }
+.kit .btn:active { transform: scale(0.97); }
+.kit .btn.primary { height: 40px; padding: 0 20px; background: var(--ink); color: #fff; }
+.kit .btn.primary:hover { background: #262626; }
+.kit .btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+@media (max-width: 720px) {
+  .kit .demo .switches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kit .demo .row { grid-template-columns: 1fr; gap: 4px; }
+  .kit .demo .row-k { padding: 4px 0 0 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kit .tog.moving::before { animation: none; }
+  .kit .seg .seg-pill { transition: none !important; }
+}
+
+/* two controls side by side in the panel (one under the other on a phone) */
+.kit .demo .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; align-items: center; }
+@media (max-width: 720px) { .kit .demo .pair { grid-template-columns: 1fr; } }
+/* the mark at the top goes home */
+.topbar .mark a { color: inherit; text-decoration: none; }
+/* on a phone the figures speak for themselves: the drag hint would cover half of one */
+@media (max-width: 560px) { .demo .view .hint, .demo .split-tag { display: none; } }

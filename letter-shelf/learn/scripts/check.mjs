@@ -38,7 +38,10 @@ try {
   // (the kit scrolls smoothly; a test needs the page where it asked for it)
   await page.evaluate(() => (document.documentElement.style.scrollBehavior = 'auto'))
 
+  // (figures this page doesn't have are skipped: index.html is the short case study)
+  const has = (sel) => page.evaluate((s) => !!document.querySelector(s), sel)
   const to = async (sel) => {
+    if (!(await has(sel))) return false
     await page.evaluate((s) => document.querySelector(s).scrollIntoView({ block: 'center' }), sel)
     await sleep(400)
   }
@@ -47,19 +50,22 @@ try {
     return el.screenshot({ type: 'png' })
   }
   const differs = async (name, sel, act, wait = 900) => {
+    if (!(await has(sel))) return
     const a = await shot(sel)
     await act()
     await sleep(wait)
     const b = await shot(sel)
     pass(name, !a.equals(b))
   }
-  const click = (sel) => page.evaluate((s) => document.querySelector(s).click(), sel)
+  const click = (sel) => page.evaluate((s) => document.querySelector(s)?.click(), sel)
   const range = (sel, v) => page.evaluate((s, v) => {
     const i = document.querySelector(s)
+    if (!i) return
     i.value = v
     i.dispatchEvent(new Event('input', { bubbles: true }))
   }, sel, v)
   const live = async (fig) => {
+    if (!(await has(fig))) return false
     for (let i = 0; i < 60; i++) {
       if (await page.evaluate((f) => !!document.querySelector(`${f} .view.is-live`) || !!document.querySelector(`${f} .view[data-error]`), fig)) break
       await sleep(250)
@@ -92,7 +98,7 @@ try {
   await differs('fold: Fold slider', '#lab-fold svg', () => range('#lab-fold [data-k=fold] input', 0.9))
   await differs('fold: Top to bottom', '#lab-fold svg', () => click('#lab-fold [data-k=order] button[value=naive]'))
   await differs('fold: 3 panels', '#lab-fold svg', () => click('#lab-fold [data-k=panels] button[value="3"]'))
-  await differs('fold: Paint order colours', '#lab-fold svg', () => click('#lab-fold [data-k=colour] button[value=order]'))
+  if (await has('#lab-fold [data-k=colour] button[value=order]')) await differs('fold: Paint order colours', '#lab-fold svg', () => click('#lab-fold [data-k=colour] button[value=order]'))
   await differs('fold: Speed bows the paper', '#lab-fold svg', () => range('#lab-fold [data-k=flex] input', 1).then(() => range('#lab-fold [data-k=fold] input', 0.5)))
 
   // the paper
@@ -103,16 +109,19 @@ try {
     await differs('paper: Loupe 4×', '#lab-paper .view', () => range('#lab-paper [data-k=zoom] input', 4), 1200)
     await differs('paper: drag the light', '#lab-paper .view', () => drag('#lab-paper .view canvas', [0.8, 0.8], [0.95, 0.95]))
     await differs('paper: drag the line', '#lab-paper .view', () => drag('#lab-paper .view canvas', [0.38, 0.5], [0.7, 0.5]))
+    if (await has('#lab-paper .codewrap pre')) {
     await page.evaluate(() => document.querySelector('#lab-paper [data-layer=tooth]').dispatchEvent(new Event('pointerenter')))
     const lit = await page.evaluate(() => document.querySelectorAll('#lab-paper .ln.hl').length)
     pass('paper: hovering a chip lights its shader lines', lit > 0, `${lit} lines`)
+    }
   }
 
   // the envelope's views and the flap
-  await to('section[data-title="The envelope"] .asset.views')
-  await click('.seg[data-seg=env] button[value=back]')
-  await sleep(300)
-  pass('envelope: Back view shows', await page.evaluate(() => !document.querySelector('[data-pane="env:back"]').hidden && document.querySelector('[data-pane="env:front"]').hidden))
+  if (await to('section[data-title="The envelope"] .asset.views')) {
+    await click('.seg[data-seg=env] button[value=back]')
+    await sleep(300)
+    pass('envelope: Back view shows', await page.evaluate(() => !document.querySelector('[data-pane="env:back"]').hidden && document.querySelector('[data-pane="env:front"]').hidden))
+  }
   await to('#lab-flap')
   await differs('flap: Lift', '#lab-flap svg', () => range('#lab-flap [data-k=lift] input', 0.85))
   await differs('flap: Give', '#lab-flap svg', () => range('#lab-flap [data-k=give] input', -0.8))
@@ -133,16 +142,17 @@ try {
     await range('#lab-print [data-k=zoom] input', 0.3)
     await sleep(1500)
     await differs('print: Black ground', '#lab-print .view', () => click('#lab-print [data-k=ground] button[value=black]'), 1200)
-    await differs('print: Clean frame', '#lab-print .view', () => click('#lab-print [data-k=frame] button[value=clean]'), 1500)
+    if (await has('#lab-print [data-k=frame] button[value=clean]')) await differs('print: Clean frame', '#lab-print .view', () => click('#lab-print [data-k=frame] button[value=clean]'), 1500)
   }
   const credits = await page.evaluate(() => document.querySelectorAll('[data-credits] > div').length)
   pass('stamps: credits listed', credits === 27, `${credits} works`)
 
   // the interactions
-  await to('section[data-title="The interactions"] .clips')
-  await sleep(1200)
-  const playing = await page.evaluate(() => [...document.querySelectorAll('.clips video')].filter((v) => !v.paused).length)
-  pass(reduce ? 'clips wait for a tap (Reduce Motion)' : 'clips play on screen', reduce ? playing === 0 : playing >= 2, `${playing} playing`)
+  if (await to('video[data-auto]')) {
+    await sleep(1200)
+    const playing = await page.evaluate(() => [...document.querySelectorAll('video[data-auto]')].filter((v) => !v.paused).length)
+    pass(reduce ? 'loops wait for a tap (Reduce Motion)' : 'loops play on screen', reduce ? playing === 0 : playing >= 1, `${playing} playing`)
+  }
   await to('#lab-timeline')
   const before = await text('#lab-timeline [data-readout]')
   await range('#lab-timeline [data-k=t] input', 2.5)

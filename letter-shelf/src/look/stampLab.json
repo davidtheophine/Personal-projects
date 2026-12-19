@@ -6,7 +6,7 @@
     "arrangement": "sunflower",
     "settings": {
       "sunflower": {
-        "spacing": 0.86,
+        "spacing": 0.98,
         "room": 0,
         "angle": 137.50776405003785
       },
@@ -20,7 +20,9 @@
       "turns": {
         "grid": "outward",
         "sunflower": "tossed",
-        "honeycomb": "upright"
+        "honeycomb": "upright",
+        "rings": "tossed",
+        "spiral": "tossed"
       },
       "leanMax": 4,
       "falloff": 0.4,
@@ -30,27 +32,28 @@
       "lens": true
     },
     "camera": {
-      "x": -2.3898182551603373,
-      "y": 1.1913741332838537,
+      "x": -10.742696660747225,
+      "y": 15.188291953184544,
       "zoom": 0.5
     },
     "panel": true
   },
   "current": {
     "motif": "artwork",
-    "art": "cma-1978.63",
+    "art": "cma-1991.1",
     "params": {
-      "process": 0,
-      "frame": 1,
-      "whiten": 0.6,
+      "process": 5,
+      "frame": 4,
+      "whiten": 0.85,
       "zoom": 1,
       "cx": 0.5,
       "cy": 0.5,
-      "cell": 0.42,
+      "cell": 0.5,
       "shift": 0.18,
-      "under": 0,
-      "sat": 1.12,
-      "contrast": 0.94,
+      "angle": -0.30000000000000004,
+      "under": 0.35,
+      "sat": 1,
+      "contrast": 1.1,
       "warm": 0,
       "fade": 0,
       "tint": 0,
@@ -60,23 +63,23 @@
       "cancelInk": 0
     },
     "palette": {
-      "ground": "#FBFAF6",
-      "type": "#1D1C1B",
-      "a": "#183826",
-      "b": "#7D9285"
+      "ground": "#F0EADB",
+      "a": "#1D1C1B",
+      "b": "#7D8794",
+      "type": "#1D1C1B"
     },
-    "format": "portrait",
-    "margin": "none",
+    "format": "square",
+    "margin": "white",
     "print": "offset",
     "backing": "soft",
-    "font": "inter",
+    "font": "librecaslontext",
     "weight": 700,
     "outline": "rect",
     "edge": "perf",
     "perf": {
-      "hole": 0.8,
-      "pitch": 2.4,
-      "marginSize": 2.4
+      "hole": 1.5,
+      "pitch": 4.2,
+      "marginSize": 3.5
     },
     "texture": {
       "grain": 0,
@@ -85,82 +88,28 @@
       "screen": 0,
       "screenSize": 1.2
     },
-    "from": "jules",
-    "text": "none"
+    "from": "kettle",
+    "text": "sender"
   },
   "suggestions": [
     {
-      "id": "gmx7z1gy0k92p",
+      "id": "gmx9hpk82apuy",
       "design": {
         "motif": "artwork",
-        "art": "cma-1978.63",
+        "art": "cma-1991.1",
         "params": {
-          "process": 6,
-          "frame": 1,
-          "whiten": 0.6,
-          "zoom": 1,
-          "cx": 0.5,
-          "cy": 0.5,
+          "process": 0,
+          "frame": 3,
+          "whiten": 0.85,
+          "zoom": 2.2,
+          "cx": 0.324,
+          "cy": 0.667,
           "cell": 0.45,
           "shift": 0.18,
+          "angle": -0.30000000000000004,
           "under": 0,
-          "sat": 1.05,
-          "contrast": 1.04,
-          "warm": 0,
-          "fade": 0.13,
-          "tint": 0,
-          "line": 0,
-          "age": 0.2,
-          "cancel": 2,
-          "cancelInk": 2
-        },
-        "palette": {
-          "ground": "#F6F1E7",
-          "type": "#1D1C1B",
-          "a": "#183826",
-          "b": "#7D9285"
-        },
-        "format": "portrait",
-        "margin": "white",
-        "print": "offset",
-        "backing": "soft",
-        "font": "inter",
-        "weight": 700,
-        "outline": "rect",
-        "edge": "perf",
-        "perf": {
-          "hole": 1.5,
-          "pitch": 4.2,
-          "marginSize": 3.5
-        },
-        "texture": {
-          "grain": 0,
-          "breakup": 0,
-          "breakupScale": 1,
-          "screen": 0,
-          "screenSize": 1.2
-        },
-        "from": "jules",
-        "text": "sender"
-      }
-    },
-    {
-      "id": "gmx7z1gy0e1j7",
-      "design": {
-        "motif": "artwork",
-        "art": "cma-1978.63",
-        "params": {
-          "process": 3,
-          "frame": 1,
-          "whiten": 0.6,
-          "zoom": 1.6,
-          "cx": 0.313,
-          "cy": 0.301,
-          "cell": 0.45,
-          "shift": 0.13,
-          "under": 0,
-          "sat": 1,
-          "contrast": 1.06,
+          "sat": 1.06,
+          "contrast": 1.05,
           "warm": 0,
           "fade": 0,
           "tint": 0,
@@ -172,14 +121,14 @@
         "palette": {
           "ground": "#FBFAF6",
           "type": "#1D1C1B",
-          "a": "#2A2A2D",
-          "b": "#00A95C"
+          "a": "#1D1C1B",
+          "b": "#7D8794"
         },
-        "format": "portrait",
+        "format": "square",
         "margin": "white",
         "print": "offset",
         "backing": "soft",
-        "font": "spacegrotesk",
+        "font": "inter",
         "weight": 600,
         "outline": "rect",
         "edge": "perf",
@@ -195,190 +144,25 @@
           "screen": 0,
           "screenSize": 1.2
         },
-        "from": "jules",
-        "text": "country"
+        "from": "kettle",
+        "text": "sender"
       }
     },
     {
-      "id": "gmx7z1gy03fiz",
+      "id": "gmx9hpk82wf0n",
       "design": {
         "motif": "artwork",
-        "art": "cma-1978.63",
-        "params": {
-          "process": 4,
-          "frame": 4,
-          "whiten": 0.6,
-          "zoom": 1.6,
-          "cx": 0.313,
-          "cy": 0.301,
-          "cell": 0.45,
-          "shift": 0.18,
-          "under": 0,
-          "sat": 1,
-          "contrast": 1.08,
-          "warm": 0,
-          "fade": 0,
-          "tint": 0,
-          "line": 0,
-          "age": 0,
-          "cancel": 0,
-          "cancelInk": 0
-        },
-        "palette": {
-          "ground": "#FBFAF6",
-          "a": "#1D1C1B",
-          "b": "#6F86A0",
-          "type": "#1D1C1B"
-        },
-        "format": "portrait",
-        "margin": "white",
-        "print": "offset",
-        "backing": "soft",
-        "font": "librecaslontext",
-        "weight": 650,
-        "outline": "rect",
-        "edge": "perf",
-        "perf": {
-          "hole": 0.8,
-          "pitch": 2.4,
-          "marginSize": 2.4
-        },
-        "texture": {
-          "grain": 0,
-          "breakup": 0,
-          "breakupScale": 1,
-          "screen": 0,
-          "screenSize": 1.2
-        },
-        "from": "stride",
-        "text": "country"
-      }
-    },
-    {
-      "id": "gmx7z1gy0ftv5",
-      "design": {
-        "motif": "artwork",
-        "art": "cma-1978.63",
-        "params": {
-          "process": 5,
-          "frame": 4,
-          "whiten": 0.6,
-          "zoom": 1,
-          "cx": 0.5,
-          "cy": 0.5,
-          "cell": 0.5,
-          "shift": 0.18,
-          "under": 0,
-          "sat": 1,
-          "contrast": 1.1,
-          "warm": 0,
-          "fade": 0,
-          "tint": 0,
-          "line": 0,
-          "age": 0,
-          "cancel": 0,
-          "cancelInk": 0,
-          "angle": -0.25
-        },
-        "palette": {
-          "ground": "#FBFAF6",
-          "a": "#183826",
-          "b": "#7D9285",
-          "type": "#183826"
-        },
-        "format": "portrait",
-        "margin": "white",
-        "print": "offset",
-        "backing": "soft",
-        "font": "librecaslontext",
-        "weight": 700,
-        "outline": "rect",
-        "edge": "perf",
-        "perf": {
-          "hole": 1.5,
-          "pitch": 4.2,
-          "marginSize": 3.5
-        },
-        "texture": {
-          "grain": 0,
-          "breakup": 0,
-          "breakupScale": 1,
-          "screen": 0,
-          "screenSize": 1.2
-        },
-        "from": "nadia",
-        "text": "place"
-      }
-    },
-    {
-      "id": "gmx7z1gy0dxrc",
-      "design": {
-        "motif": "artwork",
-        "art": "cma-1978.63",
-        "params": {
-          "process": 1,
-          "frame": 1,
-          "whiten": 0.6,
-          "zoom": 1.6,
-          "cx": 0.673,
-          "cy": 0.301,
-          "cell": 0.42,
-          "shift": 0.18,
-          "under": 0,
-          "sat": 1.05,
-          "contrast": 1.04,
-          "warm": 0,
-          "fade": 0,
-          "tint": 0,
-          "line": 0,
-          "age": 0,
-          "cancel": 0,
-          "cancelInk": 0
-        },
-        "palette": {
-          "ground": "#FBFAF6",
-          "type": "#1D1C1B",
-          "a": "#183826",
-          "b": "#7D9285"
-        },
-        "format": "portrait",
-        "margin": "white",
-        "print": "offset",
-        "backing": "soft",
-        "font": "inter",
-        "weight": 700,
-        "outline": "rect",
-        "edge": "perf",
-        "perf": {
-          "hole": 0.8,
-          "pitch": 2.4,
-          "marginSize": 2.4
-        },
-        "texture": {
-          "grain": 0,
-          "breakup": 0,
-          "breakupScale": 1,
-          "screen": 0,
-          "screenSize": 1.2
-        },
-        "from": "theo",
-        "text": "country"
-      }
-    },
-    {
-      "id": "gmx7z1gy0r2o2",
-      "design": {
-        "motif": "artwork",
-        "art": "cma-1978.63",
+        "art": "cma-1991.1",
         "params": {
           "process": 0,
           "frame": 1,
-          "whiten": 0.6,
+          "whiten": 0.85,
           "zoom": 2.2,
-          "cx": 0.747,
-          "cy": 0.539,
+          "cx": 0.324,
+          "cy": 0.667,
           "cell": 0.45,
           "shift": 0.18,
+          "angle": -0.30000000000000004,
           "under": 0,
           "sat": 1.05,
           "contrast": 1.04,
@@ -393,8 +177,8 @@
         "palette": {
           "ground": "#FBFAF6",
           "type": "#1D1C1B",
-          "a": "#183826",
-          "b": "#7D9285"
+          "a": "#1D1C1B",
+          "b": "#7D8794"
         },
         "format": "square",
         "margin": "white",
@@ -416,53 +200,54 @@
           "screen": 0,
           "screenSize": 1.2
         },
-        "from": "mum",
-        "text": "sender"
+        "from": "kettle",
+        "text": "place"
       }
     },
     {
-      "id": "gmx7z1gy08k8h",
+      "id": "gmx9hpk82wruj",
       "design": {
         "motif": "artwork",
-        "art": "cma-1978.63",
+        "art": "cma-1991.1",
         "params": {
           "process": 0,
-          "frame": 3,
-          "whiten": 0.6,
-          "zoom": 1,
-          "cx": 0.5,
-          "cy": 0.5,
+          "frame": 4,
+          "whiten": 0.85,
+          "zoom": 1.6,
+          "cx": 0.52,
+          "cy": 0.553,
           "cell": 0.45,
           "shift": 0.18,
+          "angle": -0.30000000000000004,
           "under": 0,
-          "sat": 1.06,
-          "contrast": 1.05,
+          "sat": 1.05,
+          "contrast": 1.04,
           "warm": 0,
-          "fade": 0,
+          "fade": 0.12,
           "tint": 0,
           "line": 0,
-          "age": 0,
-          "cancel": 0,
+          "age": 0.2,
+          "cancel": 2,
           "cancelInk": 0
         },
         "palette": {
-          "ground": "#FBFAF6",
+          "ground": "#F6F1E7",
           "type": "#1D1C1B",
-          "a": "#183826",
-          "b": "#7D9285"
+          "a": "#1D1C1B",
+          "b": "#7D8794"
         },
-        "format": "portrait",
+        "format": "square",
         "margin": "white",
         "print": "offset",
         "backing": "soft",
         "font": "inter",
-        "weight": 600,
+        "weight": 700,
         "outline": "rect",
         "edge": "perf",
         "perf": {
-          "hole": 0.8,
-          "pitch": 2.4,
-          "marginSize": 2.4
+          "hole": 1.5,
+          "pitch": 4.2,
+          "marginSize": 3.5
         },
         "texture": {
           "grain": 0,
@@ -471,27 +256,84 @@
           "screen": 0,
           "screenSize": 1.2
         },
-        "from": "parcelpoint",
-        "text": "none"
+        "from": "hana",
+        "text": "sender"
       }
     },
     {
-      "id": "gmx7z1gy0b55q",
+      "id": "gmx9hpk82sdol",
       "design": {
         "motif": "artwork",
-        "art": "cma-1978.63",
+        "art": "cma-1991.1",
         "params": {
-          "process": 6,
+          "process": 0,
           "frame": 4,
-          "whiten": 0.6,
-          "zoom": 1,
-          "cx": 0.5,
-          "cy": 0.5,
+          "whiten": 0.85,
+          "zoom": 1.6,
+          "cx": 0.52,
+          "cy": 0.553,
           "cell": 0.45,
           "shift": 0.18,
+          "angle": -0.30000000000000004,
           "under": 0,
+          "sat": 1.05,
+          "contrast": 1.04,
+          "warm": 0,
+          "fade": 0,
+          "tint": 0,
+          "line": 1,
+          "age": 0,
+          "cancel": 0,
+          "cancelInk": 0
+        },
+        "palette": {
+          "ground": "#FBFAF6",
+          "type": "#1D1C1B",
+          "a": "#1D1C1B",
+          "b": "#7D8794"
+        },
+        "format": "square",
+        "margin": "white",
+        "print": "offset",
+        "backing": "soft",
+        "font": "librecaslontext",
+        "weight": 700,
+        "outline": "rect",
+        "edge": "perf",
+        "perf": {
+          "hole": 1.5,
+          "pitch": 4.2,
+          "marginSize": 5.5
+        },
+        "texture": {
+          "grain": 0,
+          "breakup": 0,
+          "breakupScale": 1,
+          "screen": 0,
+          "screenSize": 1.2
+        },
+        "from": "tide",
+        "text": "country"
+      }
+    },
+    {
+      "id": "gmx9hpk82yvmp",
+      "design": {
+        "motif": "artwork",
+        "art": "cma-1991.1",
+        "params": {
+          "process": 5,
+          "frame": 1,
+          "whiten": 0.85,
+          "zoom": 1.6,
+          "cx": 0.52,
+          "cy": 0.553,
+          "cell": 0.5,
+          "shift": 0.18,
+          "angle": -0.25,
+          "under": 0.35,
           "sat": 1,
-          "contrast": 1.08,
+          "contrast": 1.1,
           "warm": 0,
           "fade": 0,
           "tint": 0,
@@ -501,12 +343,12 @@
           "cancelInk": 0
         },
         "palette": {
-          "ground": "#F0EADB",
-          "a": "#1E4636",
-          "b": "#7D9285",
-          "type": "#1E4636"
+          "ground": "#F6F1E7",
+          "a": "#3A2440",
+          "b": "#7D8794",
+          "type": "#3A2440"
         },
-        "format": "portrait",
+        "format": "square",
         "margin": "white",
         "print": "offset",
         "backing": "soft",
@@ -526,17 +368,185 @@
           "screen": 0,
           "screenSize": 1.2
         },
-        "from": "loop",
-        "text": "value"
+        "from": "juniper",
+        "text": "country"
+      }
+    },
+    {
+      "id": "gmx9hpk82wbng",
+      "design": {
+        "motif": "artwork",
+        "art": "cma-1991.1",
+        "params": {
+          "process": 4,
+          "frame": 4,
+          "whiten": 0.85,
+          "zoom": 1,
+          "cx": 0.5,
+          "cy": 0.5,
+          "cell": 0.45,
+          "shift": 0.18,
+          "angle": -0.30000000000000004,
+          "under": 0,
+          "sat": 1,
+          "contrast": 1.08,
+          "warm": 0,
+          "fade": 0,
+          "tint": 0,
+          "line": 0,
+          "age": 0,
+          "cancel": 0,
+          "cancelInk": 0
+        },
+        "palette": {
+          "ground": "#FBFAF6",
+          "a": "#1D1C1B",
+          "b": "#A88A8E",
+          "type": "#1D1C1B"
+        },
+        "format": "square",
+        "margin": "white",
+        "print": "offset",
+        "backing": "soft",
+        "font": "spacegrotesk",
+        "weight": 650,
+        "outline": "rect",
+        "edge": "perf",
+        "perf": {
+          "hole": 0.8,
+          "pitch": 2.4,
+          "marginSize": 2.4
+        },
+        "texture": {
+          "grain": 0,
+          "breakup": 0,
+          "breakupScale": 1,
+          "screen": 0,
+          "screenSize": 1.2
+        },
+        "from": "stride",
+        "text": "sender"
+      }
+    },
+    {
+      "id": "gmx9hpk822eys",
+      "design": {
+        "motif": "artwork",
+        "art": "cma-1991.1",
+        "params": {
+          "process": 1,
+          "frame": 1,
+          "whiten": 0.85,
+          "zoom": 1,
+          "cx": 0.5,
+          "cy": 0.5,
+          "cell": 0.42,
+          "shift": 0.18,
+          "angle": -0.30000000000000004,
+          "under": 0,
+          "sat": 1.05,
+          "contrast": 1.04,
+          "warm": 0,
+          "fade": 0,
+          "tint": 0,
+          "line": 0,
+          "age": 0,
+          "cancel": 0,
+          "cancelInk": 0
+        },
+        "palette": {
+          "ground": "#FBFAF6",
+          "type": "#1D1C1B",
+          "a": "#1D1C1B",
+          "b": "#7D8794"
+        },
+        "format": "square",
+        "margin": "none",
+        "print": "offset",
+        "backing": "soft",
+        "font": "inter",
+        "weight": 700,
+        "outline": "rect",
+        "edge": "perf",
+        "perf": {
+          "hole": 0.8,
+          "pitch": 2.4,
+          "marginSize": 2.4
+        },
+        "texture": {
+          "grain": 0,
+          "breakup": 0,
+          "breakupScale": 1,
+          "screen": 0,
+          "screenSize": 1.2
+        },
+        "from": "fieldnote",
+        "text": "country"
+      }
+    },
+    {
+      "id": "gmx9hpk82gadj",
+      "design": {
+        "motif": "artwork",
+        "art": "cma-1991.1",
+        "params": {
+          "process": 3,
+          "frame": 4,
+          "whiten": 0.85,
+          "zoom": 2.2,
+          "cx": 0.324,
+          "cy": 0.667,
+          "cell": 0.45,
+          "shift": 0.22,
+          "angle": -0.30000000000000004,
+          "under": 0,
+          "sat": 1,
+          "contrast": 1.06,
+          "warm": 0,
+          "fade": 0,
+          "tint": 0,
+          "line": 0,
+          "age": 0,
+          "cancel": 0,
+          "cancelInk": 0
+        },
+        "palette": {
+          "ground": "#FBFAF6",
+          "a": "#2A2A2D",
+          "b": "#00A95C",
+          "type": "#1D1C1B"
+        },
+        "format": "square",
+        "margin": "white",
+        "print": "offset",
+        "backing": "soft",
+        "font": "spacegrotesk",
+        "weight": 600,
+        "outline": "rect",
+        "edge": "imperf",
+        "perf": {
+          "hole": 0.8,
+          "pitch": 2.4,
+          "marginSize": 2.4
+        },
+        "texture": {
+          "grain": 0,
+          "breakup": 0,
+          "breakupScale": 1,
+          "screen": 0,
+          "screenSize": 1.2
+        },
+        "from": "nadia",
+        "text": "place"
       }
     }
   ],
-  "note": "around “In the Waves · Montréal, gravure, full”",
-  "tab": "saved",
+  "note": "Red-Figure Calyx-Krater",
+  "tab": "artworks",
   "locks": {},
-  "previewAs": "jules",
+  "previewAs": "kettle",
   "ground": "#0B0B0C",
-  "view": "envelope",
+  "view": "stamp",
   "works": {
     "met-243823": {
       "motif": "artwork",
@@ -817,8 +827,8 @@
         "frame": 4,
         "whiten": 0.85,
         "zoom": 1.04,
-        "cx": 0.5,
-        "cy": 0.5,
+        "cx": 0.511,
+        "cy": 0.508,
         "cell": 0.45,
         "shift": 0.18,
         "under": 0,
@@ -913,12 +923,12 @@
       "motif": "artwork",
       "art": "rijks-sk-a-4",
       "params": {
-        "process": 0,
+        "process": 6,
         "frame": 1,
         "whiten": 0.6,
         "zoom": 1,
         "cx": 0.5,
-        "cy": 0.501,
+        "cy": 0.525,
         "cell": 0.45,
         "shift": 0.18,
         "under": 0,
@@ -936,7 +946,7 @@
         "ground": "#F0EADB",
         "type": "#1D1C1B",
         "a": "#073835",
-        "b": "#78928F"
+        "b": "#00838A"
       },
       "format": "landscape",
       "margin": "none",
@@ -951,12 +961,15 @@
         "marginSize": 3.5
       },
       "texture": {
-        "grain": 0,
-        "breakup": 0,
+        "grain": 0.22,
+        "breakup": 0.51,
         "breakupScale": 1,
         "screen": 0,
         "screenSize": 1.2
-      }
+      },
+      "backing": "soft",
+      "text": "place",
+      "city": "Vancouver"
     },
     "met-11145": {
       "motif": "artwork",
@@ -1774,6 +1787,59 @@
       },
       "from": "felix",
       "text": "country"
+    },
+    "cma-1991.1": {
+      "motif": "artwork",
+      "art": "cma-1991.1",
+      "params": {
+        "process": 5,
+        "frame": 4,
+        "whiten": 0.85,
+        "zoom": 1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "cell": 0.5,
+        "shift": 0.18,
+        "angle": -0.30000000000000004,
+        "under": 0.35,
+        "sat": 1,
+        "contrast": 1.1,
+        "warm": 0,
+        "fade": 0,
+        "tint": 0,
+        "line": 0,
+        "age": 0,
+        "cancel": 0,
+        "cancelInk": 0
+      },
+      "palette": {
+        "ground": "#F0EADB",
+        "a": "#1D1C1B",
+        "b": "#7D8794",
+        "type": "#1D1C1B"
+      },
+      "format": "square",
+      "margin": "white",
+      "print": "offset",
+      "backing": "soft",
+      "font": "librecaslontext",
+      "weight": 700,
+      "outline": "rect",
+      "edge": "perf",
+      "perf": {
+        "hole": 1.5,
+        "pitch": 4.2,
+        "marginSize": 3.5
+      },
+      "texture": {
+        "grain": 0,
+        "breakup": 0,
+        "breakupScale": 1,
+        "screen": 0,
+        "screenSize": 1.2
+      },
+      "from": "kettle",
+      "text": "sender"
     }
   },
   "imported": [
@@ -1782,5 +1848,5 @@
     "restore-2026-11-26",
     "claude-art-2026-11-29"
   ],
-  "updatedAt": "2026-12-04T18:24:31.791Z"
+  "updatedAt": "2026-12-04T21:45:51.878Z"
 }

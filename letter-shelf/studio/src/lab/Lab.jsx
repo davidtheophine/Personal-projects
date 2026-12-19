@@ -20,12 +20,12 @@ import { addArtworks, artwork, creditLine, fullCredit, titleOf } from '@app/src/
 import { ARTWORK_PARAMS, BACKINGS, BACKING_LABELS, DEEP_INKS, INK_BLACK, PAPER, PROCESS_LABELS, PROCESS_ORDER, RISO_BLACK, RISO_INKS, RISO_PAIRS, TEXT_LABELS, TEXT_MODES, TONE_INKS, inksFor, ownPalette, wholeOf } from '@app/src/look/posterArtworks.js'
 import { countryOf, rateOf, senderFor } from '@app/src/look/art/places.js'
 import { clampCrop, windowOf } from '@app/src/look/art/analyse.js'
-import { ENVELOPE_SIZE, artGeometry, artReady, boardReady, boot, drawPreview, envelopeOf, fontVersion, fontsOf, loadArt, makePreview, onArt, onFont, printForDownload, printedThumb, setEnvelopes, stampSizeOf, thumb, wantFonts } from './render.js'
+import { ENVELOPE_SIZE, artGeometry, artReady, boardReady, boot, drawPreview, envelopeOf, loadArt, makePreview, onArt, printForDownload, printedThumb, setEnvelopes, stampSizeOf, thumb } from './render.js'
 import { ASPECTS, FORMAT_LABELS, PERFS, aspectOf, artTemplates, heroOf, keyOf, nameOf, suggest, templateKeyOf, withAspect } from './vary.js'
 import Sidebar from '../explorer/Sidebar.jsx'
 import Suggestions from '../explorer/Suggestions.jsx'
 import { Choices, Field, Row, SaveMark, Section, Segmented, Slider, Swatches, Toggle } from '../explorer/controls.jsx'
-import StampField, { FIELD_LOOK, STAGE_INSET, TURNS, TURNS_ENVELOPES, isLight } from './Field.jsx'
+import StampField, { FIELD_LOOK, STAGE_INSET, TURNS, TURNS_ENVELOPES } from './Field.jsx'
 import FieldPanel from './FieldPanel.jsx'
 import { ARRANGEMENTS } from '@app/src/lib/arrange.js'
 import { ENVELOPE_TYPES } from '@app/src/look/envelopeTypes.js'
@@ -132,7 +132,7 @@ const thumbs = new Map()
 const queue = []
 let pumping = false
 // (an art stamp drawn before its image came is its mosaic: drawn again once the image is in)
-const thumbKey = (mail, design, k, how = 'flat') => `${how}|${mail.id}|${k}|${isArt(design) ? ((how === 'printed' ? boardReady(design.art) : artReady(design.art)) ? 'art' : 'wait') : ''}|${fontVersion()}|${JSON.stringify(design || {})}`
+const thumbKey = (mail, design, k, how = 'flat') => `${how}|${mail.id}|${k}|${isArt(design) ? ((how === 'printed' ? boardReady(design.art) : artReady(design.art)) ? 'art' : 'wait') : ''}|${JSON.stringify(design || {})}`
 function pump() {
   if (pumping) return
   pumping = true
@@ -160,12 +160,6 @@ function useThumb(mail, design, k, how = 'flat') {
   const [url, setUrl] = useState(() => thumbs.get(key) || null)
   useEffect(() => {
     let live = true
-    // the picture this thumbnail wants, fetched when it's wanted (the collection's images are
-    // thirty megabytes: the board never asks for the ones it doesn't show)
-    if (isArt(design)) {
-      loadArt(design.art, how === 'printed' ? 'md' : 'sm')
-      wantFonts(fontsOf(design))
-    }
     if (thumbs.has(key)) {
       setUrl(thumbs.get(key))
       return undefined
@@ -489,8 +483,7 @@ function PasteLinks({ onAdd }) {
 
 // --- the lab -----------------------------------------------------------------------------------
 export default function Lab() {
-  const [ready, setReady] = useState(false) // his files are in (the board deals from them)
-  const [skiaUp, setSkiaUp] = useState(false) // … and Skia is here (nothing prints before it is)
+  const [ready, setReady] = useState(false)
   const [error, setError] = useState(null)
   // what ⌘Z steps back through: the stamp in the middle, its suggestions, and what's saved
   const [doc, setDoc] = useState({ current: {}, suggestions: [], note: '', saved: [] })
@@ -531,26 +524,19 @@ export default function Lab() {
   const ART_TEMPLATES = useMemo(() => artTemplates(picks), [picks])
   const [artV, setArtV] = useState(0)
   useEffect(() => onArt(setArtV), [])
-  // a face arriving redraws what was set without it
-  useEffect(() => onFont(() => setArtV((v) => v + 1)), [])
   const takePicks = useCallback((docP) => {
     if (!docP || docP.updatedAt === picksAt.current) return false
     picksAt.current = docP.updatedAt || ''
     const list = Array.isArray(docP.picks) ? docP.picks : []
     addArtworks(list)
     setPicks(list)
+    for (const a of list) loadArt(a.id, 'sm')
     return true
   }, [])
 
   useEffect(() => {
-    // Skia is megabytes of CanvasKit: the board deals and fetches its pictures without waiting for
-    // it, and prints once it's here (prints.js holds everything until then).
-    boot().then(
-      () => setSkiaUp(true),
-      (e) => setError(String(e)),
-    )
-    Promise.all([getJSON('/__studio/stamplab'), getJSON('/__studio/stamps/saved'), getJSON('/__studio/stamps/inbox'), getJSON('/__studio/art/picks').catch(() => ({ picks: [] }))])
-      .then(([ui, file, box, artDoc]) => {
+    Promise.all([boot(), getJSON('/__studio/stamplab'), getJSON('/__studio/stamps/saved'), getJSON('/__studio/stamps/inbox'), getJSON('/__studio/art/picks').catch(() => ({ picks: [] }))])
+      .then(([, ui, file, box, artDoc]) => {
         takePicks(artDoc)
         const list = Array.isArray(artDoc.picks) ? artDoc.picks : []
         // the saved: art stamps only (the lab is about the works now)
@@ -729,15 +715,9 @@ export default function Lab() {
   const design = doc.current || {}
   const art = isArt(design) ? artwork(design.art) : null
   const P = useMemo(() => posterFor(mail, design), [mail, design, picks])
-  // the face the stamp in the middle is set in (the stage draws live, in the fallback face until
-  // it's here, and redraws as it arrives)
-  useEffect(() => void wantFonts(fontsOf(design)), [design.font])
-  // the big image is for the stage only: the board never needs it (it prints from the middle size)
   useEffect(() => {
-    if (!skiaUp || !isArt(design) || (mode === 'board' && !focus)) return
-    loadArt(design.art, 'sm')
-    loadArt(design.art, 'big')
-  }, [skiaUp, design.art, mode, !!focus])
+    if (ready && isArt(design)) loadArt(design.art, 'big')
+  }, [ready, design.art])
   const curKey = useMemo(() => keyOf(design), [design])
   const savedKeys = useMemo(() => doc.saved.map((s) => keyOf(s.design)), [doc.saved])
   // the saved stamp the one in the middle is (if it is one)
@@ -808,7 +788,7 @@ export default function Lab() {
   const docRef = useRef(doc)
   docRef.current = doc
   const openInFocus = (item, n, opts = {}) => {
-    if (!item || !skiaUp) return // (the stage draws: nothing opens before Skia is here)
+    if (!item) return
     if (item.mail) setPreviewAs(item.mail.id)
     if (item.saved) {
       setTab('saved')
@@ -983,9 +963,7 @@ export default function Lab() {
 
   // which envelopes the stamps are posted in (the field's choice; the Studio's envelope view too),
   // set before anything draws with them
-  useMemo(() => skiaUp && setEnvelopes(envelopeLook(field.envelopes)), [skiaUp, field.envelopes])
-  // an envelope is set in whatever type its direction picked, so that view wants every face
-  useEffect(() => void (field.show !== 'stamps' && wantFonts('all')), [field.show])
+  useMemo(() => ready && setEnvelopes(envelopeLook(field.envelopes)), [ready, field.envelopes])
   // the middle of the field: the stamp he was on as the board opens (it doesn't follow him round)
   useEffect(() => {
     if (!ready || mode !== 'board') return
@@ -1020,10 +998,10 @@ export default function Lab() {
     if (field.show === 'envelopes') return list.map((it) => as(it, 'envelope'))
     if (field.show === 'mixed') return list.flatMap((it) => [as(it, 'stamp'), as(it, 'envelope')])
     return list.map((it) => as(it, 'stamp'))
-  }, [ready, skiaUp, picks, works, doc.saved, boardFilter, field.show, field.envelopes, centreId])
+  }, [ready, picks, works, doc.saved, boardFilter, field.show, field.envelopes, centreId])
 
   if (error) return <div className="x-boot">The lab couldn’t start: {error}</div>
-  if (!ready || (mode !== 'board' && !skiaUp)) return <div className="x-boot">Setting the type…</div>
+  if (!ready) return <div className="x-boot">Setting the type…</div>
 
   // --- the panel's values ---
   const fromOptions = doc.saved.filter((s) => !match || s.id !== match.id).map((s) => ({ id: s.id, name: s.name, thumb: thumbs.get(thumbKey(mail, s.design, THUMB_K)) || null }))
@@ -1272,6 +1250,11 @@ export default function Lab() {
               </span>
               {mode === 'board' ? <Segmented options={GROUNDS} value={ground} onChange={setGround} small /> : null}
               {mode === 'board' ? (
+                <button type="button" className={field.panel ? 'x-button on' : 'x-button'} onClick={togglePanel} title="The panel (P)" aria-pressed={field.panel}>
+                  Panel
+                </button>
+              ) : null}
+              {mode === 'board' ? (
                 <button type="button" className="x-button" onClick={toggleClean} title="Just the field, for filming it (H; H or Esc brings everything back)">
                   Hide all
                 </button>
@@ -1350,20 +1333,6 @@ export default function Lab() {
                       )}
                     </div>
                   </div>
-                ) : null}
-                {!clean ? (
-                  <button
-                    type="button"
-                    className={`x-panel-tab${isLight(ground) ? ' light' : ''}${field.panel ? '' : ' off'}`}
-                    onClick={togglePanel}
-                    aria-expanded={field.panel}
-                    title={field.panel ? 'Hide the panel (P)' : 'Show the panel (P)'}
-                    aria-label={field.panel ? 'Hide the panel' : 'Show the panel'}
-                  >
-                    <svg width="7" height="12" viewBox="0 0 7 12" aria-hidden="true" focusable="false">
-                      <path d="M1 1L6 6L1 11" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </button>
                 ) : null}
                 {!fieldItems.length ? <div className="x-board-empty">{boardFilter === 'saved' ? 'Nothing saved yet: work on a stamp in the Studio and Save it (S).' : 'No artworks yet: paste museum links into the Studio’s Artworks tab.'}</div> : null}
               </div>

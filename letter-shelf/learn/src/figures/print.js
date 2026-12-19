@@ -79,7 +79,7 @@ export function mountPrint(fig) {
     if (/vis\(|pxpt/.test(l)) tags.push('vis')
     return tags.length ? `${l}${/\/\/.*$/.test(l) ? '' : ' //'} ${tags.map((t) => '@' + t).join(' ')}` : l
   })
-  Kit.renderCode(pre, tagged.join('\n'))
+  if (pre) Kit.renderCode(pre, tagged.join('\n'))
 
   const st = { mail: 'amara', process: 'saved', frame: 'saved', text: 'saved', zoom: 0.35, ground: 'light' }
   seg(fig.querySelector('[data-k=stamp]'), (v) => {
@@ -99,13 +99,13 @@ export function mountPrint(fig) {
   seg(fig.querySelector('[data-k=ground]'), (v) => ((st.ground = v), draw()))
   slider(fig.querySelector('[data-k=zoom]'), (v) => {
     st.zoom = v
-    Kit.highlight(pre, ['vis'])
+    if (pre) Kit.highlight(pre, ['vis'])
     draw()
   }, () => '')
 
   const light = () => {
     const p = processOf()
-    Kit.highlight(pre, [ART_PROCESSES[p]])
+    if (pre) Kit.highlight(pre, [ART_PROCESSES[p]])
   }
   const saved = () => DESIGNS[st.mail]
   const processOf = () => (st.process === 'saved' ? saved().params?.process ?? 0 : Number(st.process))

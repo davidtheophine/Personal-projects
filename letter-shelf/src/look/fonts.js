@@ -39,16 +39,13 @@ export function fontFiles() {
 export function fontKit(Skia, loaded) {
   const provider = Skia.TypefaceFontProvider.Make()
   const byId = {}
-  const add = (id, style, tf) => {
-    if (!tf) return
+  for (const [id, style, tf] of loaded) {
+    if (!tf) continue
     provider.registerFont(tf, family(id))
     ;(byId[id] = byId[id] || {})[style] = tf
   }
-  for (const [id, style, tf] of loaded) add(id, style, tf)
   return {
     provider,
-    // a face that arrives later (the studio fetches them one family at a time)
-    add,
     has: (id) => !!byId[id],
     typeface(id, weight = 400) {
       const set = byId[id] || byId.inter || {}

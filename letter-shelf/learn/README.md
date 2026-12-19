@@ -1,6 +1,13 @@
-# How Letter Shelf is made: the explainer
+# Letter Shelf: the case study
 
-A page for davidtheophine.com about how Letter Shelf was made. It's built with the explainer kit
+Two pages:
+- **`index.html`** is the case study for davidtheophine.com: the design story (exploring wide in
+  the browser, then deciding on the phone), with the interactive figures explaining how each part
+  works. It's the only page `npm run build` ships.
+- **`internal.html`** is the long, technical version (code panels, stack, rigs, glossary), for
+  David's own reading. It's served by `npm run dev` and left out of the build.
+
+Both are about how Letter Shelf was made. It's built with the explainer kit
 (field skin: Geist, white, `#f2f2f2` plates). The three CanvasKit figures (the paper, the stamps,
 the dial) run the app's own drawing code in the browser. The three side-on figures (the fold, the
 flap, the stack) call the app's own geometry functions. Everything else is a recording or a still

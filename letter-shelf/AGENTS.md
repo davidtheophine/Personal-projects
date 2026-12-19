@@ -179,25 +179,6 @@ opens it in place with the Studio's own controls.
     panel hides their Turn, and Masonry's Lens.
   - H (or the top bar's Hide all) shows the field alone for filming it; H or Esc brings the bars
     back. P still toggles just the panel.
-- **Nothing reaches the next** (his ask, 2026-12-04: "sometimes there's a bit of an overlap
-  between stamps"). Two things made stamps touch, both in the sunflower as he had it set
-  (Spacing 0.86, Centre room 0):
-  - **The middle was crushed.** With no centre room, seed 1 sits 0.52 tiles from seed 0 (Vogel's
-    r = c√(n + room), c = 0.6 × spacing), and the two biggest stamps on the board overlapped by
-    about a quarter. The `room` dial now starts at 1.8, where the first seeds are a tile apart like
-    the rest; `settingsOf` clamps, so his saved 0 comes in as 1.8 (the default is 2.3).
-  - **An item could be bigger than its room.** `arrange.js gapAt(n)` (worked out once per seed and
-    kept) is how far a seed's nearest neighbour is, in tiles; `Field.jsx layout` cuts the item's
-    size to it, so Spacing below 1 packs the field without stamps touching. `itemSize` then holds
-    each one inside its room *as it is turned* — the extent of a turned rectangle, against Spx
-    (and the plane's stretch across, for envelopes) — so a square, an oval or a turned envelope
-    shrinks to fit instead of sticking out. That's why the turn is worked out before the size.
-  - **Checked, not eyeballed:** `field-flow.mjs` tests every pair of rectangles on screen with the
-    separating-axis test, in every arrangement at three zooms.
-- **The panel's chevron** (his ask, 2026-12-04): a tab on the seam between the field and the panel
-  (`.x-panel-tab`, in `.x-board` at `right: 0`, so it lands on the panel's edge or the screen's),
-  turning round when the panel is hidden. It replaced the top bar's Panel button; P still works, and
-  `isLight(ground)` gives it its light skin over the Light ground.
 - **Checks:** `studio/scripts/field-flow.mjs` (about 50) and `art-flow.mjs` (27) need the studio running;
   pass `BASE=` for another port. The test hooks are `window.__field`, `window.__lab` and
   `window.__fieldDone`.
@@ -232,33 +213,6 @@ opens it in place with the Studio's own controls.
     gives a transparent PNG.
 - **Updating it:** `node scripts/host-snapshot.mjs` (his picks, saved stamps, his lab opening on
   Board · All · Sunflower, and 29 MB of images), then commit and push to `main`.
-- **Starting fast** (his ask, 2026-12-04: "it loads the stamps really slowly"). The first visit was
-  10 MB and showed nothing for seconds; it's 6 MB now, and the board is on screen in about half a
-  second. Four things, all of them worth keeping:
-  - **The board doesn't wait for Skia.** `Lab.jsx` has `ready` (his files are in: the board deals
-    and asks for its pictures) apart from `skiaUp` (CanvasKit is here: it can print). Nothing opens
-    (`openInFocus`) and no preview draws before `skiaUp`; `prints.js` holds every print until
-    `skiaReady()`. `render.js loadArt` fetches a picture's bytes without Skia and decodes them when
-    it arrives (`whenSkia`), so three megabytes of CanvasKit and the pictures come down together.
-  - **The type comes face by face.** `initSkia({ defer: true })` awaits only Inter and Instrument
-    Serif (every stamp's type); `env.fonts.want(ids)` fetches a family when something needs it, and
-    `prints.js` won't print a design until its own face is in — a print is kept, so one made in the
-    fallback face would stay wrong. An envelope waits for every face (its direction picks any), so
-    Envelopes and Mixed ask for all of them. A face that fails to load is counted as here, so it
-    falls back instead of waiting for ever. Deferring is the lab's own: the other studio pages still
-    call `initSkia()` and get all twenty up front.
-  - **Pictures nearest the middle first,** `FETCH_AT_ONCE` (3) at a time in `prints.js`. Asking for
-    every one at once means they all land at the end and nothing prints until then.
-  - **The hosted board never loads what it doesn't show:** no bulk of small images at startup (a
-    thumbnail fetches its own, in `useThumb`), and the 1600 px image only when a stamp is open (the
-    stage and Download), never for the board.
-  - `studio/vercel.json` caches `/assets/*` for a year (Vite hashes their names), CanvasKit for a
-    week and the art for a day: a second visit is about a second, cold.
-  - The numbers, over a 9 Mbit line (`node studio/scripts/board-perf.mjs 4g`, which serves
-    `dist-host` as Vercel does and drives Chrome headless; `warm` for a second visit, a URL for the
-    hosted one):
-    board on screen 5.4 s → 0.6 s, every stamp in view printed 8.9 s → 6.0 s, 9.7 MB → 6.1 MB.
-    What's left is mostly CanvasKit itself (2.9 MB, and `bin/full` is only 0.3 MB more than `bin`).
 
 ## Sharing it: a published update, never the dev-server QR
 

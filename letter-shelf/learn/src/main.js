@@ -9,6 +9,7 @@ import { mountPaper } from './figures/paper.js'
 import { mountPrint } from './figures/print.js'
 import { mountFlap, mountFold, mountStack } from './figures/geometry.js'
 import { mountTimeline } from './figures/timeline.js'
+import { initControls } from './controls.js'
 
 const on = (sel, fn) => {
   const el = document.querySelector(sel)
@@ -21,6 +22,7 @@ const on = (sel, fn) => {
 }
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches
 
+initControls()
 on('#lab-fold', mountFold)
 on('#lab-paper', mountPaper)
 on('#lab-flap', mountFlap)

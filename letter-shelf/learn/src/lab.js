@@ -46,12 +46,30 @@ export function tog(el, fn) {
 }
 
 /** A .ctl slider: fn(value) as it moves; its readout formatted by fmt. */
+// A slider row, as DialKit draws one: the whole row is the track, filled up to a short handle,
+// its label inside on the left and its value on the right. The native range input stays on top,
+// invisible, so pointer, keyboard and screen readers work as they always do. A range that runs
+// through zero (min < 0 < max) fills from the middle.
 export function slider(el, fn, fmt = (v) => v.toFixed(2)) {
   const input = el.querySelector('input')
   const out = el.querySelector('b')
+  const min = Number(input.min || 0)
+  const max = Number(input.max || 1)
+  if (!el.querySelector('.ctl-fill')) {
+    const fill = document.createElement('i')
+    fill.className = 'ctl-fill'
+    const handle = document.createElement('i')
+    handle.className = 'ctl-handle'
+    const marks = document.createElement('i')
+    marks.className = 'ctl-marks'
+    for (let k = 1; k < 10; k++) marks.appendChild(document.createElement('i')).style.left = `${k * 10}%`
+    el.prepend(fill, marks, handle)
+    if (min < 0 && max > 0) el.dataset.origin = String((0 - min) / (max - min))
+  }
   const show = () => {
     const v = Number(input.value)
     if (out) out.textContent = fmt(v)
+    el.style.setProperty('--t', String((v - min) / Math.max(1e-9, max - min)))
     return v
   }
   input.addEventListener('input', () => fn(show()))

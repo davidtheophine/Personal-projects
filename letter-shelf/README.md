@@ -118,10 +118,8 @@ bar switches between two views:
       turns are Upright, Outward, Along and Tossed, and envelopes stand upright until he turns them.
     - A turn is never more than 90°: a stamp is turned the other way along its line rather than
       upside down.
-    - **Nothing reaches the next.** Each stamp is fitted into the room its own seed has — how far
-      its nearest neighbour is — and, turned, by the extent it covers turned that way, so a square,
-      an oval or a turned envelope shrinks to fit rather than sticking out. Tight dials pack the
-      field; they never make stamps touch.
+    - In the round arrangements a stamp is fitted by its diagonal, so turned any way it can't reach
+      the next.
     - **Masonry** is a Pinterest-like wall without end. Its columns are of different widths, some
       far wider (their stamps far bigger), each stamp at its own shape. It deals row by row, so no
       stamp sits beside a copy of itself. It lies flat: the one in focus grows in its slot and the
@@ -135,8 +133,7 @@ bar switches between two views:
     - Drag 1:1 and throw: it glides, only slowing, and lands with a stamp dead centre.
     - Two fingers slide it; pinch or ⌘-scroll zooms (0.12–2×).
     - The arrows step to the next stamp that way, Enter opens, Home goes back to the middle, and
-      P hides the panel — so does the chevron on the seam between the field and the panel, which
-      turns round to bring it back.
+      P hides the panel.
   - **What's on it:** All, Works or Saved; and Stamps, Envelopes (each stamp on its sender's
     envelope, in the envelopes the panel picks) or Mixed (every stamp both ways, never beside its
     own envelope). No stamp sits beside a copy of itself or another print of its work.
