@@ -1,0 +1,23 @@
+/* Round 2's shared parts: structure only. A direction sets the look through these variables on its Phone's root:
+   --sheet-bg, --sheet-radius, --sheet-shadow, --scrim, --grabber, --pull-grabber */
+
+.status { position: absolute; left: 0; right: 0; top: 0; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 6px 32px 0 44px; box-sizing: border-box; z-index: 3; pointer-events: none; }
+.clock { font: 600 17px/22px -apple-system, "SF Pro Text", "Inter", system-ui, sans-serif; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.icons { display: inline-flex; align-items: center; gap: 6px; }
+
+.indicator { position: absolute; left: 50%; bottom: 8px; width: 139px; height: 5px; margin-left: -69.5px; border-radius: 3px; z-index: 6; pointer-events: none; }
+
+.sheetLayer { position: absolute; inset: 0; z-index: 4; overflow: hidden; }
+.scrim { position: absolute; inset: 0; background: var(--scrim, rgb(0 0 0 / 22%)); }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; max-height: calc(100% - 64px); display: flex; flex-direction: column; box-sizing: border-box; padding-bottom: 34px; background: var(--sheet-bg, #fff); border-radius: var(--sheet-radius, 32px) var(--sheet-radius, 32px) 0 0; box-shadow: var(--sheet-shadow, 0 -1px 0 rgb(0 0 0 / 4%), 0 -12px 40px rgb(0 0 0 / 10%)); overflow: hidden; touch-action: none; }
+.full { top: 0; max-height: none; border-radius: 0; padding-bottom: 0; }
+.grab { flex: none; height: 28px; display: grid; place-items: center; cursor: grab; touch-action: none; }
+.full .grab { position: absolute; top: 54px; left: 0; right: 0; z-index: 2; }
+.grabber { width: 36px; height: 5px; border-radius: 3px; background: var(--grabber, rgb(0 0 0 / 16%)); }
+
+.pull { position: relative; display: flex; flex-direction: column; align-items: stretch; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; outline: none; }
+.pull[aria-disabled] { cursor: default; }
+.pull:focus-visible { box-shadow: inset 0 0 0 2px var(--focus, #0d99ff); }
+.pullGrabber { align-self: center; width: 36px; height: 5px; margin: 8px 0 6px; border-radius: 3px; background: var(--pull-grabber, rgb(0 0 0 / 16%)); }
+
+.shot { position: relative; width: 402px; height: 874px; overflow: hidden; }

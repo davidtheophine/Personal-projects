@@ -1,0 +1,88 @@
+/* A coffee: its page over the whole phone (z 5), Inter Medium and Regular, white in three strengths */
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  z-index: 5;
+  color: #fff;
+}
+.back {
+  position: absolute;
+  left: 16px;
+  top: 12px;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  z-index: 1;
+}
+.back svg { display: block; }
+/* the mark, the words, the taste: one column shared out from the mark's top to just over the bar */
+.column {
+  position: absolute;
+  left: 16px;
+  width: 370px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.mark { flex: none; }
+.text { display: flex; flex-direction: column; }
+.name {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.from, .notes {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.from { color: rgb(255 255 255 / 56%); white-space: nowrap; }
+.name + .from { margin-top: 6px; }
+.notes { margin-top: 12px; color: rgb(255 255 255 / 38%); }
+.note {
+  font: inherit;
+  color: rgb(255 255 255 / 56%);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.note[data-on] { color: #fff; }
+
+/* the taste, quietly: five rows, a hairline track each, filled in white to its value */
+.taste { display: flex; flex-direction: column; gap: 10px; }
+.measure {
+  display: grid;
+  grid-template-columns: 96px 1fr 72px;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+}
+.mName { color: rgb(255 255 255 / 56%); }
+.mWord { color: #fff; text-align: right; }
+.track { position: relative; height: 2px; border-radius: 1px; background: rgb(255 255 255 / 14%); }
+.track i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 1px; background: #fff; }
+
+/* the frames: nine coffees on white and on black */
+.nine { display: flex; height: 100%; }
+.panel {
+  display: grid;
+  box-sizing: border-box;
+  height: 100%;
+  align-content: start;
+  background: #fff;
+  color: #111113;
+  font: 400 13px/18px "Inter", system-ui, sans-serif;
+}
+.panel[data-dark] { background: #000; color: #fff; }
+.cell { display: flex; flex-direction: column; gap: 8px; }
+.cap { height: 18px; white-space: nowrap; }
+.cap i { font-style: normal; color: rgb(17 17 19 / 56%); }
+.panel[data-dark] .cap i { color: rgb(255 255 255 / 56%); }

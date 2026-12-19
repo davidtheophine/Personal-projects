@@ -1,0 +1,35 @@
+/* The machine's display, closed in: white on its own black, left-aligned like the photo's list, a touch above the
+   middle. Inter Medium and Regular; the words it needs set big, the rest in the detail size */
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0 24px 18px;
+  box-sizing: border-box;
+  color: #fff;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.part {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 10px;
+}
+.word {
+  font-size: 40px;
+  line-height: 44px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.left {
+  margin-top: 8px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.6);
+  text-wrap: balance;
+}

@@ -1,0 +1,70 @@
+/* The board frames around the mark: the same type as the shared trio (Inter, one ink in three strengths) */
+.form { display: flex; flex-direction: column; height: 100%; font: 400 15px/20px "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; color: #111113; letter-spacing: -0.006em; }
+.band { flex: 1; display: flex; gap: 48px; padding: 48px; background: #fff; }
+.band[data-dark] { background: #000; color: #fff; }
+.col { display: flex; flex-direction: column; gap: 20px; width: 354px; }
+.words { display: flex; flex-direction: column; gap: 2px; }
+.words b { font: 600 17px/22px "Inter", system-ui, sans-serif; letter-spacing: -0.012em; }
+.dim { color: rgb(17 17 19 / 60%); font-size: 13px; line-height: 18px; }
+.band[data-dark] .dim { color: rgb(255 255 255 / 62%); }
+.figure { margin-top: 6px; }
+
+/* the system: specimens at 1×, each with Figma's inspector line under it */
+.system { display: flex; flex-direction: column; gap: 40px; padding: 48px; height: 100%; box-sizing: border-box; font: 400 13px/18px "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; color: #111113; letter-spacing: -0.006em; }
+.specimens { flex: none; display: flex; gap: 24px; align-items: stretch; }
+.specimen { display: flex; flex-direction: column; border-radius: 12px; overflow: hidden; box-shadow: inset 0 0 0 1px #ececec; }
+.stage { position: relative; flex: 1; display: flex; flex-direction: column; gap: 20px; padding: 20px 20px 24px; min-height: 330px; box-sizing: border-box; }
+.stageTitle { font-weight: 600; font-size: 13px; line-height: 18px; color: #111113; }
+.specimen .dim, .system .dim { color: rgb(17 17 19 / 60%); }
+
+.familyGrid { display: flex; gap: 28px; align-items: flex-start; }
+.families { display: flex; flex-direction: column; gap: 8px; }
+.family { display: flex; align-items: center; gap: 6px; }
+.swatch { display: block; width: 6px; height: 26px; border-radius: 3px; flex: none; }
+.chip { display: grid; place-items: center; width: 18px; height: 34px; border-radius: 6px; background: #000; flex: none; }
+.famWords { display: flex; flex-direction: column; margin-left: 6px; }
+.famWords b { font-weight: 600; line-height: 16px; }
+.famWords .dim { font-size: 11px; line-height: 14px; }
+.bundle { display: flex; gap: 14px; align-items: flex-end; padding-top: 4px; }
+.bundleRods { position: relative; flex: none; }
+.bundleRods i { position: absolute; top: 0; display: block; }
+.shares { display: flex; flex-direction: column; gap: 10px; }
+.shares > div { display: flex; flex-direction: column; }
+.shares .dim { font-size: 11px; line-height: 14px; }
+
+.shape { display: flex; gap: 28px; align-items: center; }
+.oneFader { position: relative; flex: none; }
+.oneFader .end { position: absolute; left: 0; right: 0; text-align: center; line-height: 16px; }
+.oneFader .rail { position: absolute; left: 34.5px; width: 1px; background: rgb(17 17 19 / 13%); display: block; }
+.oneFader .rod { position: absolute; display: block; }
+.oneFader .value { position: absolute; left: 62px; font-size: 11px; line-height: 16px; color: #0d99ff; font-variant-numeric: tabular-nums; }
+.ends { display: flex; flex-direction: column; gap: 10px; }
+.ends > div { display: flex; flex-direction: column; }
+.ends .dim { font-size: 11px; line-height: 14px; }
+
+.roasts { display: flex; flex-direction: column; gap: 0; margin: 0 -20px; }
+.roastRow { display: flex; justify-content: space-between; padding: 16px 20px; }
+.roastRow[data-dark] { background: #000; color: #fff; }
+.roastRow[data-dark] .roastName { color: #fff; }
+.roastRow[data-dark] .hex { color: rgb(255 255 255 / 55%); }
+.roast { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px; }
+.depthSlot { position: relative; display: block; flex: none; margin-bottom: 4px; }
+.depthSlot i { position: absolute; display: block; }
+.roastName { font-size: 11px; line-height: 14px; white-space: nowrap; }
+.hex { font-size: 11px; line-height: 14px; color: rgb(17 17 19 / 50%); font-variant-numeric: tabular-nums; }
+
+.nineBlock { flex: none; display: flex; flex-direction: column; gap: 16px; border-radius: 12px; overflow: hidden; box-shadow: inset 0 0 0 1px #ececec; padding-top: 20px; }
+.nineBlock > .stageTitle { padding: 0 20px; }
+.nine { display: flex; gap: 15px; padding: 0 20px 20px; }
+.nineCell { display: flex; flex-direction: column; gap: 10px; width: 171px; }
+.nineWords { display: flex; flex-direction: column; }
+.nineWords b { font-weight: 600; }
+.nineWords .dim { font-size: 11px; line-height: 14px; }
+.rowPair { display: flex; gap: 8px; align-items: center; }
+.rowOnBlack { display: block; background: #000; border-radius: 12px; }
+
+/* motion */
+.motion { display: flex; gap: 24px; padding: 48px; height: 100%; box-sizing: border-box; }
+.motionCell { flex: 1; border-radius: 12px; overflow: hidden; box-shadow: inset 0 0 0 1px #ececec; display: flex; }
+.motionCell :global(.bd-motion-stage) { padding: 32px 0; }
+.motionCell[data-dark] :global(.bd-motion-stage) { background: #000; }

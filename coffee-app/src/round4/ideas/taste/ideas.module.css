@@ -1,0 +1,168 @@
+/* The taste key screens' two ideas. Inter Medium and Regular; white in three strengths on black (100 / 56 / 38), the
+   sheet's black ink in the same three on the pale sheet; colour only from the coffee. */
+
+.mark {
+  display: block;
+  overflow: visible;
+}
+.axisName {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* ---------- Say it ---------- */
+
+/* the back key on the sheet: the kit's lead pill (Home's, at its top left), the coffee's name in it as iOS labels a
+   back key with the page it returns to */
+.backWord {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 16px 0 10px;
+  font-size: 15px;
+  line-height: 20px;
+  color: #000;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.backWord svg {
+  opacity: 0.55;
+  flex: none;
+}
+
+/* the mark holds the sheet's middle, between the keys' row and the numbers at its foot; it follows the sheet's height */
+.sheetMark {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 56px;
+  bottom: 64px;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+/* the machine's numbers for it, at the sheet's foot, centred under the mark: the sheet's ink, the changes in full */
+.sheetLine {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 26px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  text-align: center;
+  color: rgb(0 0 0 / 56%);
+  text-wrap: balance;
+}
+.item {
+  white-space: nowrap;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+.keep {
+  white-space: nowrap;
+}
+.was {
+  color: rgb(0 0 0 / 38%);
+}
+.now {
+  color: #000;
+  font-weight: 500;
+}
+
+/* the round + at the sentence's end: his schedule key's shape (the sentence part's inKey), a plus in it */
+.plusKey.plusKey {
+  margin-left: 0.02em;
+}
+.plusKey svg {
+  transform: translate(-50%, -50%);
+}
+
+/* ---------- Before and after ---------- */
+
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  /* the words end where his sentence does: 37 over the bar */
+  padding-bottom: calc(874px - 799px + 37px);
+  box-sizing: border-box;
+}
+/* the mark and its key, centred in what the words leave (the words' own top margin keeps them clear) */
+.baTop {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px 0 8px;
+}
+.baMark {
+  align-self: center;
+}
+/* the key: same-size squares, as the coffee page's key has them, one line */
+.key {
+  margin: 24px 16px 0;
+  display: flex;
+  gap: 24px;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #fff;
+}
+.keyItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+.swatch {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex: none;
+}
+/* the outline's square: the same dashes as the line on the mark */
+.swatchLine {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex: none;
+  box-sizing: border-box;
+  border: 1.5px dashed rgb(255 255 255 / 85%);
+}
+/* the words sit where his sentence does: 37 over the bar */
+.baWords {
+  margin: 0 16px;
+  width: 370px;
+}
+.statement {
+  margin: 0 0 8px;
+  font-size: 40px;
+  line-height: normal;
+  font-weight: 500;
+  color: rgb(255 255 255 / 38%);
+}
+.on {
+  color: #fff;
+}
+.lead {
+  color: #fff;
+  white-space: nowrap;
+}
+.detail {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgb(255 255 255 / 56%);
+}

@@ -1,0 +1,151 @@
+/* The first run. His tokens only: Inter Medium (500) and Regular (400); white, white 56 % (a line of detail) and 38 %
+   (his dim words) on black; black, black 50 % and 20 % on the pale sheet and the card; the sheet's #f2f2f2. Yellow only
+   in the kit's Warning, on black. */
+
+.on {
+  color: #fff;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+.line {
+  display: block;
+}
+
+/* a line of detail under the statement: 17/24 Regular */
+.detail {
+  margin: 8px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+  text-wrap: pretty;
+}
+/* what's still needed, in the kit's yellow, under the detail */
+.warn {
+  margin-top: 12px;
+}
+
+/* the gauge's band, at the sheet's foot */
+.hero {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+
+/* ---------- the gauge (a copy of settings' care readout: see Gauge.tsx) ---------- */
+
+.gauge {
+  position: relative;
+  color: #000;
+}
+.readout {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.readName {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+}
+.readValue {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.readUnit {
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: rgba(0, 0, 0, 0.5);
+}
+.arc {
+  position: absolute;
+  left: 0;
+  bottom: 22px;
+  overflow: visible;
+}
+.arcNum {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- A card rises (pair-found) ---------- */
+
+/* a plain dark scrim over the sheet and its words: one flat fill, no glow, no gradient (tap it: not now) */
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: rgba(0, 0, 0, 0.64);
+  cursor: pointer;
+}
+/* the card and its bar travel together */
+.lift {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  pointer-events: none;
+}
+.lift > * {
+  pointer-events: auto;
+}
+/* his sheet's pale, risen from the foot: 8 in, top corners 40 (his sheet's free edge), bottom 16 (the phone's 24, 8 in) */
+.card {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  background: #f2f2f2;
+  color: #000;
+  border-radius: 40px 40px 16px 16px;
+  overflow: hidden;
+}
+.cardWords {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  text-align: center;
+}
+.cardTitle {
+  margin: 0;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.cardDetail {
+  margin: 4px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+}
+/* the kit's bar, laid in the card's width so its 16 px sides are the card's own (still at his 799) */
+.cardBar {
+  position: absolute;
+  top: 0;
+  left: 8px;
+  right: 8px;
+  height: 874px;
+  pointer-events: none;
+}
+.cardBar > * {
+  pointer-events: auto;
+}

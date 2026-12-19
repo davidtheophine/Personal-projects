@@ -1,0 +1,568 @@
+{
+  "note": "David's votes on the canvas: yes (✓, he likes it), no (✗, not for him), on a frame (<direction>/<frame>), a section of a direction's row (<direction>/section-<group>) or a whole direction (<direction>/direction). A frame's own vote wins over its section's, and a section's over its direction's. Claude Code reads this file when he says to do his votes; only the prototype writes it.",
+  "updatedAt": "2026-12-18T23:49:38.070Z",
+  "votes": {
+    "bold/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "bold",
+      "name": "Bold illustration (the whole direction)",
+      "at": "2026-12-18T19:49:28.598Z"
+    },
+    "home/brew-sheet": {
+      "vote": "no",
+      "scope": "frame",
+      "direction": "home",
+      "name": "Home accessory · Brew sheet",
+      "at": "2026-12-17T21:08:17.466Z",
+      "frame": "brew-sheet"
+    },
+    "home/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "home",
+      "name": "Home accessory (the whole direction)",
+      "at": "2026-12-18T22:56:06.179Z"
+    },
+    "instrument/direction": {
+      "vote": "yes",
+      "scope": "direction",
+      "direction": "instrument",
+      "name": "Instrument (the whole direction)",
+      "at": "2026-12-18T20:15:57.770Z"
+    },
+    "liquid/bag-cards": {
+      "vote": "yes",
+      "scope": "frame",
+      "direction": "liquid",
+      "name": "Taste you can see · Bag cards",
+      "at": "2026-12-17T21:15:28.560Z",
+      "frame": "bag-cards"
+    },
+    "liquid/brew-control": {
+      "vote": "no",
+      "scope": "frame",
+      "direction": "liquid",
+      "name": "Taste you can see · Brew control",
+      "at": "2026-12-17T21:14:37.727Z",
+      "frame": "brew-control"
+    },
+    "liquid/colour": {
+      "vote": "yes",
+      "scope": "frame",
+      "direction": "liquid",
+      "name": "Taste you can see · Colour",
+      "at": "2026-12-17T21:16:18.810Z",
+      "frame": "colour"
+    },
+    "liquid/section-controls": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "liquid",
+      "name": "Taste you can see · Controls (the whole section)",
+      "at": "2026-12-17T21:14:39.947Z",
+      "group": "Controls"
+    },
+    "liquid/section-screens": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "liquid",
+      "name": "Taste you can see · Screens (the whole section)",
+      "at": "2026-12-17T21:14:27.281Z",
+      "group": "Screens"
+    },
+    "night/home-ready": {
+      "vote": "yes",
+      "scope": "frame",
+      "direction": "night",
+      "name": "Night console · Home · Ready",
+      "at": "2026-12-17T21:34:16.699Z",
+      "frame": "home-ready"
+    },
+    "number/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "number",
+      "name": "The number (the whole direction)",
+      "at": "2026-12-18T22:56:25.141Z"
+    },
+    "objects/bag-cards": {
+      "vote": "yes",
+      "scope": "frame",
+      "direction": "objects",
+      "name": "Studio objects · Bag cards",
+      "at": "2026-12-17T21:19:53.029Z",
+      "frame": "bag-cards"
+    },
+    "objects/cups-control": {
+      "vote": "yes",
+      "scope": "frame",
+      "direction": "objects",
+      "name": "Studio objects · Cups",
+      "at": "2026-12-17T21:05:15.466Z",
+      "frame": "cups-control"
+    },
+    "objects/section-foundations": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "objects",
+      "name": "Studio objects · Foundations (the whole section)",
+      "at": "2026-12-17T21:07:50.633Z",
+      "group": "Foundations"
+    },
+    "objects/section-moments": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "objects",
+      "name": "Studio objects · Moments (the whole section)",
+      "at": "2026-12-17T21:07:46.432Z",
+      "group": "Moments"
+    },
+    "objects/section-screens": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "objects",
+      "name": "Studio objects · Screens (the whole section)",
+      "at": "2026-12-17T06:03:59.516Z",
+      "group": "Screens"
+    },
+    "player/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "player",
+      "name": "Now brewing (the whole direction)",
+      "at": "2026-12-18T21:52:13.459Z"
+    },
+    "poster/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "poster",
+      "name": "Poster fields (the whole direction)",
+      "at": "2026-12-18T22:56:11.341Z"
+    },
+    "r2-contour/home": {
+      "vote": "no",
+      "scope": "frame",
+      "direction": "r2-contour",
+      "name": "Coffee · Contour · On Home",
+      "at": "2026-12-18T02:35:11.199Z",
+      "frame": "home"
+    },
+    "r2-instrument/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "r2-instrument",
+      "name": "Instrument (the whole direction)",
+      "at": "2026-12-18T02:35:39.181Z"
+    },
+    "r2-lens/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "r2-lens",
+      "name": "Lens (the whole direction)",
+      "at": "2026-12-18T02:35:41.005Z"
+    },
+    "r2-map/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "r2-map",
+      "name": "Coffee · Map (the whole direction)",
+      "at": "2026-12-18T02:35:28.025Z"
+    },
+    "r2-night/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "r2-night",
+      "name": "Night (the whole direction)",
+      "at": "2026-12-18T02:35:42.841Z"
+    },
+    "r2-sliders/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "r2-sliders",
+      "name": "Coffee · Sliders (the whole direction)",
+      "at": "2026-12-18T20:16:36.082Z"
+    },
+    "r2-studio/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "r2-studio",
+      "name": "Studio (the whole direction)",
+      "at": "2026-12-18T00:49:35.501Z"
+    },
+    "r2-wheel/direction": {
+      "vote": "no",
+      "scope": "direction",
+      "direction": "r2-wheel",
+      "name": "Coffee · Wheel (the whole direction)",
+      "at": "2026-12-18T02:35:34.213Z"
+    },
+    "r3-sentence/big--cups-1": {
+      "vote": "no",
+      "scope": "frame",
+      "direction": "r3-sentence",
+      "name": "Sentence · Cups at 1",
+      "at": "2026-12-18T05:35:15.263Z",
+      "frame": "big--cups-1"
+    },
+    "r3-sentence/big--cups-8": {
+      "vote": "no",
+      "scope": "frame",
+      "direction": "r3-sentence",
+      "name": "Sentence · Cups at 8, steamed milk",
+      "at": "2026-12-18T05:35:16.840Z",
+      "frame": "big--cups-8"
+    },
+    "r3-sentence/section-wheel": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r3-sentence",
+      "name": "Sentence · Wheel (the whole section)",
+      "at": "2026-12-18T05:51:34.461Z",
+      "group": "Wheel"
+    },
+    "r3-sheet/dial--rest-rows": {
+      "vote": "yes",
+      "scope": "frame",
+      "direction": "r3-sheet",
+      "name": "Top sheet · The circles, drink by drink",
+      "at": "2026-12-18T05:01:09.215Z",
+      "frame": "dial--rest-rows"
+    },
+    "r3-sheet/section-dial": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r3-sheet",
+      "name": "Top sheet · Dial (the whole section)",
+      "at": "2026-12-18T05:56:50.654Z",
+      "group": "Dial"
+    },
+    "r3-sheet/section-named": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r3-sheet",
+      "name": "Top sheet · Named (the whole section)",
+      "at": "2026-12-18T05:00:49.298Z",
+      "group": "Named"
+    },
+    "r3-sheet/section-ruler": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r3-sheet",
+      "name": "Top sheet · Ruler (the whole section)",
+      "at": "2026-12-18T05:00:41.802Z",
+      "group": "Ruler"
+    },
+    "r3-sheet/section-vessel": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r3-sheet",
+      "name": "Top sheet · Vessel (the whole section)",
+      "at": "2026-12-18T04:58:48.752Z",
+      "group": "Vessel"
+    },
+    "r4-brew/section-brewing-rings-forming": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-brew",
+      "name": "Brewing · Brewing · Rings forming (the whole section)",
+      "at": "2026-12-18T23:12:06.591Z",
+      "group": "Brewing · Rings forming"
+    },
+    "r4-brew/section-brewing-ruler": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-brew",
+      "name": "Brewing · Brewing · Ruler (the whole section)",
+      "at": "2026-12-18T23:12:03.806Z",
+      "group": "Brewing · Ruler"
+    },
+    "r4-care/section-add-beans": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Add beans (the whole section)",
+      "at": "2026-12-18T23:49:25.346Z",
+      "group": "Add beans"
+    },
+    "r4-care/section-add-water-a-sheet-over-the-app": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Add water · A sheet over the app (the whole section)",
+      "at": "2026-12-18T23:49:09.393Z",
+      "group": "Add water · A sheet over the app"
+    },
+    "r4-care/section-add-water-said-in-words": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Add water · Said in words (the whole section)",
+      "at": "2026-12-18T23:49:23.833Z",
+      "group": "Add water · Said in words"
+    },
+    "r4-care/section-add-water-the-machine-on-the-sheet": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Add water · The machine on the sheet (the whole section)",
+      "at": "2026-12-18T23:49:04.855Z",
+      "group": "Add water · The machine on the sheet"
+    },
+    "r4-care/section-descale": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Descale (the whole section)",
+      "at": "2026-12-18T23:49:30.073Z",
+      "group": "Descale"
+    },
+    "r4-care/section-descaled": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Descaled (the whole section)",
+      "at": "2026-12-18T23:49:34.038Z",
+      "group": "Descaled"
+    },
+    "r4-care/section-descaling": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Descaling (the whole section)",
+      "at": "2026-12-18T23:49:31.930Z",
+      "group": "Descaling"
+    },
+    "r4-care/section-descaling-the-machine-on-the-sheet": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Descaling · The machine on the sheet (the whole section)",
+      "at": "2026-12-18T23:49:38.067Z",
+      "group": "Descaling · The machine on the sheet"
+    },
+    "r4-care/section-needs-care": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-care",
+      "name": "Care · Needs care (the whole section)",
+      "at": "2026-12-18T23:48:58.181Z",
+      "group": "Needs care"
+    },
+    "r4-coffees/section-a-coffee": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-coffees",
+      "name": "Coffees · A coffee (the whole section)",
+      "at": "2026-12-18T23:45:05.755Z",
+      "group": "A coffee"
+    },
+    "r4-coffees/section-library": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-coffees",
+      "name": "Coffees · Library (the whole section)",
+      "at": "2026-12-18T23:44:36.175Z",
+      "group": "Library"
+    },
+    "r4-coffees/section-the-coffees": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-coffees",
+      "name": "Coffees · The coffees (the whole section)",
+      "at": "2026-12-18T23:44:06.661Z",
+      "group": "The coffees"
+    },
+    "r4-coffees/section-tune-the-taste-five-rows": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-coffees",
+      "name": "Coffees · Tune the taste · Five rows (the whole section)",
+      "at": "2026-12-18T23:45:44.155Z",
+      "group": "Tune the taste · Five rows"
+    },
+    "r4-coffees/section-tune-the-taste-pull-the-shape": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-coffees",
+      "name": "Coffees · Tune the taste · Pull the shape (the whole section)",
+      "at": "2026-12-18T23:45:09.908Z",
+      "group": "Tune the taste · Pull the shape"
+    },
+    "r4-coffees/section-tune-the-taste-say-it": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-coffees",
+      "name": "Coffees · Tune the taste · Say it (the whole section)",
+      "at": "2026-12-18T23:45:41.956Z",
+      "group": "Tune the taste · Say it"
+    },
+    "r4-first-run/section-bring-it-close-a-card-rises": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-first-run",
+      "name": "First run · Bring it close · A card rises (the whole section)",
+      "at": "2026-12-18T22:54:23.466Z",
+      "group": "Bring it close · A card rises"
+    },
+    "r4-first-run/section-bring-it-close-machine-speaks": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-first-run",
+      "name": "First run · Bring it close · Machine speaks (the whole section)",
+      "at": "2026-12-18T22:54:29.396Z",
+      "group": "Bring it close · Machine speaks"
+    },
+    "r4-first-run/section-bring-it-close-same-shape-on-both": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-first-run",
+      "name": "First run · Bring it close · Same shape on both (the whole section)",
+      "at": "2026-12-18T23:05:53.276Z",
+      "group": "Bring it close · Same shape on both"
+    },
+    "r4-home/section-the-circles-open": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-home",
+      "name": "Home and the machine · The circles, open (the whole section)",
+      "at": "2026-12-18T23:10:53.579Z",
+      "group": "The circles, open"
+    },
+    "r4-lock/section-dynamic-island-ticket": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-lock",
+      "name": "Lock screen · Dynamic Island · Ticket (the whole section)",
+      "at": "2026-12-18T18:03:09.517Z",
+      "group": "Dynamic Island · Ticket"
+    },
+    "r4-lock/section-live-activity-stages": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-lock",
+      "name": "Lock screen · Live Activity · Stages (the whole section)",
+      "at": "2026-12-18T18:03:17.517Z",
+      "group": "Live Activity · Stages"
+    },
+    "r4-lock/section-live-activity-ticket": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-lock",
+      "name": "Lock screen · Live Activity · Ticket (the whole section)",
+      "at": "2026-12-18T18:03:22.789Z",
+      "group": "Live Activity · Ticket"
+    },
+    "r4-lock/section-notification": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-lock",
+      "name": "Lock screen · Notification (the whole section)",
+      "at": "2026-12-18T18:03:14.755Z",
+      "group": "Notification"
+    },
+    "r4-make/section-cups": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-make",
+      "name": "Make me… · Cups (the whole section)",
+      "at": "2026-12-18T23:11:38.234Z",
+      "group": "Cups"
+    },
+    "r4-make/section-drink": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-make",
+      "name": "Make me… · Drink (the whole section)",
+      "at": "2026-12-18T23:11:50.106Z",
+      "group": "Drink"
+    },
+    "r4-make/section-the-sentence": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-make",
+      "name": "Make me… · The sentence (the whole section)",
+      "at": "2026-12-18T23:11:31.832Z",
+      "group": "The sentence"
+    },
+    "r4-scan/direction": {
+      "vote": "yes",
+      "scope": "direction",
+      "direction": "r4-scan",
+      "name": "A new bag (the whole direction)",
+      "at": "2026-12-18T23:46:42.301Z"
+    },
+    "r4-schedule/section-when": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-schedule",
+      "name": "Schedule · When (the whole section)",
+      "at": "2026-12-18T23:17:57.141Z",
+      "group": "When"
+    },
+    "r4-schedule/section-with-a-time": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-schedule",
+      "name": "Schedule · With a time (the whole section)",
+      "at": "2026-12-18T23:18:07.041Z",
+      "group": "With a time"
+    },
+    "r4-schedule/section-your-brews-said-as-sentences": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-schedule",
+      "name": "Schedule · Your brews · Said as sentences (the whole section)",
+      "at": "2026-12-18T23:22:55.713Z",
+      "group": "Your brews · Said as sentences"
+    },
+    "r4-schedule/section-your-brews-the-week": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-schedule",
+      "name": "Schedule · Your brews · The week (the whole section)",
+      "at": "2026-12-18T23:22:41.557Z",
+      "group": "Your brews · The week"
+    },
+    "r4-settings/section-settings-a-sheet-over-the-app": {
+      "vote": "yes",
+      "scope": "section",
+      "direction": "r4-settings",
+      "name": "Settings · Settings · A sheet over the app (the whole section)",
+      "at": "2026-12-18T23:47:20.800Z",
+      "group": "Settings · A sheet over the app"
+    },
+    "r4-settings/section-settings-said-in-words": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-settings",
+      "name": "Settings · Settings · Said in words (the whole section)",
+      "at": "2026-12-18T23:47:14.139Z",
+      "group": "Settings · Said in words"
+    },
+    "r4-settings/section-the-machine": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-settings",
+      "name": "Settings · The machine (the whole section)",
+      "at": "2026-12-18T23:47:17.792Z",
+      "group": "The machine"
+    },
+    "r4-taste/section-recalibrated-said-on-the-machine": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-taste",
+      "name": "Taste check · Recalibrated · Said on the machine (the whole section)",
+      "at": "2026-12-18T23:14:52.823Z",
+      "group": "Recalibrated · Said on the machine"
+    },
+    "r4-taste/section-recalibrated-settings-and-reasons": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r4-taste",
+      "name": "Taste check · Recalibrated · Settings and reasons (the whole section)",
+      "at": "2026-12-18T23:14:59.390Z",
+      "group": "Recalibrated · Settings and reasons"
+    }
+  }
+}

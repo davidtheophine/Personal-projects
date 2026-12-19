@@ -1,0 +1,184 @@
+/* Night console: every selector here is scoped to this direction (a CSS module), so ten can live on one canvas */
+
+.root,
+.frame {
+  --g0: #000000;
+  --s1: #0b0b0b;
+  --s2: #121212;
+  --s3: #1a1a1a;
+  --s4: #242424;
+  --l1: #1f1f1f;
+  --l2: #333333;
+  --i1: #f2f2f2;
+  --i2: #a3a3a3;
+  --i3: #6b6b6b;
+  --i4: #3f3f3f;
+  --wl: #4c9bff;
+  --wb: #0d2240;
+  --fault: #f0524a;
+  --lip: inset 0 1px 0 rgba(255, 255, 255, 0.09), inset 0 -1px 0 rgba(0, 0, 0, 0.6), 0 1px 2px rgba(0, 0, 0, 0.8);
+  --lip-in: inset 0 2px 6px rgba(0, 0, 0, 0.8);
+  font-family: "Geist", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--i2);
+  -webkit-font-smoothing: antialiased;
+}
+.root, .root *, .frame, .frame * { box-sizing: border-box; }
+.root { position: absolute; inset: 0; background: var(--g0); overflow: hidden; }
+.frame { position: relative; width: 100%; height: 100%; background: var(--g0); overflow: hidden; }
+
+/* ---------------------------------------------------------------- type */
+.figureXl { font: 200 104px/96px "Geist", sans-serif; letter-spacing: -0.045em; color: var(--i1); font-variant-numeric: tabular-nums; margin-left: -5px; }
+.figureXl small { font-size: 17px; line-height: 1; font-weight: 400; letter-spacing: 0; color: var(--i3); margin-left: 8px; }
+.title { font: 400 36px/40px "Geist", sans-serif; letter-spacing: -0.03em; color: var(--i1); text-wrap: balance; margin: 0; }
+.heading { font: 500 20px/24px "Geist", sans-serif; letter-spacing: -0.015em; color: var(--i1); margin: 0; }
+.body { font: 400 15px/20px "Geist", sans-serif; color: var(--i2); margin: 0; }
+.label { font: 500 13px/16px "Geist", sans-serif; color: var(--i3); margin: 0; }
+.reading { font: 400 12px/16px "Geist Mono", monospace; color: var(--i3); margin: 0; }
+
+/* ---------------------------------------------------------------- status bar, home bar */
+.status { position: absolute; top: 0; left: 0; right: 0; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 6px 30px 0 46px; color: var(--i2); z-index: 30; pointer-events: none; }
+.statusTime { font: 600 17px/22px "Geist", sans-serif; letter-spacing: -0.01em; }
+.homeBar { position: absolute; left: 50%; bottom: 8px; width: 136px; height: 5px; margin-left: -68px; border-radius: 3px; background: var(--i3); z-index: 30; }
+
+/* ---------------------------------------------------------------- buttons */
+.pill { flex: 1; min-width: 0; height: 60px; border-radius: 30px; background: var(--i1); color: #000; font: 600 17px/20px "Geist", sans-serif; letter-spacing: -0.01em; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 24px; white-space: nowrap; transition: background-color 0.09s; }
+.pill:active, .pill[data-pressed] { background: #d4d4d4; }
+.pill[data-disabled] { background: var(--s3); color: var(--i4); box-shadow: var(--lip); cursor: not-allowed; }
+.pill[data-disabled]:active { background: var(--s3); }
+
+.round { flex: none; position: relative; border-radius: 50%; background: var(--s3); color: var(--i2); display: grid; place-items: center; box-shadow: var(--lip); transition: background-color 0.09s, box-shadow 0.09s; }
+.round:active, .round[data-pressed] { background: var(--s2); box-shadow: var(--lip-in); }
+.round[data-active] { color: var(--i1); }
+.roundDot { position: absolute; bottom: 9px; left: 50%; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--i1); }
+
+.darkPill { height: 52px; border-radius: 26px; padding: 0 22px; background: var(--s3); color: var(--i2); box-shadow: var(--lip); font: 500 15px/20px "Geist", sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 10px; white-space: nowrap; transition: background-color 0.09s, box-shadow 0.09s, color 0.09s; }
+.darkPill:active, .darkPill[data-pressed] { background: var(--s2); box-shadow: var(--lip-in); }
+.darkPill[data-picked] { background: var(--s4); color: var(--i1); }
+.stopMark { width: 10px; height: 10px; border-radius: 2px; background: currentColor; }
+
+.seg { display: flex; height: 44px; padding: 4px; border-radius: 14px; background: var(--s2); }
+.segOpt { position: relative; flex: 1; border-radius: 10px; color: var(--i3); font: 500 15px/20px "Geist", sans-serif; }
+.segOpt[data-on] { color: var(--i1); }
+.segThumb { position: absolute; inset: 0; border-radius: 10px; background: var(--s4); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06); }
+.segLabel { position: relative; }
+
+/* ---------------------------------------------------------------- edges (progressive blur) */
+.edge { position: absolute; left: 0; right: 0; z-index: 20; pointer-events: none; }
+.edge[data-side="top"] { top: 0; }
+.edge[data-side="bottom"] { bottom: 0; }
+.edgeLayer, .edgeTint { position: absolute; inset: 0; }
+
+/* ---------------------------------------------------------------- plan view */
+.plan { display: block; overflow: visible; }
+.zone { cursor: pointer; outline: none; }
+.zoneFill { transition: fill 0.12s; }
+.zone:active .zoneFill { fill: var(--s4); }
+.zone:focus-visible .zoneFill { fill: var(--s4); }
+.svLabel { font: 500 13px "Geist", sans-serif; fill: var(--i3); }
+.svValue { font: 500 20px "Geist", sans-serif; letter-spacing: -0.015em; fill: var(--i1); font-variant-numeric: tabular-nums; }
+.svAside { font: 400 13px "Geist", sans-serif; letter-spacing: 0; fill: var(--i2); }
+.svAsideStrong { font: 500 15px "Geist", sans-serif; fill: var(--i2); }
+.svReading { font: 400 12px "Geist Mono", monospace; fill: var(--i3); }
+
+/* ---------------------------------------------------------------- cups ring, taste ruler */
+.ring { display: block; touch-action: none; cursor: pointer; outline: none; }
+.ringNum { font: 500 12px "Geist Mono", monospace; }
+.ringFigure { font: 200 72px "Geist", sans-serif; letter-spacing: -0.04em; fill: var(--i1); font-variant-numeric: tabular-nums; }
+.ringUnit { font: 400 12px "Geist Mono", monospace; fill: var(--i3); }
+.ruler { display: block; touch-action: none; cursor: ew-resize; outline: none; }
+.rulerEnds { display: flex; justify-content: space-between; font: 500 13px/16px "Geist", sans-serif; color: var(--i3); padding: 0 4px; }
+
+/* ---------------------------------------------------------------- the phone: home */
+.home { position: absolute; inset: 0; transform-origin: 50% 0; }
+.scroll { position: absolute; inset: 0; overflow-y: auto; scrollbar-width: none; padding: 70px 0 180px; }
+.scroll::-webkit-scrollbar { display: none; }
+.readout { padding: 0 20px; min-height: 148px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; }
+.readoutTop { display: flex; align-items: center; gap: 8px; }
+.conn { width: 6px; height: 6px; border-radius: 50%; background: var(--i2); }
+.diagram { display: flex; justify-content: center; margin-top: 18px; }
+.details { margin: 36px 20px 0; }
+.detailsHead { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 12px; }
+.row { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-top: 1px solid var(--l1); font: 400 15px/20px "Geist", sans-serif; }
+.row > span:first-child { color: var(--i3); flex: none; }
+.row > span:last-child { color: var(--i2); text-align: right; }
+.cells { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--l1); border-bottom: 1px solid var(--l1); margin-top: 0; }
+.cell { padding: 14px 0 12px; display: flex; flex-direction: column; gap: 4px; }
+.cell + .cell { padding-left: 14px; border-left: 1px solid var(--l1); }
+.cellValue { font: 400 17px/22px "Geist Mono", monospace; color: var(--i2); }
+
+.foot { position: absolute; left: 20px; right: 20px; bottom: 34px; z-index: 25; display: flex; flex-direction: column; gap: 16px; }
+.bar { display: flex; align-items: center; gap: 12px; }
+.barCentre { display: flex; justify-content: center; }
+.reason { display: flex; align-items: center; justify-content: center; gap: 8px; font: 500 15px/20px "Geist", sans-serif; color: var(--i1); }
+.reason svg { color: var(--wl); flex: none; }
+.check { display: flex; flex-direction: column; gap: 14px; }
+.checkRow { display: flex; gap: 8px; }
+.checkRow > * { flex: 1; padding: 0 8px; }
+
+/* ---------------------------------------------------------------- the sheet */
+.scrim { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.35); z-index: 35; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; top: 164px; z-index: 40; background: var(--s1); border-radius: 36px 36px 0 0; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06); display: flex; flex-direction: column; padding: 0 20px 34px; }
+.grabber { width: 36px; height: 5px; border-radius: 3px; background: var(--i4); margin: 8px auto 7px; flex: none; }
+.sheetHead { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; min-height: 56px; }
+.sheetHead > div { display: flex; flex-direction: column; gap: 4px; padding-top: 4px; min-width: 0; }
+.sheetRing { display: flex; justify-content: center; margin: 18px 0 14px; }
+.taste { display: flex; flex-direction: column; gap: 6px; }
+.tasteHead { display: flex; justify-content: space-between; align-items: baseline; }
+.sheetReading { text-align: center; margin: 18px 0 0; }
+.sheetFoot { margin-top: auto; display: flex; flex-direction: column; gap: 14px; }
+
+/* ---------------------------------------------------------------- board frames */
+.frame :global(.bd-spec) { background: transparent; border-top: none; color: var(--i3); padding: 10px 0 0; justify-content: center; text-align: center; }
+.frame :global(.bd-spec-title) { color: var(--i2); }
+.frame :global(.bd-spec-figma) { color: #6f9fd6; }
+.frame :global(.bd-motion) { height: 100%; }
+.frame :global(.bd-motion) :global(.bd-spec) { padding: 10px 12px 14px; }
+.states { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 48px; padding: 32px; }
+.grid2 { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; align-content: center; justify-items: center; gap: 44px 56px; padding: 32px; }
+.state { display: flex; flex-direction: column; align-items: center; }
+.stateBody { display: flex; align-items: center; justify-content: center; }
+.barDemo { width: 362px; display: flex; flex-direction: column; gap: 16px; }
+
+.bag { width: 300px; min-height: 220px; border-radius: 24px; background: var(--s2); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05); padding: 20px; display: flex; flex-direction: column; gap: 6px; }
+.bagTop { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.swatch { flex: none; width: 16px; height: 22px; border-radius: 3px; margin-top: 4px; }
+.bagFoot { margin-top: auto; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; }
+.dots { display: inline-flex; gap: 4px; margin-right: 8px; vertical-align: 1px; }
+.dots i { width: 6px; height: 6px; border-radius: 50%; border: 1px solid var(--i3); }
+.dots i[data-on] { background: var(--i2); border-color: var(--i2); }
+.dial { font: 500 13px/16px "Geist", sans-serif; color: var(--i2); display: inline-flex; align-items: center; }
+
+.panel { width: 290px; height: 420px; border-radius: 32px; background: var(--g0); border: 1px solid var(--l1); position: relative; display: flex; flex-direction: column; align-items: center; padding: 28px 24px 24px; gap: 8px; text-align: center; overflow: hidden; }
+.panelFoot { margin-top: auto; width: 100%; display: flex; justify-content: center; }
+
+.lock { position: relative; width: 402px; height: 420px; background: #060606; border-radius: 40px; overflow: hidden; display: flex; flex-direction: column; align-items: center; padding-top: 40px; }
+.lockDate { font: 500 17px/22px "Geist", sans-serif; color: var(--i3); }
+.lockTime { font: 200 96px/96px "Geist", sans-serif; letter-spacing: -0.04em; color: var(--i2); margin-top: 2px; }
+.la { margin-top: 28px; width: 370px; border-radius: 24px; background: rgba(28, 28, 28, 0.72); backdrop-filter: blur(30px); padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 14px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05); }
+.laTop { display: flex; align-items: center; gap: 14px; }
+.laFigure { font: 200 48px/44px "Geist", sans-serif; letter-spacing: -0.04em; color: var(--i1); }
+.laText { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.stages { display: flex; gap: 3px; }
+.stage { height: 4px; border-radius: 2px; background: var(--s4); overflow: hidden; }
+.stageFill { display: block; height: 100%; }
+.island { height: 37px; border-radius: 19px; background: #000; display: flex; align-items: center; justify-content: space-between; padding: 0 12px 0 8px; gap: 10px; border: 1px solid var(--l1); }
+.islandBig { width: 370px; border-radius: 44px; background: #000; padding: 18px 22px 20px; display: flex; flex-direction: column; gap: 14px; border: 1px solid var(--l1); }
+
+.icon { border-radius: 22.37%; background: #000; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08); display: grid; place-items: center; }
+
+.spec { display: flex; flex-direction: column; gap: 6px; }
+.typeRow { display: grid; grid-template-columns: 250px 1fr; align-items: baseline; gap: 24px; padding: 18px 0; border-top: 1px solid var(--l1); }
+.typeRow:first-child { border-top: none; }
+
+.swatches { display: flex; gap: 2px; }
+.sw { width: 72px; height: 96px; display: flex; flex-direction: column; justify-content: flex-end; padding: 8px; gap: 2px; }
+
+.matTile { width: 200px; height: 220px; border-radius: 20px; background: var(--g0); border: 1px solid var(--l1); position: relative; overflow: hidden; display: grid; place-items: center; }
+.matList { position: absolute; inset: 0; padding: 18px 16px; display: flex; flex-direction: column; gap: 10px; }
+.matList span { height: 12px; border-radius: 6px; background: var(--s4); }
+.matList span:nth-child(3n) { background: var(--i3); width: 60%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pill, .round, .darkPill, .zoneFill { transition: none; }
+}

@@ -1,0 +1,118 @@
+/* A coffee's page: over the whole phone with no sheet. Inter Medium and Regular, white in three strengths
+   (100 %, 56 %, 38 %); the only colour is the coffee's, in its rings and its key's squares. */
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  color: #fff;
+}
+/* under the title (kit PageTitle at 118, 26/32): the roaster and where it's from, 17/24 at 56 % */
+.sub {
+  position: absolute;
+  top: 150px;
+  left: 16px;
+  right: 16px;
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+  white-space: nowrap;
+}
+/* between the title and the bar: the drawing and its key centred in the room the words leave */
+.column {
+  position: absolute;
+  top: 174px;
+  bottom: calc(874px - 799px + 28px);
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+}
+.drawing {
+  margin: auto 0;
+}
+
+/* the key: same-size squares (12, corners 2), each with its family and its notes, rim to core */
+.key {
+  display: grid;
+  grid-template-columns: 12px max-content 1fr;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 12px 16px 0;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+}
+.keyRow {
+  display: contents;
+}
+.family {
+  padding-right: 14px;
+}
+.swatch {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex: none;
+}
+.family {
+  color: #fff;
+  white-space: nowrap;
+}
+.notes {
+  color: rgba(255, 255, 255, 0.56);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* the words, anchored above the bar (28 over it) */
+.words {
+  flex: none;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+}
+.from,
+.taste {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.from {
+  color: rgba(255, 255, 255, 0.56);
+  white-space: nowrap;
+}
+.taste {
+  margin-top: 12px;
+  color: #fff;
+  text-wrap: balance;
+}
+
+/* the frame: the nine on black */
+.nine {
+  display: grid;
+  box-sizing: border-box;
+  height: 100%;
+  background: #000;
+  color: #fff;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.cell {
+  display: flex;
+  flex-direction: column;
+}
+.cell .key {
+  margin-top: 4px;
+}
+.cellName {
+  padding: 0 16px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+  margin-top: 4px;
+}

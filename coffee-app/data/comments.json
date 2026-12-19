@@ -1,0 +1,2146 @@
+{
+  "note": "David's comments on this prototype, oldest first. Each names its version (tab), its screen (page, pageTitle), the picks it was left on (version, versionLabel) and what it's pinned to (anchor: the element's path from the screen, its tag and its words). Open ones have no resolved: true. Claude Code reads this file when he says to do his comments; only the prototype writes it.",
+  "updatedAt": "2026-12-19T01:22:55.578Z",
+  "comments": [
+    {
+      "id": "mxs1scebj0tq7",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(2) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > button:nth-child(2)",
+        "tag": "button",
+        "text": "Now",
+        "cls": "_segOn_y2znx_111",
+        "fx": 0.4334924172068682,
+        "fy": 0.3432855191407084,
+        "px": 0.47164948453608246,
+        "py": 0.6181818181818182
+      },
+      "text": "the padding here is wrong",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797541482179,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs1tmzij7wzm",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(3)",
+        "tag": "div",
+        "text": "",
+        "cls": "_tasteThumb_y2znx_103",
+        "fx": 0.4378664568703852,
+        "fy": 0.614150484533726,
+        "px": 0.22293814432989692,
+        "py": 0.4284090909090909
+      },
+      "text": "I think this handle might be a tad bit too shiny",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797541542558,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs1ufyl2cjp1",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(4) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(5)",
+        "tag": "div",
+        "text": "Pour 2 of 4 · Hambela Natural2:48left",
+        "cls": "_la_53j1o_54",
+        "fx": 0.6714378376668064,
+        "fy": 0.06652715064438612,
+        "px": 0.6436855670103093,
+        "py": 0.39090909090909093
+      },
+      "text": "I like this kind of live activity",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797541580109,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs1vnrgwwcmt",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > img:nth-child(1)",
+        "tag": "img",
+        "text": "",
+        "cls": "_pairMachine_53j1o_42",
+        "fx": 0.8673020527859238,
+        "fy": 0.43213919821246893,
+        "px": 0.42847938144329895,
+        "py": 0.36022727272727273
+      },
+      "text": "I think these machines might be a bit too skeomorphic",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797541636876,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs1vzolhsi4w",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(4) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3)",
+        "tag": "div",
+        "text": "Too brightJust rightToo rich",
+        "cls": "_checkOpts_y2znx_117",
+        "fx": 0.3181428126008846,
+        "fy": 0.1908298836884847,
+        "px": 0.46649484536082475,
+        "py": 0.4647727272727273
+      },
+      "text": "I like this button style",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797541652325,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs1xeqthg92m",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(1)",
+        "tag": "div",
+        "text": "9:41OndoKitchenscan a bagGeishaKite Hill CoffeeJasmine, berg",
+        "cls": "cv-section",
+        "fx": 0.5815672490401265,
+        "fy": 0.060111515249498565,
+        "px": 0.5631443298969072,
+        "py": 0.2556818181818182
+      },
+      "text": "too busy and too many things per screen",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797541718501,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs22s8rp8qj1",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "No. 1/3Dialed inGeishaKite Hill Coffee01OriginBoquete, Panam",
+        "cls": "_scope_1nbt1_3 _frame_1nbt1_167",
+        "fx": 0.3353716825332356,
+        "fy": 0.0335310937586425,
+        "px": 0.4948453608247423,
+        "py": 0.30454545454545456
+      },
+      "text": "I think these kind of cards are interesting. However, I think its poorly executed. I think we can develop a form of visualization that can better represent this information without just listing them out",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797541969275,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs23h0pat16e",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(4) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "2:48Wednesday, December 169:41Geisha2 cups · Pour 2 of 42:48",
+        "cls": "_scope_1nbt1_3",
+        "fx": 0.4708459558668411,
+        "fy": 0.6430637939055595,
+        "px": 0.3292525773195876,
+        "py": 0.4602272727272727
+      },
+      "text": "I like this ticket kind of design",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542001385,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2444h758z7",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(5) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1)",
+        "tag": "div",
+        "text": "",
+        "cls": "_chip_1nbt1_69",
+        "fx": 0.7396377506900269,
+        "fy": 0.7247917741578831,
+        "px": 0.485180412371134,
+        "py": 0.49772727272727274
+      },
+      "text": "I want to stay away from dither as a whole",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542031329,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs29sxzo3r36",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(9) > div:nth-child(5) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "table#EDEDEDsheet#FFFFFFink/1#141414ink/2#5E5E5Eink/3#969696",
+        "cls": "_board_p2eib_4 _surface_jbb6p_2 _colour_jbb6p_80",
+        "fx": 0.1422615864707944,
+        "fy": 0.4015633953573861,
+        "px": 0.27448453608247425,
+        "py": 0.30227272727272725
+      },
+      "text": "This kind of visualization is really interesting but lets make it less coffee looking. I think it might make sense to come up with a visualization that looks a lot like this in some way but represents the coffee better.",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542296775,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2akmz9yv9y",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(9) > div:nth-child(1)",
+        "tag": "div",
+        "text": "9:41OndoKitchenGeishaKite Hill Coffee · Panama, washedJasmin",
+        "cls": "cv-section",
+        "fx": 0.35972595715070793,
+        "fy": 0.6387486804709703,
+        "px": 0.2860824742268041,
+        "py": 0.5806818181818182
+      },
+      "text": "I like this style but this makes the whole app more of a coffee discovery app rather than a coffee machine management app",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542332667,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2b3pheowf5",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(10) > div:nth-child(1)",
+        "tag": "div",
+        "text": "9:41KitchenOndoReady when you are.Geisha from Kite Hill Coff",
+        "cls": "cv-section",
+        "fx": 0.45419101969641873,
+        "fy": 0.6796879193511183,
+        "px": 0.4181701030927835,
+        "py": 0.6522727272727272
+      },
+      "text": "I dislike this style",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542357381,
+      "replies": [
+        {
+          "id": "mxs2beal4naao",
+          "text": "never suggest this again",
+          "author": {
+            "name": "David"
+          },
+          "createdAt": 1797542371101
+        }
+      ],
+      "resolved": true
+    },
+    {
+      "id": "mxs2e0sjxqitu",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "GeishaKite Hill Coffee · PanamaJasmine, Bergamot, White peac",
+        "cls": "_kit_y2znx_5 _row_53j1o_2",
+        "fx": 0.23022892688583094,
+        "fy": 0.03086987794853922,
+        "px": 0.40335051546391754,
+        "py": 0.5340909090909091
+      },
+      "text": "I love this idea. However, maybe we can change the bags to looks less like it was generated, at the end of the day, it should still look like it was made in figma. \n\nKeep the feedback I have from the other side includes some feedback on the visualization that we built for the coffee itself. I think we can map these visualizations to these qualities and have the bag include that as well.",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542493571,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2gd9v63pii",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "9:41Ondo · KitchenReadyBalanced6 cupsof beans4 cupsof waterG",
+        "cls": "cv-section",
+        "fx": 0.39733562183767485,
+        "fy": 0.6801367312646496,
+        "px": 0.21649484536082475,
+        "py": 0.634090909090909
+      },
+      "text": "I think this is one of the better implementations. Some of the critique I have is:\n- The image of the copy machine itself doesn't look like something that Figma has or that could be made in Figma.\n- If the primary visual is basically the machine, it's very difficult to read what's going on.\n- This one is a bit too skeuomorphic.\n- Because the primary visualization is in fact the machine, it's unclear what the next step is or what to do. All these indicators on the machine, I'm sure, would reflect the actual machine, but at the end of the day, it needs to be better communicated.\nI think it might make more sense to have a different main element for this page. However, I love this direction, and I think this is my favorite direction, so keep that in mind. I love this combination of Airbnb-like skeuomorphic buttons or new skeuomorphic buttons and keeping it minimal.\nI think the following could use a little work:\n- The font pairings, especially the header font.\n- The display font.\n- The wavy sizing and that type ramp over there.\nThere's Ondo Kitchen, and then all the headings and all that. I'd rather not have the logo or the name of the company on the page because I don't think that makes all that much sense.",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542603059,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2k6kfa94y8",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(6) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Kitchen · ReadyGeishaKite Hill Coffee · Dialed in4 cupsof wa",
+        "cls": "cv-section",
+        "fx": 0.4577658662303373,
+        "fy": 0.6729471186497016,
+        "px": 0.39690721649484534,
+        "py": 0.6863636363636364
+      },
+      "text": "I feel like this is my second favorite direction, primarily because it's minimal, looks sleek, and has interesting visualizations. I like the pie chart, like the donut chart signifying the number of cups. Those visualizations are a little unclear about what they're doing, and the text sizes seem a bit exaggerated, especially the time. Typography could use quite a bit of work here.\nOverall, I think I like this almost dark-mode aesthetic. It's interesting, and I think it looks great. This is my second favorite one.\nA couple of critiques I have are:\n- The typography. I think the text ramp and choice of the number of headers and sub-supporting information are a bit weird. That information hierarchy across some of these pages is quite weird, and I find the information hierarchy and communication a bit scattered.\n- The primary UI here is a representation of the machine itself, which is an interesting approach that we could possibly take, but it's communicating multiple things: the number of water, the beans, and the carafe. I think it might make sense to explore multiple ways we can communicate that, not necessarily simply through a machine. Maybe there's something else we can possibly do. I think there is another way we could possibly represent this or have that machine stuff look a bit cleaner.\nI think there's some potential here in terms of visual direction, but it requires a bit more work.",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542780991,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2mos3u3m3r",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(9) > div:nth-child(4) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(5)",
+        "tag": "div",
+        "text": "Hambela NaturalPour 2 of 4 · 2 cups2:48Ready 9:44",
+        "cls": "_activity_jbb6p_48",
+        "fx": 0.6504090609925769,
+        "fy": 0.2706391229771049,
+        "px": 0.49677835051546393,
+        "py": 0.44886363636363635
+      },
+      "text": "this is lovely but requires work when it comes to information density and heirarchy. Also visual balance",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542897907,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2o8lidydd5",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1)",
+        "tag": "div",
+        "text": "How was the Hambela?next cup: a touch richertoo brightjust r",
+        "cls": "_check_15wwi_175",
+        "fx": 0.35839629178137516,
+        "fy": 0.340704430225421,
+        "px": 0.3582474226804124,
+        "py": 0.36704545454545456
+      },
+      "text": "this UI element should have more communication that only one cna be selected at a time. Segmented control",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797542970246,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxs2raesi7uwc",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > span:nth-child(4)",
+        "tag": "span",
+        "text": "Ethiopia·natural·2,100 m",
+        "cls": "_print_15wwi_73 _dim3_15wwi_81",
+        "fx": 0.04152663523274478,
+        "fy": 0.7136255852131088,
+        "px": 0.44072164948453607,
+        "py": 0.5375
+      },
+      "text": "I feel like these kind of card designs are my favorites among the current explorations you have. I like how they feel polished, and I like the levitation. I think it's balanced pretty well.\nThe thing I would find different, or change differently, is the visualization. I think that kind of vector art you've done here is not super great and definitely could be better. When it comes to the actual balance of the card and the amount of information presented, it is actually pretty good.\nThere are still typography changes I would make:\n- Almost three or four different kinds of weights\n- A combination of almost two different kinds of typefaces\n- Differences in color\n- Way too many type weights and things like that\nYou need to consider that and put it into taste as well: do not use so many different kinds of type, typefaces, and type weights. It's okay to have multiple type weights for really small elements, big elements, and all that.\nI think right now, this is a textbook example of combining way too much. The visualization could also have a better representation, which we will have in the second iteration. I think one of the explorations I'll be doing is a similar visual exploration of how to represent coffee and these kinds of visualizations that we would be going for.",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797543112564,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxsk9ygjdhh2c",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2)",
+        "tag": "div",
+        "text": "Now",
+        "cls": "_steps_xcjcz_111",
+        "fx": 0.6249749258265417,
+        "fy": 0.27268450101034475,
+        "px": 0.4772058823529412,
+        "py": 0.4095022624434389
+      },
+      "text": "this is not a good time picker",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797572537011,
+      "replies": []
+    },
+    {
+      "id": "mxskj5706peao",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > button:nth-child(2)",
+        "tag": "button",
+        "text": "",
+        "cls": "_alarm_1dwew_151",
+        "fx": 0.11556293182761171,
+        "fy": 0.6142819477401718,
+        "px": 0.4676470588235294,
+        "py": 0.668552036199095
+      },
+      "text": "in this case this button is redundant and shouldn't be there. The other schedule button should just take up the whole width",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797572965644,
+      "replies": []
+    },
+    {
+      "id": "mxskopj0fpava",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > div:nth-child(5)",
+        "tag": "div",
+        "text": "250ml15gOffMilkMake me4 cups of Hambela Natural Brew40ml18g2",
+        "cls": "cv-section",
+        "fx": 0.7597117734084491,
+        "fy": 0.013305350166095868,
+        "px": 0.8727941176470588,
+        "py": 0.14479638009049775
+      },
+      "text": "I think the wheel picker is the most intuitive out of all the other variants so far.",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573225276,
+      "replies": []
+    },
+    {
+      "id": "mxskrmlpg63yf",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(3) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Water per cup250ml100150200250300350400250mlWater15gCoffeeOf",
+        "cls": "_sheet_1dwew_17",
+        "fx": 0.8522024424932084,
+        "fy": 0.616225964741149,
+        "px": 0.6027644230769231,
+        "py": 0.4242081447963801
+      },
+      "text": "I like these but when picking a value with these sliders, the 3 controls should disappear and it should just be the picker and the amount above it. Pressing done takes you back to the base state. The picker should be lower and closer to the bottom of this top sheet the machine size can be the same",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573361453,
+      "replies": []
+    },
+    {
+      "id": "mxskshfhvyyp3",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(5) > div:nth-child(9) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Espresso40mlWater18gCoffeeOffMilkAmericano200mlWater18gCoffe",
+        "cls": "_rows_kf6e3_75",
+        "fx": 0.7128595364423346,
+        "fy": 0.012171476442210475,
+        "px": 0.6941105769230769,
+        "py": 0.11764705882352941
+      },
+      "text": "I like that we're indicating the amount. Let's use this detail everywhere",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573401405,
+      "replies": []
+    },
+    {
+      "id": "mxskt46xiyg3l",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(5)",
+        "tag": "div",
+        "text": "Ready250mlWater15gCoffeeOffMilkBrew250mlWater15gCoffeeOffMil",
+        "cls": "cv-section",
+        "fx": 0.953578534164375,
+        "fy": 0.14190522260370583,
+        "px": 0.8209134615384616,
+        "py": 0.25678733031674206
+      },
+      "text": "I don't like the circular dials but I like that the controls show the value",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573430905,
+      "replies": []
+    },
+    {
+      "id": "mxskumez7kf9n",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > div:nth-child(2)",
+        "tag": "div",
+        "text": "250ml15gOffMilkMake me2 cups of Geisha today at 6:00pmBrew40",
+        "cls": "cv-section",
+        "fx": 0.8027684518251097,
+        "fy": 0.5773045216072656,
+        "px": 0.5871394230769231,
+        "py": 0.47285067873303166
+      },
+      "text": "the picking dynamics is confusing here and the surrounding words that are not being picked is distracting",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573501179,
+      "replies": []
+    },
+    {
+      "id": "mxskwcd6xk1gk",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(2)",
+        "tag": "div",
+        "text": "AmericanoCappuccinoLatteDrip coffeeSteamed milk250ml15gOffMi",
+        "cls": "cv-section",
+        "fx": 0.20293767661944764,
+        "fy": 0.017406416571264252,
+        "px": 0.4128605769230769,
+        "py": 0.11877828054298642
+      },
+      "text": "I love this on the machine detail but it should be combines with the other picker",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573581466,
+      "replies": []
+    },
+    {
+      "id": "mxskww6dtsgvl",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(1)",
+        "tag": "div",
+        "text": "250ml15gOffMilkAmericanoCappuccinoLatteDrip coffeeSteamed mi",
+        "cls": "cv-section",
+        "fx": 0.931840473955734,
+        "fy": 0.1042291221613264,
+        "px": 0.5913461538461539,
+        "py": 0.2918552036199095
+      },
+      "text": "I like this the most. Use this",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573607141,
+      "replies": [
+        {
+          "id": "mxskx8ihtrtke",
+          "text": "but center align it",
+          "author": {
+            "name": "David"
+          },
+          "createdAt": 1797573623129
+        }
+      ]
+    },
+    {
+      "id": "mxskythdqmi36",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "GeishaKite Hill CoffeeHambela NaturalNorthline RoastersPink ",
+        "cls": "_track_1sqea_11 _centred_1sqea_32",
+        "fx": 0.7723249078663247,
+        "fy": 0.12379773816234499,
+        "px": 0.5012019230769231,
+        "py": 0.5214932126696833,
+        "sc": {
+          "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+          "x": 1190.4746129622627,
+          "y": 24.63573707485255
+        }
+      },
+      "text": "I like this but the opacity of the other cards is wrong. They need to be opaque and faded out",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573696961,
+      "replies": []
+    },
+    {
+      "id": "mxsl19tdgktdj",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1)",
+        "tag": "div",
+        "text": "BergamotJasmineWhite peach",
+        "cls": "_mark_j6axx_29",
+        "fx": 0.4877970083538441,
+        "fy": 0.45336730374167944,
+        "px": 0.4573317307692308,
+        "py": 0.3585972850678733
+      },
+      "text": "in technical drawing style, there needs to be the axes and labels that communicate what this figure means",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573811441,
+      "replies": []
+    },
+    {
+      "id": "mxsl2s3wz7uor",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > button:nth-child(3) > span:nth-child(2)",
+        "tag": "span",
+        "text": "Pink Bourbon Thermal Shock",
+        "cls": "_name_1sqea_92",
+        "fx": 0.29133195777159,
+        "fy": 0.4085819370657949,
+        "px": 0.4645432692307692,
+        "py": 0.5305429864253394,
+        "sc": {
+          "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+          "x": 524.6212841746146,
+          "y": 133.34314393238574
+        }
+      },
+      "text": "text need to be truncated for the name. Keep it to one line",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573881804,
+      "replies": [
+        {
+          "id": "mxsl3577moqqi",
+          "text": "for the sake of the prototype pick a shorter name",
+          "author": {
+            "name": "David"
+          },
+          "createdAt": 1797573898771
+        }
+      ]
+    },
+    {
+      "id": "mxsl406n4i16y",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(2)",
+        "tag": "div",
+        "text": "250ml15gOffMilkGeishaKite Hill CoffeeHambela NaturalNorthlin",
+        "cls": "cv-section",
+        "fx": 0.8655117212158794,
+        "fy": 0.04231578432150503,
+        "px": 0.6292067307692307,
+        "py": 0.167420814479638
+      },
+      "text": "I like this one the most. Let's use this",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797573938927,
+      "replies": []
+    },
+    {
+      "id": "mxsl6noh50kpt",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(5) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Drip coffee2 cups1:57leftGeisha250ml15gOffMilkMaking2 cups o",
+        "cls": "cv-section",
+        "fx": 0.947933837315448,
+        "fy": 0.05271843595834095,
+        "px": 0.7788461538461539,
+        "py": 0.09841628959276018
+      },
+      "text": "I like the machine detail idea but the sentence at the bottom needs to change. In this state, the user should be abel to see the progress at a glance and it should be visually engaging",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574062689,
+      "replies": []
+    },
+    {
+      "id": "mxsl7lfzjng1r",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(5) > div:nth-child(2)",
+        "tag": "div",
+        "text": "Drip coffee2 cups1:57left250ml15gOffMilkMaking2 cups of Geis",
+        "cls": "cv-section",
+        "fx": 0.9277675135894461,
+        "fy": 0.09866150227619754,
+        "px": 0.7752403846153846,
+        "py": 0.17647058823529413
+      },
+      "text": "not clear enough. No",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574106447,
+      "replies": []
+    },
+    {
+      "id": "mxslao5woiejt",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(5) > div:nth-child(3)",
+        "tag": "div",
+        "text": "Drip coffee1:57Geisha250ml15gOffMilkMaking2 cups of Geisha1:",
+        "cls": "cv-section",
+        "fx": 0.9138883484638902,
+        "fy": 0.09866150227619754,
+        "px": 0.8912259615384616,
+        "py": 0.13574660633484162
+      },
+      "text": "this is my favourite one so far in this concept. \nHowever, in the sentence at the bottom instead of just showing the sentence and a countdown, it could show what the machine is doing like, grinding, percolating, etc along with a timer.\n\nThe progress tracker at the bottom also could be improved more by making it a bit bigger and more visually interesting",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574249940,
+      "replies": []
+    },
+    {
+      "id": "mxslbrarca5y1",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(5) > div:nth-child(5)",
+        "tag": "div",
+        "text": "Drip coffee2 cupsGrindingBlooming0:27PouringGeisha1:57 left2",
+        "cls": "cv-section",
+        "fx": 0.9194925267792259,
+        "fy": 0.0831833824541588,
+        "px": 0.8822115384615384,
+        "py": 0.20701357466063347
+      },
+      "text": "I like the showing of the process but lets combine this with the other variant",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574300659,
+      "replies": [
+        {
+          "id": "mxslc8yljsn49",
+          "text": "* rings variant",
+          "author": {
+            "name": "David"
+          },
+          "createdAt": 1797574323549
+        }
+      ]
+    },
+    {
+      "id": "mxsldw8so7saz",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(6) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1)",
+        "tag": "div",
+        "text": "RoseBlueberryCacao nib",
+        "cls": "_mark_j6axx_29",
+        "fx": 0.6528460834580023,
+        "fy": 0.45394471454958496,
+        "px": 0.4098557692307692,
+        "py": 0.24773755656108598
+      },
+      "text": "Instead of having the text on the visualization. Have small colour swatch squares at the bottom of the visualization with the label explaining each colour and it meaning",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574400380,
+      "replies": []
+    },
+    {
+      "id": "mxsleylfzh7zp",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(6) > div:nth-child(5)",
+        "tag": "div",
+        "text": "250ml15gOffMilkJasmineGeishaKite Hill Coffee · Boquete, Pana",
+        "cls": "cv-section",
+        "fx": 0.2959205140664884,
+        "fy": 0.011005943721297502,
+        "px": 0.7692307692307693,
+        "py": 0.08031674208144797
+      },
+      "text": "hell no",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574450083,
+      "replies": []
+    },
+    {
+      "id": "mxslfuy6w49ee",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(6) > div:nth-child(4)",
+        "tag": "div",
+        "text": "250ml15gOffMilkBergamotJasmineWhite peachGeishaKite Hill Cof",
+        "cls": "cv-section",
+        "fx": 0.11801284901122265,
+        "fy": 0.03183986601136018,
+        "px": 0.4465144230769231,
+        "py": 0.07239819004524888
+      },
+      "text": "I like this swatch idea but use same size squares instead of these differnet length rectangles",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574492014,
+      "replies": []
+    },
+    {
+      "id": "mxsli782uijj2",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(2) > div:nth-child(7) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4) > div:nth-child(2) > div:nth-child(1) > span:nth-child(1)",
+        "tag": "span",
+        "text": "−+",
+        "cls": "_pair_bagrv_73",
+        "fx": 0.47831688512735904,
+        "fy": 0.6751389295115531,
+        "px": 0.16526442307692307,
+        "py": 0.3156108597285068
+      },
+      "text": "I like these but the icon is not centered",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574601234,
+      "replies": []
+    },
+    {
+      "id": "mxsljde0khewh",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(4) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3)",
+        "tag": "div",
+        "text": "Brew",
+        "cls": "_bar_1dwew_107",
+        "fx": 0.7298363492443348,
+        "fy": 0.02353845278078215,
+        "px": 0.4807692307692308,
+        "py": 0.5509049773755657
+      },
+      "text": "too colourful and hate these",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574655880,
+      "replies": []
+    },
+    {
+      "id": "mxsljt2ke7uyy",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(4) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > button:nth-child(1)",
+        "tag": "button",
+        "text": "",
+        "cls": "_avatar_1dwew_54",
+        "fx": 0.5414130575546223,
+        "fy": 0.5096015096015096,
+        "px": 0.5456730769230769,
+        "py": 0.12669683257918551
+      },
+      "text": "make these a setting icon button everywhere",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574676204,
+      "replies": []
+    },
+    {
+      "id": "mxslkl1fq1aun",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(4) > div:nth-child(7) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2)",
+        "tag": "div",
+        "text": "250mlRest250mlPressed250mlOpen250mlLocked, brewing",
+        "cls": "_states_bagrv_56",
+        "fx": 0.3758792899733465,
+        "fy": 0.46323856443942657,
+        "px": 0.6580528846153846,
+        "py": 0.5203619909502263
+      },
+      "text": "I like these button styles but I don't like the red one. No red variant",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574712451,
+      "replies": []
+    },
+    {
+      "id": "mxslmonltbzxu",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(6) > div:nth-child(7) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) > button:nth-child(1)",
+        "tag": "button",
+        "text": "",
+        "cls": "_alarm_1dwew_151",
+        "fx": 0.8540720756289618,
+        "fy": 0.10244988864142539,
+        "px": 0.5631009615384616,
+        "py": 0.2692307692307692
+      },
+      "text": "I like this gradiant stroke but let's not use it here",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574810449,
+      "replies": []
+    },
+    {
+      "id": "mxslnmhgdibpz",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(7)",
+        "tag": "div",
+        "text": "Ready250ml15gOffMilkBrew250ml15gOffMilkMake me2 cups of Geis",
+        "cls": "cv-section",
+        "fx": 0.9176481506100197,
+        "fy": 0.19080797560380758,
+        "px": 0.8365384615384616,
+        "py": 0.333710407239819
+      },
+      "text": "This is my favourite variant let's use this",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574854292,
+      "replies": []
+    },
+    {
+      "id": "mxslo7tnxq01v",
+      "tab": "r3-canvas",
+      "page": "r3-canvas:all",
+      "pageTitle": "Every part",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(5)",
+        "tag": "div",
+        "text": "Ready250ml15gOffMilkBrew250ml15gOffMilkMake me2 cups of Geis",
+        "cls": "cv-section",
+        "fx": 0.9659127819412437,
+        "fy": 0.07326502764943864,
+        "px": 0.6977163461538461,
+        "py": 0.2895927601809955
+      },
+      "text": "this is a close second to smoked glass variant",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797574881947,
+      "replies": []
+    },
+    {
+      "id": "mxtfhuk5bvexy",
+      "tab": "canvas",
+      "page": "canvas:all",
+      "pageTitle": "All directions",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(1) > div:nth-child(5) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2)",
+        "tag": "div",
+        "text": "7:00",
+        "cls": "_display_15wwi_74",
+        "fx": 0.22123339157079333,
+        "fy": 0.6343707046136707,
+        "px": 0.4014008620689655,
+        "py": 0.5465909090909091
+      },
+      "text": "big numbers are nice",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797624973301,
+      "replies": []
+    },
+    {
+      "id": "mxtljqbypjuhx",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > button:nth-child(2)",
+        "tag": "button",
+        "text": "Connect",
+        "cls": "_primary_p267e_131",
+        "fx": 0.847462493521504,
+        "fy": 0.5126156019866416,
+        "px": 0.3588362068965517,
+        "py": 0.7056818181818182
+      },
+      "text": "These should be the primary black button and keep the gradient stroke",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635138830,
+      "replies": []
+    },
+    {
+      "id": "mxtlktprrh96o",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1)",
+        "tag": "div",
+        "text": "OndoWhich room is it in?KitchenLiving roomOffice",
+        "cls": "_card_dm1v9_70",
+        "fx": 0.9276360704792063,
+        "fy": 0.12906807188077016,
+        "px": 0.359375,
+        "py": 0.5056818181818182
+      },
+      "text": "Let's not do this whole thing of connecting it in different rooms and setting stuff. It just adds complexity and makes things harder",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635189871,
+      "replies": []
+    },
+    {
+      "id": "mxtlljxvp3kvh",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(6) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > button:nth-child(1) > span:nth-child(1)",
+        "tag": "span",
+        "text": "Add water and beans",
+        "cls": "",
+        "fx": 0.4349988731213747,
+        "fy": 0.14337944516571907,
+        "px": 0.38362068965517243,
+        "py": 0.7761363636363636
+      },
+      "text": "Let's have a yellow warning text here",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635223859,
+      "replies": []
+    },
+    {
+      "id": "mxtlm4yz5g7x3",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(6) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1)",
+        "tag": "div",
+        "text": "5cupsWater",
+        "cls": "_circle_duq66_54",
+        "fx": 0.8251616125786345,
+        "fy": 0.34355038805986354,
+        "px": 0.43372844827586204,
+        "py": 0.5284090909090909
+      },
+      "text": "I don't like this kind of text heirarchy and layout",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635251115,
+      "replies": []
+    },
+    {
+      "id": "mxtlnfo2yusnr",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Ready250mlWater15gCoffeeOffMilkBrew",
+        "cls": "_phone_p267e_3",
+        "fx": 0.9598481725997421,
+        "fy": 0.8929601708483104,
+        "px": 0.41163793103448276,
+        "py": 0.7295454545454545
+      },
+      "text": "We need to have the sentence in this screen or else how are they brewing?",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635311634,
+      "replies": []
+    },
+    {
+      "id": "mxtlo671c0iae",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Needs water250mlWater15gCoffeeOffMilk",
+        "cls": "_sheet_p267e_19",
+        "fx": 0.31624875659948726,
+        "fy": 0.3427478631183317,
+        "px": 0.23168103448275862,
+        "py": 0.36022727272727273
+      },
+      "text": "have the machine speak here as well but make the machine zoom into the screen",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635346013,
+      "replies": []
+    },
+    {
+      "id": "mxtlox6gduye3",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Make me 2 cupsof GeishaToday at 7:00am, just rightMake me 2 ",
+        "cls": "_stage_1qk0k_8",
+        "fx": 0.44610952615351207,
+        "fy": 0.4563139497567054,
+        "px": 0.30010775862068967,
+        "py": 0.5102272727272728
+      },
+      "text": "I like this idea but this should be a horizontal carousel instead of this vertical concept",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635380984,
+      "replies": []
+    },
+    {
+      "id": "mxtlr1jeymkbo",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > p:nth-child(1) > span:nth-child(3) > span:nth-child(3)",
+        "tag": "span",
+        "text": "of",
+        "cls": "_dim_jera5_21",
+        "fx": 0.597697658646084,
+        "fy": 0.6033261081403541,
+        "px": 0.35614224137931033,
+        "py": 0.6409090909090909
+      },
+      "text": "of -> with",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635479946,
+      "replies": []
+    },
+    {
+      "id": "mxtlwq6ytjook",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(6) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > button:nth-child(1)",
+        "tag": "button",
+        "text": "Done",
+        "cls": "_primary_p267e_131",
+        "fx": 0.8794579626242763,
+        "fy": 0.46703847753235,
+        "px": 0.35290948275862066,
+        "py": 0.7011363636363637
+      },
+      "text": "Should have a back button for these states",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635745178,
+      "replies": []
+    },
+    {
+      "id": "mxtlyd8n27est",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3)",
+        "tag": "div",
+        "text": "250mlWater15gCoffeeOffMilk",
+        "cls": "_circles_p267e_90 _circles_1yt73_127",
+        "fx": 0.6791061805543366,
+        "fy": 0.2617243179925766,
+        "px": 0.3297413793103448,
+        "py": 0.3806818181818182
+      },
+      "text": "In the brewing screens, the controls don't need to be present.",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635821703,
+      "replies": []
+    },
+    {
+      "id": "mxtlywd1z8a3w",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(4) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2)",
+        "tag": "div",
+        "text": "Latte0:14SteamingHambela Natural",
+        "cls": "_display_p267e_44",
+        "fx": 0.6643594450349629,
+        "fy": 0.5233321114369501,
+        "px": 0.3459051724137931,
+        "py": 0.20113636363636364
+      },
+      "text": "keep these screens with the machine more zoomed in",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635846485,
+      "replies": []
+    },
+    {
+      "id": "mxtm07wc84qem",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(6) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(3)",
+        "tag": "div",
+        "text": "HeatingGrindingBloomingPouringDrawdown",
+        "cls": "_track_1fhl8_66",
+        "fx": 0.5833827753449169,
+        "fy": 0.8162724069843974,
+        "px": 0.44773706896551724,
+        "py": 0.7727272727272727
+      },
+      "text": "No progress tracker when its scehduled",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635908092,
+      "replies": []
+    },
+    {
+      "id": "mxtm16535zjcz",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(6) > div:nth-child(4) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > button:nth-child(1)",
+        "tag": "button",
+        "text": "",
+        "cls": "_key_p267e_222 _back_vyvsr_9",
+        "fx": 0.27701909931730023,
+        "fy": 0.4718464107885444,
+        "px": 0.32766440430697574,
+        "py": 0.2886116386196751
+      },
+      "text": "On all screens we need more padding at the top that gives more room and pushed these buttons a bit more down",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797635952471,
+      "replies": []
+    },
+    {
+      "id": "mxtmw5r9svfra",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > button:nth-child(2)",
+        "tag": "button",
+        "text": "Hambela NaturalNorthline Roasters",
+        "cls": "_card_102zl_42",
+        "fx": 0.3497371853524636,
+        "fy": 0.2548361246894783,
+        "px": 0.41271551724137934,
+        "py": 0.27954545454545454,
+        "sc": {
+          "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3)",
+          "x": 270.90359751080024,
+          "y": 111.8311458547624
+        }
+      },
+      "text": "no glass on these cards. Reserve glass for buttons",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637398309,
+      "replies": []
+    },
+    {
+      "id": "mxtmxqvy5r8dp",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > button:nth-child(4)",
+        "tag": "button",
+        "text": "Scan a bagAdd a new coffee",
+        "cls": "_card_102zl_42",
+        "fx": 0.401174224023853,
+        "fy": 0.3325078835676984,
+        "px": 0.34375,
+        "py": 0.32954545454545453,
+        "sc": {
+          "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+          "x": 702.917820028571,
+          "y": 75.4408344961398
+        }
+      },
+      "text": "keep glass here but remvoe glass from the other frames of coffee cards",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637472350,
+      "replies": []
+    },
+    {
+      "id": "mxtmy78yvcrab",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > h1:nth-child(1)",
+        "tag": "h1",
+        "text": "Your coffees",
+        "cls": "_title_102zl_189",
+        "fx": 0.5630872898284058,
+        "fy": 0.23997653041267358,
+        "px": 0.42780172413793105,
+        "py": 0.2340909090909091,
+        "sc": {
+          "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3)",
+          "x": 224.342288151549,
+          "y": 11.518643695082432
+        }
+      },
+      "text": "Header size across pages need to be made smaller",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637493554,
+      "replies": []
+    },
+    {
+      "id": "mxtmz50hzwdp4",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(7) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1)",
+        "tag": "div",
+        "text": "AcidityAromaSweetnessBodyBitterness",
+        "cls": "_grow_4qkv4_97",
+        "fx": 0.523644537972545,
+        "fy": 0.4281729980278973,
+        "px": 0.24191810344827586,
+        "py": 0.1875
+      },
+      "text": "make this bigger and lower to the center of the screen so that its interactive and easy to use",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637537313,
+      "replies": []
+    },
+    {
+      "id": "mxtmzvqx9mfbl",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(8) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Show me the label on your bagScan the label",
+        "cls": "cv-section",
+        "fx": 0.8349608880844143,
+        "fy": 0.05079488017297367,
+        "px": 0.3098060344827586,
+        "py": 0.26022727272727275
+      },
+      "text": "this should be on a sheet",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637571961,
+      "replies": []
+    },
+    {
+      "id": "mxtn1w167awx7",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(9) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2)",
+        "tag": "div",
+        "text": "Ondo in the KitchenCoffees3Your brewsToday at 6:00pmWaterFor",
+        "cls": "_overBody_1oyqb_269",
+        "fx": 0.9109745312734695,
+        "fy": 0.05933022539668962,
+        "px": 0.19989224137931033,
+        "py": 0.24659090909090908
+      },
+      "text": "have some toggle controls on this sheet",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637665642,
+      "replies": []
+    },
+    {
+      "id": "mxtn4z8vx08nj",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(11) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4) > button:nth-child(1) > span:nth-child(1)",
+        "tag": "span",
+        "text": "Pouring2 cups of Geisha1:16",
+        "cls": "_tMain_1tzkk_104",
+        "fx": 0.27867464556437904,
+        "fy": 0.11793344152235288,
+        "px": 0.2613146551724138,
+        "py": 0.3488636363636364
+      },
+      "text": "Don't use the ticket and use other variant I showed approval for",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637809775,
+      "replies": []
+    },
+    {
+      "id": "mxtn65yya3kqi",
+      "tab": "r4-canvas",
+      "page": "r4-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(12) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(4) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)",
+        "tag": "div",
+        "text": "Short190 mlRegular250 mlLong330 ml",
+        "cls": "_segmented_p267e_250",
+        "fx": 0.35544501117542554,
+        "fy": 0.8836941286403986,
+        "px": 0.5005387931034483,
+        "py": 0.6920454545454545
+      },
+      "text": "bug here with the vertical hugging",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797637865146,
+      "replies": []
+    },
+    {
+      "id": "mxtq6j7orguwf",
+      "tab": "r5-canvas",
+      "page": "r5-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > p:nth-child(3)",
+        "tag": "p",
+        "text": "Add water and beans to brew",
+        "cls": "_warning_1csir_360 _warn_q95tt_25",
+        "fx": 0.5654528627762974,
+        "fy": 0.6804937383155638,
+        "px": 0.25538793103448276,
+        "py": 0.7261363636363637
+      },
+      "text": "we don't need this warning in these initial screens",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797642921156,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtq7u20t6x3r",
+      "tab": "r5",
+      "page": "r5:menu",
+      "pageTitle": "The menu",
+      "href": "#menu",
+      "version": "The menu=Just the pages|Material=Smoked glass|Coffee=Geisha|Machine=Ready",
+      "versionLabel": "Just the pages · Smoked glass · Geisha · Ready",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > button:nth-child(4)",
+        "tag": "button",
+        "text": "",
+        "cls": "_scrim_1csir_385",
+        "fx": 0.02614667520926357,
+        "fy": 0.019230769230769232,
+        "px": 0.8818682019750276,
+        "py": 0.019230769230769232
+      },
+      "text": "in this state don't round the corner of the top sheet",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797642981864,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtq85mh9t1rt",
+      "tab": "r5",
+      "page": "r5:menu",
+      "pageTitle": "The menu",
+      "href": "#menu",
+      "version": "The menu=Just the pages|Material=Smoked glass|Coffee=Geisha|Machine=Ready",
+      "versionLabel": "Just the pages · Smoked glass · Geisha · Ready",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > nav:nth-child(2) > button:nth-child(1) > span:nth-child(1)",
+        "tag": "span",
+        "text": "",
+        "cls": "_icon_1cwll_98",
+        "fx": 0.9320823537792976,
+        "fy": 0.6259621001638527,
+        "px": 0.1153481953196958,
+        "py": 0.2076923076923077
+      },
+      "text": "make this a coffee bean",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797642996857,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtq9nxxgs95g",
+      "tab": "r5",
+      "page": "r5:sentence",
+      "pageTitle": "The sentence",
+      "href": "#sentence",
+      "version": "Home=The sentence|Material=Smoked glass|Coffee=Geisha|Machine=Ready",
+      "versionLabel": "The sentence · Smoked glass · Geisha · Ready",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > button:nth-child(1)",
+        "tag": "button",
+        "text": "Ready",
+        "cls": "_lead_1csir_122",
+        "fx": 0.7943228066927073,
+        "fy": 0.1587822184227399,
+        "px": 0.9208910386774808,
+        "py": 0.0782051282051282
+      },
+      "text": "we don't need a ready tag. Remove this from everywhere",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797643067253,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtqact6fyj9j",
+      "tab": "r5",
+      "page": "r5:sentence",
+      "pageTitle": "The sentence",
+      "href": "#sentence",
+      "version": "Home=The sentence|Material=Smoked glass|Coffee=Geisha|Machine=Ready",
+      "versionLabel": "The sentence · Smoked glass · Geisha · Ready",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > button:nth-child(2)",
+        "tag": "button",
+        "text": "",
+        "cls": "_avatar_1csir_96 _topLeft_1csir_118",
+        "fx": 0.5911724727505877,
+        "fy": 0.5229489207095533,
+        "px": 0.09862412244721584,
+        "py": 0.09487179487179487
+      },
+      "text": "lets use a better menu icon",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797643099482,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtqbzrvz2chy",
+      "tab": "r5",
+      "page": "r5:settings",
+      "pageTitle": "Settings",
+      "href": "#settings",
+      "version": "Material=Smoked glass|Coffee=Geisha",
+      "versionLabel": "Smoked glass · Geisha",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) > button:nth-child(1)",
+        "tag": "button",
+        "text": "Forget this machine",
+        "cls": "_forget_1odff_94 _forgetRow_1odff_397",
+        "fx": 0.25470056527668467,
+        "fy": 0.4845699630568192,
+        "px": 0.2742268876082555,
+        "py": 0.6397435897435897
+      },
+      "text": "make this a destructive action so this needs to be red",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797643175899,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtqdokvt6o7n",
+      "tab": "r5-canvas",
+      "page": "r5-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(5) > div:nth-child(5) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > button:nth-child(2)",
+        "tag": "button",
+        "text": "Done",
+        "cls": "_key_1csir_274 _quiet_uaikn_52",
+        "fx": 0.7724029991992429,
+        "fy": 0.5173251698077107,
+        "px": 0.4854525862068966,
+        "py": 0.6352272727272728
+      },
+      "text": "remove this done button from everywhere",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797643254703,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtqed54dk84j",
+      "tab": "r5-canvas",
+      "page": "r5-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(5) > div:nth-child(5) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > button:nth-child(1)",
+        "tag": "button",
+        "text": "Rate this cup",
+        "cls": "_primary_1csir_175",
+        "fx": 0.8784778889930024,
+        "fy": 0.06138879076886848,
+        "px": 0.47575431034482757,
+        "py": 0.7363636363636363
+      },
+      "text": "make rate a seconday button and make primary button done",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797643286536,
+      "replies": [],
+      "resolved": true
+    },
+    {
+      "id": "mxtqg9udao55v",
+      "tab": "r5-canvas",
+      "page": "r5-canvas:all",
+      "pageTitle": "Every flow",
+      "href": "#all",
+      "version": "",
+      "versionLabel": "",
+      "anchor": {
+        "kind": "el",
+        "index": 0,
+        "path": "div:nth-child(1) > div:nth-child(1) > section:nth-child(8) > div:nth-child(7) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+        "tag": "div",
+        "text": "Acidity · softerAromaSweetnessBodyBitterness",
+        "cls": "_markAt_1m47x_77",
+        "fx": 0.7542336571352312,
+        "fy": 0.461641360129321,
+        "px": 0.6400862068965517,
+        "py": 0.4875
+      },
+      "text": "make the hit target handles have the glass effects",
+      "author": {
+        "name": "David"
+      },
+      "createdAt": 1797643375573,
+      "replies": [],
+      "resolved": true
+    }
+  ]
+}

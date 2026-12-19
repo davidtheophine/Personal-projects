@@ -1,0 +1,39 @@
+/* Ruler: the circle its number set big; open, a shallow arc of lines under a black pin */
+.circle {
+  gap: 1px;
+}
+.open {
+  background: #000;
+  color: #fff;
+}
+.value {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing: -0.01em;
+}
+.unit {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+  opacity: 0.5;
+}
+.name {
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+.ruler {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  cursor: ew-resize;
+  touch-action: none;
+  z-index: 2;
+}
+.ruler:focus-visible {
+  outline: none;
+}

@@ -1,0 +1,118 @@
+/* Now brewing: the board's frames. Each is a Figma frame: the element itself at 1×, its states side by side */
+.stack { display: flex; flex-direction: column; gap: 16px; padding: 24px; }
+.row { display: flex; gap: 24px; padding: 24px; align-items: flex-start; }
+.cell { display: flex; flex-direction: column; min-width: 0; }
+.cellBody { padding: 0 0 10px; }
+.cell b { color: #1e1e1e; font-weight: 500; }
+.center { display: flex; align-items: center; justify-content: center; min-height: 64px; }
+.cap { font: 400 11px/16px "Inter", system-ui, sans-serif; color: #6b6b6b; font-variant-numeric: tabular-nums; }
+.capDark { font: 400 11px/16px "Inter", system-ui, sans-serif; color: rgb(255 255 255 / 0.6); padding: 0 4px; }
+.fig { color: #0d99ff; }
+.tint { border-radius: 14px; }
+
+/* brew control */
+.btnRow { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 10px; margin-top: 4px; }
+.btnTile { display: flex; flex-direction: column; gap: 6px; }
+.btnTile > div { display: grid; place-items: center; height: 100px; }
+
+/* buttons */
+.navRow { display: flex; gap: 16px; }
+.primary { height: 52px; padding: 0 28px; border-radius: 26px; background: #0b0b0c; color: #fff; font: 600 16px/1 "Instrument Sans"; width: 100%; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
+.primary:active { transform: scale(0.97); }
+.textBtn { font: 600 15px/20px "Instrument Sans"; color: #0b0b0c; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* bag cards: an album shelf */
+.shelf { display: flex; gap: 20px; padding: 24px; align-items: flex-start; }
+.album { display: flex; flex-direction: column; align-items: flex-start; width: 172px; text-align: left; }
+.albumArt { border-radius: 8px; overflow: hidden; box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.1), 0 1px 2px rgb(0 0 0 / 0.08); transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
+.album:active .albumArt { transform: scale(0.97); }
+.albumName { margin-top: 12px; font: 600 16px/20px "Instrument Sans"; color: #0b0b0c; text-wrap: balance; }
+.albumSub { margin-top: 2px; font: 400 14px/18px "Instrument Sans"; color: #5e5e5e; }
+.albumMeta { margin-top: 8px; display: inline-flex; gap: 5px; align-items: center; font: 600 13px/18px "Instrument Sans"; color: #0b0b0c; }
+.albumLeft { font-weight: 500; color: #5e5e5e; font-variant-numeric: tabular-nums; }
+
+.sleeves { display: flex; gap: 24px; padding: 24px; }
+.sleeveCell { display: flex; flex-direction: column; width: 300px; }
+.sleeveArt { border-radius: 4px; overflow: hidden; box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.1); margin-bottom: 10px; }
+
+/* pairing */
+.pairing { display: flex; gap: 24px; padding: 24px; align-items: flex-start; }
+.pairCell { display: flex; flex-direction: column; gap: 10px; width: 340px; }
+.pairCard { background: #fff; border-radius: 32px; padding: 24px 24px 22px; display: flex; flex-direction: column; align-items: center; text-align: center; box-shadow: 0 1px 2px rgb(0 0 0 / 0.08), 0 20px 44px -18px rgb(0 0 0 / 0.22); min-height: 420px; }
+.pairArt { position: relative; height: 168px; width: 100%; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 18px; }
+.pairPhone { position: absolute; left: calc(50% + 34px); bottom: 64px; transform: rotate(-10deg); }
+.pairTick { position: absolute; left: calc(50% + 30px); top: 6px; width: 30px; height: 30px; border-radius: 50%; background: #0b0b0c; color: #fff; display: grid; place-items: center; box-shadow: 0 0 0 3px #fff; }
+.pairTitle { font: 700 23px/28px "Instrument Sans"; font-stretch: 92%; letter-spacing: -0.02em; color: #0b0b0c; }
+.pairBody { margin-top: 8px; font: 400 15px/21px "Instrument Sans"; color: #5e5e5e; max-width: 270px; text-wrap: pretty; }
+.pairStatus { margin-top: auto; display: inline-flex; gap: 8px; align-items: center; font: 600 15px/20px "Instrument Sans"; color: #0b0b0c; padding-bottom: 18px; }
+.pairCard .textBtn { margin-bottom: 4px; }
+.rooms { margin-top: auto; margin-bottom: 16px; display: flex; gap: 8px; }
+.pairBar { margin-top: auto; margin-bottom: 16px; }
+
+/* live activity */
+.lock { position: relative; height: 100%; background: #161618; padding: 0 16px; color: #fff; }
+.island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 168px; height: 37px; border-radius: 19px; background: #000; display: flex; align-items: center; justify-content: space-between; padding: 0 7px 0 7px; z-index: 30; }
+.islandArt { border-radius: 6px; overflow: hidden; display: block; }
+.lockDate { padding-top: 76px; text-align: center; font: 600 18px/22px "Instrument Sans"; color: rgb(255 255 255 / 0.82); }
+.lockTime { text-align: center; font: 600 96px/96px "Instrument Sans"; font-stretch: 86%; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.laStack { position: absolute; left: 16px; right: 16px; bottom: 28px; display: flex; flex-direction: column; gap: 8px; }
+.la { border-radius: 24px; padding: 14px 14px 14px 14px; }
+.laTop { display: flex; align-items: center; gap: 12px; }
+.laArt { flex: none; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 2px rgb(0 0 0 / 0.14); }
+.laText { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.laName { font: 700 17px/21px "Instrument Sans"; font-stretch: 90%; letter-spacing: -0.012em; text-wrap: balance; }
+.laLine { font: 500 14px/18px "Instrument Sans"; color: var(--p-ink2); }
+.laScrub { margin-top: 14px; }
+.laDone { margin-top: 12px; font: 500 14px/18px "Instrument Sans"; color: var(--p-ink2); }
+
+/* taste check */
+.checkPad { padding: 18px 0 8px; }
+.checkNote { margin-top: 12px; font: 600 14px/18px "Instrument Sans"; color: #0b0b0c; }
+
+/* app icon */
+.icons { display: flex; gap: 40px; padding: 32px; align-items: flex-end; }
+.iconCell { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.iconSmall { display: flex; gap: 24px; align-items: flex-end; }
+
+/* type */
+.type { display: flex; flex-direction: column; gap: 18px; padding: 28px; }
+.typeRow { display: flex; flex-direction: column; gap: 4px; color: #0b0b0c; }
+.typeFaces { display: flex; gap: 10px; margin-top: 8px; }
+.typeFace { flex: 1; height: 72px; display: flex; align-items: center; justify-content: center; border-radius: 6px; }
+
+/* colour */
+.colour { display: flex; flex-direction: column; gap: 12px; padding: 28px; }
+.swRow { display: flex; gap: 12px; }
+.sw { display: flex; flex-direction: column; gap: 4px; width: 88px; }
+.swChip { height: 64px; border-radius: 10px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.08); }
+.swName { font: 500 12px/16px "Inter"; color: #1e1e1e; margin-top: 4px; }
+.swHex { font: 400 11px/14px "Inter"; color: #6b6b6b; font-variant-numeric: tabular-nums; }
+.modes { display: flex; gap: 12px; margin-top: 16px; }
+.mode { width: 224px; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 9px; }
+.modeTop { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.modeArt { border-radius: 6px; overflow: hidden; box-shadow: 0 1px 2px rgb(0 0 0 / 0.16); }
+.modeName { font: 700 16px/20px "Instrument Sans"; }
+.modeVar { display: flex; align-items: center; gap: 8px; font: 500 12px/16px "Inter"; }
+.modeDot { width: 14px; height: 14px; border-radius: 4px; flex: none; }
+.modeHex { margin-left: auto; opacity: 0.72; font-variant-numeric: tabular-nums; }
+
+/* materials */
+.materials { display: flex; gap: 24px; padding: 24px; align-items: flex-start; }
+.glassDemo { position: relative; height: 228px; background: #fff; overflow: hidden; border-radius: 4px; box-shadow: inset 0 0 0 1px #eee; }
+.glassRows { padding: 16px 10px; display: flex; flex-direction: column; gap: 10px; }
+.glassRow { display: flex; align-items: center; gap: 14px; font: 600 16px/20px "Instrument Sans"; color: #0b0b0c; }
+.glassRow svg { box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.1); }
+.glassBar { position: absolute; left: 10px; top: 104px; }
+.grainCrop { width: 200px; height: 228px; overflow: hidden; border-radius: 4px; }
+.liftPair { display: flex; gap: 36px; padding: 40px 24px 48px; justify-content: center; }
+.liftRest, .liftUp { display: block; border-radius: 8px; overflow: hidden; }
+.liftRest { box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.08); }
+.liftUp { box-shadow: 0 1px 2px rgb(0 0 0 / 0.16), 0 22px 40px -14px rgb(0 0 0 / 0.36); transform: translateY(-2px); }
+
+/* motion */
+.motion { display: flex; gap: 24px; padding: 24px; height: 100%; box-sizing: border-box; }
+.motionCell > div { height: 100%; }
+.motionCell { height: 100%; border-radius: 4px; overflow: hidden; box-shadow: inset 0 0 0 1px #eee; }
+.miniPhone { width: 211px; height: 459px; overflow: hidden; border-radius: 28px; position: relative; box-shadow: 0 0 0 5px #0b0b0c; }
+.miniScale { position: absolute; left: 0; top: 0; width: 402px; height: 874px; transform: scale(0.525); transform-origin: 0 0; }
+.ringWord { display: inline-flex; gap: 8px; align-items: center; font: 600 18px/24px "Instrument Sans"; color: var(--p-ink); font-variant-numeric: tabular-nums; }

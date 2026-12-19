@@ -1,0 +1,79 @@
+/* The neutral screens: white, Inter in two weights, one ink in three strengths. Not a direction, a test bench. */
+.phone {
+  --ink: #111113;
+  --ink-2: rgb(17 17 19 / 60%);
+  --ink-3: rgb(17 17 19 / 38%);
+  --line: rgb(17 17 19 / 8%);
+  position: relative;
+  width: 402px;
+  height: 874px;
+  overflow: hidden;
+  background: #fff;
+  color: var(--ink);
+  font: 400 15px/20px "Inter", system-ui, sans-serif;
+  font-feature-settings: "cv11" 1;
+  letter-spacing: -0.006em;
+}
+.phone[data-dark] { background: #000; color: #fff; --ink: #fff; --ink-2: rgb(255 255 255 / 62%); --ink-3: rgb(255 255 255 / 38%); --line: rgb(255 255 255 / 12%); }
+.phone * { box-sizing: border-box; }
+.phone p, .phone h1, .phone dl, .phone dd { margin: 0; }
+.phone button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+
+.markBox { position: relative; flex: none; overflow: hidden; }
+
+/* type: five styles */
+.title { font: 600 28px/34px "Inter", system-ui, sans-serif; letter-spacing: -0.022em; text-wrap: balance; }
+.sub { color: var(--ink-2); }
+.eyebrow { color: var(--ink-3); font-size: 13px; line-height: 18px; }
+.notes { font: 600 17px/22px "Inter", system-ui, sans-serif; letter-spacing: -0.012em; }
+.dim { color: var(--ink-2); }
+.figure { font-variant-numeric: normal; }
+.head { display: flex; flex-direction: column; gap: 4px; }
+
+/* buttons: the soft tactile kind, matte */
+.primary { height: 56px; width: 100%; border-radius: 28px; background: var(--ink) !important; color: #fff !important; font-weight: 600 !important; font-size: 16px !important; box-shadow: inset 0 1px 0 rgb(255 255 255 / 14%), 0 1px 2px rgb(0 0 0 / 18%), 0 8px 20px rgb(0 0 0 / 10%); }
+.secondary { height: 48px; width: 100%; border-radius: 24px; background: #fff !important; font-weight: 600 !important; box-shadow: inset 0 0 0 1px var(--line), 0 1px 2px rgb(0 0 0 / 6%); }
+.ghost { height: 44px; width: 100%; color: var(--ink-2) !important; font-weight: 600 !important; }
+.round { width: 40px; height: 40px; border-radius: 20px; display: grid; place-items: center; background: #fff !important; box-shadow: inset 0 0 0 1px var(--line), 0 1px 2px rgb(0 0 0 / 6%); }
+.roundBig { width: 52px; height: 52px; border-radius: 26px; display: grid; place-items: center; background: #fff !important; font-size: 24px !important; line-height: 1 !important; box-shadow: inset 0 1px 0 #fff, 0 1px 1px rgb(0 0 0 / 12%), 0 6px 16px rgb(0 0 0 / 7%); }
+.chev { flex: none; color: var(--ink-3); }
+
+/* found: the camera above, the result rising over it */
+.camera { position: absolute; left: 0; right: 0; top: 0; height: 280px; background: #141416; overflow: hidden; }
+.bag { position: absolute; left: 50%; top: 78px; width: 128px; height: 168px; margin-left: -64px; border-radius: 14px; transform: rotate(-4deg); }
+.finder { position: absolute; left: 50%; top: 66px; width: 176px; height: 196px; margin-left: -88px; }
+.finder i { position: absolute; width: 22px; height: 22px; border: 0 solid rgb(255 255 255 / 85%); }
+.finder i:nth-child(1) { left: 0; top: 0; border-width: 2px 0 0 2px; border-radius: 8px 0 0 0; }
+.finder i:nth-child(2) { right: 0; top: 0; border-width: 2px 2px 0 0; border-radius: 0 8px 0 0; }
+.finder i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 2px 2px; border-radius: 0 0 0 8px; }
+.finder i:nth-child(4) { right: 0; bottom: 0; border-width: 0 2px 2px 0; border-radius: 0 0 8px 0; }
+.found { position: absolute; left: 0; right: 0; top: 236px; bottom: 0; background: #fff; border-radius: 32px 32px 0 0; padding: 10px 24px 34px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 -1px 0 rgb(0 0 0 / 4%), 0 -12px 40px rgb(0 0 0 / 14%); }
+.grabber { align-self: center; width: 36px; height: 5px; border-radius: 3px; background: rgb(0 0 0 / 16%); margin-bottom: 4px; }
+.machineLine { text-align: left; }
+.actions { margin-top: auto; display: flex; flex-direction: column; gap: 4px; }
+
+/* the coffee in the machine */
+.page { position: absolute; inset: 54px 0 0; padding: 0 24px 34px; display: flex; flex-direction: column; gap: 16px; }
+.nav { height: 48px; display: flex; align-items: center; margin-bottom: -4px; }
+.facts { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 12px; }
+.facts dt { color: var(--ink-3); font-size: 13px; line-height: 18px; }
+.facts dd { font-weight: 400; }
+.brews { display: flex; flex-direction: column; gap: 2px; padding-top: 16px; border-top: 1px solid var(--line); }
+.brews .dim { font-size: 13px; line-height: 18px; }
+
+/* home */
+.home { position: absolute; inset: 54px 0 0; padding: 46px 24px 34px; display: flex; flex-direction: column; }
+.cups { flex: 1; display: flex; align-items: center; justify-content: center; gap: 28px; }
+.cupsFigure { display: flex; align-items: baseline; gap: 8px; color: var(--ink-2); }
+.cupsFigure b { font: 600 56px/60px "Inter", system-ui, sans-serif; letter-spacing: -0.03em; color: var(--ink); }
+.bottom { display: flex; flex-direction: column; gap: 16px; }
+.coffeeRow { display: flex; align-items: center; gap: 14px; padding: 12px 16px 12px 12px !important; border-radius: 22px; background: #fff !important; text-align: left; box-shadow: inset 0 0 0 1px var(--line), 0 1px 2px rgb(0 0 0 / 5%), 0 10px 24px rgb(0 0 0 / 5%); }
+.rowText { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.rowText b { font-weight: 600; }
+.rowText .dim { font-size: 13px; line-height: 18px; }
+
+/* the library */
+.grid { display: grid; grid-template-columns: repeat(2, 171px); gap: 22px 12px; padding-top: 8px; }
+.cell { display: flex; flex-direction: column; gap: 2px; }
+.cell > b { margin-top: 8px; font-weight: 600; font-size: 15px; line-height: 20px; }
+.cell .dim { font-size: 13px; line-height: 18px; }

@@ -1,0 +1,89 @@
+/* Dial: the circle a gauge (a thin arc to its level), open a dial you turn */
+.circle {
+  justify-content: center;
+}
+.open {
+  background: #000;
+  color: #fff;
+}
+.gauge {
+  position: absolute;
+  inset: 0;
+}
+.value {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 1px;
+  font-size: 18px;
+  line-height: 22px;
+  margin-top: -4px;
+  letter-spacing: -0.01em;
+}
+.unit {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0;
+  opacity: 0.5;
+}
+.name {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  top: 60px;
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 400;
+  opacity: 0.5;
+  text-align: center;
+}
+
+.dial {
+  position: absolute;
+  cursor: grab;
+  touch-action: none;
+  z-index: 2;
+  border-radius: 50%;
+}
+.dial:active {
+  cursor: grabbing;
+}
+.dial:focus-visible {
+  outline: none;
+}
+.dial svg {
+  position: absolute;
+  inset: 0;
+}
+.read {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  pointer-events: none;
+  padding-bottom: 6px;
+}
+.readName {
+  font-size: 15px;
+  line-height: 18px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+}
+.readValue {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  font-size: 56px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #000;
+}
+.readUnit {
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: rgba(0, 0, 0, 0.5);
+}

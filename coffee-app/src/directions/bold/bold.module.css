@@ -1,0 +1,118 @@
+/* Bold illustration: every selector here is scoped to this direction (a CSS module), so ten can live on one canvas */
+
+/* ---------- tokens (Figma variables) ---------- */
+.vars {
+  --ink: #0e0e0e;
+  --ink-2: #3d3d3d;
+  --ink-3: #6e6e6e;
+  --ink-4: #a3a3a3;
+  --paper: #ffffff;
+  --mist: #e6e6e6;
+  --green: #1ed46a;
+  --line: 2px;
+  --shadow-ui: -4px 4px 0 0 var(--ink);
+  --r-control: 16px;
+  --r-card: 20px;
+  --r-sheet: 28px;
+  --head: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
+  --ui: "Figtree", "Inter", system-ui, sans-serif;
+  --release: cubic-bezier(0.3, 1.6, 0.5, 1);
+  color: var(--ink);
+  font-family: var(--ui);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+:where(.vars) *, :where(.vars) *::before, :where(.vars) *::after { box-sizing: border-box; }
+:where(.vars) :where(button) { font: inherit; color: inherit; margin: 0; }
+:where(.vars) :where(h1, h2, h3, p) { margin: 0; }
+
+/* ---------- type styles ---------- */
+.headXL { font: 800 64px/60px var(--head); font-stretch: 92%; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.headL { font: 800 44px/44px var(--head); font-stretch: 92%; letter-spacing: -0.025em; text-wrap: balance; }
+.headM { font: 800 28px/30px var(--head); letter-spacing: -0.015em; text-wrap: balance; }
+.headS { font: 700 22px/26px var(--head); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.body { font: 450 17px/24px var(--ui); color: var(--ink-2); text-wrap: pretty; }
+.label { font: 650 17px/20px var(--ui); }
+.small { font: 600 15px/20px var(--ui); }
+.meta { font: 500 13px/16px var(--ui); color: var(--ink-3); }
+
+/* ---------- the phone ---------- */
+.root { position: absolute; inset: 0; overflow: hidden; background: var(--paper); }
+.status { position: absolute; top: 0; left: 0; right: 0; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 6px 30px 0 46px; z-index: 3; pointer-events: none; }
+.statusTime { font: 650 17px/22px var(--ui); letter-spacing: -0.01em; }
+.statusIcons { display: flex; gap: 6px; align-items: center; }
+.home { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 54px 20px 34px; }
+.top { display: flex; align-items: center; gap: 8px; height: 44px; margin-top: 6px; }
+.place { font: 650 17px/20px var(--ui); }
+.placeSub { font: 500 15px/20px var(--ui); color: var(--ink-3); }
+.ringMark { width: 14px; height: 14px; border-radius: 50%; border: 3.5px solid var(--green); flex: none; }
+.ringMarkOff { border: 2px dashed var(--ink); }
+.hero { position: relative; height: 330px; margin-top: 4px; display: flex; align-items: flex-end; justify-content: center; gap: 14px; padding-left: 6px; }
+.words { margin-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+.levels { margin-top: auto; padding-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.level { display: flex; align-items: center; gap: 12px; padding: 0 0 0 6px; background: none; border: 0; text-align: left; cursor: default; }
+.levelTap { cursor: pointer; }
+.levelText { display: flex; flex-direction: column; gap: 2px; }
+.levelFix { font: 600 13px/16px var(--ui); color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.actions { margin-top: 28px; display: flex; flex-direction: column; gap: 12px; padding-left: 4px; }
+.row { display: flex; gap: 12px; }
+.reason { display: flex; align-items: center; gap: 6px; font: 600 15px/20px var(--ui); }
+
+/* ---------- buttons: they press into their shadow ---------- */
+.btn {
+  position: relative; height: 60px; border: var(--line) solid var(--ink); border-radius: var(--r-control);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 20px;
+  font: 650 17px/20px var(--ui); background: var(--paper); box-shadow: var(--shadow-ui); cursor: pointer;
+  transition: transform 220ms var(--release), box-shadow 220ms var(--release);
+  -webkit-tap-highlight-color: transparent; user-select: none; white-space: nowrap;
+}
+.btn:active, .btn[data-pressed="true"] { transform: translate(-4px, 4px); box-shadow: 0 0 0 0 var(--ink); transition-duration: 70ms; transition-timing-function: linear; }
+.btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.primary { flex: 1; background: var(--green); }
+.square { width: 60px; padding: 0; flex: none; }
+.squareLabel { flex-direction: column; gap: 2px; font: 650 13px/14px var(--ui); }
+.round { width: 44px; height: 44px; border-radius: 50%; padding: 0; flex: none; }
+.chip { height: 48px; padding: 0 12px; font: 600 15px/20px var(--ui); flex: 1; }
+.chipOn, .chipOn:active { background: var(--ink); color: var(--paper); transform: translate(-4px, 4px); box-shadow: 0 0 0 0 var(--ink); }
+.disabled, .disabled:active { flex: 1; background: var(--paper); border-style: dashed; color: var(--ink-4); box-shadow: 0 0 0 0 var(--ink); transform: translate(-4px, 4px); cursor: not-allowed; }
+.track { flex: 1; position: relative; height: 60px; border: var(--line) solid var(--ink); border-radius: var(--r-control); overflow: hidden; background: var(--paper); transform: translate(-4px, 4px); }
+.trackFill { position: absolute; inset: 0 auto 0 0; background: var(--green); }
+.trackText { position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; font: 650 17px/20px var(--ui); font-variant-numeric: tabular-nums; }
+
+/* ---------- the sheet ---------- */
+.scrim { position: absolute; inset: 0; background: rgb(14 14 14 / 0.4); z-index: 4; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--paper); border-top: var(--line) solid var(--ink); border-radius: var(--r-sheet) var(--r-sheet) 0 0; padding: 10px 20px 34px; display: flex; flex-direction: column; }
+.grabber { width: 40px; height: 5px; border-radius: 3px; background: var(--ink); align-self: center; margin-bottom: 14px; }
+.sheetHead { display: flex; align-items: flex-start; gap: 14px; }
+.sheetTitle { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; padding-top: 2px; }
+.recipe { font: 500 13px/16px var(--ui); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.section { margin-top: 28px; display: flex; flex-direction: column; gap: 14px; }
+.sectionHead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+
+/* ---------- cups ---------- */
+.cups { display: flex; justify-content: space-between; }
+.cupBtn { width: 42px; height: 46px; display: grid; place-items: center; border: 0; background: none; padding: 0; cursor: pointer; border-radius: 10px; transition: transform 160ms var(--release); }
+.cupBtn:active { transform: translateY(2px); }
+.cupBtn:focus-visible { outline: 2px solid var(--ink); }
+
+/* ---------- taste ---------- */
+.taste { position: relative; height: 44px; touch-action: none; cursor: pointer; margin: 0 4px; }
+.tasteTrack { position: absolute; left: 0; right: 0; top: 16px; height: 12px; border: var(--line) solid var(--ink); border-radius: 6px; background: var(--paper); }
+.tasteSpan { position: absolute; top: 16px; height: 12px; background: var(--ink); transition: left 240ms var(--release), width 240ms var(--release); }
+.tasteStop { position: absolute; top: 19px; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: var(--ink); }
+.tasteThumb { position: absolute; top: 4px; width: 36px; height: 36px; margin-left: -18px; border-radius: 50%; background: var(--paper); border: var(--line) solid var(--ink); box-shadow: var(--shadow-ui); transition: left 240ms var(--release), transform 70ms linear, box-shadow 70ms linear; }
+.tasteThumb[data-held="true"] { transform: translate(-4px, 4px); box-shadow: 0 0 0 0 var(--ink); }
+.tasteEnds { display: flex; justify-content: space-between; font: 600 15px/20px var(--ui); }
+
+/* ---------- board frames ---------- */
+.frame { position: relative; width: 100%; height: 100%; background: var(--paper); overflow: hidden; }
+.pad { padding: 32px; }
+.states { display: flex; gap: 40px; align-items: flex-start; }
+.state { display: flex; flex-direction: column; gap: 14px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .btn:active, .btn[data-pressed="true"], .tasteThumb, .cupBtn:active, .tasteSpan { transition: none; }
+  .btn:active { transform: none; box-shadow: var(--shadow-ui); background-color: var(--mist); }
+  .primary:active { background-color: #17b85a; }
+}

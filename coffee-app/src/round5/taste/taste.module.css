@@ -1,0 +1,152 @@
+/* Taste: Inter Medium and Regular, white in three strengths (100 / 56 / 38), colour only from the coffee palette */
+
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  color: #fff;
+  z-index: 5;
+}
+
+/* ---------- the rating arc ---------- */
+.arcBox {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.arcBox[data-held] { cursor: grabbing; }
+.arcBox:focus-visible { box-shadow: inset 0 0 0 2px rgb(255 255 255 / 40%); }
+.arcBox svg { display: block; }
+.arcWord {
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- words ---------- */
+.statement {
+  position: absolute;
+  left: 16px;
+  width: 370px;
+  margin: 0;
+  font-size: 40px;
+  line-height: normal;
+  font-weight: 500;
+  color: #fff;
+  pointer-events: none;
+  text-wrap: balance;
+}
+.detail {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgb(255 255 255 / 56%);
+}
+.dim { color: rgb(255 255 255 / 38%); }
+.on { color: #fff; }
+.small {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  color: rgb(255 255 255 / 56%);
+}
+
+/* the settings line: what changes, before → after */
+.settings {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgb(255 255 255 / 56%);
+}
+.settings .item { white-space: nowrap; }
+.settings .was { color: rgb(255 255 255 / 38%); }
+.settings .now { color: #fff; }
+
+/* the black page's top row (R5.top, 62): the kit's back key at the left, a word key at the right, both 40 tall */
+.topAt { position: absolute; right: 16px; top: 62px; z-index: 6; }
+.topKey {
+  height: 40px;
+  font-size: 15px;
+  padding: 0 18px;
+}
+/* the tune page: the mark full width in the middle of the screen, the words 37 over the bar (his sentence's place) */
+.markAt { position: absolute; left: 0; }
+.markAt svg { display: block; }
+
+/* ---------- taste: the shape you pull ---------- */
+.handle { cursor: grab; outline: none; }
+.handle:focus-visible .ring { stroke: #fff; stroke-width: 2; }
+.markBox { position: relative; width: 100%; height: 100%; }
+/* a point to pull: a glass knob, 24 round (held, a step bigger), a black gap round it so it lifts off the outline.
+   The glass itself is the skin's (skins/glass/skin.css, data-part="handle"); this is its plain fallback */
+.knob {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 2.5px #000;
+  pointer-events: none;
+  transition: transform 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+.knob[data-on] { transform: scale(1.2); }
+.axisName {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+}
+.axisWord {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+.tuneText {
+  position: absolute;
+  left: 16px;
+  width: 370px;
+  bottom: calc(874px - 799px + 37px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.tuneText h1 {
+  margin: 0;
+  font-size: 40px;
+  line-height: normal;
+  font-weight: 500;
+  color: rgb(255 255 255 / 38%);
+}
+
+/* ---------- the guide ---------- */
+.guide {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  /* under the kit's title (118, 26/32) */
+  top: 166px;
+  bottom: 0;
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding-bottom: 24px;
+}
+.guide h2 { margin: 0 0 4px; font-size: 17px; line-height: 24px; font-weight: 500; color: #fff; }
+.guide section + section { margin-top: 20px; }
+.guide section > p { margin: 0 0 12px; }
+.gRows { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.gRow { display: grid; grid-template-columns: 24px 1fr; column-gap: 12px; align-items: start; }
+.gRow svg { display: block; margin-top: 0; }
+.gName { font-size: 15px; line-height: 20px; font-weight: 500; color: #fff; }
+.gEnds { font-size: 15px; line-height: 20px; font-weight: 400; color: rgb(255 255 255 / 56%); }
+.gEnds b { font-weight: 400; color: #fff; }
+.swatches { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin-top: 12px !important; margin: 0; padding: 0; list-style: none; }
+.swatch { display: grid; grid-template-columns: 16px 1fr; column-gap: 10px; align-items: start; }
+.swatch i { width: 16px; height: 16px; border-radius: 3px; margin-top: 2px; }
+.roasts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 0; padding: 0; list-style: none; }
+.roast { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.roast span { font-size: 13px; line-height: 16px; color: rgb(255 255 255 / 56%); text-align: center; }
+.roast[data-on] span { color: #fff; }

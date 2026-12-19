@@ -1,0 +1,516 @@
+/*
+ * Tactile materials: Soft, Machined, Moulded. Each restyles the kit's parts by data-part under the phone's data-skin.
+ * Depth is only ever a contact shadow plus a faint wide one, a highlight where the light (from above) hits, and inner
+ * shadows for wells. No glow, no pool of light. A press answers at once: :active swaps the surface with no transition.
+ *
+ * States the kit doesn't tag yet are read from the parts' classes (Asks in NOTES.md):
+ *   a circle open   [class*="_open_"]       (or data-open, which the frames set)
+ *   a circle locked [class*="_isLocked_"]   (or data-locked)
+ *   a forced press  [data-press]            (the frames: a press held still)
+ * A key on the sheet is one with data-ground="sheet", or any key inside the top sheet (the sheet's own − and +).
+ *
+ * The ink on a coffee-coloured surface is black or white by the colour's own lightness (OKLCH L under 0.6: white):
+ *   oklch(from <colour> clamp(0, (0.6 - l) * 1000, 1) 0 0). In Figma: a variable per coffee mode, coffee/ink-on-*.
+ */
+
+:is([data-skin="soft"], [data-skin="machined"], [data-skin="moulded"]) {
+  --press-in: 0ms;
+}
+/* the ✓ on a picked card is not how a pick shows: a stroke does it (below) */
+:is([data-skin="soft"], [data-skin="machined"], [data-skin="moulded"]) [data-part="card"] svg:has(> path[d="M20 6 9 17l-5-5"]) {
+  display: none;
+}
+/* every pressable surface: changes in 70 ms, and at once while pressed */
+:is([data-skin="soft"], [data-skin="machined"], [data-skin="moulded"])
+  :is([data-part="primary"], [data-part="alarm"], [data-part="key"], [data-part="segment"], [data-part="circle"], [data-part="avatar"], [data-part="lead"], [data-part="card"]) {
+  transition: background 70ms linear, box-shadow 70ms linear, transform 70ms linear, color 70ms linear;
+}
+:is([data-skin="soft"], [data-skin="machined"], [data-skin="moulded"])
+  :is([data-part="primary"], [data-part="alarm"], [data-part="key"], [data-part="segment"], [data-part="circle"], [data-part="avatar"], [data-part="lead"], [data-part="card"]):is(:active, [data-press]) {
+  transition-duration: 0ms;
+}
+:is([data-skin="soft"], [data-skin="machined"], [data-skin="moulded"]) [data-part="alarm"] {
+  position: relative;
+}
+/* a lit alarm whose ink follows the colour it's lit in: the clock drawn as a mask, filled with the ink */
+:is([data-skin="soft"], [data-skin="moulded"]) [data-part="alarm"][data-on] img {
+  opacity: 0;
+}
+:is([data-skin="soft"], [data-skin="moulded"]) [data-part="alarm"][data-on]::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 12px);
+  top: calc(50% - 12px);
+  width: 24px;
+  height: 24px;
+  -webkit-mask: url("/r3/clock.svg") center / 24px 24px no-repeat;
+  mask: url("/r3/clock.svg") center / 24px 24px no-repeat;
+  background: oklch(from var(--coffee-pale) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+}
+/* the cards' rim and their pick, drawn over the art (a card's art covers its own inner shadows) */
+:is([data-skin="soft"], [data-skin="machined"], [data-skin="moulded"]) [data-part="card"]::after {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* ================================================================================================================
+ * SOFT: soft white plastic raised off the sheet; the circles pressed-in wells that rise when open; on black, the keys
+ * a dark soft-touch rubber. What's switched on is latched down, in the coffee's palest tone.
+ * ================================================================================================================ */
+
+[data-skin="soft"] [data-part="top-sheet"] {
+  background: linear-gradient(180deg, #f4f4f4 0%, #efefef 100%);
+  box-shadow: inset 0 1px 0 #ffffff, inset 0 -1px 0 rgba(0, 0, 0, 0.07), inset 0 -8px 12px -8px rgba(0, 0, 0, 0.06);
+}
+
+/* the avatar and Home's pill: small white keys raised off the sheet */
+[data-skin="soft"] :is([data-part="avatar"], [data-part="lead"]) {
+  background: linear-gradient(180deg, #ffffff 0%, #f6f6f6 100%);
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.12), 0 6px 14px -8px rgba(0, 0, 0, 0.22);
+}
+[data-skin="soft"] :is([data-part="avatar"], [data-part="lead"]):is(:active, [data-press]) {
+  background: #ececec;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.14), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+}
+
+/* the circles: wells pressed into the sheet */
+[data-skin="soft"] [data-part="circle"] {
+  background: #e9e9e9;
+  color: #000;
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.09), inset 0 8px 14px -8px rgba(0, 0, 0, 0.1), inset 0 -1px 1px rgba(255, 255, 255, 0.85), 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+[data-skin="soft"] [data-part="circle"]:is(:active, [data-press]) {
+  background: #e3e3e3;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.16), inset 0 10px 16px -8px rgba(0, 0, 0, 0.1), 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+/* open: it rises out of its well, a white key */
+[data-skin="soft"] [data-part="circle"]:is([class*="_open_"], [data-open]) {
+  background: linear-gradient(180deg, #ffffff 0%, #f7f7f7 100%);
+  color: #000;
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.14), 0 12px 22px -10px rgba(0, 0, 0, 0.28);
+}
+[data-skin="soft"] [data-part="circle"]:is([class*="_open_"], [data-open]):is(:active, [data-press]) {
+  background: #f1f1f1;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.12), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+}
+/* locked while brewing: flush with the sheet, no depth to press */
+[data-skin="soft"] [data-part="circle"]:is([class*="_isLocked_"], [data-locked]) {
+  background: #ededed;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+/* Brew: a white key raised off the black, a highlight on its top edge and its lip turning away below */
+[data-skin="soft"] [data-part="primary"] {
+  background: linear-gradient(180deg, #fbfbfb 0%, #e8e8e8 100%);
+  box-shadow: inset 0 1px 0 #ffffff, inset 0 -2px 1px rgba(0, 0, 0, 0.08);
+}
+[data-skin="soft"] [data-part="primary"]:is(:active, [data-press]):not(:disabled) {
+  background: linear-gradient(180deg, #e0e0e0 0%, #eaeaea 100%);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.22), inset 0 0 0 0.5px rgba(0, 0, 0, 0.1);
+  transform: translateY(1px);
+}
+[data-skin="soft"] [data-part="primary"]:disabled {
+  opacity: 1;
+  background: #161616;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.7), inset 0 0 0 0.5px rgba(255, 255, 255, 0.06);
+}
+[data-skin="soft"] [data-part="primary"]:disabled span {
+  background: none;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* the alarm and the keys on black: dark soft-touch rubber */
+[data-skin="soft"] :is([data-part="alarm"], [data-part="key"]) {
+  background: linear-gradient(180deg, #2d2d2d 0%, #202020 100%);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), inset 0 -1px 0 rgba(0, 0, 0, 0.5);
+}
+[data-skin="soft"] :is([data-part="alarm"], [data-part="key"]):is(:active, [data-press]):not(:disabled) {
+  background: #1a1a1a;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.75), inset 0 0 0 0.5px rgba(255, 255, 255, 0.04);
+}
+[data-skin="soft"] [data-part="key"]:disabled {
+  opacity: 1;
+  background: #141414;
+  color: rgba(255, 255, 255, 0.24);
+  box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.05);
+}
+/* switched on (a time set, Now): latched down, in the coffee's palest tone */
+[data-skin="soft"] :is([data-part="alarm"][data-on], [data-part="key"][data-on]) {
+  background: var(--coffee-pale);
+  color: oklch(from var(--coffee-pale) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.22), inset 0 0 0 0.5px rgba(0, 0, 0, 0.12);
+}
+[data-skin="soft"] :is([data-part="alarm"][data-on], [data-part="key"][data-on]):is(:active, [data-press]) {
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.34), inset 0 0 0 0.5px rgba(0, 0, 0, 0.14);
+}
+
+/* keys on the sheet: white plastic raised off it */
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]) {
+  background: linear-gradient(180deg, #ffffff 0%, #f6f6f6 100%);
+  color: #000;
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.14), 0 8px 16px -8px rgba(0, 0, 0, 0.24);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]):is(:active, [data-press]):not(:disabled) {
+  background: #ebebeb;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.16), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]):disabled {
+  background: #ebebeb;
+  color: rgba(0, 0, 0, 0.24);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"])[data-on] {
+  background: var(--coffee-pale-light);
+  color: oklch(from var(--coffee-pale-light) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.16), inset 0 0 0 0.5px rgba(0, 0, 0, 0.08);
+}
+
+/* the segmented control: a track pressed into the ground, the pick a raised thumb */
+[data-skin="soft"] [data-part="segmented"] {
+  background: #121212;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.8), inset 0 0 0 0.5px rgba(255, 255, 255, 0.06);
+}
+[data-skin="soft"] [data-part="segmented"] [data-part="segment"] {
+  color: rgba(255, 255, 255, 0.55);
+}
+[data-skin="soft"] [data-part="segmented"] [data-part="segment"][data-on] {
+  background: linear-gradient(180deg, #313131 0%, #252525 100%);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -1px 0 rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+[data-skin="soft"] [data-part="segmented"] [data-part="segment"]:is(:active, [data-press]) {
+  background: rgba(0, 0, 0, 0.4);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) {
+  background: #e7e7e7;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1), inset 0 0 0 0.5px rgba(0, 0, 0, 0.04), 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"] {
+  color: rgba(0, 0, 0, 0.55);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"][data-on] {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f8f8 100%);
+  color: #000;
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.14), 0 6px 14px -8px rgba(0, 0, 0, 0.22);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"]:is(:active, [data-press]) {
+  background: rgba(0, 0, 0, 0.04);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+[data-skin="soft"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"][data-on]:is(:active, [data-press]) {
+  background: #f0f0f0;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.14), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+}
+
+/* the coffee cards: a soft moulded edge; the pick, a white stroke inside it */
+[data-skin="soft"] [data-part="card"]::after {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+}
+[data-skin="soft"] [data-part="card"]:is([aria-pressed="true"], [data-on])::after {
+  box-shadow: inset 0 0 0 2px #ffffff, inset 0 0 0 3px rgba(0, 0, 0, 0.3);
+}
+[data-skin="soft"] :is([data-part="card"]:active, [data-press] > [data-part="card"]) {
+  transform: scale(0.98);
+}
+[data-skin="soft"] :is([data-part="card"]:active, [data-press] > [data-part="card"])::after {
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35), inset 0 0 0 0.5px rgba(0, 0, 0, 0.3);
+}
+
+/* ================================================================================================================
+ * MACHINED: the machine's own materials. Bead-blasted aluminium and graphite anodised keys with a fine chamfer that
+ * catches the light; on the sheet, satin white panels seated in a hairline seam. What's open is anodised in the
+ * coffee's deep tone.
+ * ================================================================================================================ */
+
+[data-skin="machined"] [data-part="top-sheet"] {
+  background: #f2f2f2;
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.12), inset 0 -2px 0 rgba(255, 255, 255, 0.7);
+}
+
+/* satin white panel keys: a hairline seam around, a chamfer on top, a tight contact under */
+[data-skin="machined"] :is([data-part="avatar"], [data-part="lead"], [data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]) {
+  background: linear-gradient(180deg, #fafafa 0%, #ececec 100%);
+  color: #000;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), inset 0 1px 0 #ffffff, inset 0 -1px 0 rgba(0, 0, 0, 0.06), 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+[data-skin="machined"] :is([data-part="avatar"], [data-part="lead"], [data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]):is(:active, [data-press]):not(:disabled) {
+  background: #e7e7e7;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), inset 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+[data-skin="machined"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]):disabled {
+  background: #eeeeee;
+  color: rgba(0, 0, 0, 0.24);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+[data-skin="machined"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"])[data-on] {
+  background: linear-gradient(180deg, #3a3a3c 0%, #262628 100%);
+  color: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 1px 1px rgba(0, 0, 0, 0.15);
+}
+
+/* the circles: satin discs seated in the panel, a seam around each */
+[data-skin="machined"] [data-part="circle"] {
+  background: linear-gradient(180deg, #f9f9f9 0%, #e8e8e8 100%);
+  color: #000;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), inset 0 1px 0 #ffffff, inset 0 -1px 0 rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+[data-skin="machined"] [data-part="circle"]:is(:active, [data-press]) {
+  background: #e6e6e6;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), inset 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+/* open: the disc anodised in the coffee's deep tone (his black, in the coffee) */
+[data-skin="machined"] [data-part="circle"]:is([class*="_open_"], [data-open]) {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(0, 0, 0, 0.1) 100%), var(--coffee-deep-light);
+  color: oklch(from var(--coffee-deep-light) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 -1px 0 rgba(0, 0, 0, 0.2), 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+[data-skin="machined"] [data-part="circle"]:is([class*="_open_"], [data-open]):is(:active, [data-press]) {
+  background: var(--coffee-deep-light);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.36), inset 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+/* locked while brewing: the disc gone, only its seat */
+[data-skin="machined"] [data-part="circle"]:is([class*="_isLocked_"], [data-locked]) {
+  background: #f2f2f2;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), inset 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+
+/* Brew: bead-blasted aluminium, like the knob on the machine's side */
+[data-skin="machined"] [data-part="primary"] {
+  background: linear-gradient(180deg, #e6e7e8 0%, #c9cacc 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(0, 0, 0, 0.22);
+}
+[data-skin="machined"] [data-part="primary"]:is(:active, [data-press]):not(:disabled) {
+  background: linear-gradient(180deg, #c5c6c8 0%, #d3d4d6 100%);
+  box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.2), inset 0 1px 3px rgba(0, 0, 0, 0.18), inset 0 -1px 0 rgba(255, 255, 255, 0.45);
+  transform: translateY(0.5px);
+}
+[data-skin="machined"] [data-part="primary"]:disabled {
+  opacity: 1;
+  background: #1b1b1c;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+}
+[data-skin="machined"] [data-part="primary"]:disabled span {
+  background: none;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* the alarm and keys on black: graphite anodised, the same chamfer */
+[data-skin="machined"] :is([data-part="alarm"], [data-part="key"]) {
+  background: linear-gradient(180deg, #38383a 0%, #2a2a2c 100%);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 -1px 0 rgba(0, 0, 0, 0.5);
+}
+[data-skin="machined"] :is([data-part="alarm"], [data-part="key"]):is(:active, [data-press]):not(:disabled) {
+  background: linear-gradient(180deg, #232325 0%, #2c2c2e 100%);
+  box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.55), inset 0 1px 3px rgba(0, 0, 0, 0.5), inset 0 -1px 0 rgba(255, 255, 255, 0.07);
+}
+[data-skin="machined"] [data-part="key"]:disabled {
+  opacity: 1;
+  background: #19191a;
+  color: rgba(255, 255, 255, 0.24);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+/* switched on: the key turns to aluminium, set down a step (the chamfer reversed) */
+[data-skin="machined"] :is([data-part="alarm"][data-on], [data-part="key"][data-on]) {
+  background: linear-gradient(180deg, #cfd0d2 0%, #dadbdc 100%);
+  color: #000;
+  box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.2), inset 0 1px 3px rgba(0, 0, 0, 0.14), inset 0 -1px 0 rgba(255, 255, 255, 0.5);
+}
+[data-skin="machined"] [data-part="alarm"][data-on] img {
+  filter: invert(1);
+}
+
+/* the segmented control: a channel milled into the ground, the pick a block set in it */
+[data-skin="machined"] [data-part="segmented"] {
+  background: #0e0e0f;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.9), inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+}
+[data-skin="machined"] [data-part="segmented"] [data-part="segment"] {
+  color: rgba(255, 255, 255, 0.55);
+}
+[data-skin="machined"] [data-part="segmented"] [data-part="segment"][data-on] {
+  background: linear-gradient(180deg, #e6e7e8 0%, #c9cacc 100%);
+  color: #000;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(0, 0, 0, 0.22);
+}
+[data-skin="machined"] [data-part="segmented"] [data-part="segment"]:is(:active, [data-press]) {
+  background: rgba(255, 255, 255, 0.04);
+}
+[data-skin="machined"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) {
+  background: #e3e3e3;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.16), inset 0 -1px 0 rgba(255, 255, 255, 0.8), 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+[data-skin="machined"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"] {
+  color: rgba(0, 0, 0, 0.55);
+}
+[data-skin="machined"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"][data-on] {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(0, 0, 0, 0.1) 100%), var(--coffee-deep-light);
+  color: oklch(from var(--coffee-deep-light) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+[data-skin="machined"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"]:is(:active, [data-press]) {
+  background: rgba(0, 0, 0, 0.05);
+}
+[data-skin="machined"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"][data-on]:is(:active, [data-press]) {
+  background: var(--coffee-deep-light);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.34), inset 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+/* the coffee cards: plates with a chamfer; the pick, an aluminium bezel */
+[data-skin="machined"] [data-part="card"]::after {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 0 0 0.5px rgba(255, 255, 255, 0.12);
+}
+[data-skin="machined"] [data-part="card"]:is([aria-pressed="true"], [data-on])::after {
+  box-shadow: inset 0 0 0 1px #8e8f91, inset 0 0 0 3px #d6d7d9, inset 0 1px 0 3px #f0f0f1, inset 0 0 0 4px rgba(0, 0, 0, 0.35);
+}
+[data-skin="machined"] :is([data-part="card"]:active, [data-press] > [data-part="card"])::after {
+  box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.45), inset 0 1px 4px rgba(0, 0, 0, 0.35), inset 0 0 0 0.5px rgba(0, 0, 0, 0.4);
+}
+
+/* ================================================================================================================
+ * MOULDED: coloured appliance plastic. Keys are thick moulded caps with a lip that collapses when pressed. Brew is
+ * moulded in the coffee's whole gradient; whatever's switched on or open is moulded in the coffee too.
+ * ================================================================================================================ */
+
+[data-skin="moulded"] [data-part="top-sheet"] {
+  background: #f2f2f2;
+  box-shadow: inset 0 1px 0 #ffffff, inset 0 -3px 0 rgba(0, 0, 0, 0.06);
+}
+
+/* white caps on the sheet: the avatar, Home's pill, the circles, the sheet's keys */
+[data-skin="moulded"] :is([data-part="avatar"], [data-part="lead"], [data-part="circle"], [data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]) {
+  background: linear-gradient(180deg, #fdfdfd 0%, #f1f1f1 100%);
+  color: #000;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.07), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 1px 1px rgba(0, 0, 0, 0.12), 0 6px 12px -6px rgba(0, 0, 0, 0.2);
+}
+[data-skin="moulded"] :is([data-part="avatar"], [data-part="lead"], [data-part="circle"], [data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]):is(:active, [data-press]):not(:disabled) {
+  background: #ededed;
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.08), inset 0 1px 2px rgba(0, 0, 0, 0.1), 0 0.5px 0.5px rgba(0, 0, 0, 0.1);
+  transform: translateY(2px);
+}
+[data-skin="moulded"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"]):disabled {
+  background: #ebebeb;
+  color: rgba(0, 0, 0, 0.24);
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.05);
+}
+[data-skin="moulded"] :is([data-part="top-sheet"] [data-part="key"], [data-part="key"][data-ground="sheet"])[data-on] {
+  background: var(--coffee-deep-light);
+  color: oklch(from var(--coffee-deep-light) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 1px 1px rgba(0, 0, 0, 0.14), 0 6px 12px -6px rgba(0, 0, 0, 0.24);
+}
+/* the circle open: moulded in the coffee's deep tone */
+[data-skin="moulded"] [data-part="circle"]:is([class*="_open_"], [data-open]) {
+  background: var(--coffee-deep-light);
+  color: oklch(from var(--coffee-deep-light) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 1px 1px rgba(0, 0, 0, 0.14), 0 8px 14px -6px rgba(0, 0, 0, 0.26);
+}
+[data-skin="moulded"] [data-part="circle"]:is([class*="_open_"], [data-open]):is(:active, [data-press]):not(:disabled) {
+  background: var(--coffee-deep-light);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3), 0 0.5px 0.5px rgba(0, 0, 0, 0.1);
+}
+/* locked: flush, the cap's lip gone */
+[data-skin="moulded"] [data-part="circle"]:is([class*="_isLocked_"], [data-locked]) {
+  background: #ececec;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+  transform: none;
+}
+
+/* Brew: a cap moulded in the coffee's gradient, a highlight on its top edge, its lip below */
+[data-skin="moulded"] [data-part="primary"] {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0) 50%), var(--coffee-gradient);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), inset 0 -3px 0 rgba(0, 0, 0, 0.16);
+}
+[data-skin="moulded"] [data-part="primary"] span,
+[data-skin="moulded"] [data-part="primary"][data-tall] span {
+  background: none;
+  color: oklch(from var(--coffee-mid) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+}
+[data-skin="moulded"] [data-part="primary"]:is(:active, [data-press]):not(:disabled) {
+  background: var(--coffee-gradient);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.26);
+  transform: translateY(2px);
+}
+[data-skin="moulded"] [data-part="primary"]:disabled {
+  opacity: 1;
+  background: #1c1c1c;
+  box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.06);
+}
+[data-skin="moulded"] [data-part="primary"]:disabled span {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* the alarm and keys on black: dark caps */
+[data-skin="moulded"] :is([data-part="alarm"], [data-part="key"]) {
+  background: linear-gradient(180deg, #2e2e2e 0%, #242424 100%);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), inset 0 -3px 0 rgba(0, 0, 0, 0.45);
+}
+[data-skin="moulded"] :is([data-part="alarm"], [data-part="key"]):is(:active, [data-press]):not(:disabled) {
+  background: #222222;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.6);
+  transform: translateY(2px);
+}
+[data-skin="moulded"] [data-part="key"]:disabled {
+  opacity: 1;
+  background: #161616;
+  color: rgba(255, 255, 255, 0.24);
+  box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.05);
+}
+/* switched on: a cap moulded in the coffee's palest tone */
+[data-skin="moulded"] :is([data-part="alarm"][data-on], [data-part="key"][data-on]) {
+  background: var(--coffee-pale);
+  color: oklch(from var(--coffee-pale) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -3px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* the segmented control: a recessed track, the pick a cap in it (moulded in the coffee on the sheet) */
+[data-skin="moulded"] [data-part="segmented"] {
+  background: #111111;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+[data-skin="moulded"] [data-part="segmented"] [data-part="segment"] {
+  color: rgba(255, 255, 255, 0.55);
+}
+[data-skin="moulded"] [data-part="segmented"] [data-part="segment"][data-on] {
+  background: var(--coffee-pale);
+  color: oklch(from var(--coffee-pale) clamp(0, (0.6 - l) * 1000, 1) 0 0);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -3px 0 rgba(0, 0, 0, 0.2);
+}
+[data-skin="moulded"] [data-part="segmented"] [data-part="segment"]:is(:active, [data-press]) {
+  background: rgba(255, 255, 255, 0.04);
+}
+[data-skin="moulded"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) {
+  background: #e5e5e5;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.09), 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+[data-skin="moulded"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"] {
+  color: rgba(0, 0, 0, 0.55);
+}
+[data-skin="moulded"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"][data-on] {
+  background: linear-gradient(180deg, #fdfdfd 0%, #f1f1f1 100%);
+  color: #000;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.07), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 1px 1px rgba(0, 0, 0, 0.12), 0 6px 12px -6px rgba(0, 0, 0, 0.2);
+}
+[data-skin="moulded"] :is([data-part="top-sheet"] [data-part="segmented"], [data-part="segmented"][data-ground="sheet"]) [data-part="segment"]:is(:active, [data-press]) {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+/* the coffee cards: a cap's lip along the foot; the pick, a white stroke and its lip pressed flat */
+[data-skin="moulded"] [data-part="card"]::after {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26), inset 0 -3px 0 rgba(0, 0, 0, 0.18);
+}
+[data-skin="moulded"] [data-part="card"]:is([aria-pressed="true"], [data-on])::after {
+  box-shadow: inset 0 0 0 2.5px #ffffff, inset 0 -3px 0 2.5px rgba(0, 0, 0, 0.18);
+}
+[data-skin="moulded"] :is([data-part="card"]:active, [data-press] > [data-part="card"]) {
+  transform: translateY(2px);
+}
+[data-skin="moulded"] :is([data-part="card"]:active, [data-press] > [data-part="card"])::after {
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+}

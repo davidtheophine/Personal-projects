@@ -1,0 +1,41 @@
+/* The system frame: a designer's spec sheet. White, Inter in two weights, the one ink; the board's Spec lines carry the captions.
+   Its colours come from the frame's root (--ink, --ink-2, --ground, --ground-dark), set from the wheel's neutrals */
+.system {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  padding: 48px;
+  height: 100%;
+  box-sizing: border-box;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 13px/18px "Inter", system-ui, sans-serif;
+  font-feature-settings: "cv11" 1;
+}
+.svg { display: block; overflow: visible; }
+.top { display: grid; grid-template-columns: 354px 1fr; gap: 72px; }
+.parts { display: grid; grid-template-columns: 1fr; gap: 22px; align-content: start; padding-top: 18px; }
+.part { margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.part > :global(.bd-spec) { padding-left: 0; padding-right: 0; background: none; }
+.hubWord { font: 400 10px/1 "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; fill: var(--ink-2); }
+
+/* the strips: a ring unrolled, words under each part */
+.strip { display: flex; flex-direction: column; gap: 8px; }
+.stripWords { position: relative; height: 16px; font-size: 11px; line-height: 16px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.stripWords span { position: absolute; top: 0; white-space: nowrap; }
+.stripWords b { font-weight: 600; color: var(--ink); }
+
+/* the hub's tones: each on white, then on black */
+.hubs { display: grid; grid-template-columns: repeat(5, 1fr); }
+.hubCell { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding-left: 1.75px; font-size: 11px; line-height: 14px; }
+.hubPair { display: flex; align-items: center; gap: 10px; }
+.dark { display: block; background: var(--ground-dark); border-radius: 10px; }
+.hubCell b { font-weight: 600; white-space: nowrap; }
+
+/* the nine */
+.nine { display: flex; gap: 12px; align-items: flex-start; }
+.cell { width: 124px; display: flex; flex-direction: column; gap: 2px; }
+.cell b { margin-top: 8px; font-weight: 600; font-size: 13px; line-height: 18px; text-wrap: balance; }
+.cell span { font-size: 11px; line-height: 16px; color: var(--ink-2); }
+.nineRow { display: flex; gap: 12px; background: var(--ground-dark); border-radius: 16px; padding: 14px 0; margin-top: 6px; }
+.rowCell { width: 124px; display: grid; place-items: center; }

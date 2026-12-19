@@ -1,0 +1,40 @@
+/* Studio: the board's frames. Each reads like a designer's Figma frame: the thing at 1×, states side by side,
+   Figma's inspector caption under each (the board's Spec) */
+.row { display: flex; gap: 40px; padding: 48px 48px 32px; box-sizing: border-box; align-items: flex-start; }
+.grid { display: grid; grid-template-columns: repeat(3, 300px); column-gap: 48px; row-gap: 28px; padding: 40px 48px 32px; box-sizing: border-box; align-content: start; }
+.coffee { display: grid; grid-template-columns: repeat(3, 354px); column-gap: 40px; row-gap: 28px; padding: 48px 48px 32px; box-sizing: border-box; align-content: start; }
+.cell { display: flex; flex-direction: column; gap: 14px; flex: none; }
+.stage { display: flex; align-items: center; justify-content: center; min-height: 72px; }
+.row .stage { min-height: 400px; align-items: flex-start; }
+.coffee .stage { min-height: 400px; align-items: flex-start; }
+.coffee .rowStage { min-height: 76px; align-items: center; }
+.cell :global(.bd-spec) { padding: 10px 0 0; background: none; border-top: 1px solid #ececec; }
+.stack { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.reason { color: var(--red); }
+.rounds { display: flex; align-items: center; gap: 16px; }
+.tall { min-height: 96px; align-items: flex-end; }
+.quiet { margin: 0; padding: 0 20px; }
+.dark { display: grid; place-items: center; width: 100%; height: 72px; border-radius: 22px; background: #111111; }
+
+/* type */
+.type { display: flex; flex-direction: column; gap: 22px; padding: 44px 48px 32px; box-sizing: border-box; }
+.typeRow { display: grid; grid-template-columns: 420px 1fr; column-gap: 40px; align-items: end; }
+.typeRow :global(.bd-spec) { padding: 0 0 4px; background: none; border-top: 0; }
+.typeSample { color: var(--ink-1); white-space: nowrap; }
+
+/* colour */
+.colour { display: flex; flex-direction: column; gap: 32px; padding: 40px 48px 32px; box-sizing: border-box; }
+.colGroup { display: flex; flex-direction: column; gap: 14px; }
+.groupName { font: 500 11px/16px "Inter", system-ui, sans-serif; color: #1e1e1e; }
+.chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 24px; }
+.chip { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.chip :global(.bd-spec) { padding: 0; background: none; border-top: 0; flex-direction: column; gap: 0; }
+.chipSwatch { display: block; height: 56px; border-radius: 14px; }
+.chipRing { box-shadow: inset 0 0 0 1px #e6e6e6; }
+.chipJob { white-space: normal; }
+.modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.mode { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 16px; align-content: start; }
+.modeName { grid-column: 1 / -1; font: 500 11px/16px "Inter", system-ui, sans-serif; color: #6b6b6b; }
+
+/* a phone that isn't R2Shot (the settings sheet, changed) */
+.shot { position: relative; width: 402px; height: 874px; overflow: hidden; }

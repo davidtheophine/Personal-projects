@@ -1,0 +1,343 @@
+/* The coffees: the carousel, the library, the scanner. One face (Inter), Medium for names and statements, Regular for
+   the rest; white in three strengths (100 %, 56 %, 38 %). Picks the established way: the light-mode card (#f2f2f2,
+   black ink), never a badge. Cards are flat (the materials keep glass for Scan a bag alone, data-glass). */
+
+/* ======================================================================================= the carousel (In focus) */
+
+/* the block in the Fit: the track pads 14 above and below for the raise, and gives it back, so the Fit measures the
+   cards alone (171) */
+.block {
+  overflow: visible;
+}
+.track {
+  display: flex;
+  gap: 16px;
+  padding: 14px 16px;
+  margin: -14px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+  cursor: grab;
+}
+.track::-webkit-scrollbar {
+  display: none;
+}
+.track:active {
+  cursor: grabbing;
+}
+/* the first and last cards can sit in the middle, (402 − 160) / 2 either side */
+.centred {
+  padding: 14px 121px;
+  scroll-padding: 0 121px;
+}
+.centred > * {
+  scroll-snap-align: center;
+}
+
+/* ======================================================================================================= a card */
+
+.card {
+  position: relative;
+  flex: 0 0 160px;
+  width: 160px;
+  height: 171px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 0;
+  padding: 8px 12px 12px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 160ms ease-out, color 160ms ease-out;
+}
+.card:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+/* the pick, on black: a light-mode card, the pale sheet's ground and black ink */
+.card[data-light] {
+  background: #f2f2f2;
+  color: #000;
+}
+.card[data-light] .roaster {
+  color: rgba(0, 0, 0, 0.5);
+}
+/* raised (the card in focus): a lit top edge, a shade at its foot, a tight shadow and a faint wide one */
+.card[data-raised] {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -2px 0 rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.6), 0 10px 24px rgba(0, 0, 0, 0.7);
+}
+/* faded toward the black: a solid black layer over the whole card, its rim too (never the card's opacity) */
+.shade {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #000;
+  pointer-events: none;
+}
+.drawnMark {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+/* names on one line, everywhere (his "Keep it to one line"), cut with an ellipsis if one ever runs long */
+.name {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.roaster {
+  display: block;
+  width: 100%;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* All coffees' art: the nine Contours at row size, three by three */
+.mini {
+  display: grid;
+  grid-template-columns: repeat(3, 26px);
+  gap: 4px 8px;
+}
+
+/* ======================================================================================================= a page */
+
+/* a page over the whole phone, with no sheet (the library, the scanner) */
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  color: #fff;
+}
+/* white words in a dim statement (what it's doing, what it wants) */
+.on {
+  color: #fff;
+}
+
+/* ====================================================================================================== library */
+
+.scroll {
+  position: absolute;
+  top: 102px;
+  left: 0;
+  right: 0;
+  bottom: calc(874px - 799px + 16px);
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding: 16px 16px 24px;
+}
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+/* the kit's PageTitle (26/32), in the scroll: its place is the kit's (top 118 = the scroll's 102 + 16), and it scrolls
+   away under the top row with the cards */
+.inScroll {
+  position: static;
+  margin: 0 0 20px;
+}
+.heading {
+  margin: 32px 0 12px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 177px);
+  gap: 16px;
+}
+
+/* ====================================================================================================== scanner */
+
+/* the page that opened the sheet, set back behind it (iOS's page sheet): scaled from its top centre, its corners
+   rounder, dimmed by a flat black (never a gradient), a hairline on its rim so a black page still shows its edge */
+.behind {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  transform-origin: 50% 0;
+  background: #000;
+  pointer-events: none;
+}
+.behindDim {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: #000;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.behind::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 31;
+  border-radius: inherit;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 1px 0 0 rgba(255, 255, 255, 0.1), inset -1px 0 0 rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+.behindTap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+/* the sheet and everything on it (the sentence, the bar) rise as one, so they keep the phone's coordinates */
+.sheetRise {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+.sheetRise > * {
+  pointer-events: auto;
+}
+/* the sheet: black like every screen, a hairline along its rounded top; the camera is its top part */
+.camSheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #000;
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.2), 0 -1px 2px rgba(0, 0, 0, 0.5);
+}
+.grabber {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: 36px;
+  height: 5px;
+  margin-left: -18px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.24);
+  pointer-events: none;
+}
+/* the camera: the sheet's top, in the top sheet's shape (corners 40), its height following the words under it */
+.feed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.2);
+}
+.feedArt {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+.frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+/* the bag: a flat rounded rectangle, a step lighter than the feed; nothing drawn on it */
+.bag {
+  border-radius: 14px;
+  background: #222;
+}
+.corners {
+  position: absolute;
+  inset: 0;
+}
+.found {
+  display: flex;
+  flex-direction: column;
+}
+.foundName {
+  margin: 0 0 6px;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.line {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+.lineOn {
+  color: #fff;
+}
+/* the reading's Cancel: a key the bar's width, where the bar is */
+.barRow {
+  position: absolute;
+  top: 799px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  z-index: 4;
+}
+.wide {
+  flex: 1;
+}
+
+/* the Contour building out of its core (Contour's Motion: 520 ms a ring, 60 ms apart, core first) */
+.ringIn {
+  animation-name: ringIn;
+  animation-fill-mode: both;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  transform-box: view-box;
+}
+@keyframes ringIn {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ringIn {
+    animation-name: fadeIn;
+    animation-delay: 0ms !important;
+  }
+}

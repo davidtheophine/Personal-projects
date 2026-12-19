@@ -1,0 +1,163 @@
+/* The canvas around the work, dressed as a Figma file: its canvas grey, frames named above their top-left corner in
+   Inter at the same size at every zoom, sections as Figma draws them, a selection in Figma's blue, and a floating
+   toolbar at the foot. Nothing here styles a direction. */
+
+:root { --cv-canvas: #f5f5f5; --cv-ink: #1e1e1e; --cv-ink-2: #6b6b6b; --cv-ink-3: #9a9a9a; --cv-line: #e3e3e3; --cv-yes: #14ae5c; --cv-no: #f24822; --cv-blue: #0d99ff; }
+html, body { margin: 0; background: var(--cv-canvas); }
+body { font: 400 12px/16px "Inter", system-ui, sans-serif; color: var(--cv-ink); -webkit-font-smoothing: antialiased; }
+#root { min-height: 100vh; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+html.cv-cam, html.cv-cam body { overflow: hidden; overscroll-behavior: none; height: 100%; }
+:root[data-pan] body, :root[data-pan] * { cursor: grab !important; user-select: none; }
+:root[data-pan="dragging"] body, :root[data-pan="dragging"] * { cursor: grabbing !important; }
+
+/* ---------- the world: moved by the camera, never scrolled ---------- */
+.cv-viewport { position: fixed; inset: 0; overflow: hidden; background: var(--cv-canvas); touch-action: none; user-select: none; -webkit-user-select: none; }
+.cv-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; display: flex; flex-direction: column; align-items: flex-start; width: max-content; }
+.cv-world .cv-row { display: flex; align-items: flex-start; gap: 96px; }
+.cv-world .cv-section { position: relative; display: flex; align-items: flex-start; flex-wrap: wrap; gap: 64px; max-width: 2600px; padding: 120px 56px 56px; border-radius: 16px; background: rgb(0 0 0 / 3.5%); box-shadow: inset 0 0 0 1px rgb(0 0 0 / 5%); }
+.cv-world .cv-section.is-plain { flex-wrap: nowrap; max-width: none; background: none; box-shadow: none; padding: 0; }
+.cv-world .cv-frame { flex: none; }
+.cv-world .cv-box { content-visibility: auto; transition: opacity 160ms ease, filter 160ms ease; }
+.cv-world .cv-frame[data-vote="no"] .cv-box { opacity: .28; filter: grayscale(.7); }
+.cv-world .cv-frame[data-vote="no"][data-hover] .cv-box { opacity: 1; filter: none; }
+.cv-box { position: relative; overflow: hidden; flex: none; box-shadow: 0 0 0 1px rgb(0 0 0 / 6%); background: transparent; }
+
+/* ---------- the layer above: names, votes and the selection, at screen size ---------- */
+.cv-ov { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
+.cv-ui { pointer-events: auto; }
+.cv-ov > * { position: absolute; left: 0; top: 0; will-change: transform; }
+.cv-ov [hidden] { display: none !important; }
+
+/* a frame: its outline on hover or when picked, its name and ✓ ✗ above its top-left corner */
+.cv-ov-frame { box-sizing: border-box; border-radius: 1px; }
+.cv-ov-frame[data-hover] { box-shadow: 0 0 0 1px var(--cv-blue); }
+.cv-ov-frame[data-vote="yes"] { box-shadow: 0 0 0 3px var(--cv-yes); }
+.cv-ov-frame[data-sel] { box-shadow: 0 0 0 2px var(--cv-blue); }
+.cv-ov-frame[data-vote="yes"][data-sel] { box-shadow: 0 0 0 3px var(--cv-yes), 0 0 0 5px var(--cv-blue); }
+.cv-ov-frame[data-noted] { box-shadow: 0 0 0 2px var(--cv-blue); background: rgb(13 153 255 / 8%); }
+.cv-ov-label { position: absolute; left: 0; bottom: 100%; margin-bottom: 4px; max-width: max(100%, 180px); height: 24px; display: flex; align-items: center; gap: 6px; }
+.cv-ov-frame[data-lab="0"]:not([data-hover]):not([data-sel]) .cv-ov-label { visibility: hidden; }
+.cv-ov-name { min-width: 0; font: 500 12px/16px "Inter", system-ui, sans-serif; color: var(--cv-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
+.cv-ov-name:hover, .cv-ov-frame[data-hover] .cv-ov-name { color: var(--cv-ink); }
+.cv-ov-frame[data-sel] .cv-ov-name { color: var(--cv-blue); }
+.cv-ov-frame[data-vote="yes"] .cv-ov-name { color: var(--cv-yes); }
+.cv-ov-frame[data-vote="no"] .cv-ov-name { color: var(--cv-no); text-decoration: line-through; text-decoration-thickness: 1px; }
+.cv-ov-frame[data-inherited="yes"] .cv-ov-name { color: var(--cv-yes); }
+.cv-ov-frame[data-inherited="no"] .cv-ov-name { color: var(--cv-no); }
+/* ✓ ✗ on a frame wait for the pointer, unless they're set */
+.cv-ov-frame .cv-votes { opacity: 0; transition: opacity 120ms ease; }
+.cv-ov-frame[data-hover] .cv-votes, .cv-ov-frame[data-sel] .cv-votes, .cv-ov-frame:not([data-vote="none"]) .cv-votes, .cv-ov-label:hover .cv-votes { opacity: 1; }
+.cv-ov-frame .cv-vote { width: 22px; height: 22px; }
+.cv-ov-frame .cv-vote svg { width: 13px; height: 13px; }
+
+/* a section: its title on a white tab at its top-left, with ✓ ✗ for the whole section */
+.cv-ov-section { box-sizing: border-box; border-radius: 16px; }
+.cv-ov-section[data-vote="yes"] { box-shadow: inset 0 0 0 2px var(--cv-yes); }
+.cv-ov-section[data-vote="no"] { box-shadow: inset 0 0 0 2px rgb(242 72 34 / 55%); background: rgb(242 72 34 / 4%); }
+.cv-ov-chip { position: absolute; left: 0; bottom: 100%; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 4px 0 10px; border-radius: 9px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / 7%), 0 1px 2px rgb(0 0 0 / 5%); white-space: nowrap; }
+.cv-ov-section[data-small="1"] .cv-ov-chip { display: none; }
+.cv-ov-chip { max-width: var(--chip-max, none); box-sizing: border-box; }
+.cv-chip-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; font: 500 13px/16px "Inter", system-ui, sans-serif; color: var(--cv-ink); }
+.cv-ov-section[data-vote="yes"] .cv-chip-name { color: var(--cv-yes); }
+.cv-ov-section[data-vote="no"] .cv-chip-name { color: var(--cv-no); text-decoration: line-through; text-decoration-thickness: 1px; }
+.cv-ov-chip .cv-vote { width: 24px; height: 24px; }
+.cv-ov-chip .cv-vote svg { width: 14px; height: 14px; }
+
+/* a direction: its name big above its row, the tally, ✓ ✗ for the whole direction */
+.cv-ov-head { display: flex; align-items: center; gap: 12px; height: 28px; white-space: nowrap; }
+.cv-ov-head[data-big="1"] { height: 40px; gap: 16px; }
+.cv-head-name { font: 600 15px/20px "Inter", system-ui, sans-serif; letter-spacing: -0.01em; color: var(--cv-ink); }
+.cv-ov-head:not([data-big="1"]) .cv-vote { width: 24px; height: 24px; }
+.cv-ov-head:not([data-big="1"]) .cv-vote svg { width: 14px; height: 14px; }
+/* far out, only the name fits between rows */
+.cv-ov-head[data-mini="1"] { height: 16px; }
+.cv-ov-head[data-mini="1"] .cv-head-name { font-size: 12px; line-height: 16px; }
+.cv-ov-head[data-mini="1"] .cv-tally, .cv-ov-head[data-mini="1"] .cv-votes { display: none; }
+.cv-ov-head[data-big="1"] .cv-head-name { font-size: 26px; line-height: 32px; letter-spacing: -0.02em; }
+.cv-ov-head[data-vote="yes"] .cv-head-name { color: var(--cv-yes); }
+.cv-ov-head[data-vote="no"] .cv-head-name { color: var(--cv-no); text-decoration: line-through; text-decoration-thickness: 2px; }
+.cv-tally { display: inline-flex; gap: 10px; font: 500 13px/16px "Inter", system-ui, sans-serif; color: var(--cv-ink-3); font-variant-numeric: tabular-nums; }
+.cv-tally .is-yes { color: var(--cv-yes); }
+.cv-tally .is-no { color: var(--cv-no); }
+
+/* ✓ and ✗: quiet outlined circles until set, then filled in their colour */
+.cv-votes { display: inline-flex; gap: 4px; flex: none; }
+.cv-vote { width: 28px; height: 28px; border-radius: 999px; display: grid; place-items: center; color: var(--cv-ink-3); box-shadow: inset 0 0 0 1px #d4d4d4; background: #fff; transition: transform 120ms ease-out, background-color 120ms ease, color 120ms ease; }
+.cv-vote svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cv-vote:hover { color: var(--cv-ink); box-shadow: inset 0 0 0 1px #a8a8a8; }
+.cv-vote:active { transform: scale(.9); }
+.cv-vote.is-yes[aria-pressed="true"] { background: var(--cv-yes); color: #fff; box-shadow: none; }
+.cv-vote.is-no[aria-pressed="true"] { background: var(--cv-no); color: #fff; box-shadow: none; }
+
+/* the marquee, in Figma's blue */
+.cv-marquee { border: 1px solid var(--cv-blue); background: rgb(13 153 255 / 8%); box-sizing: border-box; }
+
+/* the selection's bar, and the note being written */
+.cv-actionbar, .cv-composer { z-index: 2; background: #fff; border-radius: 12px; box-shadow: 0 0 0 1px rgb(0 0 0 / 8%), 0 2px 4px rgb(0 0 0 / 6%), 0 8px 24px rgb(0 0 0 / 12%); }
+.cv-actionbar { display: flex; align-items: center; gap: 2px; padding: 4px; white-space: nowrap; }
+.cv-sel-count { padding: 0 10px 0 8px; font: 500 12px/16px "Inter", system-ui, sans-serif; color: var(--cv-blue); font-variant-numeric: tabular-nums; }
+.cv-act { height: 32px; padding: 0 10px; border-radius: 8px; display: inline-flex; align-items: center; gap: 6px; font: 500 12px/16px "Inter", system-ui, sans-serif; color: var(--cv-ink); transition: background-color 120ms ease, transform 120ms ease-out; }
+.cv-act:hover { background: #f0f0f0; }
+.cv-act:active { transform: scale(.97); }
+.cv-act:disabled { opacity: .4; cursor: default; }
+.cv-act svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cv-act.is-yes svg { color: var(--cv-yes); }
+.cv-act.is-no svg { color: var(--cv-no); }
+.cv-act.is-yes[aria-pressed="true"] { background: var(--cv-yes); color: #fff; }
+.cv-act.is-no[aria-pressed="true"] { background: var(--cv-no); color: #fff; }
+.cv-act[aria-pressed="true"] svg { color: #fff; }
+.cv-act.is-primary { background: var(--cv-blue); color: #fff; }
+.cv-act.is-primary:hover { background: #0b8ae6; }
+.cv-act.is-danger { color: var(--cv-no); }
+.cv-act.is-close { width: 32px; padding: 0; justify-content: center; color: var(--cv-ink-3); }
+.cv-act-rule { width: 1px; height: 20px; margin: 0 4px; background: var(--cv-line); }
+
+.cv-composer { width: 360px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.cv-composer-on { font: 500 12px/16px "Inter", system-ui, sans-serif; color: var(--cv-ink-2); }
+.cv-composer textarea { resize: none; height: 96px; padding: 8px 10px; border: 0; border-radius: 8px; background: #f5f5f5; font: 400 13px/19px "Inter", system-ui, sans-serif; color: var(--cv-ink); outline: none; user-select: text; }
+.cv-composer textarea:focus { box-shadow: inset 0 0 0 1px var(--cv-blue); }
+.cv-composer-foot { display: flex; align-items: center; justify-content: flex-end; gap: 4px; }
+.cv-hint { margin-right: auto; color: var(--cv-ink-3); font: 400 11px/16px "Inter", system-ui, sans-serif; }
+
+/* a note: a small card at the top right of what it's about */
+.cv-note { width: 240px; background: #fff; border-radius: 10px; box-shadow: 0 0 0 1px rgb(0 0 0 / 8%), 0 1px 2px rgb(0 0 0 / 5%), 0 6px 16px rgb(0 0 0 / 8%); border-left: 3px solid var(--cv-blue); }
+.cv-note[data-open] { z-index: 1; width: 300px; }
+.cv-note-body { display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 8px 10px; text-align: left; }
+.cv-note-text { font: 400 12px/17px "Inter", system-ui, sans-serif; color: var(--cv-ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; white-space: pre-wrap; }
+.cv-note[data-open] .cv-note-text { -webkit-line-clamp: unset; display: block; }
+.cv-note-on { font: 500 11px/14px "Inter", system-ui, sans-serif; color: var(--cv-blue); }
+.cv-note-acts { display: flex; gap: 2px; padding: 0 4px 4px; }
+.cv-note-acts .cv-act { height: 28px; padding: 0 8px; }
+
+/* ---------- the floating toolbar, Figma's UI3 way: a white pill at the foot ---------- */
+.cv-toolbar { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 10; display: flex; align-items: center; gap: 8px; padding: 6px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / 8%), 0 2px 4px rgb(0 0 0 / 6%), 0 8px 24px rgb(0 0 0 / 10%); white-space: nowrap; }
+.cv-seg, .cv-zoom { display: flex; gap: 2px; }
+.cv-seg button, .cv-zoom button { height: 32px; padding: 0 12px; border-radius: 8px; font: 500 12px/16px "Inter", system-ui, sans-serif; color: var(--cv-ink-2); display: inline-flex; align-items: center; gap: 6px; }
+.cv-seg button:hover, .cv-zoom button:hover { background: #f0f0f0; color: var(--cv-ink); }
+.cv-seg button[aria-checked="true"] { background: var(--cv-ink); color: #fff; }
+.cv-count { font-variant-numeric: tabular-nums; opacity: .7; }
+.cv-zoom { padding-left: 8px; border-left: 1px solid var(--cv-line); }
+.cv-zoom button[aria-label] { width: 32px; padding: 0; justify-content: center; font-size: 16px; }
+.cv-zoom-value { min-width: 56px; justify-content: center; font-variant-numeric: tabular-nums; }
+.cv-warn { color: var(--cv-no); font-weight: 500; }
+.cv-where { padding: 0 10px 0 4px; color: var(--cv-ink-3); }
+
+/* ---------- one row as a plain page, a frame or a phone alone (screenshots) ---------- */
+.cv-page { width: max-content; padding: 80px 120px 120px; }
+.cv-page .cv-row { display: flex; flex-direction: column; gap: 40px; }
+.cv-row-head { display: flex; align-items: baseline; gap: 24px; }
+.cv-row-head h2 { margin: 0; font: 600 64px/72px "Inter", system-ui, sans-serif; letter-spacing: -0.03em; }
+.cv-row-body { display: flex; align-items: flex-start; gap: 64px; }
+.cv-page-section { position: relative; padding: 64px 48px 48px; border-radius: 16px; background: rgb(0 0 0 / 3.5%); box-shadow: inset 0 0 0 1px rgb(0 0 0 / 5%); }
+.cv-section-title { position: absolute; top: 16px; left: 16px; padding: 6px 12px; border-radius: 8px; background: #fff; font: 500 15px/20px "Inter", system-ui, sans-serif; color: var(--cv-ink); box-shadow: 0 0 0 1px rgb(0 0 0 / 6%); }
+.cv-section-body { display: flex; align-items: flex-start; gap: 48px; flex-wrap: wrap; max-width: 2600px; }
+.cv-page .cv-frame { display: flex; flex-direction: column; gap: 8px; flex: none; }
+.cv-label { display: flex; align-items: center; min-height: 28px; }
+.cv-name { font: 500 14px/20px "Inter", system-ui, sans-serif; color: var(--cv-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cv-solo { display: inline-block; padding: 0; }
+.cv-solo .cv-box { box-shadow: none; }
+
+.cv-broken { display: grid; place-items: center; height: 100%; padding: 16px; text-align: center; color: var(--cv-no); font: 500 12px/16px "Inter", system-ui, sans-serif; }
+
+@media (prefers-reduced-motion: reduce) { .cv-vote, .cv-act, .cv-world .cv-box, .cv-ov-frame .cv-votes { transition: none; } }

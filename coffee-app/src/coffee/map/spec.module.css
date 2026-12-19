@@ -1,0 +1,66 @@
+/* The map direction's own frames: the system's spec sheet and the library as the map. Inter, two weights, one ink. */
+.system, .phone {
+  --ink: #111113;
+  --ink-2: rgb(17 17 19 / 60%);
+  --ink-3: rgb(17 17 19 / 38%);
+  --line: rgb(17 17 19 / 8%);
+  color: var(--ink);
+  font: 400 13px/16px "Inter", system-ui, sans-serif;
+  font-feature-settings: "cv11" 1;
+  letter-spacing: -0.006em;
+}
+.system { display: flex; flex-direction: column; gap: 40px; padding: 48px; box-sizing: border-box; height: 100%; background: #fff; }
+.system figure { margin: 0; }
+.top { display: flex; gap: 56px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+.fig { display: flex; flex-direction: column; }
+.fig > :global(.bd-spec) { margin-top: 14px; padding-left: 0; padding-right: 0; }
+.fig.indent > :global(.bd-spec) { margin-left: 104px; }
+.dim { color: var(--ink-2); }
+
+/* the map at 1×, with the process stops along its wild side */
+.mapStage { display: flex; }
+.ticks { position: relative; width: 104px; height: 260px; flex: none; }
+.tick { position: absolute; right: 0; height: 16px; display: flex; align-items: center; gap: 6px; font-size: 11px; line-height: 16px; color: var(--ink-2); white-space: nowrap; }
+.tick i { width: 8px; height: 1px; background: var(--ink-3); }
+.key { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 18px 0 0 104px; font-size: 12px; line-height: 16px; }
+.keyItem { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.swatch { width: 22px; height: 16px; border-radius: 5px; display: grid; place-items: center; flex: none; }
+.swatch i { width: 8px; height: 8px; border-radius: 50%; }
+
+/* the point taken apart */
+.stage { position: relative; }
+.leaders { position: absolute; left: 0; top: 0; overflow: visible; }
+.leaders path { fill: none; stroke: var(--ink-3); stroke-width: 1; }
+.label { position: absolute; font-size: 12px; line-height: 16px; white-space: nowrap; }
+
+/* the roast, five rings */
+.roastBand { display: flex; justify-content: space-between; padding: 16px 18px 14px; border-radius: 14px; }
+.roastBand + .roastBand { margin-top: 8px; }
+.roastBand[data-dark] { background: #000; color: #fff; --ink-2: rgb(255 255 255 / 60%); }
+.roastItem { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 11px; line-height: 14px; white-space: nowrap; width: 62px; }
+.roastPoint { position: relative; width: 36px; height: 36px; margin-bottom: 8px; }
+
+/* the nine at their smallest */
+.nine { display: grid; grid-template-columns: repeat(9, 1fr); gap: 0 10px; padding: 16px 18px 14px; border-radius: 14px; }
+.nine + .nine { margin-top: 8px; }
+.nine[data-dark] { background: #000; color: #fff; }
+.nineItem { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 11px; line-height: 14px; text-align: center; text-wrap: balance; }
+
+/* the library as the map */
+.phone { position: relative; width: 402px; height: 874px; overflow: hidden; background: #fff; }
+.phone * { box-sizing: border-box; }
+.page { position: absolute; inset: 54px 0 0; padding: 50px 24px 34px; display: flex; flex-direction: column; gap: 20px; }
+.headRow { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.head { display: flex; flex-direction: column; gap: 4px; }
+.title { margin: 0; font: 600 28px/34px "Inter", system-ui, sans-serif; letter-spacing: -0.022em; }
+.sub { margin: 0; color: var(--ink-2); }
+.seg { display: flex; padding: 2px; border-radius: 11px; background: rgb(17 17 19 / 6%); margin-bottom: 2px; }
+.seg span { height: 30px; padding: 0 14px; display: grid; place-items: center; border-radius: 9px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.seg span[data-on] { background: #fff; color: var(--ink); box-shadow: 0 0 0 0.5px rgb(0 0 0 / 6%), 0 1px 2px rgb(0 0 0 / 12%), 0 3px 8px rgb(0 0 0 / 6%); }
+.name { position: absolute; display: flex; flex-direction: column; white-space: nowrap; font-size: 13px; line-height: 16px; }
+.name b { font-weight: 600; }
+.name span { color: var(--ink-2); font-size: 12px; line-height: 15px; }
+.name[data-side="left"] { text-align: right; align-items: flex-end; }
+.name[data-side="above"], .name[data-side="below"] { text-align: center; align-items: center; }
+.leader { fill: none; stroke: rgb(17 17 19 / 40%); stroke-width: 1; }

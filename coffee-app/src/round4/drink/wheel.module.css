@@ -1,0 +1,41 @@
+/* The app's one wheel: every row a line of his sentence, Inter Medium 40, white, on black. */
+
+/* the block in the kit's Fit, and the stage the drum turns in: GAP past it, from the sheet's edge to the bar */
+.block {
+  position: relative;
+}
+.stage {
+  position: absolute;
+  left: -16px;
+  width: 402px;
+  overflow: hidden;
+}
+
+/* a row on the drum, turned round the drum's axis about its middle, scaled about the side it holds to */
+.row {
+  position: absolute;
+  height: 48px;
+  line-height: 48px;
+  font-size: 40px;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  will-change: transform, opacity;
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+.row[data-align="center"] {
+  left: 0;
+  right: 0;
+  text-align: center;
+  transform-origin: 50% 50%;
+}
+.row[data-align="left"] {
+  left: 0;
+  transform-origin: 0 50%;
+}
+.row[data-align="right"] {
+  right: 0;
+  text-align: right;
+  transform-origin: 100% 50%;
+}

@@ -1,0 +1,82 @@
+/* Coffee · Colour. The marks draw in SVG; this is the disc variant's layers and the system frame's layout. */
+
+/* the disc: a conic fill (Figma's angular gradient) and its words on the arc */
+.disc { position: relative; flex: none; }
+.discFill { position: absolute; border-radius: 50%; }
+.discWords { position: absolute; inset: 0; overflow: visible; }
+
+/* ---------- the system frame ---------- */
+.system {
+  --ink: #111113;
+  --ink-2: rgb(17 17 19 / 60%);
+  --ink-3: rgb(17 17 19 / 40%);
+  display: flex; flex-direction: column; gap: 24px; padding: 50px; height: 100%; box-sizing: border-box;
+  background: #fff; color: var(--ink);
+  font: 400 13px/18px "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; letter-spacing: -0.006em;
+}
+.system * { box-sizing: border-box; }
+.system [data-dark] { --ink: #fff; --ink-2: rgb(255 255 255 / 62%); --ink-3: rgb(255 255 255 / 42%); color: var(--ink); }
+.sec { display: flex; flex-direction: column; gap: 20px; }
+.pair { display: flex; gap: 20px; align-items: stretch; }
+.half { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; background: #fff; box-shadow: 0 0 0 1px #e6e6e6; }
+.half[data-dark] { background: #000; }
+.half > :global(.bd-spec) { margin-top: auto; }
+.builtHalf { flex: 1 1 auto; min-width: 0; display: flex; background: #fff; box-shadow: 0 0 0 1px #e6e6e6; }
+
+/* a gradient bar (a ramp, a meeting), ticks under it where the roasts fall */
+.bar { display: block; overflow: visible; }
+.tick { stroke: var(--ink-3); stroke-width: 1; }
+
+/* the families × roast grid: each family's ramp, then its colour at the five roasts */
+.grid { display: grid; grid-template-columns: 150px 236px repeat(5, 1fr); gap: 10px 10px; padding: 24px; align-items: start; }
+.rampCell { display: block; }
+.roastHead { font-weight: 600; font-size: 12px; line-height: 16px; padding-bottom: 2px; }
+.gridRow { display: contents; }
+.family { display: flex; flex-direction: column; gap: 1px; padding-top: 6px; }
+.family b { font-weight: 600; font-size: 13px; line-height: 18px; }
+.family span { color: var(--ink-2); font-size: 11px; line-height: 15px; }
+.cell { display: flex; flex-direction: column; gap: 4px; }
+.cell i { display: block; height: 36px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgb(17 17 19 / 7%); }
+[data-dark] .cell i { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 14%); }
+.cell span { color: var(--ink-2); font-size: 11px; line-height: 14px; font-variant-numeric: tabular-nums; }
+
+/* one coffee, built: four figures over four captions that share a top edge */
+.built { display: grid; grid-template-columns: 216px 190px 220px 1fr; grid-template-rows: 1fr auto; width: 100%; }
+.fig { display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 24px; min-height: 308px; }
+.fig:first-child { padding-left: 28px; }
+.fig + .fig { border-left: 1px solid #e6e6e6; }
+.specCell { display: flex; }
+.specCell + .specCell { border-left: 1px solid #e6e6e6; }
+.specCell > :global(.bd-spec) { flex: 1; align-content: flex-start; }
+.noteRow { display: grid; grid-template-columns: 20px auto; grid-template-rows: auto auto; column-gap: 10px; align-items: center; }
+.noteRow i { grid-row: 1 / 3; width: 20px; height: 20px; border-radius: 5px; box-shadow: inset 0 0 0 1px rgb(17 17 19 / 7%); }
+.noteRow b { font-weight: 600; font-size: 13px; line-height: 17px; }
+.noteRow span { color: var(--ink-2); font-size: 11px; line-height: 15px; }
+.miniCaption { color: var(--ink-2); font-size: 11px; line-height: 15px; margin-top: 2px; }
+.wire { display: block; overflow: visible; }
+.wire text { font: 400 11px/1 "Inter", system-ui, sans-serif; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+/* one coffee at every roast, on white and on black */
+.depths { flex: none; display: flex; flex-direction: column; background: #fff; box-shadow: 0 0 0 1px #e6e6e6; }
+.depthRow { flex: 1; display: flex; gap: 12px; align-items: center; padding: 24px; }
+.depthRow[data-dark] { background: #000; }
+.depthCell { display: flex; flex-direction: column; gap: 8px; }
+.depthCell span { color: var(--ink-2); font-size: 11px; line-height: 15px; }
+.depths > :global(.bd-spec) { margin-top: auto; }
+
+/* how any two families meet */
+.pairs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 20px; padding: 24px; }
+.pairCell { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pairCell b { font-weight: 600; font-size: 12px; line-height: 16px; }
+.pairCell span { color: var(--ink-2); font-size: 11px; line-height: 15px; }
+.pairCell svg { margin-bottom: 8px; }
+
+/* the nine */
+.nine { display: flex; flex-direction: column; gap: 22px; padding: 32px 40px; background: #fff; box-shadow: 0 0 0 1px #e6e6e6; }
+.nine[data-dark] { background: #000; box-shadow: none; }
+.nineCards { display: flex; gap: 20px; justify-content: space-between; }
+.nineCell { display: flex; flex-direction: column; gap: 2px; width: 156px; }
+.nineCell b { margin-top: 8px; font-weight: 600; font-size: 13px; line-height: 18px; }
+.nineCell span { color: var(--ink-2); font-size: 11px; line-height: 15px; }
+.nineRows { display: flex; gap: 12px; align-items: center; }
+.nineRows span { color: var(--ink-2); font-size: 11px; line-height: 15px; margin-left: 8px; }

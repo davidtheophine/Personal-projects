@@ -1,0 +1,105 @@
+/* Home · your usuals. His sentence (the sentence part's own), a line of detail at 17/24 Regular (white at 56 %), and
+   small flat cards (his "no glass on these cards"): white at 14 %, the picked one light-mode (#f2f2f2, black words) */
+
+/* ---------- side by side: the sentence pages sideways ---------- */
+
+/* the surface you swipe: as tall as the sentence in focus; what's beside it is clipped to that height only, so the
+   next one's first words show at the right edge (the phone clips the rest) */
+.pager {
+  position: relative;
+  touch-action: pan-y;
+  cursor: grab;
+  outline: none;
+  clip-path: inset(0 -402px);
+}
+.pager:active {
+  cursor: grabbing;
+}
+.pager:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.6);
+  outline-offset: 4px;
+}
+.track {
+  position: relative;
+}
+.page {
+  position: relative;
+}
+/* a usual beside the one in focus: drawn whole, inert; a tap on it pages to it */
+.near {
+  position: absolute;
+  top: 0;
+  cursor: pointer;
+}
+.near * {
+  pointer-events: none;
+}
+.caption {
+  margin: 8px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+  white-space: nowrap;
+}
+
+/* ---------- as cards: a row above the sentence ---------- */
+
+.cards {
+  display: flex;
+  gap: 8px;
+  margin: 0 -16px;
+  padding: 0 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  touch-action: pan-x;
+  cursor: grab;
+}
+.cards::-webkit-scrollbar {
+  display: none;
+}
+.card {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 18px 0 12px;
+  border: 0;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.card[data-on] {
+  background: #f2f2f2;
+  color: #000;
+}
+.mark {
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+.cardWords {
+  display: flex;
+  flex-direction: column;
+}
+.name {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.roaster {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+  white-space: nowrap;
+}
+.card[data-on] .roaster {
+  color: rgba(0, 0, 0, 0.5);
+}

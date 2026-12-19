@@ -1,0 +1,9 @@
+.scale {
+  display: block;
+  overflow: visible;
+}
+.num {
+  font-size: 12px;
+  font-weight: 400;
+  font-feature-settings: "tnum" 1;
+}

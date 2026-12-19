@@ -1,0 +1,410 @@
+/* Settings and care. His tokens only: Inter Medium (500) and Regular (400); white, white at 56 % and 38 %, white at 14 %
+   for tracks; on the pale sheet black and black at 50 % / 20 %. No hue. Sizes: 40 the statement, 17/24 the lines, 13–16
+   small print. */
+
+.on { color: #fff; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* every look draws the whole phone, over the sheet part (z 5, as the words part does) */
+.page {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: #000;
+  color: #fff;
+}
+
+/* ---------- type ---------- */
+
+.statement {
+  margin: 0;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+  text-wrap: balance;
+}
+.detail {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+  text-wrap: pretty;
+}
+.gapS { margin-top: 8px; }
+.gapM { margin-top: 20px; }
+.nameInput {
+  font: inherit;
+  color: #fff;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  outline: none;
+  caret-color: #fff;
+  box-shadow: 0 2px 0 #fff;
+  width: auto;
+  field-sizing: content;
+}
+
+/* ---------- rows ---------- */
+
+.rows {
+  display: flex;
+  flex-direction: column;
+}
+.row {
+  display: grid;
+  grid-template-columns: auto 1fr 16px;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-size: 17px;
+  line-height: 24px;
+  text-align: left;
+  cursor: pointer;
+}
+.row:active { opacity: 0.6; }
+.rowLabel { white-space: nowrap; }
+.rowValue {
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+  text-align: right;
+  white-space: nowrap;
+}
+.rowValue[data-urgent] { color: #fff; }
+.chev { color: rgba(255, 255, 255, 0.38); display: block; }
+.fact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 44px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+.forget {
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  /* destructive, so red (his "make this a destructive action so this needs to be red") */
+  color: var(--danger, #f47b74);
+  text-align: left;
+  cursor: pointer;
+}
+/* asking to be sure: the same red, a weight heavier */
+.forget[data-armed] { font-weight: 500; }
+
+/* the switches: a row of words, a compact Off | On at its end */
+.switchRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 52px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #fff;
+}
+.switch {
+  width: 112px;
+  padding: 3px;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.switch [data-part="segment"] { height: 34px; min-height: 34px; padding-top: 0; padding-bottom: 0; font-size: 14px; }
+.rooms { margin: 16px 0 8px; }
+.rooms [data-part="segment"] { height: 40px; }
+
+/* ---------- descaling ---------- */
+
+.stageLine {
+  display: flex;
+  gap: 4px;
+  margin-top: 20px;
+  width: 100%;
+}
+.stageCol {
+  flex: 1 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.stageTrack {
+  position: relative;
+  height: 4px;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+.stageTrack i { position: absolute; left: 0; top: 0; bottom: 0; background: #fff; }
+.stageName {
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+  white-space: nowrap;
+}
+.stageName[data-on] { color: #fff; }
+
+/* the machine's own display while it descales */
+.display {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3em;
+  color: #fff;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.display b { font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1; }
+
+/* ================================ The machine on the sheet ================================ */
+
+.block {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+}
+.hero {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+.circle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  cursor: pointer;
+}
+/* wants you: inverted, as an open circle is (the materials read the class name `_open_`) */
+.open { background: #000; color: #fff; }
+.cValue {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.cUnit { font-size: 13px; font-weight: 400; letter-spacing: 0; opacity: 0.5; }
+.cName { font-size: 12px; line-height: 14px; font-weight: 400; opacity: 0.5; }
+
+/* care: the readout over the shallow arc, low on the sheet */
+.gauge { position: relative; height: 100%; color: #000; }
+.readout {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.readName { font-size: 16px; line-height: 20px; font-weight: 400; color: rgba(0, 0, 0, 0.5); }
+.readValue {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.readUnit { font-size: 21px; font-weight: 400; letter-spacing: 0; color: rgba(0, 0, 0, 0.5); }
+.arc { position: absolute; left: 0; bottom: 26px; overflow: visible; }
+.arcNum { font-family: "Inter", system-ui, sans-serif; font-size: 13px; font-weight: 400; font-variant-numeric: tabular-nums; }
+
+/* ================================ A sheet over the app ================================ */
+
+.over { position: absolute; inset: 0; z-index: 5; color: #fff; }
+.scrim {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+.overSheet {
+  position: absolute;
+  top: 68px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #121212;
+  border-radius: 40px 40px 0 0;
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.14), 0 -1px 2px rgba(0, 0, 0, 0.4);
+}
+.grabber {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 36px;
+  height: 5px;
+  margin-left: -18px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.22);
+}
+/* the title at a page's title place (R5.titleTop, 118 on the phone: 56 under the sheet's top) */
+.overBody { padding: 56px 16px 0; }
+.overTitle {
+  margin: 0;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: -0.005em;
+}
+.overTitle + .group { margin-top: 24px; }
+.group + .group { margin-top: 12px; }
+.overBody > .rows { margin-top: 20px; }
+.overBody > .statement + .rows { margin-top: 24px; }
+
+/* care: a water line rising up a tall scale */
+.rising { position: relative; margin-top: 28px; }
+.rTick {
+  position: absolute;
+  left: 0;
+  width: 20px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+.rTick[data-major] { width: 40px; }
+.rTick[data-on] { background: #fff; }
+.rTick i {
+  position: absolute;
+  left: 52px;
+  top: -8px;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+  font-variant-numeric: tabular-nums;
+}
+.rTick[data-on] i { color: #fff; }
+.rLine {
+  position: absolute;
+  left: 76px;
+  right: 0;
+  height: 1.5px;
+  margin-top: -0.25px;
+  background: #fff;
+}
+.rFigure {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 40px;
+  line-height: 40px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.rUnit { font-size: 17px; font-weight: 400; color: rgba(255, 255, 255, 0.56); }
+
+/* descaling: the stages as a list */
+.stageList { display: flex; flex-direction: column; margin-top: 28px; }
+.stageRow {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 56px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+}
+.stageRow[data-now] { color: #fff; font-weight: 500; }
+.stageFill {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 6px;
+  height: 2px;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+.stageFill i { position: absolute; left: 0; top: 0; bottom: 0; background: #fff; }
+
+
+/* settings' switches and plain rows: Your brews' routine rows (17 over 15, a hairline above each, Off | On) */
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 68px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.group > .toggle:last-child { border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+.tText { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
+.tMain { font-size: 17px; line-height: 24px; font-weight: 500; color: #fff; }
+.tSub { font-size: 15px; line-height: 20px; font-weight: 400; color: rgba(255, 255, 255, 0.38); }
+.nameValue {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+  cursor: pointer;
+}
+.nameField {
+  width: 160px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  outline: none;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 400;
+  color: #fff;
+  caret-color: #fff;
+  text-align: right;
+}
+.forgetRow {
+  width: 100%;
+  height: 56px;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+/* care: what it needs now, under the sheet */
+.needs { display: flex; flex-direction: column; gap: 20px; }
+.need { display: flex; flex-direction: column; }
+.needLine { margin: 0; font-size: 17px; line-height: 24px; font-weight: 500; color: #fff; }
+.needDetail { margin: 0; text-wrap: pretty; font-size: 17px; line-height: 24px; font-weight: 400; color: rgba(255, 255, 255, 0.56); }

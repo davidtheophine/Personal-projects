@@ -1,0 +1,173 @@
+/* The drink's drum. Every row is a line of his sentence: Inter Medium 40, white, on black. */
+
+/* the block in the kit's Fit, and the stage the drum turns in: GAP past it, edge to edge of the phone */
+.block {
+  position: relative;
+}
+.stage {
+  position: absolute;
+  left: -16px;
+  width: 402px;
+}
+
+/* the surface you turn: the whole bottom, under the sheet and over the bar */
+.wheel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.wheel:active {
+  cursor: grabbing;
+}
+.wheel:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+/* a row on the drum: one line of the sentence, turned round the drum's axis about its own middle */
+.row {
+  position: absolute;
+  height: 48px;
+  line-height: 48px;
+  font-size: 40px;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  transform-origin: 0 50%; /* its start, on the row's line: the scale keeps the left edge */
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+.centred {
+  left: 0;
+  right: 0;
+  text-align: center;
+  transform-origin: 50% 50%;
+}
+
+/* With amounts: the middle drink's water, coffee and milk, its second line */
+.amounts {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  margin-top: 2px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Band: the middle row's band, white at 14 % (the kit's card), fully round like the bar */
+.band {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+}
+/* outside the band the rows are dim; inside it, white: a row crossing its edge is cut there, as in iOS */
+.outside {
+  -webkit-mask-image: linear-gradient(to bottom, #000 var(--band-top), transparent var(--band-top), transparent var(--band-bottom), #000 var(--band-bottom));
+  mask-image: linear-gradient(to bottom, #000 var(--band-top), transparent var(--band-top), transparent var(--band-bottom), #000 var(--band-bottom));
+}
+.inside {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* On the machine: the bottom is a surface you turn, the sentence under it */
+.surface {
+  z-index: 1;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.surface:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+.line {
+  display: block;
+  flex-shrink: 0;
+}
+.nounLine {
+  display: flex;
+}
+.roller {
+  position: relative;
+  flex: 1 0 0;
+  height: 1.21em;
+  overflow: hidden;
+  perspective-origin: 0 50%;
+  color: #fff;
+}
+.rolled {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 1.21em;
+  line-height: 1.21em;
+  white-space: nowrap;
+  transform-origin: 0 50%;
+  will-change: transform, opacity;
+}
+
+/* the machine's own display: the drum at a third of the size, its type the photo's list's, grown to read */
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+.screenRow {
+  position: absolute;
+  left: 12px;
+  height: 18px;
+  line-height: 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+/* the photo, cut to its own display (x 21.68–48.44 %, y 14.94–47.56 % of the machine); outranks the kit's
+   `.machine img`, which would stretch it over the display */
+.photo {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.photo img.photoDisplay {
+  position: absolute;
+  left: -81.02%;
+  top: -45.8%;
+  width: 373.69%;
+  height: 306.56%;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* frames: the drum seen from the side */
+.side {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  perspective-origin: 50% 50%;
+}
+.sideStage {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform-origin: 50% 150px;
+}
+.sideStage .row {
+  backface-visibility: visible;
+}

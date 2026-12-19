@@ -1,0 +1,159 @@
+/* The coffees' carousel. His cards: 160 × 171, white at 14 %, corners 16, 16 apart, from his left edge (16).
+   One face (Inter), Medium for names, Regular for the rest; white, and white at 38 % for what steps back.
+   Picks the established way: the light-mode card (#f2f2f2, black ink), or a white stroke. */
+
+/* the block in the Fit: the track pads 14 above and below for the stroke and the raise, and gives it back, so the
+   Fit measures the cards alone (171) */
+.block {
+  overflow: visible;
+}
+
+.track {
+  display: flex;
+  gap: 16px;
+  padding: 14px 16px;
+  margin: -14px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 16px;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+  cursor: grab;
+}
+.track::-webkit-scrollbar {
+  display: none;
+}
+.track:active {
+  cursor: grabbing;
+}
+/* the focus looks: the first and last cards can sit in the middle, (402 − 160) / 2 either side */
+.centred {
+  padding: 14px 121px;
+  scroll-padding: 0 121px;
+}
+.centred > * {
+  scroll-snap-align: center;
+}
+.track[data-look="cover"] {
+  perspective: 900px;
+}
+
+.card {
+  position: relative;
+  flex: 0 0 160px;
+  width: 160px;
+  height: 171px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 0;
+  padding: 8px 12px 12px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  scroll-snap-align: start;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 160ms ease-out, color 160ms ease-out;
+}
+.card:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* the pick, on black: a light-mode card, the pale sheet's ground and black ink */
+.card[data-light] {
+  background: #f2f2f2;
+  color: #000;
+}
+.card[data-light] .roaster {
+  color: rgba(0, 0, 0, 0.5);
+}
+/* raised (the card in focus): a lit top edge and a shade at its foot, as the sheet's own surface; the materials
+   (src/round3/skins/) take it further by data-part="card"[data-on] */
+.card[data-raised] {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -2px 0 rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.6), 0 10px 24px rgba(0, 0, 0, 0.7);
+}
+
+.drawnMark {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.drawnMark + .name {
+  margin-top: auto;
+}
+.card .name,
+.card .roaster {
+  opacity: var(--words, 1);
+}
+.name {
+  display: block;
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  text-wrap: balance;
+  max-width: 100%;
+}
+.roaster {
+  display: block;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+  white-space: nowrap;
+}
+
+/* ---------- Field ---------- */
+
+.field {
+  padding: 12px;
+  justify-content: flex-end;
+  overflow: visible;
+}
+.fieldArt {
+  position: absolute;
+  inset: 0;
+  display: block;
+  border-radius: 16px;
+  pointer-events: none;
+}
+.fieldName {
+  position: relative;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  text-wrap: balance;
+}
+/* the pick: a white stroke 2 wide, 3 out from the tile, the black between keeping it off the colour. An outline, so
+   no material (which restyle the card's ::before and ::after) can take it away */
+.field[data-ring] {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* ---------- the nine, for the canvas ---------- */
+
+.nine {
+  display: grid;
+  grid-template-columns: repeat(3, 160px);
+  gap: 16px;
+  padding: 24px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  color: #fff;
+}
+.nine > * {
+  cursor: default;
+}

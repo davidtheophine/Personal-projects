@@ -1,0 +1,247 @@
+/* The glass materials' frames: a component sheet (black on the left, the pale sheet on the right), depth, colour.
+   Type as the app's: Inter Medium for an element's name, Regular for its recipe and its states' names. */
+
+.stage {
+  position: absolute;
+  inset: 0;
+}
+
+/* the halves */
+.black {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 600px;
+  padding: 40px 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+.sheet {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  bottom: 16px;
+  width: 568px;
+  padding: 24px 32px 32px;
+  box-sizing: border-box;
+  background: #f2f2f2;
+  color: #000;
+  border-radius: 24px 24px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  overflow: hidden;
+}
+
+/* an element: its name and recipe, then its states in a row */
+.el {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.name {
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+}
+.recipe {
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 400;
+  opacity: 0.5;
+  max-width: 520px;
+}
+.row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.state > :first-child {
+  flex-shrink: 0;
+}
+.cap {
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 400;
+  opacity: 0.5;
+  white-space: nowrap;
+}
+.fixed {
+  display: flex;
+}
+
+/* a circle's words, as the sheet's As drawn sets them */
+.value {
+  font-size: 20px;
+  line-height: 24px;
+}
+.unit {
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+.circleIn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+.minus {
+  font-size: 24px;
+}
+.seg2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  line-height: 18px;
+}
+.segNum {
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+  opacity: 0.55;
+}
+
+/* ---------- depth ---------- */
+.depth {
+  position: absolute;
+  inset: 0;
+  padding: 40px 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.drow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.dlabel {
+  width: 200px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.dcell {
+  width: 222px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dhead {
+  width: 222px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: center;
+  align-items: center;
+}
+.band {
+  height: 140px;
+}
+.bandSheet {
+  height: 160px;
+  border-radius: 24px;
+  background: #f2f2f2;
+  color: #000;
+  padding: 0 0 0 24px;
+  margin-left: -24px;
+}
+.well {
+  width: 80px;
+  height: 52px;
+  border-radius: 40px;
+}
+.edgeZoom {
+  position: relative;
+  flex: 1;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #000;
+}
+.edgeSheet {
+  position: absolute;
+  left: 24px;
+  top: -40px;
+  width: 300px;
+  height: 120px;
+  border-radius: 0 0 40px 40px;
+  background: #f2f2f2;
+  transform: scale(2.5);
+  transform-origin: 0 0;
+}
+
+/* ---------- colour ---------- */
+.colours {
+  position: absolute;
+  inset: 0;
+  padding: 32px;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.coffeeCol {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.coffeeName {
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+}
+.coffeeName span {
+  display: block;
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+.barRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.miniSheet {
+  border-radius: 24px 24px 40px 40px;
+  background: #f2f2f2;
+  color: #000;
+  padding: 20px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  overflow: hidden;
+}
+.circles3 {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}

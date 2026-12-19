@@ -1,0 +1,37 @@
+/* The system frame: a spec sheet. Inter in two weights, one ink in three strengths, the board's Spec strips as captions */
+.system { box-sizing: border-box; height: 100%; padding: 48px; display: flex; flex-direction: column; gap: 40px; background: #fff; color: #111113; font: 400 13px/18px "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; letter-spacing: -0.004em; }
+.steps { display: grid; grid-template-columns: repeat(3, 360px); gap: 48px; }
+.step { display: flex; flex-direction: column; }
+.svg { display: block; overflow: visible; }
+.name { font: 400 12px/1 "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; fill: rgb(17 17 19 / 50%); }
+.value { fill: #111113; font-variant-numeric: tabular-nums; }
+
+/* roast to depth: five minis on white, five on black */
+.depth { height: 240px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+.depthRow { display: flex; justify-content: space-between; padding: 8px 0 10px; border-radius: 14px; }
+.depthRow[data-dark] { padding: 8px 0 10px; }
+.depthRow[data-dark] { background: #000; }
+.depthCell { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 68px; font-size: 11px; line-height: 14px; color: rgb(17 17 19 / 60%); white-space: nowrap; }
+.depthRow[data-dark] .depthCell { color: rgb(255 255 255 / 62%); }
+
+.band { display: inline-flex; align-items: center; gap: 5px; color: #111113; }
+.band i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+
+/* the families: each ramp on white, then on black; the meetings the same way */
+.block { display: flex; flex-direction: column; }
+.families { display: grid; grid-template-columns: repeat(7, 1fr); gap: 16px; padding-bottom: 16px; }
+.family { display: flex; flex-direction: column; gap: 2px; }
+.ramp { display: block; height: 20px; border-radius: 6px; }
+.ruler { display: flex; justify-content: space-between; margin: 4px 0 8px; font-size: 10px; line-height: 14px; color: rgb(17 17 19 / 55%); font-variant-numeric: tabular-nums; }
+.famName { color: #111113; }
+.hex { font-size: 11px; line-height: 16px; color: rgb(17 17 19 / 55%); font-variant-numeric: tabular-nums; }
+
+/* the nine, on white and on black (full bleed, like the sizes frame) */
+.nine { display: flex; justify-content: space-between; padding: 8px 0 16px; }
+.nine[data-dark] { background: #000; margin: auto -48px -48px; padding: 24px 48px 28px; }
+.nineCell { display: flex; flex-direction: column; width: 120px; }
+.strip { display: block; height: 8px; margin: 6px 6px 0; border-radius: 4px; }
+.nineName { margin-top: 8px; font-size: 11px; line-height: 15px; color: #111113; }
+.nineRoast { font-size: 11px; line-height: 15px; color: rgb(17 17 19 / 55%); }
+.nine[data-dark] .nineName { color: #fff; }
+.nine[data-dark] .nineRoast { color: rgb(255 255 255 / 55%); }

@@ -1,0 +1,47 @@
+/* The drink's wheel and the machine's display. Every row is a line of his sentence: Inter Medium 40, white, on black. */
+
+/* the surface you turn: the whole black from the sheet's edge to the bar */
+.wheel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  perspective: 2400px;
+  perspective-origin: 50% 109.5px;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.wheel:active {
+  cursor: grabbing;
+}
+.wheel:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+/* the machine's own display: the drum at a third of the size, its type the photo's list's, grown to read */
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+.screenRow {
+  position: absolute;
+  left: 12px;
+  height: 18px;
+  line-height: 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* In the line: the sentence is the surface you turn */
+.inLine {
+  touch-action: none;
+  cursor: ns-resize;
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+# the dev server's comment backups and the checks' scratch copy (vite-prototype-files.ts)
+.prototype
+# lockfiles: a work Mac's npm mirror writes its own URLs into them
+package-lock.json
+pnpm-lock.yaml
+

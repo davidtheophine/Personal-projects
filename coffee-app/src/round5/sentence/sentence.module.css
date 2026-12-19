@@ -1,0 +1,200 @@
+/* The sentence part. Values: white, white at 38 % (his dim) and 16 % (stepped back, while a word is being changed),
+   Inter Medium only. Selectors are doubled where they must beat the kit's own .word */
+
+.line {
+  display: block;
+}
+.group {
+  display: inline;
+}
+.group:has(button:active) button {
+  opacity: 0.6;
+}
+/* a name (the coffee, the drink's noun) never breaks across lines */
+.name.name {
+  white-space: nowrap;
+}
+.keepTogether {
+  white-space: nowrap;
+}
+
+.dim.dim {
+  color: rgba(255, 255, 255, 0.38);
+}
+.quiet.quiet {
+  color: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+
+/* a figure or word that rolls as it changes, clipped to its own line */
+.roll {
+  font-variant-numeric: tabular-nums;
+  position: relative;
+  display: inline-block;
+  clip-path: inset(0 -0.2em);
+  vertical-align: baseline;
+}
+.rollIn {
+  display: inline-block;
+}
+
+/* the schedule key: round, the type's size (1.1 em), its middle on the capitals' middle, the clock in it */
+.inKey.inKey {
+  font-size: inherit;
+  position: relative;
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  min-width: 0;
+  padding: 0;
+  border-radius: 1em;
+  vertical-align: -0.19em;
+}
+.inKey svg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.55em;
+  height: 0.55em;
+  /* the clock's face sits low in its box (its bells above): lift it so the face reads centred */
+  transform: translate(-50%, -54%);
+}
+.clockKey.clockKey {
+  margin-left: 0.04em;
+}
+.quietKey {
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+/* ---------- Wheel: the stage's layouts ---------- */
+
+/* the cups: the whole stage turns the drum */
+.surface {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.surface:focus-visible,
+.column:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+/* centred pairs: [pad 1fr][left column][gap][right column][pad 1fr]; a column's surface reaches its pad */
+.cupsGrid,
+.whenGrid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 100%;
+  font-size: 40px;
+  font-weight: 500;
+}
+.cupsGrid {
+  grid-template-columns: 1fr auto 0.28em auto 1fr;
+}
+.whenGrid {
+  grid-template-columns: 1fr auto 0.5em auto 1fr;
+}
+.sizer {
+  grid-row: 1;
+  visibility: hidden;
+  height: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.column {
+  grid-row: 1;
+  position: relative;
+  height: 100%;
+  perspective: 2400px;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+  font-variant-numeric: tabular-nums;
+}
+/* the time column reaches across the gap, so its rows start past it */
+.column[data-align="left"] > [role="option"] {
+  left: 0.5em;
+}
+.column[data-quiet] {
+  opacity: 0.22;
+  pointer-events: none;
+}
+/* the noun beside the cups' middle row */
+.nounAt {
+  grid-row: 1;
+  align-self: start;
+  margin-top: calc(109.5px - 24px);
+  height: 48px;
+  line-height: 48px;
+  white-space: nowrap;
+  color: #fff;
+  pointer-events: none;
+}
+
+/* ---------- In the line: the barrel ---------- */
+.inLine {
+  touch-action: none;
+}
+.barrel {
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  height: 1.21em;
+  overflow: hidden;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+  perspective: 2400px;
+}
+.barrel[data-surface] {
+  touch-action: none;
+  cursor: ns-resize;
+  outline: none;
+}
+.barrel:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+/* a faint underline says this is the word that turns */
+.barrel::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.08em;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.38);
+}
+.barrelSizer {
+  visibility: hidden;
+  white-space: nowrap;
+}
+.barrelRows {
+  position: absolute;
+  inset: 0;
+}
+.barrelRow {
+  position: absolute;
+  top: 0;
+  height: 1.21em;
+  line-height: 1.21em;
+  white-space: nowrap;
+  transform-origin: 50% 50%;
+  will-change: transform, opacity;
+}
+.barrelRow[data-align="right"] {
+  right: 0;
+}
+.barrelRow[data-align="left"] {
+  left: 0;
+}
+
+/* Home's warning over the sentence: one line, never wrapping into the sentence's room */
+.warn {
+  white-space: nowrap;
+}

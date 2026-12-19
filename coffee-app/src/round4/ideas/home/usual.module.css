@@ -1,0 +1,75 @@
+/* Home · Your usual. His sentence (Inter Medium 40, white and his dim 38 %), a line of detail at 17/24 Regular (56 %),
+   on his drum: the row before the sentence turned away and dimmed, the rest gone. */
+
+.block {
+  position: relative;
+}
+/* the stage the drum turns in: from the sheet's edge to the bar, edge to edge; the whole of it turns the drum */
+.stage {
+  position: absolute;
+  left: -16px;
+  width: 402px;
+  overflow: hidden;
+  perspective: 2400px;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.stage:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+/* a row: turned about its own middle, scaled about its left edge (his sentence holds to the left) */
+.row {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  transform-origin: 0 50%;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+.say {
+  display: block;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.line {
+  display: block;
+}
+.on {
+  color: #fff;
+}
+.name {
+  white-space: nowrap;
+}
+/* when you had it, and how it was: the row's line of detail */
+.when {
+  display: block;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+/* the care pill (the sheet's own pill's word: 15/20, its chevron at 50 %) */
+.leadWord {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 12px 0 16px;
+  font-size: 15px;
+  line-height: 20px;
+  color: #000;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.leadWord svg {
+  opacity: 0.5;
+  flex-shrink: 0;
+}

@@ -1,0 +1,196 @@
+/* Now brewing. Variables as Figma holds them: neutrals here, each cover's mode set inline (--p-*) by modeVars() */
+.root {
+  --ink: #0b0b0c;
+  --ink2: #5e5e5e;
+  --ink3: #9b9b9b;
+  --line: #e6e6e6;
+  --fill: #f2f2f2;
+  --needs: #d91e3a;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #000;
+  color: var(--ink);
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+:where(.root, .kit) *, :where(.root, .kit) *::before { box-sizing: border-box; }
+:where(.root, .kit) button { font: inherit; color: inherit; border: 0; background: none; padding: 0; margin: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.kit { --ink: #0b0b0c; --ink2: #5e5e5e; --ink3: #9b9b9b; --line: #e6e6e6; --fill: #f2f2f2; --needs: #d91e3a; --ease-out: cubic-bezier(0.23, 1, 0.32, 1); font-family: "Instrument Sans", system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.num { font-variant-numeric: tabular-nums; }
+.inlineIcon { vertical-align: -2px; flex: none; }
+
+/* ── status bar ─────────────────────────── */
+.status { position: absolute; z-index: 20; top: 0; left: 0; right: 0; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 6px 30px 0 50px; pointer-events: none; transition: color 160ms ease; }
+.statusTime { font: 600 17px/22px "Instrument Sans"; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+
+/* ── home ───────────────────────────────── */
+.homeLayer { position: absolute; inset: 0; overflow: hidden; transform-origin: 50% 0; background: #fff; }
+.dim { position: absolute; inset: 0; background: #000; }
+.home { position: absolute; inset: 0; padding: 60px 24px 0; background: #fff; }
+.homeHead { display: flex; align-items: center; justify-content: space-between; height: 40px; }
+.homeTitle { margin: 0; font: 700 34px/40px "Instrument Sans"; font-stretch: 92%; letter-spacing: -0.028em; }
+.roundBtn { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--fill); transition: transform 140ms var(--ease-out), background-color 140ms ease; }
+.roundBtn:active { transform: scale(0.94); background: #e8e8e8; }
+
+.levels { display: flex; gap: 22px; margin-top: 6px; height: 22px; align-items: center; }
+.meter { display: inline-flex; align-items: center; gap: 7px; font: 500 14px/18px "Instrument Sans"; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.meterIcon { display: inline-flex; color: var(--ink); }
+.meterTrack { position: relative; width: 46px; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.meterFill { position: absolute; inset: 0; background: var(--ink); transform-origin: 0 50%; border-radius: 2px; }
+.meter[data-low] { color: var(--needs); }
+.meter[data-low] .meterIcon { color: var(--needs); }
+.meter[data-low] .meterFill { background: var(--needs); }
+.meterLow { font-weight: 600; }
+.meterText { white-space: nowrap; }
+button.meter { border-radius: 6px; }
+
+.heroSlot { margin-top: 18px; }
+.hero { position: relative; border-radius: 12px; overflow: hidden; isolation: isolate; box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.08); transition: box-shadow 420ms var(--ease-out), transform 420ms var(--ease-out); }
+.hero[data-lifted] { box-shadow: 0 1px 2px rgb(0 0 0 / 0.16), 0 22px 40px -14px rgb(0 0 0 / 0.36); transform: translateY(-2px); }
+.heroWords { position: absolute; left: calc(var(--hs) * 0.0565); right: calc(var(--hs) * 0.0565); bottom: calc(var(--hs) * 0.05); }
+.heroName { font: 700 calc(var(--hs) * 0.1073) / 1 "Instrument Sans"; font-stretch: 86%; letter-spacing: -0.032em; text-wrap: balance; }
+.heroLine { margin-top: calc(var(--hs) * 0.0226); font: 500 max(12px, calc(var(--hs) * 0.0424)) / 1.33 "Instrument Sans"; opacity: 0.74; font-variant-numeric: tabular-nums; }
+
+.under { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 14px; min-height: 24px; }
+.underLead { font: 600 18px/24px "Instrument Sans"; letter-spacing: -0.01em; }
+.underSoft { font: 500 15px/20px "Instrument Sans"; color: var(--ink2); white-space: nowrap; }
+.underNotes { font: 500 15px/20px "Instrument Sans"; color: var(--ink2); }
+.underMark { font: 600 14px/20px "Instrument Sans"; white-space: nowrap; }
+.seg { white-space: nowrap; }
+.dialIn { display: inline-flex; align-items: center; gap: 6px; }
+
+.queue { margin-top: 24px; }
+.under + .queue { margin-top: 26px; }
+.queueTitle { margin: 0 0 8px; font: 700 21px/26px "Instrument Sans"; font-stretch: 92%; letter-spacing: -0.015em; }
+.qRow { display: flex; align-items: center; gap: 14px; width: 100%; height: 62px; text-align: left; border-radius: 10px; transition: background-color 120ms ease; }
+.qRow:active { background: var(--fill); }
+.qThumb { flex: none; border-radius: 6px; overflow: hidden; box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.1); }
+.qText { display: flex; flex-direction: column; min-width: 0; flex: 1; gap: 2px; }
+.qName { font: 600 16px/20px "Instrument Sans"; }
+.qSub { font: 400 14px/18px "Instrument Sans"; color: var(--ink2); }
+.qGrip { flex: none; color: var(--ink3); }
+.homeCheck { margin-top: 26px; }
+
+/* ── the deck: bar ⇄ player ────────────────── */
+.deck { position: absolute; inset: 0; z-index: 10; pointer-events: none; }
+.deckShadow { position: absolute; pointer-events: none; z-index: 1; box-shadow: inset 0 0.5px 0 rgb(255 255 255 / 0.5), 0 1px 2px rgb(0 0 0 / 0.14), 0 14px 34px -6px rgb(0 0 0 / 0.2); }
+.surface { position: absolute; left: 0; right: 0; bottom: 0; pointer-events: auto; cursor: pointer; }
+.deck[data-open] .surface { cursor: default; }
+.surfaceGlass { position: absolute; inset: 0; background: var(--p-glass); backdrop-filter: blur(24px) saturate(1.5); -webkit-backdrop-filter: blur(24px) saturate(1.5); }
+.surfaceSolid { position: absolute; inset: 0; background: var(--p-ground); }
+.barWords { position: absolute; z-index: 2; display: flex; align-items: center; pointer-events: auto; cursor: pointer; }
+.barText { display: flex; flex-direction: column; min-width: 0; gap: 1px; color: var(--p-ink); text-align: left; }
+.barName { font: 700 16px/20px "Instrument Sans"; font-stretch: 92%; letter-spacing: -0.012em; white-space: nowrap; }
+.barLine { font: 500 14px/18px "Instrument Sans"; color: var(--p-ink2); white-space: nowrap; }
+
+.player { position: absolute; inset: 0; z-index: 2; color: var(--p-ink); }
+.dragZone { position: absolute; left: 0; right: 0; top: 58px; height: 58px; touch-action: none; }
+.pTop { position: relative; height: 58px; display: flex; align-items: center; justify-content: space-between; padding: 12px 20px 0; }
+.grabber { position: absolute; top: 7px; left: 50%; width: 36px; height: 5px; border-radius: 3px; background: var(--p-ink3); transform: translateX(-50%); }
+.pRound { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--p-track); color: var(--p-ink); transition: transform 140ms var(--ease-out); }
+.pRound:active { transform: scale(0.92); }
+.pWhere { display: inline-flex; align-items: center; gap: 6px; font: 600 14px/18px "Instrument Sans"; }
+.pTitle { position: absolute; left: 28px; right: 28px; }
+.pName { font: 700 27px/30px "Instrument Sans"; font-stretch: 88%; letter-spacing: -0.026em; text-wrap: balance; }
+.pSub { margin-top: 4px; font: 500 16px/22px "Instrument Sans"; color: var(--p-ink2); }
+.pBadge { margin-top: 6px; display: flex; align-items: center; gap: 6px; font: 600 13px/18px "Instrument Sans"; color: var(--p-ink); }
+.pBadgeNums { font-weight: 500; color: var(--p-ink2); }
+.pScrub { position: absolute; left: 28px; right: 28px; top: 532px; }
+.pTaste { position: absolute; left: 28px; right: 28px; top: 712px; }
+.pCups { position: absolute; left: 28px; right: 28px; top: 780px; }
+
+.coverLayer { position: absolute; z-index: 3; overflow: hidden; transform-origin: 0 0; pointer-events: auto; cursor: pointer; box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.1), 0 1px 2px rgb(0 0 0 / 0.1); transition: box-shadow 420ms var(--ease-out); }
+.deck[data-open] .coverLayer { cursor: grab; }
+.coverLayer[data-lifted] { box-shadow: 0 1px 2px rgb(0 0 0 / 0.16), 0 24px 44px -16px rgb(0 0 0 / 0.42); }
+.btnLayer { position: absolute; z-index: 3; transform-origin: 0 0; pointer-events: auto; }
+
+/* ── the brew button ───────────────────────── */
+.brewBtn { display: block; border-radius: 50%; transition: transform 140ms var(--ease-out), opacity 140ms ease; }
+.brewBtn svg { display: block; }
+.brewBtn:active, .brewBtn[data-pressed] { transform: scale(0.92); }
+.brewBtn[data-kind="disabled"] { cursor: not-allowed; }
+.brewBtn[data-kind="disabled"]:active { transform: none; }
+
+/* ── scrubber with chapters ───────────────────── */
+.scrubber { color: var(--p-ink); }
+.scrubLabel { display: block; height: 18px; white-space: nowrap; margin-bottom: 10px; font: 600 14px/18px "Instrument Sans"; }
+.chapters { display: flex; gap: 3px; height: 8px; align-items: center; }
+.chapter { position: relative; height: 4px; border-radius: 2px; background: var(--p-track); overflow: hidden; flex-basis: 0; }
+.chapter[data-now] { height: 8px; border-radius: 4px; }
+.chapterFill { position: absolute; inset: 0; background: var(--p-ink); transform-origin: 0 50%; }
+.scrubTimes { display: flex; justify-content: space-between; margin-top: 7px; font: 500 12px/14px "Instrument Sans"; color: var(--p-ink2); font-variant-numeric: tabular-nums; }
+
+/* ── taste: the volume line ────────────────────── */
+.taste { color: var(--p-ink); }
+.readRow { display: flex; align-items: center; justify-content: space-between; height: 20px; }
+.readEnd { font: 500 13px/16px "Instrument Sans"; color: var(--p-ink2); }
+.readWord { display: inline-flex; align-items: center; gap: 5px; font: 600 15px/20px "Instrument Sans"; }
+.readSoft { font-weight: 500; color: var(--p-ink2); font-variant-numeric: tabular-nums; }
+.lineHit { position: relative; height: 28px; margin-top: 4px; display: flex; align-items: center; cursor: pointer; touch-action: none; }
+.line { position: relative; width: 100%; height: 7px; border-radius: 4px; background: var(--p-track); overflow: hidden; transition: transform 220ms var(--ease-out); }
+.taste[data-held] .line { transform: scaleY(1.7); }
+.lineFill { position: absolute; inset: 0; background: var(--p-ink); transform-origin: 0 50%; transition: transform 90ms linear; }
+.taste[data-held] .lineFill { transition: none; }
+.lineMid { position: absolute; left: 50%; bottom: 0; width: 2px; height: 5px; border-radius: 1px; background: var(--p-ink3); transform: translateX(-50%); }
+.taste[data-locked] .lineHit { opacity: 0.42; cursor: default; }
+
+/* ── cups ─────────────────────────────── */
+.cups { color: var(--p-ink); }
+.cups .readRow { justify-content: center; }
+.cupRow { display: flex; justify-content: space-between; margin-top: 6px; }
+.cup { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font: 600 15px/1 "Instrument Sans"; font-variant-numeric: tabular-nums; box-shadow: inset 0 0 0 1.2px var(--p-track); transition: background-color 140ms ease, color 140ms ease, transform 140ms var(--ease-out); }
+.cup:active { transform: scale(0.9); }
+.cup[data-on] { background: var(--p-ink); color: var(--p-on); box-shadow: none; }
+.cup[data-over]:not([data-on]) { color: var(--p-ink3); }
+.cups[data-locked] .cupRow { opacity: 0.42; }
+.cups[data-locked] .cup { cursor: default; }
+
+/* ── the bar at rest (frames) ─────────────────── */
+.barStatic { position: relative; height: 66px; border-radius: 22px; display: flex; align-items: center; padding: 0 9px 0 11px; gap: 12px; isolation: isolate; }
+.barStatic .barShadow { position: absolute; inset: 0; border-radius: inherit; z-index: 1; pointer-events: none; box-shadow: inset 0 0.5px 0 rgb(255 255 255 / 0.5), 0 1px 2px rgb(0 0 0 / 0.14), 0 14px 34px -6px rgb(0 0 0 / 0.2); }
+.barStatic .barSurface { position: absolute; inset: 0; border-radius: inherit; z-index: -1; background: var(--p-glass); backdrop-filter: blur(24px) saturate(1.5); -webkit-backdrop-filter: blur(24px) saturate(1.5); }
+.barThumb { flex: none; border-radius: 7px; overflow: hidden; box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.1), 0 1px 2px rgb(0 0 0 / 0.1); }
+.barStatic .barText { flex: 1; }
+.barBtnSlot { flex: none; margin-left: 10px; }
+
+/* ── taste check ─────────────────────────── */
+.check { color: var(--p-ink, var(--ink)); }
+.checkHead { display: flex; flex-direction: column; gap: 3px; }
+.checkTitle { font: 700 21px/26px "Instrument Sans"; font-stretch: 92%; letter-spacing: -0.015em; }
+.checkSub { font: 400 14px/18px "Instrument Sans"; color: var(--p-ink2, var(--ink2)); }
+.checkOpts { display: flex; gap: 8px; margin-top: 14px; }
+.checkOpt { flex: 1; height: 46px; border-radius: 23px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; font: 600 15px/1 "Instrument Sans"; box-shadow: inset 0 0 0 1.2px var(--p-track, var(--line)); transition: background-color 140ms ease, transform 140ms var(--ease-out); }
+.checkOpt:active { transform: scale(0.96); }
+.checkOpt[data-on] { background: var(--p-ink, var(--ink)); color: var(--p-on, #fff); box-shadow: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero, .coverLayer, .line, .lineFill, .brewBtn, .cup, .roundBtn, .pRound, .checkOpt { transition: none; }
+  .hero[data-lifted] { transform: none; }
+  .player { animation: pFade 200ms ease; }
+}
+@keyframes pFade { from { opacity: 0; } }
+
+/* ── home while it brews: the brew as a track, chapters named under the line ───── */
+.track { margin-top: 14px; --p-ink: var(--ink); --p-ink2: var(--ink2); --p-ink3: var(--ink3); --p-track: var(--line); color: var(--ink); }
+.trackHead { display: flex; align-items: baseline; justify-content: space-between; height: 24px; margin-bottom: 10px; }
+.trackLead { display: inline-flex; align-items: center; gap: 8px; font: 600 18px/24px "Instrument Sans"; letter-spacing: -0.01em; }
+.trackNames { display: flex; gap: 3px; margin-top: 6px; }
+.trackName { flex-basis: 0; min-width: 0; font: 500 11px/14px "Instrument Sans"; color: var(--ink3); white-space: nowrap; }
+.trackName[data-now] { color: var(--ink); font-weight: 600; }
+.trackName:last-child { text-align: right; overflow: visible; direction: rtl; }
+.track + .queue { margin-top: 20px; }
+
+/* the live mark: three pours, falling while it brews */
+.live { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+.live i { display: block; width: 3px; height: 12px; border-radius: 1.5px; background: currentColor; transform-origin: 50% 100%; }
+.live i:nth-child(1) { transform: scaleY(0.55); }
+.live i:nth-child(2) { transform: scaleY(1); }
+.live i:nth-child(3) { transform: scaleY(0.75); }
+.live[data-run] i { animation: liveBar 900ms ease-in-out infinite alternate; }
+.live[data-run] i:nth-child(2) { animation-delay: -300ms; animation-duration: 760ms; }
+.live[data-run] i:nth-child(3) { animation-delay: -620ms; animation-duration: 1040ms; }
+@keyframes liveBar { from { transform: scaleY(0.35); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .live[data-run] i { animation: none; } }

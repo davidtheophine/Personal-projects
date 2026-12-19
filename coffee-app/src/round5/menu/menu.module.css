@@ -1,0 +1,119 @@
+/* The side sheet, as Wealthsimple's (his screenshot, in points): a lifted grey (--menu-ground), 344 wide; the header centred on y 109; the
+   pages a row every 57 from y 179; the foot a row every 45, the last on y 807 */
+
+.sheet {
+  position: absolute;
+  inset: 0;
+  background: var(--menu-ground, #161616);
+  color: #fff;
+}
+
+.header {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  top: 85px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.avatar {
+  position: relative;
+  flex: none;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #f2f2f2;
+}
+/* the photo is the machine on its sheet with room around it: drawn so the whole machine just sits in the circle
+   (at 116 % its top corners were cut) */
+.avatar img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  display: block;
+}
+.who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.name {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.state {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+.state[data-warn] {
+  color: var(--warn, #efd186);
+  font-weight: 500;
+}
+
+.pages,
+.foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+}
+/* the first row's centre on 179, a row every 57 */
+.pages {
+  top: 150px;
+}
+/* the last row's centre on 807, a row every 45 */
+.foot {
+  bottom: calc(874px - 807px - 22.5px);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  height: 57px;
+  padding: 0 24px;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.row:active {
+  opacity: 0.6;
+}
+.foot .row {
+  height: 45px;
+  gap: 12px;
+}
+.icon {
+  flex: none;
+  width: 24px;
+  display: flex;
+  justify-content: center;
+}
+.icon svg {
+  display: block;
+}
+.label {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.foot .label {
+  font-size: 17px;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.86);
+}
+.foot .icon {
+  color: rgba(255, 255, 255, 0.86);
+}

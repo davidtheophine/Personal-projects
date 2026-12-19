@@ -1,0 +1,415 @@
+/* Round 3's fixed parts, as his Figma draws them (section 2763:51761). Every value here is his frame's. */
+
+.phone {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  /* every screen has 24 px corners (his note, 2026-12-18); the sheet's top corners match */
+  border-radius: 24px;
+  background: #000;
+  color: #fff;
+  font-family: "Inter", system-ui, sans-serif;
+  /* the warning yellow (R5.warn), soft on black: his "needs to be less saturated" (18 Dec) about iOS's #FFD60A.
+     The same lightness at a little over half its chroma, oklch(0.87 0.10 89), so it reads yellow, never neon or beige */
+  --warn: #efd186;
+  /* a destructive action's red (Forget this machine), soft on black the same way: iOS's #FF453A at about 70 % of its
+     chroma, oklch(0.72 0.15 25) */
+  --danger: #f47b74;
+  font-weight: 500;
+  /* plain Inter, as his Figma sets it; a figure that ticks (a count, a time left) adds tabular-nums itself */
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.sheet {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  background: #f2f2f2;
+  color: #000;
+  border-radius: 24px 24px 40px 40px;
+  z-index: 2;
+}
+
+.machine {
+  position: absolute;
+  pointer-events: none;
+}
+.machine img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* the machine's own black display, in the photo's units (1024 px): x 222–496, y 153–487 */
+.display {
+  position: absolute;
+  left: 21.68%;
+  top: 14.94%;
+  width: 26.76%;
+  height: 32.62%;
+  background: #000;
+  border-radius: 2px;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+/* the status bar: 62 tall, the time and the levels in 78-wide boxes either side of the island, over everything */
+.status {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 62px;
+  padding: 2px 16px 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 50;
+  pointer-events: none;
+  color: #000;
+}
+.status[data-ink="light"] {
+  color: #fff;
+}
+.statusTime {
+  width: 78px;
+  height: 22px;
+  padding-top: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 590 17px/22px -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+}
+.statusLevels {
+  width: 78px;
+  height: 22px;
+  background: currentColor;
+  -webkit-mask: url("../../phone/status-levels.svg") center / contain no-repeat;
+  mask: url("../../phone/status-levels.svg") center / contain no-repeat;
+}
+
+/* the top row, under the status bar: the menu button or a back key at the left, the pill (or a gear) at the right */
+.avatar {
+  position: absolute;
+  top: 62px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 40px;
+  background: #e5e5e5;
+  border: 0;
+  padding: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  color: #111;
+}
+.avatar[data-ground="black"] {
+  background: #242424;
+  color: #fff;
+}
+.avatar svg {
+  display: block;
+}
+.topLeft {
+  right: auto;
+  left: 16px;
+}
+.lead {
+  position: absolute;
+  top: 62px;
+  right: 16px;
+  height: 40px;
+  min-width: 70px;
+  border-radius: 40px;
+  background: #e5e5e5;
+  border: 0;
+  z-index: 3;
+}
+
+.circles {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+}
+.circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 80px;
+  background: #dfdfdf;
+  border: 0;
+  padding: 0;
+  color: #000;
+  font: inherit;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.bottom {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+.bar {
+  position: absolute;
+  left: 0;
+  top: 799px;
+  width: 100%;
+  padding: 0 16px;
+  box-sizing: border-box;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  z-index: 4;
+}
+.primary {
+  flex: 1 0 0;
+  min-width: 1px;
+  height: 52px;
+  border-radius: 56px;
+  background: #f1f1f1;
+  border: 0;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+.primary span {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.primary[data-tall] {
+  font-size: 20px;
+}
+.primary[data-tall] span {
+  background: none;
+  color: rgba(0, 0, 0, 0.9);
+}
+/* on a pale ground the main action is black, white words (a material keeps its stroke) */
+.primary[data-ground="sheet"] {
+  background: #000;
+}
+.primary[data-ground="sheet"] span {
+  background: none;
+  color: #fff;
+}
+.primary:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+.alarm {
+  width: 80px;
+  height: 52px;
+  border-radius: 40px;
+  background: #242424;
+  border: 0;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.alarm img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+.alarm[data-on] {
+  background: #f1f1f1;
+}
+.alarm[data-on] img {
+  filter: invert(1);
+}
+
+.fit {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  z-index: 1;
+}
+.sentence {
+  width: 370px;
+  max-width: 100%;
+  margin: 0;
+  font-size: 40px;
+  line-height: normal;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+  letter-spacing: 0;
+}
+.word {
+  font: inherit;
+  color: #fff;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: inline;
+  text-align: inherit;
+  letter-spacing: inherit;
+}
+.word:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.key {
+  height: 52px;
+  min-width: 52px;
+  padding: 0 20px;
+  border-radius: 40px;
+  border: 0;
+  background: #242424;
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.key[data-ground="sheet"] {
+  background: #e5e5e5;
+  color: #000;
+}
+.key[data-on] {
+  background: #f1f1f1;
+  color: #000;
+}
+.key:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.segmented {
+  display: flex;
+  padding: 4px;
+  gap: 4px;
+  border-radius: 40px;
+  background: #242424;
+}
+.segmented[data-ground="sheet"] {
+  background: #e5e5e5;
+}
+/* a segment hugs its words (one line or two) and the track hugs the segments: never a fixed height */
+.segment {
+  flex: 1 0 0;
+  min-height: 44px;
+  padding: 6px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 40px;
+  background: none;
+  color: rgba(255, 255, 255, 0.6);
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+.segmented[data-ground="sheet"] .segment {
+  color: rgba(0, 0, 0, 0.5);
+}
+.segment[data-on] {
+  background: #f1f1f1;
+  color: #000;
+}
+.segmented[data-ground="sheet"] .segment[data-on] {
+  background: #fff;
+}
+
+.pinned {
+  position: absolute;
+  left: 16px;
+}
+
+/* a page's title, under the top row (no sheet): 26/32 */
+.title {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 118px;
+  margin: 0;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: -0.005em;
+}
+
+/* a warning, in yellow on black */
+.warning {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--warn);
+}
+
+/* the menu's stage (R5App MenuStage): the app, pushed right when the menu is open; the scrim over it; the side sheet */
+.app {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #000;
+}
+/* set back as a card: a hairline on its edge, so its black never runs into the menu's */
+.app[data-open]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.2);
+  pointer-events: none;
+  z-index: 31;
+}
+/* pushed aside, the sheet's top left corner is square (his "in this state don't round the corner of the top sheet"):
+   it's no longer the screen's corner, so it meets the menu as a straight edge; it rounds again as it comes home */
+[data-part="top-sheet"] {
+  transition: border-top-left-radius 0.32s cubic-bezier(0.2, 0, 0, 1);
+}
+.app[data-open] [data-part="top-sheet"] {
+  border-top-left-radius: 0;
+}
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  border: 0;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+.side {
+  /* the menu's ground: a step lifted from Home's black, so the two never run together */
+  --menu-ground: #161616;
+  background: var(--menu-ground);
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 40;
+  overflow: hidden;
+}

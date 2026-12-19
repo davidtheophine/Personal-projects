@@ -1,0 +1,395 @@
+/*
+ * Glass: the materials over the kit's parts, by data-part under the phone's data-skin.
+ *
+ *   lit-glass     Lit glass: opaque glass painted in flat layers (a lit body gradient, a white rim on its top and
+ *                 bottom edges, side hairlines, a barely-there drop). No blur. Neutral: the coffee stays in its rings.
+ *   coffee-glass  Coffee glass: Lit glass's layers, with the coffee in the order as the glass's colour: Brew is the
+ *                 coffee's gradient under the lit rim; whatever is picked is rimmed in the coffee and faintly tinted.
+ *
+ * Every selector starts [data-r5-phone][data-skin="…"] so it outranks the parts' own module classes. A pressed state
+ * is :active, or [data-gx-press] (the component sheets' frozen press). The kit doesn't yet tag an open or a locked
+ * circle, so those are found by the sheet looks' class names (`_open_`, `_isLocked_`); see NOTES.md, Asks.
+ */
+
+/* ======================================================================================================== tokens */
+
+[data-r5-phone][data-skin="lit-glass"],
+[data-r5-phone][data-skin="coffee-glass"] {
+  /* light glass on black (Brew, a lit alarm, a picked key): the lit grey body */
+  --gx-light: linear-gradient(180deg, #fdfdfd, #fafafa 2%, #f8f8f8 4.5%, #f6f6f6 8.5%, #f4f4f4 13%, #f2f2f2 18%, #f2f2f2 35%, #f4f4f4 43%, #f6f6f6 55%, #f6f6f6 83%, #f8f8f8 92%, #fafafa 96%, #fdfdfd 99%, #fefefe);
+  --gx-light-rim: inset 0 2px 0 #fff, inset 0 -1.66px 0 #fff, -1.33px 0 0 -0.83px #a0a0a0, 1.33px 0 0 -0.83px #a0a0a0, 0 0 0 0.5px #d7d7d7;
+  /* light glass on the pale sheet (the circles, the keys, the avatar): a step brighter than the sheet, so it rises */
+  --gx-raised: linear-gradient(180deg, #ffffff, #fcfcfc 8%, #f9f9f9 22%, #f7f7f7 50%, #f7f7f7 82%, #fbfbfb 94%, #fff);
+  --gx-raised-rim: inset 0 2px 0 #fff, inset 0 -1.66px 0 #fff, -1.33px 0 0 -0.83px #b4b4b4, 1.33px 0 0 -0.83px #b4b4b4, 0 0 0 0.5px #d2d2d2, 0 1px 1.5px rgba(0, 0, 0, 0.07), 0 6px 14px -2px rgba(0, 0, 0, 0.06);
+  /* dark glass on black (the keys, the alarm, the cards) */
+  --gx-dark: linear-gradient(180deg, #2d2d2d, #232323 10%, #212121 20%, #212121 35%, #202020 60%, #202020 85%, #272727 98%, #2b2b2b);
+  --gx-dark-rim: inset 0 0.34px 0 #5c5c5c, inset 0 1.01px 0 #464646, inset 0 -0.34px 0 #5c5c5c, inset 0 -1.01px 0 #464646;
+  /* a press: a wash over the body, and in a touch */
+  --gx-press-light: linear-gradient(rgba(0, 0, 0, 0.07), rgba(0, 0, 0, 0.07));
+  --gx-press-dark: linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.32));
+  /* a well pressed into the sheet: a dark line on its top edge, a light one on its bottom */
+  --gx-well: inset 0 1px 1.5px rgba(0, 0, 0, 0.09), inset 0 -1px 0 #fff;
+  --gx-well-dark: inset 0 1px 1.5px rgba(0, 0, 0, 0.7), inset 0 -0.5px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Coffee glass's ink on its coffee: black on a pale coffee, white on a deep one (CSS relative colour, from the
+   coffee's middle step's lightness; in Figma, an ink variable per coffee mode) */
+[data-r5-phone][data-skin="coffee-glass"] {
+  --gx-coffee-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.12) 46%, rgba(255, 255, 255, 0) 54%, rgba(255, 255, 255, 0) 86%, rgba(255, 255, 255, 0.16));
+}
+
+/* the parts that carry a rim of their own (a ring drawn in ::before, masked to its edge) */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="primary"], [data-part="alarm"], [data-part="key"], [data-part="segment"]) {
+  position: relative;
+  border: 0;
+  transition: transform 80ms ease-out;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="primary"], [data-part="alarm"], [data-part="key"], [data-part="lead"], [data-part="avatar"]):is(:active, [data-gx-press]):not(:disabled) {
+  transform: scale(0.97);
+}
+[data-r5-phone]:is([data-skin="coffee-glass"]) :is([data-part="primary"], [data-part="alarm"], [data-part="key"], [data-part="segment"], [data-part="circle"]):before,
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"][data-glass]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: var(--gx-ring-w, 1px);
+  background: var(--gx-ring, none);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ================================================================================================ the sheet */
+
+/* Lit / Coffee: the slab's foot catches the light (a white lip inside its bottom edge, its thickness a faint line
+   above it), and a hairline of light where it meets the black */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="top-sheet"] {
+  background: linear-gradient(180deg, #f2f2f2, #f2f2f2 calc(100% - 24px), #efefef calc(100% - 3px), #f2f2f2);
+  box-shadow: inset 0 -1.5px 0 #fff, inset 0 -2.5px 0 rgba(0, 0, 0, 0.045), 0 0.5px 0 rgba(255, 255, 255, 0.28);
+}
+
+/* ============================================================================================ avatar and pill */
+
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="avatar"], [data-part="lead"]) {
+  background: var(--gx-raised);
+  box-shadow: var(--gx-raised-rim);
+  transition: transform 80ms ease-out;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="avatar"], [data-part="lead"]):is(:active, [data-gx-press]) {
+  background: var(--gx-press-light), var(--gx-raised);
+}
+
+/* ================================================================================================ the circles */
+
+/* at rest: raised light glass on the sheet */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="circle"] {
+  background: var(--gx-raised);
+  box-shadow: var(--gx-raised-rim);
+  color: #000;
+  overflow: visible;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="circle"]:is(:active, [data-gx-press]) {
+  background: var(--gx-press-light), var(--gx-raised);
+  box-shadow: inset 0 1px 0 #fff, 0 0 0 0.5px #c8c8c8, 0 0.5px 1px rgba(0, 0, 0, 0.08);
+}
+/* open: the glass turns dark (his black, as glass) */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="circle"]:is([class*="_open_"], [data-on]) {
+  background: var(--gx-dark);
+  box-shadow: var(--gx-dark-rim), 0 0 0 0.5px #000, 0 1px 1.5px rgba(0, 0, 0, 0.14), 0 6px 14px -2px rgba(0, 0, 0, 0.1);
+  color: #fff;
+}
+/* locked while brewing: pressed into the sheet, a well you can't press */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="circle"]:is([class*="_isLocked_"], [data-locked]) {
+  background: #ededed;
+  box-shadow: var(--gx-well);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+[data-r5-phone]:is([data-skin="coffee-glass"]) [data-part="circle"]:is([class*="_isLocked_"], [data-locked])::before {
+  display: none;
+}
+/* Coffee: the open one's rim is lit in the coffee */
+[data-r5-phone][data-skin="coffee-glass"] [data-part="circle"]:is([class*="_open_"], [data-on]) {
+  --gx-ring: var(--coffee-gradient);
+  --gx-ring-w: 2px;
+}
+
+/* =================================================================================================== Brew */
+
+/* Lit: light glass on black, his black → grey word */
+[data-r5-phone][data-skin="lit-glass"] [data-part="primary"] {
+  background: var(--gx-light);
+  box-shadow: var(--gx-light-rim), 0 6.5px 6px 0.5px rgba(0, 0, 0, 0.015);
+}
+[data-r5-phone][data-skin="lit-glass"] [data-part="primary"]:is(:active, [data-gx-press]):not(:disabled) {
+  background: var(--gx-press-light), var(--gx-light);
+}
+
+/* Coffee: the coffee's own gradient, under the lit rim and a sheen where the light falls on its upper half */
+[data-r5-phone][data-skin="coffee-glass"] [data-part="primary"] {
+  background: var(--gx-coffee-sheen), var(--coffee-gradient);
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.75), inset 0 -1px 0 rgba(255, 255, 255, 0.4), 0 0 0 0.5px rgba(255, 255, 255, 0.22);
+  /* resolved here, on the button, so it follows whichever coffee's variables are nearest */
+  color: lch(from var(--coffee-mid) calc((l - 62) * -100) 0 0);
+}
+[data-r5-phone][data-skin="coffee-glass"] [data-part="primary"]:is(:active, [data-gx-press]):not(:disabled) {
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), var(--gx-coffee-sheen), var(--coffee-gradient);
+}
+[data-r5-phone][data-skin="coffee-glass"] [data-part="primary"] span {
+  background: none;
+  color: inherit;
+}
+
+/* on a pale ground (a card, the sheet): the main action is black glass, keeping the coffee's gradient stroke (his
+   "these should be the primary black button and keep the gradient stroke") */
+[data-r5-phone][data-skin="lit-glass"] [data-part="primary"][data-ground="sheet"] {
+  background: linear-gradient(180deg, #2c2c2c, #161616 10%, #0e0e0e 60%, #1c1c1c);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 1px 1.5px rgba(0, 0, 0, 0.16), 0 6px 14px -3px rgba(0, 0, 0, 0.14);
+}
+[data-r5-phone]:is([data-skin="lit-glass"]) [data-part="primary"][data-ground="sheet"] span {
+  background: none;
+  color: #fff;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="primary"][data-ground="sheet"]:disabled {
+  background: rgba(0, 0, 0, 0.06);
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="primary"][data-ground="sheet"]:disabled span {
+  color: rgba(0, 0, 0, 0.42);
+}
+
+/* disabled, every glass: no glass at all, a flat fill and faint ink (a disabled thing doesn't catch light) */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="primary"]:disabled {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+  --gx-ring: none;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="primary"]:disabled span {
+  background: none;
+  /* a disabled Brew says why in its own word, so the word stays readable: 56 %, not a ghost */
+  color: rgba(255, 255, 255, 0.56);
+}
+
+/* ================================================================================================= the alarm */
+
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="alarm"] {
+  background: var(--gx-dark);
+  box-shadow: var(--gx-dark-rim);
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="alarm"]:is(:active, [data-gx-press]) {
+  background: var(--gx-press-dark), var(--gx-dark);
+}
+/* lit (a time is set): Lit inverts it to light glass */
+[data-r5-phone][data-skin="lit-glass"] [data-part="alarm"][data-on] {
+  background: var(--gx-light);
+  box-shadow: var(--gx-light-rim);
+}
+[data-r5-phone][data-skin="lit-glass"] [data-part="alarm"][data-on]:is(:active, [data-gx-press]) {
+  background: var(--gx-press-light), var(--gx-light);
+}
+/* Coffee: lit means rimmed in the coffee (no tint on black: a warm hue dimmed on black goes brown), the clock white */
+[data-r5-phone][data-skin="coffee-glass"] [data-part="alarm"][data-on] {
+  background: var(--gx-dark);
+  box-shadow: none;
+  --gx-ring: var(--coffee-gradient);
+  --gx-ring-w: 1.5px;
+}
+[data-r5-phone][data-skin="coffee-glass"] [data-part="alarm"][data-on] img {
+  filter: none;
+}
+
+/* ================================================================================================== the keys */
+
+/* on black (− and +, Now; the bar's steps) */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="key"] {
+  opacity: 1;
+  background: var(--gx-dark);
+  box-shadow: var(--gx-dark-rim);
+  color: #fff;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="key"]:is(:active, [data-gx-press]):not(:disabled) {
+  background: var(--gx-press-dark), var(--gx-dark);
+}
+[data-r5-phone][data-skin="lit-glass"] [data-part="key"][data-on] {
+  background: var(--gx-light);
+  box-shadow: var(--gx-light-rim);
+  color: #000;
+}
+[data-r5-phone][data-skin="coffee-glass"] [data-part="key"][data-on] {
+  background: var(--gx-dark);
+  box-shadow: none;
+  --gx-ring: var(--coffee-gradient);
+  --gx-ring-w: 1.5px;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="key"]:disabled {
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: none;
+  color: rgba(255, 255, 255, 0.25);
+}
+
+/* on the sheet: raised light glass, open/picked inverts to dark glass */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="key"][data-ground="sheet"], [data-part="top-sheet"] [data-part="key"]) {
+  background: var(--gx-raised);
+  box-shadow: var(--gx-raised-rim);
+  color: #000;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="key"][data-ground="sheet"], [data-part="top-sheet"] [data-part="key"]):is(:active, [data-gx-press]):not(:disabled) {
+  background: var(--gx-press-light), var(--gx-raised);
+  box-shadow: inset 0 1px 0 #fff, 0 0 0 0.5px #c8c8c8, 0 0.5px 1px rgba(0, 0, 0, 0.08);
+}
+[data-r5-phone][data-skin="lit-glass"] :is([data-part="key"][data-ground="sheet"], [data-part="top-sheet"] [data-part="key"])[data-on] {
+  background: var(--gx-dark);
+  box-shadow: var(--gx-dark-rim), 0 0 0 0.5px #000;
+  color: #fff;
+}
+[data-r5-phone][data-skin="coffee-glass"] :is([data-part="key"][data-ground="sheet"], [data-part="top-sheet"] [data-part="key"])[data-on] {
+  background: linear-gradient(color-mix(in srgb, var(--coffee-deep-light) 9%, transparent), color-mix(in srgb, var(--coffee-deep-light) 9%, transparent)), var(--gx-raised);
+  box-shadow: 0 1px 1.5px rgba(0, 0, 0, 0.07), 0 6px 14px -2px rgba(0, 0, 0, 0.06);
+  --gx-ring: linear-gradient(var(--coffee-deep-light), var(--coffee-deep-light));
+  --gx-ring-w: 1.5px;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="key"][data-ground="sheet"], [data-part="top-sheet"] [data-part="key"]):disabled {
+  background: rgba(0, 0, 0, 0.035);
+  box-shadow: none;
+  color: rgba(0, 0, 0, 0.22);
+}
+
+/* =========================================================================================== segmented control */
+
+/* the track is a well (pressed in); the picked segment is a pane of glass lying in it */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="segmented"] {
+  background: #161616;
+  box-shadow: var(--gx-well-dark);
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="segmented"][data-ground="sheet"], [data-part="top-sheet"] [data-part="segmented"]) {
+  background: #e7e7e7;
+  box-shadow: var(--gx-well);
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="segment"] {
+  transition: transform 80ms ease-out;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="segment"]:is(:active, [data-gx-press]):not([data-on]) {
+  background: rgba(255, 255, 255, 0.05);
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) :is([data-part="segmented"][data-ground="sheet"], [data-part="top-sheet"] [data-part="segmented"]) [data-part="segment"]:is(:active, [data-gx-press]):not([data-on]) {
+  background: rgba(0, 0, 0, 0.04);
+}
+/* Lit, picked: on black the light pane; on the sheet the raised white pane */
+[data-r5-phone][data-skin="lit-glass"] [data-part="segment"][data-on] {
+  background: var(--gx-light);
+  box-shadow: var(--gx-light-rim);
+  color: #000;
+}
+[data-r5-phone][data-skin="lit-glass"] :is([data-part="segmented"][data-ground="sheet"], [data-part="top-sheet"] [data-part="segmented"]) [data-part="segment"][data-on] {
+  background: var(--gx-raised);
+  box-shadow: var(--gx-raised-rim);
+  color: #000;
+}
+/* Coffee, picked: the pane rimmed in the coffee; on the sheet faintly tinted by its deepest light step */
+[data-r5-phone][data-skin="coffee-glass"] [data-part="segment"][data-on] {
+  background: var(--gx-dark);
+  box-shadow: none;
+  color: #fff;
+  --gx-ring: var(--coffee-gradient);
+  --gx-ring-w: 1.5px;
+}
+[data-r5-phone][data-skin="coffee-glass"] :is([data-part="segmented"][data-ground="sheet"], [data-part="top-sheet"] [data-part="segmented"]) [data-part="segment"][data-on] {
+  background: linear-gradient(color-mix(in srgb, var(--coffee-deep-light) 9%, transparent), color-mix(in srgb, var(--coffee-deep-light) 9%, transparent)), var(--gx-raised);
+  box-shadow: 0 1px 1.5px rgba(0, 0, 0, 0.07), 0 6px 14px -2px rgba(0, 0, 0, 0.06);
+  color: #000;
+  --gx-ring: linear-gradient(var(--coffee-deep-light), var(--coffee-deep-light));
+  --gx-ring-w: 1.5px;
+}
+
+/* =================================================================================================== the cards */
+
+/* Round 5 (his "no glass on these cards. Reserve glass for buttons"): a coffee's card is flat, his Figma's white at
+   14 %, and picked it turns light-mode (flat #f2f2f2, black words). Only a card that is a button for something new
+   (Scan a bag) keeps the glass: it carries data-glass, and every glass rule below is for those alone */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"]:not([data-glass]) {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"]:not([data-glass])::before,
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"]:not([data-glass])::after {
+  display: none;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"]:not([data-glass])[aria-pressed="true"]:not([style*="background"]) {
+  background: #f2f2f2;
+  color: #000;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"]:not([data-glass])[aria-pressed="true"]:not([style*="background"]) [class*="_name_"] {
+  color: #000;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"]:not([data-glass])[aria-pressed="true"]:not([style*="background"]) :is([class*="_roaster_"], [class*="_notes_"], [class*="_loaded_"]) {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+/* As drawn's card (and Tastes of): dark glass on black */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"][data-glass] {
+  background: linear-gradient(180deg, #2c2c2c, #242424 8%, #212121 40%, #202020 88%, #262626);
+  box-shadow: var(--gx-dark-rim);
+}
+/* Lit, picked: it turns light-mode (the light glass, black ink) */
+[data-r5-phone][data-skin="lit-glass"] [data-part="card"][data-glass][aria-pressed="true"]:not([style*="background"]) {
+  background: var(--gx-light);
+  box-shadow: var(--gx-light-rim);
+  color: #000;
+}
+[data-r5-phone][data-skin="lit-glass"] [data-part="card"][data-glass][aria-pressed="true"]:not([style*="background"]) :is([class*="_roaster_"], [class*="_notes_"], [class*="_loaded_"]) {
+  color: rgba(0, 0, 0, 0.5);
+}
+[data-r5-phone][data-skin="lit-glass"] [data-part="card"][data-glass][aria-pressed="true"]:not([style*="background"]) [class*="_name_"] {
+  color: #000;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"][data-glass][aria-pressed="true"]::after {
+  display: none;
+}
+/* Coffee, picked: rimmed in its own gradient */
+[data-r5-phone][data-skin="coffee-glass"] [data-part="card"][data-glass][aria-pressed="true"] {
+  --gx-ring: var(--coffee-gradient);
+  --gx-ring-w: 2px;
+}
+
+/* Field (the card is the coffee's colour, inline, its rings drawn over it): the glass is only its rim, drawn in
+   ::before over the rings; picked, a 2 white stroke, never a ✓ */
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"][data-glass][style*="background"] {
+  --gx-ring: linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.14) 24%, rgba(255, 255, 255, 0.08) 76%, rgba(255, 255, 255, 0.34));
+  --gx-ring-w: 1px;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"][data-glass] > svg + span > svg {
+  display: none;
+}
+[data-r5-phone]:is([data-skin="lit-glass"], [data-skin="coffee-glass"]) [data-part="card"][data-glass][style*="background"][aria-pressed="true"] {
+  --gx-ring: linear-gradient(#fff, #fff);
+  --gx-ring-w: 2px;
+}
+
+/* Coffee: while it brews the main action is Stop, which isn't the coffee: it goes back to the light glass */
+[data-r5-phone][data-skin="coffee-glass"]:has([class*="_isLocked_"], [data-locked]) [data-part="primary"]:not(:disabled) {
+  background: var(--gx-light);
+  box-shadow: var(--gx-light-rim);
+  color: rgba(0, 0, 0, 0.9);
+}
+[data-r5-phone][data-skin="coffee-glass"]:has([class*="_isLocked_"], [data-locked]) [data-part="primary"]:is(:active, [data-gx-press]):not(:disabled) {
+  background: var(--gx-press-light), var(--gx-light);
+}
+
+/* the settings button on a page with no sheet (data-ground="black"): Lit glass gives it the light pane, so its gear
+   keeps the dark ink (the kit's black-ground white would vanish on it); Smoked glass keeps smoke and a white gear */
+[data-r5-phone][data-skin="lit-glass"] [data-part="avatar"][data-ground="black"] {
+  color: #111;
+}
+
+/* ======================================================================================================== handle */
+
+/* Tune's points to pull: light glass on black, as Brew's body (his "make the hit target handles have the glass
+   effects"), the black gap kept round it so it lifts off the outline it sits on */
+[data-r5-phone][data-skin="lit-glass"] [data-part="handle"] {
+  background: var(--gx-light);
+  box-shadow: var(--gx-light-rim), 0 0 0 2.5px #000;
+}

@@ -1,0 +1,182 @@
+/* Your brews, two ideas. Inter Medium and Regular; white in his three strengths (100 %, 38 %, 16 %) plus 72 % for a
+   word that matters in a quiet line; on the sheet, black in the same strengths. Selectors are doubled where they must
+   beat the kit's own .word */
+
+/* ---------- shared: the routine's words, the wheel ---------- */
+
+.dim.dim {
+  color: rgba(255, 255, 255, 0.38);
+}
+.quiet.quiet {
+  color: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+/* a name or a figure never breaks across lines ("2 cups", "Hambela Natural", "7:00am") */
+.name.name {
+  white-space: nowrap;
+}
+/* a routine that's off: its words step back (the switch says Off), still tappable */
+.off :is(button, span) {
+  color: rgba(255, 255, 255, 0.5);
+}
+.off .dim.dim {
+  color: rgba(255, 255, 255, 0.24);
+}
+
+/* the wheel: the whole stage turns it (as the drink's does) */
+.wheel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  perspective: 2400px;
+  perspective-origin: 50% 109.5px;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.wheel:active {
+  cursor: grabbing;
+}
+.wheel:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+/* ---------- Said as sentences: a black page ---------- */
+
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  color: #fff;
+  z-index: 5;
+}
+.backAt {
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  z-index: 3;
+}
+.back {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+}
+/* the sentences scroll above the bar; the bar's black is kept clear */
+.scroll {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 775px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding: 84px 16px 24px;
+  box-sizing: border-box;
+}
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+.scroll[data-locked] {
+  overflow: hidden;
+}
+/* more below: the last lines fade into the black above the bar, rather than being cut */
+.scroll:not([data-locked]) {
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+}
+.routine + .routine {
+  margin-top: 28px;
+}
+.say {
+  margin: 0;
+  width: 370px;
+  max-width: 100%;
+  font-weight: 500;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.38);
+}
+.state {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+.switch {
+  flex: none;
+  width: 112px;
+  padding: 3px;
+}
+.switch button {
+  height: 34px;
+  font-size: 14px;
+}
+.stateWords {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+  font-variant-numeric: normal;
+}
+
+.lately {
+  margin-top: 44px;
+}
+.head {
+  margin: 0 0 10px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+}
+/* a brew it made: a quieter sentence, the whole of it a button, ending in a round key that makes it again */
+.recent {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font: inherit;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+  cursor: pointer;
+}
+.recent + .recent {
+  margin-top: 14px;
+}
+.recent:active {
+  opacity: 0.6;
+}
+.recentWhat {
+  color: rgba(255, 255, 255, 0.72);
+  white-space: nowrap;
+}
+.recentRated {
+  color: rgba(255, 255, 255, 0.72);
+}
+/* the key at the sentence's end: round, the type's size (his schedule key's shape), the arrow in it */
+.againKey.againKey {
+  position: relative;
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  min-width: 0;
+  margin-left: 0.3em;
+  padding: 0;
+  border-radius: 1em;
+  vertical-align: -0.28em;
+  background: #242424;
+  color: #fff;
+}
+.againKey svg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.62em;
+  height: 0.62em;
+  transform: translate(-50%, -50%);
+}

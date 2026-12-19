@@ -1,0 +1,151 @@
+/* The top sheet's shared parts. Ink on the pale sheet: black, black at 50 % for what's secondary, greys for lines. */
+
+.circle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  cursor: pointer;
+  overflow: hidden;
+  transition: background-color 0.2s, color 0.2s;
+}
+.circle:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+/* brewing: the levels are what's being made, locked, and look it (a ring, not a well you can press) */
+.isLocked {
+  cursor: default;
+  pointer-events: none;
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px #dfdfdf;
+}
+
+/* Home's pill: a word that's true there */
+.leadWord {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 16px;
+  font-size: 15px;
+  line-height: 20px;
+  color: #000;
+  white-space: nowrap;
+}
+
+/* the readout of an open control */
+.readout {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  pointer-events: none;
+  z-index: 2;
+}
+.readout[data-align="center"] {
+  align-items: center;
+  text-align: center;
+}
+.readout[data-align="left"] {
+  align-items: flex-start;
+}
+.readName {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+}
+.readValue {
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #000;
+  display: flex;
+  align-items: baseline;
+  gap: 0.12em;
+}
+.readUnit {
+  font-weight: 400;
+  letter-spacing: 0;
+  color: rgba(0, 0, 0, 0.5);
+}
+.leadWord[data-press] {
+  cursor: pointer;
+  padding-right: 12px;
+}
+.leadWord svg {
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+/* close up: the circles at rest, drink by drink */
+.rows {
+  position: relative;
+  width: 402px;
+  color: #000;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+.row {
+  position: absolute;
+  left: 0;
+  width: 402px;
+  height: 120px;
+}
+.rowName {
+  position: absolute;
+  left: 16px;
+  top: 0;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+}
+.rowCircles {
+  position: absolute;
+  top: 26px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+}
+.still {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  border-radius: 80px;
+  background: #dfdfdf;
+  flex-shrink: 0;
+  cursor: default;
+}
+
+/* open: the three circles go ("the 3 controls should disappear"), and come back as it closes */
+.circles {
+  transition: opacity 0.18s ease-out, transform 0.18s ease-out;
+}
+.gone {
+  opacity: 0;
+  transform: translateY(12px) scale(0.92);
+  pointer-events: none;
+  visibility: hidden;
+  transition: opacity 0.14s ease-out, transform 0.14s ease-out, visibility 0s 0.14s;
+}
+
+/* the bar's back key (Back | Done): round, the bar's height */
+.backKey.backKey {
+  width: 52px;
+  min-width: 52px;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+/* the machine's box, cut (clip-path) while it's closed in on its display */
+.machineCut {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}

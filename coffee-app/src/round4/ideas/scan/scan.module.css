@@ -1,0 +1,24 @@
+/* Straight into the sentence: what it read, a quiet line under his sentence (17/24, Regular), the recipe it set a
+   step brighter; the camera's dark over the sheet as it fades (live only) */
+
+.read {
+  margin: 14px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+}
+.set {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* the camera's ground, the sheet's shape, over it as it lands */
+.feed {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  border-radius: 24px 24px 40px 40px;
+  z-index: 3;
+  pointer-events: none;
+}

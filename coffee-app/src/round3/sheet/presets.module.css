@@ -1,0 +1,90 @@
+/* Named: the circle says its level's name, open the names are a segmented control */
+.circle {
+  gap: 2px;
+}
+.open {
+  background: #000;
+  color: #fff;
+}
+.word {
+  font-size: 15px;
+  line-height: 18px;
+  white-space: nowrap;
+}
+.sub {
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+  opacity: 0.5;
+  white-space: nowrap;
+}
+
+.segments {
+  position: absolute;
+  left: 16px;
+  width: 370px;
+  height: 72px;
+  box-sizing: border-box;
+  padding: 4px;
+  border-radius: 36px;
+  background: #e5e5e5;
+  display: flex;
+  gap: 0;
+  z-index: 2;
+}
+.segment {
+  flex: 1 0 0;
+  min-width: 1px;
+  border: 0;
+  border-radius: 32px;
+  background: transparent;
+  color: #000;
+  font: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.segment[data-on] {
+  background: #000;
+  color: #fff;
+  cursor: default;
+}
+.segment:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+.segName {
+  font-size: 16px;
+  line-height: 20px;
+}
+.segNum {
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+.segment[data-on] .segNum {
+  opacity: 0.6;
+}
+
+/* − and + in the bar, as the sentence's cup count has them */
+.step {
+  width: 80px;
+  height: 52px;
+  border-radius: 40px;
+  border: 0;
+  background: #242424;
+  color: #fff;
+  font: inherit;
+  font-size: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.step:disabled {
+  cursor: default;
+  color: rgba(255, 255, 255, 0.3);
+}

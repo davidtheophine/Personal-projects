@@ -1,0 +1,16 @@
+.trio, .sizes { font: 400 15px/20px "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; color: #111113; letter-spacing: -0.006em; }
+.trio { display: flex; gap: 48px; padding: 48px; height: 100%; box-sizing: border-box; background: #fff; }
+.trio[data-dark] { background: #000; color: #fff; }
+.col { display: flex; flex-direction: column; gap: 20px; width: 354px; }
+.words { display: flex; flex-direction: column; gap: 2px; }
+.words b { font: 600 17px/22px "Inter", system-ui, sans-serif; letter-spacing: -0.012em; }
+.dim { color: rgb(17 17 19 / 60%); font-size: 13px; line-height: 18px; }
+.trio[data-dark] .dim { color: rgb(255 255 255 / 62%); }
+.figure { margin-top: 6px; }
+
+.sizes { display: flex; flex-direction: column; height: 100%; }
+.band { flex: 1; display: flex; align-items: flex-start; gap: 48px; padding: 40px 48px; background: #fff; }
+.band[data-dark] { background: #000; }
+.size { display: flex; flex-direction: column; gap: 12px; }
+.cap { font: 400 11px/16px "Inter", system-ui, sans-serif; color: #6b6b6b; white-space: nowrap; }
+.band[data-dark] .cap { color: rgb(255 255 255 / 55%); }

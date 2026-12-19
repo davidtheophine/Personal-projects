@@ -1,0 +1,246 @@
+/* Instrument: a quiet precision instrument. Every selector is scoped to this direction (a CSS module).
+   The custom properties on .tokens are the Figma variables and effect styles in NOTES.md. */
+
+.tokens {
+  /* aluminium */
+  --alu-face: #e4e5e7;
+  --alu-face-hi: #eaebed;
+  --alu-face-lo: #dedfe2;
+  --alu-plate: #f0f1f3;
+  --alu-sheet: #edeef0;
+  --alu-well: #d3d5d8;
+  /* one ink, three strengths, and white on it */
+  --ink-1: #141518;
+  --ink-2: #53575e;
+  --ink-3: #80848b;
+  --on-ink: #ffffff;
+  /* the status light, and the one problem red */
+  --light-ready: #17a35a;
+  --light-brewing: #2c6ae8;
+  --red: #c8212b;
+  --light-off: #b9bcc0;
+
+  --word: "Archivo", system-ui, sans-serif;
+  --fig: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* effect styles */
+  --fx-lift: 0 1px 1px rgb(20 21 24 / 20%), 0 12px 26px rgb(20 21 24 / 9%), inset 0 1px 0 rgb(255 255 255 / 92%), inset 0 -1px 0 rgb(20 21 24 / 5%);
+  --fx-raised: 0 1px 1px rgb(20 21 24 / 22%), 0 4px 10px rgb(20 21 24 / 8%), inset 0 1px 0 rgb(255 255 255 / 92%), inset 0 -1px 0 rgb(20 21 24 / 6%);
+  --fx-pressed: inset 0 1px 3px rgb(20 21 24 / 22%), inset 0 -1px 0 rgb(255 255 255 / 55%);
+  --fx-well: inset 0 1px 2px rgb(20 21 24 / 18%), inset 0 -1px 0 rgb(255 255 255 / 75%);
+  --fx-ink-key: 0 1px 1px rgb(20 21 24 / 34%), 0 8px 18px rgb(20 21 24 / 16%), inset 0 1px 0 rgb(255 255 255 / 16%);
+  --fx-ink-pressed: inset 0 1px 3px rgb(0 0 0 / 55%), inset 0 -1px 0 rgb(255 255 255 / 8%);
+  --plate-fill: linear-gradient(180deg, #f4f5f6, #edeef0);
+  --noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n' x='0' y='0'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23n)'/></svg>");
+
+  /* the kit's sheet and pull-up */
+  --sheet-bg: var(--alu-sheet);
+  --sheet-radius: 32px;
+  --sheet-shadow: 0 -1px 0 rgb(20 21 24 / 5%), 0 -12px 36px rgb(20 21 24 / 12%);
+  --scrim: rgb(20 21 24 / 28%);
+  --grabber: rgb(20 21 24 / 18%);
+  --pull-grabber: rgb(20 21 24 / 20%);
+  --focus: var(--ink-1);
+
+  color: var(--ink-1);
+  font-family: var(--word);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+.tokens *, .tokens *::before, .tokens *::after { box-sizing: border-box; }
+:where(.tokens) :where(button) { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+:where(.tokens) :where(button:disabled) { cursor: default; }
+:where(.tokens) :where(h1, h2, p) { margin: 0; }
+:where(.tokens) :where(:focus-visible) { outline: 2px solid var(--ink-1); outline-offset: 2px; }
+
+/* the bead-blasted face: a linear light + mono Noise (Figma: linear fill, Noise mono 8%) */
+.face { position: relative; isolation: isolate; background: linear-gradient(165deg, var(--alu-face-hi), var(--alu-face) 45%, var(--alu-face-lo)); }
+.face::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background-image: var(--noise); background-size: 180px 180px; opacity: 0.3; mix-blend-mode: soft-light; pointer-events: none; }
+
+/* ---------- text styles (six) ---------- */
+.tTitle { font: 600 28px/32px var(--word); letter-spacing: -0.012em; font-variant-numeric: tabular-nums; }
+.tFigL { font: 400 28px/32px var(--fig); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.tLabel { font: 600 17px/22px var(--word); letter-spacing: -0.003em; font-variant-numeric: tabular-nums; }
+.tBody { font: 400 15px/20px var(--word); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.tCaption { font: 400 13px/16px var(--word); letter-spacing: 0.004em; font-variant-numeric: tabular-nums; }
+.tFig { font: 400 15px/20px var(--fig); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.ink1 { color: var(--ink-1); }
+.ink2 { color: var(--ink-2); }
+.ink3 { color: var(--ink-3); }
+.red { color: var(--red); }
+.balance { text-wrap: balance; }
+
+/* ---------- the phone ---------- */
+.phone { position: absolute; inset: 0; overflow: hidden; display: flex; flex-direction: column; padding-top: 54px; }
+.home { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0 24px; }
+
+/* the state: the light, a few words, one line */
+.state { padding-top: 34px; }
+.stateRow { display: flex; align-items: center; gap: 10px; }
+/* two lines kept for every state, so the gauges never move between states */
+.support { margin-top: 4px; min-height: 40px; padding-left: 20px; color: var(--ink-2); }
+
+/* the status light: one small dot, a lens, never a glow */
+.light { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--light-ready); box-shadow: inset 0 -1px 1px rgb(0 0 0 / 24%), inset 0 1px 1px rgb(255 255 255 / 35%); }
+.light[data-tone="brewing"] { background: var(--light-brewing); }
+.light[data-tone="alert"] { background: var(--red); }
+.light[data-tone="off"] { background: var(--light-off); box-shadow: inset 0 1px 1px rgb(20 21 24 / 28%), inset 0 -1px 0 rgb(255 255 255 / 60%); }
+.light[data-breathe] { animation: breathe 2.4s ease-in-out infinite; }
+@keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+/* ---------- the gauges ---------- */
+.gauges { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); align-content: center; justify-items: center; }
+.gauges[data-dim] .well, .gauges[data-dim] .gFig { opacity: 0.45; }
+.gauge { display: flex; flex-direction: column; align-items: center; border-radius: 16px; transition: transform 100ms ease-out; }
+button.gauge:active { transform: scale(0.97); }
+.well { position: relative; width: 36px; height: var(--gauge-h, 280px); border-radius: 18px; background: var(--alu-well); box-shadow: var(--fx-well); }
+.cells { position: absolute; inset: 3px; display: flex; flex-direction: column-reverse; gap: 3px; }
+.cell { position: relative; flex: 1; overflow: hidden; border-radius: 5px; background: rgb(255 255 255 / 34%); box-shadow: inset 0 1px 1px rgb(20 21 24 / 6%); }
+.cell:first-child { border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; }
+.cell:last-child { border-top-left-radius: 15px; border-top-right-radius: 15px; }
+.fill { position: absolute; left: 0; right: 0; bottom: 0; background: var(--ink-1); box-shadow: inset 0 1px 0 rgb(255 255 255 / 16%); transition: height 700ms cubic-bezier(0.2, 0, 0, 1); }
+.gauges[data-flow] .fill { transition: none; }
+.short { position: absolute; left: 0; right: 0; background: rgb(200 33 43 / 16%); }
+.need { position: absolute; left: -14px; right: -14px; height: 2px; margin-bottom: -1px; border-radius: 1px; background: var(--red); }
+.gFig { margin-top: 14px; display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; }
+.gFig svg { color: var(--ink-3); }
+.gName { margin-top: 2px; color: var(--ink-2); }
+
+/* ---------- the coffee: one levitating card ---------- */
+.card { display: flex; align-items: center; gap: 12px; width: 100%; padding: 16px 16px 16px 20px; border-radius: 20px; background: var(--plate-fill); box-shadow: var(--fx-lift); text-align: left; transition: transform 120ms ease-out, box-shadow 120ms ease-out; }
+.card:active { transform: scale(0.985); box-shadow: 0 1px 1px rgb(20 21 24 / 18%), 0 4px 10px rgb(20 21 24 / 7%), inset 0 1px 0 rgb(255 255 255 / 92%); }
+.cardText { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.cardText > :last-child { color: var(--ink-2); }
+.trail { flex: none; color: var(--ink-3); }
+
+/* ---------- the one action ---------- */
+.reason { min-height: 20px; margin: 20px 0 12px; text-align: center; }
+button.reason { display: block; width: 100%; color: var(--red); }
+.key { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 56px; padding: 0 24px; border-radius: 28px; font: 600 17px/22px var(--word); letter-spacing: -0.003em; white-space: nowrap; transition: transform 100ms ease-out, box-shadow 100ms ease-out, background-color 100ms ease-out; }
+.key[data-tone="primary"] { color: var(--on-ink); background: linear-gradient(180deg, rgb(255 255 255 / 7%), rgb(255 255 255 / 0%)) var(--ink-1); box-shadow: var(--fx-ink-key); }
+.key[data-tone="secondary"] { color: var(--ink-1); background: var(--plate-fill); box-shadow: var(--fx-raised); }
+.key[data-tone="quiet"] { height: 44px; color: var(--ink-1); }
+.key:active:not(:disabled), .key[data-pressed] { transform: scale(0.98); }
+.key[data-tone="primary"]:active:not(:disabled), .key[data-tone="primary"][data-pressed] { background: var(--ink-1); box-shadow: var(--fx-ink-pressed); }
+.key[data-tone="secondary"]:active:not(:disabled), .key[data-tone="secondary"][data-pressed] { background: var(--alu-face); box-shadow: var(--fx-pressed); }
+.key[data-tone="quiet"]:active:not(:disabled), .key[data-tone="quiet"][data-pressed] { background: rgb(20 21 24 / 6%); }
+.key:disabled { color: var(--ink-3); background: rgb(20 21 24 / 6%); box-shadow: none; }
+.key[data-tone="quiet"]:disabled { background: none; }
+
+/* round keys: steppers, close */
+.round { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: var(--ink-1); background: var(--plate-fill); box-shadow: var(--fx-raised); transition: transform 100ms ease-out, box-shadow 100ms ease-out; }
+.round:active:not(:disabled), .round[data-pressed] { transform: scale(0.94); background: var(--alu-face); box-shadow: var(--fx-pressed); }
+.round:disabled { color: var(--ink-3); background: rgb(20 21 24 / 6%); box-shadow: none; }
+
+/* the segmented control: a track with one raised thumb */
+.seg { position: relative; display: flex; width: 100%; height: 44px; padding: 4px; border-radius: 22px; background: var(--alu-well); box-shadow: var(--fx-well); }
+.seg[data-tall] { height: 60px; border-radius: 24px; }
+.segThumb { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / var(--n)); border-radius: 18px; background: var(--plate-fill); box-shadow: var(--fx-raised); transform: translateX(calc(100% * var(--i))); transition: transform 280ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.seg[data-tall] .segThumb { border-radius: 20px; }
+.seg[data-pressed-thumb] .segThumb { background: var(--alu-face); box-shadow: var(--fx-pressed); }
+.segOpt { position: relative; flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 18px; color: var(--ink-2); transition: color 160ms ease; }
+.segOpt[aria-checked="true"] { color: var(--ink-1); }
+.segOpt > span + span { color: var(--ink-3); }
+.segOpt[aria-checked="true"] > span + span { color: var(--ink-2); }
+.seg[data-disabled] { opacity: 0.5; }
+.seg[data-disabled] .segThumb { box-shadow: none; background: rgb(255 255 255 / 40%); }
+
+/* ---------- the pull-up: the settings sheet, pulled down to one line ---------- */
+.pull { position: relative; isolation: isolate; margin-top: 20px; padding-bottom: 30px; border-radius: 28px 28px 0 0; background: var(--alu-sheet); box-shadow: 0 -1px 0 rgb(20 21 24 / 5%), 0 -8px 24px rgb(20 21 24 / 7%), inset 0 1px 0 rgb(255 255 255 / 85%); }
+.pull > :last-child { text-align: center; color: var(--ink-2); }
+.pull[aria-disabled] > :last-child { color: var(--ink-3); }
+.pull[aria-disabled] > :first-child { opacity: 0.4; }
+
+/* ---------- sheets ---------- */
+.sheet { isolation: isolate; }
+.sheet::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: var(--noise); background-size: 180px 180px; opacity: 0.24; mix-blend-mode: soft-light; pointer-events: none; }
+.sheetBody { display: flex; flex-direction: column; padding: 4px 24px 0; min-height: 0; }
+.sheetSub { margin-top: 4px; color: var(--ink-2); }
+.block { margin-top: 28px; display: flex; flex-direction: column; gap: 10px; }
+.blockHead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.blockHead > :first-child { color: var(--ink-2); }
+
+/* the taste: Brighter ↔ Richer */
+.slider { position: relative; height: 36px; touch-action: none; cursor: pointer; outline: none; }
+.slider:focus-visible .thumb { outline: 2px solid var(--ink-1); outline-offset: 2px; }
+.groove { position: absolute; left: 0; right: 0; top: 50%; height: 6px; margin-top: -3px; border-radius: 3px; background: var(--alu-well); box-shadow: var(--fx-well); }
+.tick { position: absolute; top: calc(50% + 9px); width: 1px; height: 4px; margin-left: -0.5px; background: var(--ink-3); opacity: 0.55; }
+.tick[data-own] { height: 7px; opacity: 1; background: var(--ink-2); }
+.thumb { position: absolute; top: 50%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50%; background: var(--plate-fill); box-shadow: var(--fx-raised); transition: left 160ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.slider[data-drag] .thumb { transition: none; box-shadow: 0 1px 1px rgb(20 21 24 / 22%), 0 8px 18px rgb(20 21 24 / 12%), inset 0 1px 0 rgb(255 255 255 / 92%); }
+.ends { display: flex; justify-content: space-between; margin-top: 6px; color: var(--ink-2); }
+
+/* quiet rows: a label, a value, a stepper */
+.rows { margin-top: 24px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; border-top: 1px solid rgb(20 21 24 / 8%); }
+.rows .row:last-child { border-bottom: 1px solid rgb(20 21 24 / 8%); }
+.stepper { display: flex; align-items: center; gap: 4px; }
+.stepVal { width: 112px; text-align: center; }
+.resetSlot { min-height: 76px; padding-top: 20px; }
+
+/* the brew sheet's total */
+.total { margin-top: 24px; display: flex; align-items: baseline; justify-content: space-between; padding: 14px 0; border-top: 1px solid rgb(20 21 24 / 8%); border-bottom: 1px solid rgb(20 21 24 / 8%); }
+.total > :first-child { color: var(--ink-2); }
+
+/* the coffee sheet: a list that's a pick-one (a track; the coffee in the machine is the raised one) */
+.list { margin-top: 20px; display: flex; flex-direction: column; gap: 4px; padding: 4px; border-radius: 24px; background: var(--alu-well); box-shadow: var(--fx-well); }
+.listRow { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 72px; padding: 14px 16px 14px 18px; border-radius: 20px; text-align: left; transition: background-color 160ms ease, box-shadow 160ms ease, transform 100ms ease-out; }
+.listRow:active { transform: scale(0.985); }
+.listRow[aria-checked="true"] { background: var(--plate-fill); box-shadow: var(--fx-raised); }
+.listRow svg { flex: none; color: var(--ink-1); }
+
+/* ---------- scan a bag ---------- */
+.scanSheet { --sheet-bg: var(--ink-1); --grabber: rgb(255 255 255 / 28%); }
+.scanSheet::before { display: none; }
+.scan { position: absolute; inset: 0; color: var(--on-ink); }
+.scanClose { position: absolute; top: 62px; left: 20px; z-index: 3; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: var(--on-ink); background: rgb(255 255 255 / 12%); box-shadow: inset 0 1px 0 rgb(255 255 255 / 14%); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.scanClose:active { transform: scale(0.94); }
+.finder { position: absolute; left: 50%; top: 128px; width: 264px; height: 320px; margin-left: -132px; display: grid; place-items: center; }
+.bag { width: 184px; height: 236px; border-radius: 16px; }
+.corner { position: absolute; width: 30px; height: 30px; border: 0 solid rgb(255 255 255 / 88%); }
+.corner[data-c="tl"] { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; border-top-left-radius: 18px; }
+.corner[data-c="tr"] { top: 0; right: 0; border-top-width: 2px; border-right-width: 2px; border-top-right-radius: 18px; }
+.corner[data-c="bl"] { bottom: 0; left: 0; border-bottom-width: 2px; border-left-width: 2px; border-bottom-left-radius: 18px; }
+.corner[data-c="br"] { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: 18px; }
+.hint { position: absolute; left: 24px; right: 24px; top: 472px; text-align: center; color: rgb(255 255 255 / 72%); }
+.shutter { position: absolute; left: 50%; bottom: 64px; width: 76px; height: 76px; margin-left: -38px; border-radius: 50%; box-shadow: inset 0 0 0 3px rgb(255 255 255 / 92%); display: grid; place-items: center; }
+.shutter::after { content: ""; width: 60px; height: 60px; border-radius: 50%; background: #fff; transition: transform 100ms ease-out; }
+.shutter:active:not(:disabled)::after { transform: scale(0.9); }
+.shutter:disabled { opacity: 0.4; }
+.found { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 28px 24px 34px; border-radius: 32px 32px 0 0; color: var(--ink-1); background: var(--alu-sheet); box-shadow: 0 -1px 0 rgb(255 255 255 / 10%), inset 0 1px 0 rgb(255 255 255 / 85%); }
+.foundFacts { margin-top: 4px; color: var(--ink-2); }
+.foundRecipe { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgb(20 21 24 / 8%); }
+.foundActions { margin-top: 24px; display: flex; flex-direction: column; gap: 8px; }
+
+/* ---------- frames on the canvas ---------- */
+.frame { position: absolute; inset: 0; display: flex; }
+.frame :global(.bd-spec) { background: transparent; border-top: 1px solid rgb(20 21 24 / 8%); }
+.frameCol :global(.bd-spec), .cellBox :global(.bd-spec), .swatch :global(.bd-spec) { min-height: 62px; align-content: flex-start; }
+.frameCol { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.frameCol + .frameCol { box-shadow: -1px 0 0 rgb(20 21 24 / 8%); }
+.stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px 24px; }
+.heroStage { flex: 1; display: flex; flex-direction: column; padding: 40px 24px 32px; }
+.heroStage .gauges { flex: none; }
+.cellRow { display: flex; }
+.cellRow + .cellRow { box-shadow: 0 -1px 0 rgb(20 21 24 / 8%); }
+.cellBox { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.cellBox + .cellBox { box-shadow: -1px 0 0 rgb(20 21 24 / 8%); }
+.cellStage { flex: 1; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 28px 32px; }
+.typeRow { display: flex; flex-direction: column; }
+.typeRow + .typeRow { box-shadow: 0 -1px 0 rgb(20 21 24 / 8%); }
+/* the rule row has no specimen: its spec's own hairline is the only line above it */
+.typeRule { display: flex; flex-direction: column; }
+.typeSpecimen { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 24px 32px 20px; }
+.swatches { display: grid; grid-template-columns: repeat(4, 1fr); }
+.swatch { display: flex; flex-direction: column; box-shadow: -1px -1px 0 rgb(20 21 24 / 8%); }
+.swatchStage { flex: 1; display: grid; place-items: center; padding: 28px; }
+.chip { width: 120px; height: 72px; border-radius: 16px; box-shadow: 0 0 0 1px rgb(20 21 24 / 6%); }
+.dot { width: 28px; height: 28px; }
+/* a colour's job always on its own line, so every swatch reads the same */
+.specLine { flex-basis: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gauge, .fill, .card, .key, .round, .segThumb, .segOpt, .thumb, .listRow, .shutter::after { transition: none; }
+  .light[data-breathe] { animation: none; }
+}

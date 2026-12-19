@@ -1,0 +1,243 @@
+/* The first run. His tokens only: Inter Medium (500) and Regular (400), white and white at 38 % (the sentence), 56 %
+   (a line of detail, as the coffee page sets it), the sheet's greys, the key's #242424. */
+
+.on {
+  color: #fff;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+.line {
+  display: block;
+}
+
+/* a line of detail under the statement: 17/24 Regular */
+.detail {
+  margin: 12px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+.extra {
+  margin-top: 20px;
+}
+
+/* the bar's back key: the alarm's 80 × 52, mirrored to the left */
+.back {
+  width: 80px;
+  padding: 0;
+}
+.back svg {
+  display: block;
+}
+
+/* the quiet way out on the sheet, at the top right (Home's pill, the settings button's place) */
+.later {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  height: 40px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 40px;
+  background: #e5e5e5;
+  color: #000;
+  font: inherit;
+  font-size: 15px;
+  line-height: 20px;
+  cursor: pointer;
+  z-index: 3;
+}
+
+/* setup-fill: the machine's two readings, in his circles' row (80, 32 apart, centred) */
+.circles {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+}
+.circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 80px;
+  background: #dfdfdf;
+  color: #000;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  flex-shrink: 0;
+}
+/* empty: nothing in it, a hairline ring (the materials press it into the sheet) */
+.circle[data-locked] {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px #dfdfdf;
+}
+.value {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing: -0.01em;
+}
+.circle[data-locked] .value {
+  font-size: 18px;
+}
+.unit {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+  opacity: 0.5;
+}
+.name {
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+
+/* ---------- All black ---------- */
+
+/* the six steps, a hairline each, lit up to this one */
+.track {
+  position: absolute;
+  top: 20px;
+  left: 16px;
+  right: 16px;
+  height: 2px;
+  display: flex;
+  gap: 4px;
+}
+.track span {
+  flex: 1 0 0;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.14);
+}
+.track span[data-on] {
+  background: #fff;
+}
+.laterBlack {
+  position: absolute;
+  top: 40px;
+  right: 16px;
+  z-index: 2;
+}
+.laterKey {
+  height: 40px;
+  font-size: 15px;
+  padding: 0 16px;
+}
+/* the statement set high (All black): the kit sentence's own type */
+.say {
+  margin: 0;
+  font-size: 40px;
+  line-height: normal;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+}
+.high {
+  position: absolute;
+  top: 104px;
+  left: 16px;
+  right: 16px;
+}
+.busy {
+  display: block;
+  margin-top: 28px;
+}
+.figures {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 380px;
+  display: flex;
+  gap: 16px;
+}
+.figure {
+  flex: 1 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.figNum {
+  font-size: 96px;
+  line-height: 96px;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+  margin-left: -4px;
+}
+.figure[data-empty] .figNum {
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 40px;
+  /* on the big figures' baseline: 40 down, then a 56 line */
+  line-height: 56px;
+  padding-top: 40px;
+  letter-spacing: 0;
+  margin-left: 0;
+}
+.figName {
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+.extraLow {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 723px;
+}
+
+/* ---------- the machine's own display (Machine speaks) ---------- */
+
+.display {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+}
+.dLabel {
+  font-size: 7px;
+  font-weight: 500;
+  fill: #fff;
+}
+.dDim {
+  fill: rgba(255, 255, 255, 0.38);
+}
+.dNum {
+  font-variant-numeric: tabular-nums;
+}
+.dText {
+  font-size: 12px;
+  font-weight: 500;
+  fill: #fff;
+}
+.dFigure {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  fill: #fff;
+}
+.dHello {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  fill: #fff;
+}
+.dTrack {
+  fill: rgba(255, 255, 255, 0.24);
+}
+.dFill {
+  fill: #fff;
+}
+.dOn {
+  fill: #fff;
+}
+.dOff {
+  fill: rgba(255, 255, 255, 0.24);
+}

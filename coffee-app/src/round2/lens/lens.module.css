@@ -1,0 +1,224 @@
+/* Lens: one glass disc on a white ground. Instrument Sans in two weights, one ink in three strengths, the coffee's
+   colours only behind the glass and in its small mark, red only for the water. Figma recipes: NOTES.md */
+
+.vars {
+  --ink-1: #141518;
+  --ink-2: #62646a;
+  --ink-3: #9fa1a7;
+  --glass: #edeef1;
+  --tray: #f2f2f4;
+  --line: #e6e7ea;
+  --alert: #e0252d;
+  --face: "Instrument Sans", system-ui, sans-serif;
+  /* the kit's sheet */
+  --sheet-bg: #fff;
+  --sheet-radius: 36px;
+  --sheet-shadow: 0 -0.5px 0 rgb(20 21 24 / 6%), 0 -18px 40px -16px rgb(20 21 24 / 22%);
+  --scrim: rgb(20 21 24 / 24%);
+  --grabber: rgb(20 21 24 / 14%);
+  --pull-grabber: rgb(20 21 24 / 18%);
+  color: var(--ink-1);
+  font-family: var(--face);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- the six text styles ---------- */
+
+.display { margin: 0; font: 500 32px/38px var(--face); letter-spacing: -0.02em; }
+.title { margin: 0; font: 500 22px/28px var(--face); letter-spacing: -0.012em; text-wrap: balance; }
+.label { font: 500 17px/22px var(--face); letter-spacing: -0.006em; }
+.body { margin: 0; font: 400 16px/22px var(--face); letter-spacing: 0; text-wrap: pretty; }
+.caption { font: 400 13px/18px var(--face); letter-spacing: 0; }
+.figure { font: 500 44px/48px var(--face); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.ink2 { color: var(--ink-2); }
+
+/* ---------- Home ---------- */
+
+.phone { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; background: #fff; }
+.home { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 54px 24px 0; }
+.state { flex: none; height: 108px; box-sizing: border-box; padding-top: 20px; display: flex; flex-direction: column; gap: 6px; }
+.stage { flex: 1; min-height: 0; display: grid; place-items: center; }
+.action { flex: none; display: flex; flex-direction: column; padding: 12px 0 8px; }
+.reasonSlot { flex: none; height: 32px; display: flex; align-items: flex-start; justify-content: center; }
+.reason { height: 22px; padding: 0 8px; border: 0; background: none; color: var(--alert); cursor: pointer; border-radius: 8px; }
+.reason:focus-visible { outline: 2px solid var(--alert); outline-offset: 2px; }
+
+.pull { flex: none; padding: 0 24px 34px; }
+.pull[aria-disabled] { --pull-grabber: transparent; }
+.pullLine { display: flex; align-items: center; justify-content: center; gap: 6px; height: 18px; padding-bottom: 4px; color: var(--ink-2); }
+.pull[aria-disabled] .pullLine { color: var(--ink-3); }
+
+/* the coffee in the machine: one quiet row */
+.coffeeRow { flex: none; box-sizing: border-box; width: calc(100% + 24px); display: flex; align-items: center; gap: 14px; height: 64px; margin: 0 -12px; padding: 0 12px; border: 0; border-radius: 22px; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; transition: background-color 90ms ease; -webkit-tap-highlight-color: transparent; }
+.coffeeRow:disabled { cursor: default; }
+.coffeeRow:not(:disabled):active, .coffeeRow[data-pressed] { background: var(--tray); }
+.coffeeRow:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 0; }
+.coffeeText { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.coffeeText > :first-child { text-wrap: balance; }
+.chev { flex: none; color: var(--ink-3); }
+
+/* ---------- the lens ---------- */
+
+.lens {
+  position: relative; display: block; flex: none; margin: 0; padding: 0; border: 0; border-radius: 50%; overflow: hidden;
+  background: var(--glass); color: var(--ink-1); font: inherit; -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 0 0 0.5px rgb(20 21 24 / 9%), 0 1px 2px rgb(20 21 24 / 7%), 0 18px 32px -14px rgb(20 21 24 / 16%);
+  /* the lens is its own backdrop root: its frost reads only what's inside it, never the white page round it */
+  filter: blur(0);
+}
+button.lens { cursor: pointer; }
+button.lens:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 5px; }
+.lensColour, .lensGlass, .lensFrost, .lensRim, .lensMarks { position: absolute; inset: 0; border-radius: 50%; pointer-events: none; }
+.lensMarks { width: 100%; height: 100%; }
+.note { position: absolute; border-radius: 50%; }
+.ghost { background: #dcdde2; }
+/* the glass: clear (1.5) over the whole lens, frosted (6) where the brew hasn't reached */
+.lensGlass { -webkit-backdrop-filter: blur(var(--clear, 1.5px)); backdrop-filter: blur(var(--clear, 1.5px)); background: rgb(255 255 255 / 6%); }
+.lensFrost { -webkit-backdrop-filter: blur(var(--frost, 6px)); backdrop-filter: blur(var(--frost, 6px)); background: rgb(255 255 255 / 18%); }
+.lensRim { box-shadow: inset 0 1px 0.5px rgb(255 255 255 / 90%), inset 0 0 0 1px rgb(255 255 255 / 34%), inset 0 -1px 1px rgb(20 21 24 / 6%); }
+.short { fill: none; stroke: var(--alert); stroke-width: 1.25; stroke-linecap: round; }
+.limit { stroke: var(--alert); stroke-width: 1.5; stroke-linecap: round; }
+.hand { stroke: var(--ink-1); stroke-opacity: 0.28; stroke-width: 1; }
+.lensFace { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 4px; pointer-events: none; color: var(--ink-1); }
+
+/* the coffee's small mark */
+.mark { position: relative; display: block; flex: none; border-radius: 50%; overflow: hidden; background: var(--glass); }
+.mark::after { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 0.5px rgb(20 21 24 / 12%); }
+
+/* ---------- buttons: soft, matte, pressed in under the finger ---------- */
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 56px; padding: 0 28px; border: 0; border-radius: 28px;
+  font: 500 17px/22px var(--face); letter-spacing: -0.006em; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: background-color 90ms ease, box-shadow 90ms ease, color 90ms ease;
+}
+.btn:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 3px; }
+.primary {
+  color: #fff; background: linear-gradient(180deg, #2b2c31 0%, #141518 64%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 16%), inset 0 -1px 0 rgb(0 0 0 / 40%), 0 1px 1.5px rgb(20 21 24 / 32%), 0 12px 22px -12px rgb(20 21 24 / 50%);
+}
+.primary:not(:disabled):active, .primary[data-pressed] {
+  background: #141518; box-shadow: inset 0 2px 6px rgb(0 0 0 / 60%), inset 0 -1px 0 rgb(255 255 255 / 8%), 0 0.5px 1px rgb(20 21 24 / 24%);
+}
+.secondary {
+  color: var(--ink-1); background: linear-gradient(180deg, #fff 0%, #f6f6f7 100%);
+  box-shadow: inset 0 -1px 0 rgb(20 21 24 / 5%), 0 0 0 0.5px rgb(20 21 24 / 9%), 0 1px 1.5px rgb(20 21 24 / 10%), 0 10px 20px -10px rgb(20 21 24 / 22%);
+}
+.secondary:not(:disabled):active, .secondary[data-pressed] { background: #f3f3f5; box-shadow: inset 0 2px 4px rgb(20 21 24 / 12%), inset 0 0 0 0.5px rgb(20 21 24 / 7%); }
+.primary:disabled, .secondary:disabled {
+  color: var(--ink-3); background: var(--tray); cursor: default;
+  box-shadow: inset 0 1.5px 3px rgb(20 21 24 / 9%), inset 0 0 0 0.5px rgb(20 21 24 / 5%), inset 0 -1px 0 #fff;
+}
+.small { flex: none; width: auto; height: 36px; padding: 0 18px; border-radius: 18px; }
+.busy { color: rgb(255 255 255 / 64%); }
+
+.round {
+  display: inline-grid; place-items: center; flex: none; padding: 0; border: 0; border-radius: 50%; color: var(--ink-1); cursor: pointer;
+  background: linear-gradient(180deg, #fff 0%, #f6f6f7 100%); -webkit-tap-highlight-color: transparent;
+  box-shadow: inset 0 -1px 0 rgb(20 21 24 / 5%), 0 0 0 0.5px rgb(20 21 24 / 9%), 0 1px 1.5px rgb(20 21 24 / 10%), 0 8px 16px -8px rgb(20 21 24 / 22%);
+  transition: background-color 90ms ease, box-shadow 90ms ease, color 90ms ease;
+}
+.round:not(:disabled):active, .round[data-pressed] { background: #f3f3f5; box-shadow: inset 0 2px 4px rgb(20 21 24 / 12%), inset 0 0 0 0.5px rgb(20 21 24 / 7%); }
+.round:disabled { color: var(--ink-3); background: var(--tray); box-shadow: inset 0 0 0 0.5px rgb(20 21 24 / 5%); cursor: default; }
+.round:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 2px; }
+.roundDark { color: #fff; background: rgb(255 255 255 / 12%); box-shadow: inset 0 0.5px 0 rgb(255 255 255 / 24%); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
+.roundDark:not(:disabled):active { background: rgb(255 255 255 / 20%); box-shadow: inset 0 1px 3px rgb(0 0 0 / 30%); }
+
+/* one choice among a few */
+.seg {
+  position: relative; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: repeat(var(--n), 1fr); padding: 4px; border-radius: 24px; background: var(--tray);
+  box-shadow: inset 0 1.5px 3px rgb(20 21 24 / 9%), inset 0 0 0 0.5px rgb(20 21 24 / 5%), inset 0 -1px 0 #fff;
+}
+.segThumb {
+  position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / var(--n)); border-radius: 20px;
+  background: linear-gradient(180deg, #fff 0%, #f7f7f8 100%);
+  box-shadow: 0 0 0 0.5px rgb(20 21 24 / 8%), 0 1px 1.5px rgb(20 21 24 / 12%), 0 6px 12px -6px rgb(20 21 24 / 22%);
+}
+.segOption { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 56px; padding: 0; border: 0; border-radius: 20px; background: transparent; color: var(--ink-2); font: inherit; cursor: pointer; transition: background-color 90ms ease; -webkit-tap-highlight-color: transparent; }
+.segOption[data-on] { color: var(--ink-1); cursor: default; }
+.segOption:not([data-on]):active, .segOption[data-pressed]:not([data-on]) { background: rgb(20 21 24 / 4.5%); box-shadow: inset 0 1.5px 3px rgb(20 21 24 / 8%); }
+.segOption:focus-visible { outline: 2px solid var(--ink-1); outline-offset: -2px; }
+.segLabel { font: 500 17px/22px var(--face); letter-spacing: -0.006em; }
+.segSub { font: 400 13px/18px var(--face); color: var(--ink-2); }
+.seg[data-disabled] .segOption, .seg[data-disabled] .segSub { color: var(--ink-3); cursor: default; }
+.seg[data-disabled] .segThumb { background: #f8f8f9; box-shadow: 0 0 0 0.5px rgb(20 21 24 / 6%); }
+
+/* taste: a pressed-in track, five stops, the coffee's own balance marked, a raised thumb */
+.taste {
+  position: relative; height: 40px; border-radius: 20px; background: var(--tray); cursor: pointer; touch-action: none; outline: none;
+  box-shadow: inset 0 1.5px 3px rgb(20 21 24 / 9%), inset 0 0 0 0.5px rgb(20 21 24 / 5%), inset 0 -1px 0 #fff;
+}
+.taste:focus-visible { box-shadow: inset 0 1.5px 3px rgb(20 21 24 / 9%), 0 0 0 2px var(--ink-1); }
+.tasteStop { position: absolute; top: 50%; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: var(--ink-3); }
+.tasteOwn { width: 2px; height: 14px; margin: -7px 0 0 -1px; border-radius: 1px; }
+.tasteThumb {
+  position: absolute; top: 4px; width: 32px; height: 32px; margin-left: -16px; border-radius: 50%; background: linear-gradient(180deg, #fff 0%, #f6f6f7 100%);
+  box-shadow: 0 0 0 0.5px rgb(20 21 24 / 8%), 0 1px 1.5px rgb(20 21 24 / 14%), 0 6px 12px -6px rgb(20 21 24 / 26%);
+}
+
+/* ---------- sheets ---------- */
+
+.sheet { color: var(--ink-1); }
+.sheetBody { display: flex; flex-direction: column; padding: 0 24px 8px; min-height: 0; overflow: auto; }
+.head { display: flex; flex-direction: column; gap: 4px; padding: 2px 0 22px; }
+.headTitle { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.headTitle > h2 { padding-top: 4px; }
+.textBtn { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px; border: 0; border-radius: 22px; background: none; color: var(--ink-1); cursor: pointer; transition: background-color 90ms ease; }
+.textBtn:active { background: var(--tray); }
+.textBtn:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 0; }
+
+/* settings */
+.tasteBlock { display: flex; flex-direction: column; gap: 12px; padding-bottom: 22px; }
+.tasteHead { display: flex; flex-direction: column; gap: 2px; }
+.tasteEnds { display: flex; justify-content: space-between; margin-top: -4px; padding: 0 4px; }
+.rows { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: 1fr auto auto auto; align-items: center; gap: 10px; height: 56px; border-bottom: 1px solid var(--line); }
+.rowValue { margin-right: 8px; text-align: right; }
+.resetSlot { height: 60px; display: flex; align-items: center; justify-content: center; }
+
+/* brew */
+.cups { display: flex; align-items: center; justify-content: space-between; padding: 4px 20px 28px; }
+.cupsFigure { display: flex; flex-direction: column; align-items: center; }
+.total { margin-top: 12px; text-align: center; }
+.sheetBody .reasonSlot { height: 40px; align-items: center; }
+
+/* coffee */
+.coffeeCard { display: flex; align-items: flex-start; gap: 16px; padding-bottom: 24px; }
+.coffeeCardText { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.cardNotes { margin-top: 10px; }
+.dial { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; color: var(--ink-2); }
+.dots { display: inline-flex; gap: 4px; }
+.dots > span { width: 6px; height: 6px; border-radius: 50%; box-shadow: inset 0 0 0 1.25px var(--ink-3); }
+.dots > span[data-on] { background: var(--ink-1); box-shadow: none; }
+.machineHead { padding-bottom: 12px; }
+.othersHead { padding-top: 18px; border-top: 1px solid var(--line); }
+.others { display: flex; flex-direction: column; padding: 6px 0 22px; }
+.other { display: flex; align-items: center; gap: 14px; min-height: 68px; }
+
+/* ---------- scan a bag ---------- */
+
+.scanSheet { --sheet-bg: #0e0f11; --grabber: rgb(255 255 255 / 26%); color: #fff; }
+.scan { position: absolute; inset: 0; }
+.scanClose { position: absolute; top: 64px; right: 20px; z-index: 3; }
+.finder { position: absolute; left: 50%; top: 150px; width: 264px; height: 336px; margin-left: -132px; }
+.bag { position: absolute; left: 40px; right: 40px; top: 36px; bottom: 32px; border-radius: 22px; }
+.corners { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; }
+.finder[data-step="found"] .corners { stroke-opacity: 0.4; }
+.hint { position: absolute; left: 24px; right: 24px; top: 512px; text-align: center; color: rgb(255 255 255 / 72%); }
+.shutter { position: absolute; left: 50%; bottom: 64px; width: 76px; height: 76px; margin-left: -38px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: transparent; box-shadow: inset 0 0 0 3px #fff; cursor: pointer; }
+.shutter span { width: 62px; height: 62px; border-radius: 50%; background: #fff; transition: transform 120ms ease; }
+.shutter:not(:disabled):active span { transform: scale(0.94); }
+.shutter:disabled { cursor: default; }
+.shutter:disabled span { opacity: 0.4; }
+.found {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; display: flex; flex-direction: column; padding: 28px 24px 42px; box-sizing: border-box;
+  border-radius: 36px 36px 0 0; background: #fff; color: var(--ink-1); box-shadow: 0 -0.5px 0 rgb(255 255 255 / 10%), 0 -18px 40px -16px rgb(0 0 0 / 50%);
+}
+.foundCoffee { display: flex; align-items: flex-start; gap: 16px; }
+.foundRecipe { margin: 18px 0 20px; }
+.again { align-self: center; margin-top: 8px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .round, .segOption, .coffeeRow, .textBtn, .shutter span { transition: none; }
+}

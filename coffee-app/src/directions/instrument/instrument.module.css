@@ -1,0 +1,204 @@
+/* Instrument: every selector here is scoped to this direction (a CSS module), so ten can live on one canvas.
+   Tokens = the Figma variables in NOTES.md */
+.tokens {
+  --alu-face: #dedfe1;
+  --alu-face-light: #e6e7e9;
+  --alu-face-dark: #d5d6d9;
+  --alu-sheet: #e7e8ea;
+  --alu-cap: #edeef0;
+  --alu-well: #cdced1;
+  --anod-black: #18191b;
+  --ink-1: #131416;
+  --ink-2: #45474b;
+  --ink-3: #75787d;
+  --ink-4: #a4a7ab;
+  --ink-on-black: #f2f3f5;
+  --lamp-on: #1fcb64;
+  --lamp-alert: #e3263a;
+  --lamp-off: #b8babd;
+
+  --word: "Instrument Sans", system-ui, sans-serif;
+  --fig: "IBM Plex Mono", ui-monospace, monospace;
+
+  --well: inset 0 1px 2px rgb(0 0 0 / 22%), inset 0 -1px 0 rgb(255 255 255 / 70%);
+  --raised: 0 1px 1px rgb(0 0 0 / 26%), 0 6px 14px rgb(0 0 0 / 9%), inset 0 1px 0 rgb(255 255 255 / 90%), inset 0 -1px 1px rgb(0 0 0 / 10%);
+  --pressed: inset 0 1px 3px rgb(0 0 0 / 22%), inset 0 -1px 0 rgb(255 255 255 / 50%);
+  --anod-raised: 0 1px 1px rgb(0 0 0 / 40%), 0 8px 18px rgb(0 0 0 / 16%), inset 0 1px 0 rgb(255 255 255 / 16%);
+
+  --noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n' x='0' y='0'><feTurbulence type='fractalNoise' baseFrequency='1.3' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+
+  color: var(--ink-1);
+  box-sizing: border-box;
+  font-family: var(--word);
+  font-stretch: 85%;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* the bead-blasted face: a linear light across it + fine mono noise (Figma: linear fill + Noise mono 0.6 / 9%) */
+.face {
+  position: relative;
+  background: linear-gradient(135deg, var(--alu-face-light), var(--alu-face) 45%, var(--alu-face-dark));
+  isolation: isolate;
+}
+.face::before, .grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: var(--noise);
+  background-size: 200px 200px;
+  opacity: 0.32;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+  z-index: 0;
+}
+.face > *, .grain > * { position: relative; z-index: 1; }
+
+.tokens *, .tokens *::before, .tokens *::after { box-sizing: border-box; }
+.root { position: absolute; inset: 0; overflow: hidden; }
+.fill { position: absolute; inset: 0; }
+
+/* ---------- status bar ---------- */
+.status { position: absolute; left: 0; right: 0; top: 0; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 6px 30px 0 44px; z-index: 5; }
+.statusTime { font: 600 17px/22px var(--word); font-stretch: 100%; letter-spacing: -0.01em; }
+.statusIcons { display: flex; gap: 6px; align-items: center; }
+.homeBar { position: absolute; left: 50%; bottom: 8px; width: 140px; height: 5px; margin-left: -70px; border-radius: 3px; background: var(--ink-1); z-index: 6; }
+
+/* ---------- type ---------- */
+.title { font: 600 48px/46px var(--word); font-stretch: 75%; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
+.heading { font: 600 28px/32px var(--word); font-stretch: 80%; letter-spacing: -0.01em; margin: 0; }
+.label { font: 600 17px/22px var(--word); font-stretch: 85%; }
+.body { font: 500 15px/20px var(--word); font-stretch: 88%; color: var(--ink-2); }
+.print { font: 500 13px/16px var(--word); font-stretch: 85%; letter-spacing: 0.005em; color: var(--ink-2); }
+.display { font: 300 92px/92px var(--fig); letter-spacing: -0.06em; margin-left: -6px; font-variant-numeric: tabular-nums; }
+.readout { font: 400 15px/20px var(--fig); font-variant-numeric: tabular-nums; }
+.small { font: 400 12px/16px var(--fig); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.figIn { font-family: var(--fig); font-weight: 400; font-size: 0.93em; font-stretch: normal; letter-spacing: -0.02em; }
+.sep { margin: 0 0.35em; color: var(--ink-3); }
+.figComma { font-family: var(--word); letter-spacing: 0; margin: 0 -0.05em 0 0; }
+.dim2 { color: var(--ink-2); }
+.dim3 { color: var(--ink-3); }
+.dim4 { color: var(--ink-4); }
+
+/* ---------- the lamp: one bi-colour LED, a lens with a specular, never a glow ---------- */
+.lamp { position: relative; flex: none; width: 16px; height: 16px; border-radius: 50%; background: var(--alu-well); box-shadow: var(--well); display: grid; place-items: center; }
+.lampLens { width: 11px; height: 11px; border-radius: 50%; background: var(--lamp-off); box-shadow: inset 0 -1px 1px rgb(0 0 0 / 30%), inset 0 0 0 0.5px rgb(0 0 0 / 22%); position: relative; }
+.lampLens::after { content: ""; position: absolute; left: 2px; top: 1.5px; width: 3px; height: 3px; border-radius: 50%; background: rgb(255 255 255 / 85%); }
+.lamp[data-state="on"] .lampLens, .lamp[data-state="breathe"] .lampLens { background: var(--lamp-on); }
+.lamp[data-state="alert"] .lampLens { background: var(--lamp-alert); }
+.lamp[data-state="off"] .lampLens::after { opacity: 0.6; }
+
+/* ---------- the primary key: black anodised, round, in a milled well ---------- */
+.keyWell { position: relative; flex: none; border-radius: 50%; background: var(--alu-well); box-shadow: var(--well); display: grid; place-items: center; perspective: 600px; }
+.keyCap { position: relative; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(180deg, #2c2d30, var(--anod-black)); box-shadow: var(--anod-raised); transform-style: preserve-3d; transition: box-shadow 90ms ease-out; cursor: pointer; }
+.keyCap::before { content: ""; position: absolute; inset: 7%; border-radius: 50%; background: linear-gradient(180deg, #0f1012, #2a2b2f); box-shadow: inset 0 1px 1px rgb(0 0 0 / 50%), 0 1px 0 rgb(255 255 255 / 9%); }
+.keyCap::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background-image: var(--noise); background-size: 200px; opacity: 0.1; mix-blend-mode: screen; pointer-events: none; }
+.keyLabel { position: relative; z-index: 1; color: var(--ink-on-black); font: 600 17px/22px var(--word); font-stretch: 85%; }
+.keyCap[data-mode="pressed"], .keyCap[data-mode="latched"], .keyCap:active:not([data-mode="disabled"]) { box-shadow: 0 0 0 0.5px rgb(0 0 0 / 50%), inset 0 1px 0 rgb(255 255 255 / 8%); }
+.keyCap[data-mode="pressed"]::before, .keyCap[data-mode="latched"]::before, .keyCap:active:not([data-mode="disabled"])::before { background: linear-gradient(180deg, #08090a, #1d1e21); box-shadow: inset 0 2px 4px rgb(0 0 0 / 60%), 0 1px 0 rgb(255 255 255 / 6%); }
+.keyCap[data-mode="disabled"] { background: linear-gradient(180deg, var(--alu-face), var(--alu-face-dark)); box-shadow: inset 0 1px 0 rgb(255 255 255 / 70%), 0 0 0 0.5px rgb(0 0 0 / 12%); cursor: not-allowed; }
+.keyCap[data-mode="disabled"]::before { background: linear-gradient(180deg, #d3d4d7, #e1e2e4); box-shadow: inset 0 1px 1px rgb(0 0 0 / 10%); }
+.keyCap[data-mode="disabled"]::after { mix-blend-mode: soft-light; }
+.keyCap[data-mode="disabled"] .keyLabel { color: var(--ink-4); }
+.keyCap:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 6px; }
+
+/* ---------- soft keys: raised aluminium caps ---------- */
+.soft { position: relative; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 10px 16px; border-radius: 10px; background: linear-gradient(180deg, #f1f2f4, var(--alu-cap) 60%, #e4e5e8); box-shadow: var(--raised); color: var(--ink-1); cursor: pointer; transition: box-shadow 90ms ease-out, background-color 90ms; text-align: left; }
+.soft:active, .soft[data-pressed="true"] { background: var(--alu-well); box-shadow: var(--pressed); }
+.soft:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 3px; }
+.softRound { width: 40px; height: 40px; min-height: 0; padding: 0; justify-content: center; border-radius: 50%; }
+
+/* ---------- cups: eight latching keys ---------- */
+.cups { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
+.cupKey { height: 48px; min-height: 0; padding: 0; justify-content: center; font: 500 16px/16px var(--fig); color: var(--ink-2); }
+.cupKey[data-pressed="true"] { color: var(--ink-1); }
+.cupTick { position: absolute; top: 7px; left: 50%; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--ink-1); }
+
+/* ---------- levels ---------- */
+.level { display: grid; grid-template-columns: 56px 1fr 84px; align-items: end; column-gap: 12px; padding: 6px 0; width: 100%; text-align: left; cursor: default; }
+.level[data-tap="true"] { cursor: pointer; }
+.levelName { padding-bottom: 0; line-height: 16px; transform: translateY(3px); }
+.levelScale { position: relative; height: 22px; }
+.levelTicks { position: absolute; left: 0; right: 0; top: 0; height: 8px; }
+.levelTick { position: absolute; top: 0; width: 1px; height: 6px; background: var(--ink-3); }
+.levelSlot { position: absolute; left: 0; right: 0; bottom: 2px; height: 6px; border-radius: 4px; background: var(--alu-well); box-shadow: var(--well); overflow: hidden; }
+.levelFill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: linear-gradient(180deg, #2a2b2e, var(--ink-1)); }
+.levelValue { text-align: right; white-space: nowrap; line-height: 16px; transform: translateY(3px); }
+
+/* ---------- slide switch (now | schedule) ---------- */
+.switch { display: inline-flex; align-items: center; gap: 12px; }
+.switchTrack { position: relative; width: 56px; height: 24px; border-radius: 12px; background: var(--alu-well); box-shadow: var(--well); cursor: pointer; }
+.switchThumb { position: absolute; top: 2px; left: 2px; width: 28px; height: 20px; border-radius: 10px; background: linear-gradient(180deg, #f3f4f6, #e2e3e6); box-shadow: 0 1px 1px rgb(0 0 0 / 28%), 0 3px 6px rgb(0 0 0 / 10%), inset 0 1px 0 #fff; }
+.switchWord { cursor: pointer; }
+.switchWord[data-on="false"] { color: var(--ink-3); }
+
+/* ---------- the phone ---------- */
+.screen { position: absolute; inset: 0; }
+.header { position: absolute; left: 24px; right: 24px; top: 64px; height: 40px; display: flex; align-items: center; justify-content: space-between; }
+.headerName { display: flex; align-items: baseline; gap: 8px; }
+.zoneB { position: absolute; left: 24px; right: 24px; top: 132px; }
+.bagRow { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.bagText { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.cells { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 26px; align-items: flex-end; }
+.cell { display: flex; flex-direction: column; gap: 2px; }
+.cellValue { font: 500 22px/26px var(--word); }
+.cellValue .figIn { font-size: 1em; font-weight: 400; letter-spacing: -0.03em; }
+.facts { display: flex; flex-direction: column; gap: 2px; margin-top: 8px; }
+.levels { position: absolute; left: 24px; right: 24px; bottom: 250px; display: flex; flex-direction: column; gap: 6px; }
+.panel { position: absolute; left: 24px; right: 24px; top: 652px; height: 160px; }
+.panelText { position: absolute; left: 0; top: 0; right: 168px; display: flex; flex-direction: column; gap: 10px; }
+.panelState { display: flex; align-items: center; gap: 10px; }
+.panelKey { position: absolute; right: -8px; top: 0; }
+.reason { color: var(--ink-1); }
+
+.scrim { position: absolute; inset: 0; background: rgb(19 20 22 / 26%); z-index: 8; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; top: 172px; border-radius: 36px 36px 0 0; background: linear-gradient(170deg, #ebecee, var(--alu-sheet) 50%, #dfe0e3); box-shadow: 0 -1px 0 rgb(0 0 0 / 6%), 0 -12px 32px rgb(0 0 0 / 10%), inset 0 1px 0 rgb(255 255 255 / 90%); z-index: 9; overflow: hidden; }
+.grabber { position: absolute; top: 8px; left: 50%; width: 40px; height: 5px; margin-left: -20px; border-radius: 3px; background: var(--alu-well); box-shadow: var(--well); }
+.sheetHead { position: absolute; left: 24px; right: 24px; top: 28px; display: flex; justify-content: space-between; align-items: flex-start; }
+.sheetBlock { position: absolute; left: 24px; right: 24px; }
+.blockHead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+.arcBlock { position: absolute; left: 0; right: 0; }
+
+/* ---------- taste arc ---------- */
+.arc { display: block; touch-action: none; cursor: ew-resize; overflow: visible; }
+.arc:focus-visible { outline: none; }
+.arc:focus-visible .arcPin { stroke-width: 3; }
+.arcWord { font: 600 17px var(--word); font-stretch: 85%; fill: var(--ink-1); }
+.arcEnd { font: 500 13px var(--word); font-stretch: 85%; fill: var(--ink-3); }
+
+/* ---------- stage ruler ---------- */
+.stage { position: relative; }
+.stageLabel { position: absolute; top: 34px; white-space: nowrap; }
+
+/* ---------- taste check ---------- */
+.check { display: flex; flex-direction: column; gap: 12px; }
+.checkKeys { display: flex; gap: 6px; }
+.checkKeys > * { flex: 1; justify-content: center; padding: 10px 8px; }
+
+/* ---------- board frames ---------- */
+.frame { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.specimens { flex: 1; display: flex; align-items: stretch; }
+.specimen { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.specimen + .specimen { box-shadow: -1px 0 0 rgb(0 0 0 / 6%); }
+.specimenStage { flex: 1; position: relative; display: grid; place-items: center; padding: 24px; }
+.frame :global(.bd-spec) { background: transparent; border-top: 1px solid rgb(0 0 0 / 7%); }
+.stack { display: flex; flex-direction: column; }
+.stack > * + * { box-shadow: 0 -1px 0 rgb(0 0 0 / 6%); }
+
+/* bag cards */
+.bagCard { display: flex; flex-direction: column; gap: 16px; width: 100%; height: 100%; padding: 20px 20px 22px; border-radius: 20px; background: linear-gradient(170deg, #eff0f2, var(--alu-cap) 40%, #e3e4e7); box-shadow: var(--raised); }
+
+/* lock screen */
+.lock { position: absolute; inset: 0; background: linear-gradient(180deg, #3a3b3e, #232427); color: #f5f5f7; }
+.lockClock { position: absolute; left: 0; right: 0; top: 52px; text-align: center; font: 600 88px/88px var(--word); font-stretch: 90%; letter-spacing: -0.02em; color: rgb(255 255 255 / 92%); }
+.lockDate { position: absolute; left: 0; right: 0; top: 30px; text-align: center; font: 600 19px var(--word); font-stretch: 100%; color: rgb(255 255 255 / 80%); }
+.activity { position: absolute; left: 12px; right: 12px; border-radius: 24px; padding: 16px 18px; overflow: hidden; }
+.island { position: absolute; background: #000; color: #f2f3f5; border-radius: 999px; display: flex; align-items: center; }
+
+/* app icon */
+.icon { position: relative; overflow: hidden; display: grid; place-items: center; box-shadow: 0 1px 2px rgb(0 0 0 / 18%), 0 8px 24px rgb(0 0 0 / 10%); }
+
+@media (prefers-reduced-motion: reduce) {
+  .keyCap, .soft { transition: none; }
+}

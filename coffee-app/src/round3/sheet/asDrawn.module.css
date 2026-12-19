@@ -1,0 +1,43 @@
+/* As drawn: the number in the circle, its unit under it; the open one black */
+.open {
+  background: #000;
+  color: #fff;
+}
+.value {
+  font-size: 20px;
+  line-height: 24px;
+}
+.unit {
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+.stepper {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.gap {
+  width: 168px;
+}
+.step {
+  pointer-events: auto;
+  width: 52px;
+  height: 52px;
+  border-radius: 52px;
+  border: 0;
+  background: #e5e5e5;
+  font: inherit;
+  font-size: 24px;
+  color: #000;
+  cursor: pointer;
+}
+.step:disabled {
+  cursor: default;
+  color: rgba(0, 0, 0, 0.25);
+}

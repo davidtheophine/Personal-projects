@@ -1,0 +1,92 @@
+/* Your brews: a black page over the whole phone. Inter Medium and Regular, white in three strengths */
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  color: #fff;
+  z-index: 5;
+}
+.list {
+  position: relative;
+  margin: 0 16px;
+}
+/* the lists start 24 under the title (kit PageTitle: 26/32 at 118) */
+.list:first-of-type {
+  margin-top: 174px;
+}
+.list + .list {
+  margin-top: 32px;
+}
+.head {
+  margin: 0 0 4px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.38);
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 68px;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+div.row {
+  cursor: default;
+}
+.row:active .text {
+  opacity: 0.6;
+}
+.mark {
+  flex: none;
+  display: block;
+}
+.text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.main {
+  font-size: 17px;
+  line-height: 24px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.main[data-off] {
+  color: rgba(255, 255, 255, 0.38);
+}
+.sub {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+  white-space: nowrap;
+}
+.rated {
+  color: rgba(255, 255, 255, 0.72);
+}
+.go {
+  flex: none;
+  color: rgba(255, 255, 255, 0.38);
+  display: grid;
+  place-items: center;
+}
+.switch {
+  flex: none;
+  width: 112px;
+  padding: 3px;
+}
+.switch button {
+  height: 34px;
+  font-size: 14px;
+}

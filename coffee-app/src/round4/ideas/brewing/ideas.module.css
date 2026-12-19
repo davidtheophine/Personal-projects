@@ -1,0 +1,67 @@
+/* The brewing key screen's two ideas. His tokens only: Inter Medium (500) and Regular (400), black on the sheet,
+   white and white at 38 % on black, the coffee's own gradient. */
+
+/* ---------- Rings forming: the Contour on the sheet ---------- */
+
+.figure {
+  position: absolute;
+  pointer-events: none;
+}
+.figureSvg {
+  display: block;
+  overflow: visible;
+}
+/* a stage's name along its band: Inter Medium, set glyph by glyph on the ring (textPath) */
+.stageName {
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+/* a coffee's name stays on one line ("Gayo Wet-Hulled" never breaks at its hyphen) */
+.whole {
+  white-space: nowrap;
+}
+
+/* ---------- On the display: the machine's own screen, drawn in its px (330 × 402) ---------- */
+
+.screen {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+}
+.sLabel {
+  font-size: 16px;
+  font-weight: 500;
+  fill: #fff;
+}
+.sStage {
+  font-size: 19px;
+  font-weight: 500;
+  fill: #fff;
+}
+/* after the type styles, so they win: what's still to come dim, what's done a step brighter, what's on now white */
+.sDim {
+  fill: rgba(255, 255, 255, 0.38);
+}
+.sDone {
+  fill: rgba(255, 255, 255, 0.62);
+}
+/* the time left ticks: tabular figures on it alone (Inter's tabular set spaces hyphens too: "Wet - Hulled") */
+.sTime {
+  font-variant-numeric: tabular-nums;
+  font-size: 112px;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  fill: #fff;
+}
+.sWord {
+  font-size: 92px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  fill: #fff;
+}
+
+/* the line under the window: the stage in words, Inter Medium 17/24 */
+.caption {
+  margin: 0;
+}

@@ -1,0 +1,76 @@
+/* Coffee · Contour: the system frame and the motion frame. Inter 400 and 600, one ink in three strengths */
+.system, .motion {
+  --ink: #111113;
+  --ink-2: rgb(17 17 19 / 60%);
+  --hair: rgb(17 17 19 / 14%);
+  height: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  color: var(--ink);
+  font: 400 13px/18px "Inter", system-ui, sans-serif;
+  font-feature-settings: "cv11" 1;
+}
+.system *, .motion * { box-sizing: border-box; }
+.system { display: flex; flex-direction: column; }
+
+.steps { display: grid; grid-template-columns: repeat(4, 318px); gap: 24px; padding: 40px 48px 24px; }
+.steps2 { display: grid; grid-template-columns: 600px 354px 1fr; gap: 24px; padding: 8px 48px 36px; }
+.step { display: flex; flex-direction: column; min-width: 0; }
+.stepTitle { margin: 0 0 10px; font: 600 15px/20px "Inter", system-ui, sans-serif; letter-spacing: -0.006em; }
+.plate { height: 236px; }
+.hero { height: 260px; }
+.svg { display: block; overflow: visible; }
+/* the inspector line, with proportional figures (tabular ones widen the hyphens in words) */
+.spec :global(.bd-spec) { font-variant-numeric: normal; padding-left: 0; padding-right: 0; }
+.motion :global(.bd-spec) { font-variant-numeric: normal; }
+
+.hair { stroke: var(--hair); stroke-width: 1; }
+.outline { fill: none; stroke: var(--ink); stroke-width: 1.25; }
+.outlineThin, .outlineFaint { fill: none; stroke: rgb(17 17 19 / 34%); stroke-width: 1; }
+.handle { stroke: rgb(17 17 19 / 45%); stroke-width: 1; }
+.handleEnd { fill: #fff; stroke: rgb(17 17 19 / 55%); stroke-width: 1; }
+.anchor { fill: var(--ink); }
+.arrow { fill: none; stroke: var(--ink); stroke-width: 1.25; }
+.chip { stroke: rgb(17 17 19 / 12%); stroke-width: 0.5; }
+.plateWord { font: 400 11px "Inter", system-ui, sans-serif; fill: var(--ink-2); }
+.plateValue { fill: var(--ink); }
+
+.depths { display: flex; flex-direction: column; gap: 8px; }
+.depthRow { display: flex; justify-content: space-between; padding: 12px 12px 8px; border-radius: 12px; }
+.depthRow[data-dark] { background: #000; }
+.depthCell { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.variant { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 12px; }
+.variant > :last-child { flex: 1; min-width: 0; }
+
+.band { display: flex; flex-direction: column; gap: 16px; padding: 24px 48px 28px; border-top: 1px solid rgb(17 17 19 / 8%); }
+.band[data-dark] { background: #000; color: #fff; border-top: 0; }
+.families { display: flex; gap: 20px; font-size: 12px; line-height: 16px; }
+.keyItem { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.keyItem i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.nine { display: grid; grid-template-columns: repeat(9, 136px); justify-content: space-between; }
+.nineCell { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+.nineName { margin-top: 6px; max-width: 136px; font-size: 12px; line-height: 16px; text-wrap: balance; }
+.nineRow { display: grid; grid-template-columns: repeat(9, 136px) ; justify-content: space-between; justify-items: center; align-items: center; }
+.cap { font: 400 11px/16px "Inter", system-ui, sans-serif; color: var(--ink-2); white-space: nowrap; }
+[data-dark] .cap { color: rgb(255 255 255 / 62%); }
+
+/* motion */
+.motion { display: flex; flex-direction: column; }
+.motionLive { height: 400px; display: flex; }
+.motionStills { display: flex; flex-direction: column; gap: 8px; padding: 20px 24px 0; border-top: 1px solid rgb(17 17 19 / 8%); }
+.live { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.liveName { font: 600 15px/20px "Inter", system-ui, sans-serif; letter-spacing: -0.006em; color: var(--ink); }
+.stills { display: flex; justify-content: space-between; }
+.still { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.ringIn { animation-name: ringIn; animation-fill-mode: both; transform-box: view-box; }
+.leave { animation: leave 320ms ease-in both; }
+@keyframes ringIn {
+  from { transform: scale(0); opacity: 0; }
+  30% { opacity: 1; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes leave { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .ringIn { animation-name: fadeIn; animation-delay: 0ms !important; }
+}

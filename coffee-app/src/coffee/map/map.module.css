@@ -1,0 +1,36 @@
+/* The map: a tile of territories, faint dots, one point. Inter in two weights, one ink in three strengths. */
+.tile {
+  --ink: #111113;
+  --ink-2: rgb(17 17 19 / 58%);
+  --ink-3: rgb(17 17 19 / 24%);
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  color: var(--ink);
+  font: 400 13px/16px "Inter", system-ui, sans-serif;
+  font-feature-settings: "cv11" 1;
+  letter-spacing: -0.006em;
+}
+.tile[data-dark] { --ink: #fff; --ink-2: rgb(255 255 255 / 60%); --ink-3: rgb(255 255 255 / 30%); }
+.svg { position: absolute; left: 0; top: 0; display: block; overflow: hidden; }
+.other { fill: var(--ink-3); }
+
+/* the axis words, at the edges */
+.word { position: absolute; font-size: 12px; line-height: 16px; color: var(--ink-2); white-space: nowrap; text-align: center; }
+
+/* the point: bands inside a ring of the roast's tone, set on the map with a contact shadow and a faint wide one */
+.point { position: absolute; box-sizing: border-box; border-style: solid; border-radius: 50%; background-clip: padding-box; background-origin: padding-box; }
+.point[data-shadow] { box-shadow: 0 0.5px 1.5px rgb(0 0 0 / 22%), 0 3px 9px rgb(0 0 0 / 9%); }
+.point[data-edge] { box-shadow: 0 0 0 1px rgb(255 255 255 / 50%); }
+.roastDot { position: absolute; box-sizing: border-box; border-style: solid; border-radius: 50%; }
+.roastDot[data-shadow] { box-shadow: 0 0 0 2px #fff, 0 1px 2px 1px rgb(0 0 0 / 16%), 0 4px 10px rgb(0 0 0 / 8%); }
+
+/* words take the ink that reads on the cell under them (on black a lit cell can be light: lemon, aqua) */
+.word[data-ink="ink"], .notes[data-ink="ink"] { --ink: #111113; --ink-2: rgb(17 17 19 / 58%); }
+.word[data-ink="white"], .notes[data-ink="white"] { --ink: #fff; --ink-2: rgb(255 255 255 / 60%); }
+
+/* its notes, beside it: the strongest in Semibold */
+.notes { position: absolute; display: flex; flex-direction: column; white-space: nowrap; font-size: 12px; line-height: 15px; color: var(--ink); }
+.notes b { font-weight: 600; }
+.notes[data-side="left"] { text-align: right; align-items: flex-end; }
+.notes[data-side="above"], .notes[data-side="below"] { text-align: center; align-items: center; }

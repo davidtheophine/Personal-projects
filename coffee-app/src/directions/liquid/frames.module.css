@@ -1,0 +1,110 @@
+/* The board's frames: the table and the sheet as design surfaces, the states side by side */
+.surface { position: absolute; inset: 0; background: var(--table); box-sizing: border-box; }
+.surface[data-sheet] { background: var(--sheet); }
+.surface[data-dark] { background: #161616; color: #fff; --ring-done: rgba(255, 255, 255, 0.3); --ring-now: #fff; }
+.surface :global(.bd-spec) { background: transparent; border-top: 1px solid rgba(0, 0, 0, 0.08); padding: 10px 0 0; margin-top: auto; }
+.surface[data-dark] :global(.bd-spec) { border-top-color: rgba(255, 255, 255, 0.12); color: #9a9a9a; }
+.surface[data-dark] :global(.bd-spec-title) { color: #fff; }
+
+.state { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.stateBody { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+.grid2 { display: grid; grid-template-columns: 354px 354px; grid-auto-rows: 1fr; gap: 40px 56px; padding: 40px 48px; }
+.row3 { display: grid; grid-template-columns: repeat(3, 354px); gap: 48px; padding: 40px 48px; }
+.stack { display: flex; flex-direction: column; gap: 30px; padding: 36px 32px; }
+.stack .state { flex: none; }
+
+.tasteOne { display: flex; flex-direction: column; align-items: center; }
+.tasteOne p { margin-top: 6px; }
+.cupsOne { width: 354px; }
+.cupsOne > div:last-child { margin-top: 10px; }
+.navRow { display: flex; justify-content: space-between; align-items: center; }
+
+/* bags */
+.bags { display: grid; grid-template-columns: repeat(3, 300px); gap: 56px; padding: 24px 48px 40px; }
+.bag { display: flex; flex-direction: column; }
+.bagCup { position: relative; margin: 0 auto -12px; }
+.bagName { margin: 0; font: 400 28px/31px "Newsreader", serif; letter-spacing: -0.02em; text-wrap: balance; }
+.bagFacts { margin-top: 2px !important; font: 400 14px/20px "Inter", sans-serif; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.dial { display: flex; align-items: center; gap: 8px; margin-top: 14px !important; font: 500 14px/20px "Inter", sans-serif; }
+.tastings { display: inline-flex; gap: 3px; }
+.tastings i { width: 7px; height: 7px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--ink-3); }
+.tastings i[data-on] { background: var(--ink); box-shadow: none; }
+
+/* pairing */
+.pair { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.pairCup { position: relative; }
+.pairTitle { margin: 6px 0 0; font: 400 26px/30px "Newsreader", serif; letter-spacing: -0.015em; }
+.pairArc { font: 500 14px "Inter", sans-serif; fill: var(--ink); letter-spacing: 0.01em; }
+
+/* lock screen */
+.lock { display: flex; flex-direction: column; align-items: center; padding: 0 16px 16px; }
+.lock > :global(.bd-spec) { align-self: stretch; }
+.island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 168px; height: 37px; border-radius: 20px; background: #000; display: flex; align-items: center; justify-content: space-between; padding: 0 14px 0 6px; box-sizing: border-box; z-index: 4; }
+.islandCup { width: 26px; height: 26px; display: grid; place-items: center; }
+.islandTime { font: 500 15px "Inter", sans-serif; font-variant-numeric: tabular-nums; color: #fff; }
+.lockDate { margin-top: 78px !important; font: 500 19px/24px "Inter", sans-serif; color: rgba(255, 255, 255, 0.8); }
+.lockClock { font: 300 92px/96px "Inter", sans-serif; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.activity { margin-top: 40px; margin-bottom: 18px; width: 370px; box-sizing: border-box; display: flex; align-items: center; gap: 12px; padding: 14px 18px 14px 10px; border-radius: 26px; background: rgba(44, 44, 44, 0.72); backdrop-filter: blur(30px); }
+.activityCup { position: relative; flex: none; }
+.activityCup img { display: block; }
+.activityText { flex: 1; min-width: 0; }
+.activityName { font: 400 21px/24px "Newsreader", serif; letter-spacing: -0.01em; }
+.activityStage { margin-top: 3px !important; font: 400 14px/18px "Inter", sans-serif; color: rgba(255, 255, 255, 0.62); }
+.activityTime { display: flex; flex-direction: column; align-items: flex-end; font: 300 36px/38px "Inter", sans-serif; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.activityTime small { font: 400 13px/16px "Inter", sans-serif; letter-spacing: 0; color: rgba(255, 255, 255, 0.62); }
+
+/* taste check */
+.check { display: flex; flex-direction: column; align-items: center; padding: 8px 24px 20px; }
+.check > :global(.bd-spec) { align-self: stretch; }
+.checkCup { margin-bottom: -14px; }
+
+/* icon */
+.icons { display: flex; align-items: flex-end; gap: 40px; padding: 40px 48px 20px; flex-wrap: wrap; align-content: flex-start; }
+.icons > :global(.bd-spec) { flex-basis: 100%; }
+.iconFig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; font: 400 12px "Inter", sans-serif; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.icon { position: relative; display: grid; place-items: center; overflow: hidden; background: #ededed; box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08); }
+.icon img { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+
+/* type */
+.type { display: flex; flex-direction: column; padding: 28px 40px; }
+.typeRow { display: grid; grid-template-columns: 1fr 260px; align-items: baseline; gap: 24px; padding: 12px 0; border-bottom: 1px solid #ececec; }
+.typeRow:last-child { border-bottom: 0; }
+.typeSample { min-width: 0; }
+.typeSpec { display: flex; flex-direction: column; font: 400 12px/17px "Inter", sans-serif; color: var(--ink-2); }
+.typeSpec b { font-weight: 500; color: var(--ink); }
+.notesSample { font: italic 400 15px/20px "Newsreader", serif; color: var(--ink-2); }
+.uiAction { font: 500 17px/22px "Inter", sans-serif; letter-spacing: -0.01em; }
+
+/* colour */
+.colour { display: flex; flex-direction: column; gap: 26px; padding: 32px 40px 24px; }
+.neutrals { display: flex; gap: 14px; }
+.swatch { display: flex; flex-direction: column; gap: 2px; width: 104px; font: 400 12px/16px "Inter", sans-serif; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.swatch span { height: 56px; border-radius: 12px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); margin-bottom: 6px; }
+.swatch b { font-weight: 500; color: var(--ink); }
+.modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.mode { min-width: 0; }
+.modeName { font: 400 13px/18px "Inter", sans-serif; color: var(--ink-2); }
+.modeName i { font: italic 400 15px "Newsreader", serif; color: var(--ink); }
+.ramp { display: flex; margin-top: 6px; }
+.rampStep { display: flex; flex-direction: column; align-items: center; width: 64px; font: 400 10px/14px "Inter", sans-serif; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.rampStep img { margin: -10px; }
+.chip { width: 40px; height: 12px; border-radius: 3px; margin: 4px 0 3px; }
+
+/* materials */
+.materials { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; padding: 36px 40px; }
+.mat { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.crop { position: relative; display: block; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 16px; background: var(--table); }
+.crop img { position: absolute; max-width: none; }
+.crop[data-sheet] { display: flex; align-items: flex-end; justify-content: center; background: #b3b3b3; }
+.sheetSample { display: block; width: 86%; height: 62%; border-radius: 30px 30px 0 0; background: #fff; }
+.mat figcaption { display: flex; flex-direction: column; gap: 2px; font: 400 12px/17px "Inter", sans-serif; color: var(--ink-2); }
+.mat figcaption b { font-weight: 500; font-size: 14px; color: var(--ink); }
+
+/* motion */
+.motion { display: grid; grid-template-columns: repeat(3, 1fr); }
+.motion > div { border-right: 1px solid #ececec; }
+.motion > div:last-child { border-right: 0; }
+.deepen { display: flex; flex-direction: column; align-items: center; }
+.row3 .stateBody { justify-content: flex-start; padding-top: 12px; }
+.motion :global(.bd-spec) { padding: 12px 20px 16px; min-height: 128px; box-sizing: border-box; align-content: flex-start; }

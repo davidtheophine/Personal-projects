@@ -1,0 +1,115 @@
+/* The screens' look (src/phone/kit.tsx): plain tokens in light and dark (true greys, one blue, the system font), and
+   the few parts the sample screens use. Yours to change: nothing in the frame reads these. The Theme choice sets
+   data-theme on .phone */
+.phone {
+  --background-primary: #f2f2f2;
+  --surface-primary: #fafafa;
+  --surface-primary-hover: #ffffff;
+  --surface-secondary: #ebebeb;
+  --inactive-bg: rgb(0 0 0 / 3%);
+  --pressed-bg: rgb(0 0 0 / 5%);
+  --text-primary: #000000;
+  --text-secondary: rgb(0 0 0 / 55%);
+  --text-tertiary: rgb(0 0 0 / 42%);
+  --text-primary-inverted: #ffffff;
+  --outline: rgb(0 0 0 / 8%);
+  --fg-highlight-strong: #2f5bd3;
+  --fg-positive-strong: #22804a;
+  --fg-negative-strong: #d1242f;
+  /* the Primary card: white inner stroke, 5% outer stroke, a soft drop */
+  --card-edge: inset 0 0 0 1px #ffffff, 0 0 0 1px rgb(0 0 0 / 5%), 0 4px 12px rgb(0 0 0 / 6%);
+  --glass: rgb(255 255 255 / 72%);
+  --glass-edge: inset 0 0 0 1px rgb(255 255 255 / 90%), 0 0 0 1px rgb(0 0 0 / 5%), 0 4px 12px rgb(0 0 0 / 8%);
+  --button-primary: linear-gradient(#000000, #2a2a2a);
+  --button-primary-edge: inset 0 1px 0 rgb(255 255 255 / 12%), inset 0 -1px 0 rgb(0 0 0 / 50%), 0 4px 12px rgb(0 0 0 / 35%);
+  position: relative; width: 402px; height: 874px; flex: none; overflow: hidden;
+  background: var(--background-primary); color: var(--text-primary);
+  font-family: var(--font); -webkit-font-smoothing: antialiased; color-scheme: light;
+}
+.phone[data-theme="dark"] {
+  --background-primary: #000000;
+  --surface-primary: #171717;
+  --surface-primary-hover: #1c1c1c;
+  --surface-secondary: #0f0f0f;
+  --inactive-bg: rgb(255 255 255 / 4%);
+  --pressed-bg: rgb(255 255 255 / 7%);
+  --text-primary: #ffffff;
+  --text-secondary: rgb(255 255 255 / 50%);
+  --text-tertiary: rgb(255 255 255 / 36%);
+  --text-primary-inverted: #000000;
+  --outline: rgb(255 255 255 / 12%);
+  --fg-highlight-strong: #9db7f5;
+  --fg-positive-strong: #5fc27e;
+  --fg-negative-strong: #ff7b72;
+  --card-edge: inset 0 0 0 1px rgb(255 255 255 / 4%), 0 0 0 1px rgb(255 255 255 / 6%);
+  --glass: rgb(38 38 38 / 72%);
+  --glass-edge: inset 0 0 0 1px rgb(255 255 255 / 10%), 0 4px 12px rgb(0 0 0 / 40%);
+  --button-primary: linear-gradient(#ffffff, #e6e6e6);
+  --button-primary-edge: inset 0 1px 0 rgb(255 255 255 / 60%), inset 0 -1px 0 rgb(0 0 0 / 12%), 0 4px 12px rgb(0 0 0 / 40%);
+  color-scheme: dark;
+}
+.phone *, .phone *::before, .phone *::after { box-sizing: border-box; }
+
+/* A screen: its page scrolls under the status bar and the top nav, which float over it on a scrim of the page's colour;
+   a footer, if it has one, floats over the bottom the same way */
+.ph-screen { position: absolute; inset: 0; }
+.ph-scroll { position: absolute; inset: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.ph-scroll::-webkit-scrollbar { display: none; }
+.ph-body { display: flex; flex-direction: column; gap: 32px; padding: 118px 16px 48px; }
+.ph-screen.has-foot .ph-body { padding-bottom: 144px; }
+.ph-top { position: absolute; z-index: 2; inset: 0 0 auto; padding: 0 16px 12px; pointer-events: none; background: linear-gradient(to bottom, var(--background-primary) 62%, transparent); }
+.ph-top button { pointer-events: auto; }
+/* The status bar as David's Figma frames draw it: 62 tall, the time and the levels in 78-wide boxes */
+.ph-status { display: flex; align-items: center; justify-content: space-between; height: 62px; padding: 2px 0 0; }
+.ph-status-time { width: 78px; height: 22px; padding-top: 2px; display: flex; align-items: center; justify-content: center; font: 590 17px/22px -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; }
+.ph-status-levels { width: 78px; height: 22px; background: currentColor; -webkit-mask: url("./status-levels.svg") center / contain no-repeat; mask: url("./status-levels.svg") center / contain no-repeat; }
+.ph-nav { display: flex; align-items: center; justify-content: space-between; height: 44px; }
+.ph-glass {
+  width: 44px; height: 44px; border-radius: 999px; display: grid; place-items: center; color: var(--text-primary);
+  background: var(--glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: var(--glass-edge);
+  transition: transform 120ms ease-out;
+}
+.ph-glass:active { transform: scale(.97); }
+.ph-foot { position: absolute; z-index: 2; inset: auto 0 0; display: flex; flex-direction: column; gap: 8px; padding: 32px 16px 42px; background: linear-gradient(to top, var(--background-primary) 62%, transparent); }
+
+/* The page's title and its lede */
+.ph-heading { display: flex; flex-direction: column; gap: 8px; }
+.ph-title { margin: 0; font-size: 32px; line-height: 38px; letter-spacing: -0.64px; font-weight: 500; text-wrap: balance; }
+.ph-lede { margin: 0; font-size: 16px; line-height: 22px; letter-spacing: 0.02px; color: var(--text-secondary); text-wrap: pretty; }
+/* A section: its header (sentence case), then what's in it */
+.ph-section { display: flex; flex-direction: column; gap: 12px; }
+.ph-section-title { margin: 0; font-size: 20px; line-height: 28px; letter-spacing: -0.2px; font-weight: 500; }
+
+/* The Primary card, and the rows in it: a row signals a press with its background, not a scale (it has neighbours) */
+.ph-card { border-radius: 20px; background: var(--surface-primary); box-shadow: var(--card-edge); overflow: hidden; }
+.ph-card.is-padded { padding: 16px; }
+.ph-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 72px; padding: 12px 16px; border: 0; background: transparent; color: inherit; text-align: left; }
+button.ph-row { cursor: pointer; transition: background-color 120ms ease; }
+button.ph-row:hover { background: var(--inactive-bg); }
+button.ph-row:active { background: var(--pressed-bg); }
+.ph-row-icon { flex: none; width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; background: var(--inactive-bg); color: var(--text-primary); }
+.ph-row-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ph-row-title { font-size: 16px; line-height: 22px; letter-spacing: 0.02px; font-weight: 500; }
+.ph-row-subtitle { font-size: 14px; line-height: 20px; letter-spacing: 0.14px; color: var(--text-secondary); }
+.ph-row-end { flex: none; display: flex; align-items: center; gap: 4px; font-size: 14px; line-height: 20px; letter-spacing: 0.14px; font-weight: 500; }
+/* an icon takes opacity, not a faded colour, so its overlapping parts don't darken */
+.ph-row-end .frame-icon { opacity: .55; }
+
+/* Tiles: two to a row, each a card of its own, so a press scales it */
+.ph-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ph-tile { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 144px; padding: 16px; border: 0; border-radius: 20px; background: var(--surface-primary); box-shadow: var(--card-edge); color: inherit; text-align: left; }
+button.ph-tile { cursor: pointer; transition: transform 120ms ease-out; }
+button.ph-tile:active { transform: scale(.97); }
+
+/* Buttons: pills; the Primary one's dark gradient (light in dark), its top light and bottom shade, and a drop */
+.ph-button { display: flex; align-items: center; justify-content: center; width: 100%; height: 56px; padding: 0 24px; border: 0; border-radius: 999px; font: inherit; font-size: 16px; line-height: 22px; letter-spacing: 0.02px; font-weight: 500; cursor: pointer; transition: transform 120ms ease-out; }
+.ph-button:active { transform: scale(.97); }
+.ph-button.is-primary { background: var(--button-primary); color: var(--text-primary-inverted); box-shadow: var(--button-primary-edge); }
+.ph-button.is-secondary { background: var(--surface-primary); color: var(--text-primary); box-shadow: var(--card-edge); }
+
+/* A key and what it does, in a row's end */
+.ph-kbd { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 6px; background: var(--inactive-bg); box-shadow: inset 0 0 0 1px var(--outline); font-family: var(--font); font-size: 12px; line-height: 16px; font-weight: 500; }
+
+/* On a phone itself the status bar is the phone's own */
+@media (max-width: 720px) { .ph-status { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .ph-glass, .ph-button, button.ph-tile, button.ph-row { transition: none; } }

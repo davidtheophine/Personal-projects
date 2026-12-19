@@ -1,0 +1,222 @@
+/* The week: a timetable printed on the top sheet (black ink in three strengths on #f2f2f2, the coffees' own colours
+   for the bars), his sentence under it. Inter Medium and Regular; figures tabular */
+
+.page {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  color: #fff;
+  z-index: 5;
+}
+
+/* ---------- on the sheet ---------- */
+
+.back {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+  padding: 0;
+  z-index: 3;
+}
+.title {
+  position: absolute;
+  left: 68px;
+  top: 24px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+  color: #000;
+}
+
+.table {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 72px;
+  bottom: 34px;
+}
+
+/* the days across: the name over the date; today's date in a black disc */
+.days {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 48px;
+}
+.day {
+  position: absolute;
+  top: 0;
+  height: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.dayName {
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.38);
+}
+.date {
+  width: 28px;
+  height: 28px;
+  border-radius: 28px;
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+  color: #000;
+  font-variant-numeric: tabular-nums;
+}
+.day[data-today] .dayName {
+  color: #000;
+  font-weight: 500;
+}
+.day[data-today] .date {
+  background: #000;
+  color: #fff;
+}
+
+/* the clock down the sheet: a rule every three hours with its figure, a tick on the axis every hour */
+.clock {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 60px;
+  bottom: 0;
+  cursor: default;
+}
+.rule {
+  position: absolute;
+  left: 42px;
+  right: 0;
+  height: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+.hour,
+.nowWord {
+  position: absolute;
+  right: calc(100% + 8px);
+  transform: translateY(-50%);
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.38);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.hour {
+  top: 0;
+}
+.nowWord {
+  right: auto;
+  left: 0;
+  width: 34px;
+  text-align: right;
+  color: #000;
+  font-weight: 500;
+}
+.tick {
+  position: absolute;
+  left: 37px;
+  width: 5px;
+  height: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.16);
+}
+.col {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 1px solid rgba(0, 0, 0, 0.06);
+}
+/* now: a black line across today, a dot where it starts */
+.now {
+  position: absolute;
+  height: 0;
+  border-top: 1.5px solid #000;
+  margin-top: -0.75px;
+  pointer-events: none;
+}
+.now::before {
+  content: "";
+  position: absolute;
+  left: -3.5px;
+  top: -4.25px;
+  width: 7px;
+  height: 7px;
+  border-radius: 7px;
+  background: #000;
+}
+
+/* a brew: a short bar at its time, in its coffee's colour; open while its routine is off; ringed in black when it's
+   the one the sentence speaks for */
+.mark {
+  position: absolute;
+  height: 28px;
+  margin-top: -14px;
+  padding: 0;
+  border: 0;
+  background: none;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 1;
+}
+.bar {
+  display: block;
+  width: calc(100% - 12px);
+  height: 10px;
+  border-radius: 5px;
+  background: var(--tone);
+  /* knocked out of the rules and the now line by a ring of the sheet's own grey */
+  box-shadow: 0 0 0 2px #f2f2f2;
+}
+.mark[data-off] .bar {
+  background: #f2f2f2;
+  box-shadow: inset 0 0 0 1.5px var(--tone), 0 0 0 2px #f2f2f2;
+}
+.mark[data-focus] .bar {
+  box-shadow: 0 0 0 2px #f2f2f2, 0 0 0 3.5px #000;
+}
+.mark[data-off][data-focus] .bar {
+  box-shadow: inset 0 0 0 1.5px var(--tone), 0 0 0 2px #f2f2f2, 0 0 0 3.5px #000;
+}
+.mark:active .bar {
+  opacity: 0.7;
+}
+
+/* ---------- under the sheet: what the sentence is about, and its switch ---------- */
+
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 40px;
+  margin-bottom: 12px;
+}
+.statusWords {
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.38);
+}
+.on {
+  color: rgba(255, 255, 255, 0.72);
+}
+.switch {
+  flex: none;
+  width: 112px;
+  padding: 3px;
+}
+.switch button {
+  height: 34px;
+  font-size: 14px;
+}

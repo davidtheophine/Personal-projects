@@ -1,0 +1,270 @@
+/* The iPhone lock screen, the Live Activity (the island's black ticket) and the ready notification. Inter Medium and
+   Regular only; the wallpaper a plain dark grey (no glow); the only colour the coffee's. */
+
+.lock {
+  --ground: #161616;
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  color: #fff;
+  z-index: 5;
+  overflow: hidden;
+}
+/* the lock screen's status bar has no time: the big clock is the time (as iOS draws it). The kit's Phone draws one
+   bar over every view, so on the lock screen its 9:41 is hidden here */
+:global([data-r5-phone]):has(.lock) :global([data-part="status-bar"]) > :first-child {
+  visibility: hidden;
+}
+.island {
+  position: absolute;
+  top: 11px;
+  left: 50%;
+  width: 126px;
+  height: 37px;
+  margin-left: -63px;
+  border-radius: 20px;
+  background: #000;
+}
+.date {
+  position: absolute;
+  top: 70px;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 20px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.72);
+}
+.time {
+  position: absolute;
+  top: 92px;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 108px;
+  line-height: 112px;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+/* the notifications' stack: from the foot up, over the two keys */
+.stack {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.corner {
+  position: absolute;
+  bottom: 44px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.12);
+  display: grid;
+  place-items: center;
+  color: #fff;
+}
+.corner svg {
+  display: block;
+}
+.home {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  width: 134px;
+  height: 5px;
+  margin-left: -67px;
+  border-radius: 3px;
+  background: #fff;
+}
+.mark {
+  flex: none;
+  display: block;
+}
+
+/* ---------- the Live Activity: the island's black ticket (his approved Dynamic Island design), on the lock screen ---------- */
+
+.activity {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 370px;
+  padding: 18px 20px 20px;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 24px;
+  background: #000;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* ---------- the notification ---------- */
+
+.note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  width: 370px;
+  padding: 14px 16px 14px 14px;
+  border: 0;
+  border-radius: 22px;
+  background: #2a2a2a;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.icon {
+  flex: none;
+  display: block;
+}
+.nText {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.nHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 15px;
+  line-height: 20px;
+}
+.nTime {
+  flex: none;
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+.nBody {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ---------- the Dynamic Island ---------- */
+
+.diMin {
+  width: 37px;
+  height: 37px;
+  border-radius: 37px;
+  background: #000;
+  display: grid;
+  place-items: center;
+}
+.diMin svg {
+  display: block;
+}
+.diCompact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 250px;
+  height: 37px;
+  padding: 0 14px 0 8px;
+  box-sizing: border-box;
+  border-radius: 20px;
+  background: #000;
+  color: #fff;
+}
+.diSensor {
+  flex: none;
+  width: 126px;
+}
+.diWord {
+  font-size: 14px;
+}
+.diFig {
+  font-size: 15px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.diExpanded {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 370px;
+  padding: 18px 24px 20px;
+  box-sizing: border-box;
+  border-radius: 44px;
+  background: #000;
+  color: #fff;
+}
+.diTop {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.diText {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.diHead {
+  font-size: 20px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+.keep {
+  white-space: nowrap;
+}
+.diUnit {
+  margin-left: 2px;
+  font-size: 20px;
+  letter-spacing: 0;
+}
+/* the order wraps rather than being cut off ("2 lattes with Gayo Wet-Hulled") */
+.diSub {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+.diBig {
+  flex: none;
+  font-size: 34px;
+  line-height: 40px;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- the canvas's frames: states side by side ---------- */
+
+.strip {
+  --ground: #161616;
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 40px;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  background: var(--ground);
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+.cell {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.cap {
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+.cap b {
+  font-weight: 500;
+  color: #fff;
+}

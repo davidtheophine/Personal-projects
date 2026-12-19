@@ -1,0 +1,3 @@
+/* The wheel draws itself in SVG: Inter Semibold for the notes on the arc, the one ink */
+.wheel { display: block; overflow: visible; }
+.note { font-family: "Inter", system-ui, sans-serif; font-weight: 600; font-feature-settings: "cv11" 1; letter-spacing: 0; }

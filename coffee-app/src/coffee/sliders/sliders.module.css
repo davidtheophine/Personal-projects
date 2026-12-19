@@ -1,0 +1,26 @@
+/* Sliders: every part is a plain shape (a rectangle, a pill, an ellipse), placed in px, so Figma redraws it 1:1 */
+.mark { position: relative; flex: none; font: 400 13px/16px "Inter", system-ui, sans-serif; font-feature-settings: "cv11" 1; letter-spacing: -0.006em; }
+.mark i { position: absolute; display: block; }
+
+.rail, .well, .rod, .tick { pointer-events: none; }
+.cap { position: absolute; display: block; z-index: 2; }
+
+.word { position: absolute; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.notes { display: flex; justify-content: center; gap: 16px; white-space: nowrap; }
+.notes[data-align="left"] { justify-content: flex-start; }
+.note { display: inline-flex; align-items: center; gap: 7px; line-height: 16px; }
+.mark .noteRod { position: static; width: 5px; height: 12px; border-radius: 2.5px; flex: none; }
+
+/* rows: a cupping card's scales, the ends' words in two columns either side of the tracks */
+.rows { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr; align-content: space-between; align-items: center; }
+.rows[data-hero] { grid-template-columns: max-content 1fr max-content; column-gap: 14px; }
+.end { white-space: nowrap; line-height: 16px; }
+.end[data-end="low"] { text-align: right; }
+.track { position: relative; }
+
+/* live (the motion frame only): a motorised desk recalling a coffee; the caps glide, the faders one after another */
+.mark[data-live] .rod, .mark[data-live] .cap { transition: top 760ms cubic-bezier(0.22, 0.9, 0.24, 1), height 760ms cubic-bezier(0.22, 0.9, 0.24, 1), left 520ms ease, width 520ms ease, background-color 420ms ease, box-shadow 420ms ease; }
+.mark[data-live] .word { transition: color 420ms ease; }
+.mark[data-live] .notes { animation: notesIn 420ms ease both; }
+@keyframes notesIn { from { opacity: 0; } to { opacity: 1; } }

@@ -1,0 +1,50 @@
+/* Coffee · Blob: the system frame and the motion frame. Inter in two weights, one ink in three strengths. */
+.system {
+  --ink: #111113;
+  --ink-2: rgb(17 17 19 / 60%);
+  --hair: rgb(17 17 19 / 14%);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  height: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  color: var(--ink);
+  font: 400 13px/18px "Inter", system-ui, sans-serif;
+  font-feature-settings: "cv11" 1;
+}
+.system * { box-sizing: border-box; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 392px); gap: 24px; padding: 40px 48px 32px; }
+.step { display: flex; flex-direction: column; min-width: 0; }
+.stepTitle { margin: 0 0 8px; font: 600 15px/20px "Inter", system-ui, sans-serif; letter-spacing: -0.006em; }
+.plateSvg { display: block; overflow: visible; }
+.plate { height: 300px; display: grid; place-items: center; }
+
+.hair { stroke: var(--hair); stroke-width: 1; }
+.handle { stroke: rgb(17 17 19 / 45%); stroke-width: 1; }
+.ghost { stroke: rgb(17 17 19 / 38%); stroke-width: 1; stroke-dasharray: 3 3; }
+.spokeLabel { font: 400 11px "Inter", system-ui, sans-serif; fill: var(--ink-2); }
+.num { font-variant-numeric: tabular-nums; }
+
+.key { display: flex; gap: 16px; padding: 0 0 12px; font-size: 12px; line-height: 16px; }
+.keyItem { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.keyItem i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+
+.depths { display: flex; flex-direction: column; gap: 0; width: 100%; }
+.depthRow { display: flex; justify-content: space-between; padding: 14px 10px 10px; border-radius: 12px; }
+.depthRow[data-dark] { background: #000; color: #fff; }
+.depthCell { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.cap { font: 400 11px/16px "Inter", system-ui, sans-serif; color: var(--ink-2); white-space: nowrap; }
+[data-dark] .cap { color: rgb(255 255 255 / 62%); }
+
+.band { display: flex; flex-direction: column; gap: 18px; padding: 24px 48px 26px; border-top: 1px solid rgb(17 17 19 / 8%); }
+.band[data-dark] { background: #000; color: #fff; border-top: 0; }
+.families { display: flex; gap: 20px; font-size: 12px; line-height: 16px; }
+.nine { display: grid; grid-template-columns: repeat(9, 116px); justify-content: space-between; }
+.nineCell { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+.nineName { margin-top: 6px; max-width: 116px; font-size: 12px; line-height: 16px; text-wrap: balance; }
+
+/* motion */
+.morph { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.morphName { font: 600 15px/20px "Inter", system-ui, sans-serif; letter-spacing: -0.006em; color: #111113; }

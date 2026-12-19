@@ -1,0 +1,163 @@
+/* After Brew: the bottoms of brewing, scheduled and done, and the machine's own display. His tokens only: Inter
+   Medium (500) and Regular (400), white and white at 38 %, the sheet's greys, the key's #242424. */
+
+.on {
+  color: #fff;
+}
+.block {
+  display: block;
+}
+.line {
+  display: block;
+}
+/* a word, kept whole while its letters fill one by one */
+.word {
+  white-space: nowrap;
+}
+
+/* a figure that ticks (a time left, a time of day): tabular, so it never jiggles */
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scheduled's line under the sentence: the day and how long until, Inter Medium 20/24, dim */
+.note,
+.noteTight {
+  margin: 12px 0 0;
+  font-size: 20px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.38);
+}
+.noteTight {
+  margin-top: 0;
+}
+
+/* Rings: the line of the coffee's steps under the sentence, one per ring on the display; unlit ones his card's
+   white 14 % */
+.steps {
+  margin-top: 20px;
+  width: 370px;
+  height: 4px;
+  display: flex;
+  gap: 2px;
+}
+.steps span {
+  flex: 1 0 0;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* Countdown: the figure at the top of the block, Inter Medium 96, tabular */
+.big {
+  margin-left: -3px;
+  font-size: 96px;
+  line-height: 96px;
+  letter-spacing: -0.02em;
+  color: #fff;
+  white-space: nowrap;
+}
+.bigUnit {
+  font-size: 40px;
+  letter-spacing: 0;
+  margin-left: 10px;
+  color: rgba(255, 255, 255, 0.38);
+}
+.big button .bigUnit {
+  color: #fff;
+  margin-left: 4px;
+}
+.under {
+  margin: 16px 0 0;
+  width: 370px;
+  font-size: 20px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.38);
+}
+
+/* ---------- the machine's display (its units: 112 × 137) ---------- */
+
+.display {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.dLabel {
+  font-size: 7px;
+  font-weight: 500;
+  fill: #fff;
+}
+.dStage {
+  font-size: 8px;
+  font-weight: 500;
+  fill: #fff;
+}
+.dDim {
+  fill: rgba(255, 255, 255, 0.38);
+}
+.dFigure {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  fill: #fff;
+}
+.dHuge {
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  fill: #fff;
+}
+.dUnit {
+  font-size: 12px;
+  letter-spacing: 0;
+  fill: #fff;
+}
+.dTrack {
+  fill: rgba(255, 255, 255, 0.24);
+}
+.dFill {
+  fill: #fff;
+}
+.dOutline {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.38);
+  stroke-width: 0.75;
+}
+.dDone {
+  fill: rgba(255, 255, 255, 0.38);
+}
+
+/* ---------- the canvas's close-up of the display, step by step ---------- */
+
+.strip {
+  display: flex;
+  gap: 24px;
+  padding: 40px;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  background: #f2f2f2;
+  font-family: "Inter", system-ui, sans-serif;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.tileScreen {
+  width: 224px;
+  height: 274px;
+  background: #000;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.tileCap {
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+  font-variant-numeric: tabular-nums;
+}
+.tileCap b {
+  font-weight: 500;
+  color: #000;
+}

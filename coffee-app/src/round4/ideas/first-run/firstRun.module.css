@@ -1,0 +1,185 @@
+/* Bring it close: two ideas. His tokens only: Inter Medium (500) and Regular (400); white, white 56 % (a line of
+   detail) and 38 % (his dim words) on black; black and black 50 % on the pale card; the sheet's #f2f2f2. */
+
+.on {
+  color: #fff;
+}
+.line {
+  display: block;
+}
+.detail {
+  margin: 12px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+.extra {
+  margin-top: 20px;
+}
+/* the bar's back key: the alarm's 80 × 52, mirrored to the left (as the first run's own) */
+.back {
+  width: 80px;
+  padding: 0;
+}
+.back svg {
+  display: block;
+}
+
+/* ================================================================ A card rises */
+
+/* the app behind the scrim: the ask it made a moment ago, set high on black (the first run's All black type) */
+.behind {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.behindDetail {
+  position: absolute;
+  top: 213px;
+  left: 16px;
+  right: 16px;
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.56);
+}
+/* a plain dark scrim: one flat fill, no glow, no gradient (tap it: not now) */
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: rgba(0, 0, 0, 0.64);
+  cursor: pointer;
+}
+/* the card and its bar travel together */
+.lift {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+.lift > * {
+  pointer-events: auto;
+}
+/* his sheet's pale, risen from the foot: 8 in, top corners 40 (his sheet's free edge), bottom 16 (the phone's 24, 8 in) */
+.card {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  background: #f2f2f2;
+  color: #000;
+  border-radius: 40px 40px 16px 16px;
+  overflow: hidden;
+}
+.cardWords {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  text-align: center;
+}
+.cardTitle {
+  margin: 0;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.cardDetail {
+  margin: 4px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+}
+.cardRooms {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+}
+/* the kit's bar, laid in the card's width so its 16 px sides are the card's own (still at his 799) */
+.cardBar {
+  position: absolute;
+  top: 0;
+  left: 8px;
+  right: 8px;
+  height: 874px;
+  pointer-events: none;
+}
+.cardBar > * {
+  pointer-events: auto;
+}
+
+/* ============================================================ Same shape on both */
+
+.ask {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.ask .askWords {
+  width: auto;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.phoneShape {
+  flex: none;
+  display: block;
+}
+
+/* the shape: white hairlines, the rim a touch heavier, the summit a dot */
+.rim {
+  fill: none;
+  stroke: #fff;
+  stroke-linejoin: round;
+}
+.ring {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.56);
+  stroke-linejoin: round;
+}
+.summit {
+  fill: #fff;
+}
+.shapeDim {
+  opacity: 0.38;
+}
+
+/* the machine's own display, in its units (112 × 137) */
+.display {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+}
+.dLabel {
+  font-size: 7px;
+  font-weight: 500;
+  fill: #fff;
+}
+.dDim {
+  fill: rgba(255, 255, 255, 0.38);
+}
+.dRoom {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  fill: #fff;
+}
+
+/* Lit glass paints the primary as light glass, made for black; on the pale card it would sit beside Not now as its
+   twin. Lit glass turns whatever leads on the sheet to dark glass (an open circle, a picked key), so the card's primary
+   does the same, in the material's own tokens (Asks: a sheet-ground primary in the skin) */
+[data-r4-phone][data-skin="lit-glass"] .cardBar [data-part="primary"] {
+  background: var(--gx-dark);
+  box-shadow: var(--gx-dark-rim), 0 0 0 0.5px #000, 0 1px 1.5px rgba(0, 0, 0, 0.14), 0 6px 14px -2px rgba(0, 0, 0, 0.1);
+}
+[data-r4-phone][data-skin="lit-glass"] .cardBar [data-part="primary"]:is(:active, [data-gx-press]) {
+  background: var(--gx-press-dark), var(--gx-dark);
+}
+[data-r4-phone][data-skin="lit-glass"] .cardBar [data-part="primary"] span {
+  background: none;
+  color: #fff;
+}
