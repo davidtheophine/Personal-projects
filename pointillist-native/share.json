@@ -1,0 +1,16 @@
+{
+  "name": "Pointillist",
+  "tagline": "Your camera, painted in dots",
+  "description": "Point the camera at anything and it becomes a pointillist painting: every dot is the average colour of what sits under it. Swipe the strip under the shutter to pick size, colour, palette, paper or shape, then drag the dial or tap a choice. Tap the shutter for a photo, hold it for a short clip; the circle beside it brings in a photo you already have.",
+  "needs": [
+    "camera",
+    "photos"
+  ],
+  "sdk": 58,
+  "runtimeVersion": "exposdk:58.0.0",
+  "channel": "preview",
+  "projectId": "dda964dc-5abe-48cc-b78a-960ea3e7b0c7",
+  "expoGoUrl": "exp://u.expo.dev/dda964dc-5abe-48cc-b78a-960ea3e7b0c7?runtime-version=exposdk%3A58.0.0&channel-name=preview",
+  "qr": "https://qr.expo.dev/eas-update?projectId=dda964dc-5abe-48cc-b78a-960ea3e7b0c7&runtimeVersion=exposdk%3A58.0.0&channel=preview",
+  "publishedAt": "2026-11-27T01:48:25.232Z"
+}

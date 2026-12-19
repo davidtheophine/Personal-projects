@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Pointillist",
+    "slug": "pointillist-native",
+    "version": "0.1.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0B",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Pointillist turns the live camera into a painting of dots. Frames are processed on-device and never uploaded.",
+        "NSPhotoLibraryAddUsageDescription": "Save your pointillist photos to your camera roll."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Pointillist turns the live camera into a painting of dots. Frames are processed on-device and never uploaded."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "savePhotosPermission": "Save your pointillist photos to your camera roll.",
+          "photosPermission": "Save your pointillist photos to your camera roll.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "dda964dc-5abe-48cc-b78a-960ea3e7b0c7"
+      }
+    },
+    "owner": "davidtheophine",
+    "updates": {
+      "url": "https://u.expo.dev/dda964dc-5abe-48cc-b78a-960ea3e7b0c7"
+    }
+  }
+}
