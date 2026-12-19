@@ -1,0 +1,32 @@
+{
+  "name": "beer-compass-native",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Beer Compass \u2014 a 3D beer bottle that points to the nearest bar (Expo Go)",
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo start --ios",
+    "android": "expo start --android",
+    "export": "expo export --platform ios",
+    "verify": "node scripts/verify-bundle.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.0",
+    "babel-preset-expo": "~57.0.0",
+    "expo": "~57.0.24",
+    "expo-asset": "~57.0.16",
+    "expo-gl": "~57.0.2",
+    "expo-haptics": "~57.0.2",
+    "expo-location": "~57.0.16",
+    "expo-sensors": "~57.0.2",
+    "expo-status-bar": "~57.0.1",
+    "react": "19.2.3",
+    "react-native": "0.86.2",
+    "react-native-gesture-handler": "2.32.0",
+    "react-native-reanimated": "4.5.1",
+    "react-native-safe-area-context": "5.7.0",
+    "react-native-worklets": "0.10.1",
+    "three": "0.186.0"
+  },
+  "private": true
+}
