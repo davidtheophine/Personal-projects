@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Sand Drawing",
+    "slug": "sand-drawing",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1a120b",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "CADisableMinimumFrameDurationOnPhone": true
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e32c1bbf-3855-44a7-9730-7506c3f0a537"
+      }
+    },
+    "owner": "davidtheophine",
+    "updates": {
+      "url": "https://u.expo.dev/e32c1bbf-3855-44a7-9730-7506c3f0a537"
+    }
+  }
+}

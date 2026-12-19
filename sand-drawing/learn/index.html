@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How the sand works · Sand Drawing</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='black'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="mark">Sand Drawing<em>A field guide</em></div>
+  <div>Expo · expo-gl · GLSL</div>
+</div>
+
+<main>
+
+<h1>How the sand works</h1>
+
+<div class="asset hero-asset">
+  <div class="frame" id="hero">
+    <img src="img/hero.jpg" alt="The app: a driftwood stick drawing a wavy line in wet sand beside a drawn sun" />
+    <div class="ann" data-x="24" data-y="12" data-lx="2.5" data-ly="27" data-side="r"><div class="label">Groove <span>· carved with MIN</span></div></div>
+    <div class="ann" data-x="36" data-y="21" data-lx="2.5" data-ly="35" data-side="r"><div class="label">Ridge <span>· piled up with ADD</span></div></div>
+    <div class="ann" data-x="16" data-y="63" data-lx="2.5" data-ly="88" data-side="r"><div class="label">Shade <span>· marched toward the sun</span></div></div>
+    <div class="ann" data-x="84" data-y="12" data-lx="97.5" data-ly="5" data-side="l"><div class="label">Grains <span>· invented, not stored</span></div></div>
+    <div class="ann" data-x="88" data-y="43" data-lx="97.5" data-ly="18" data-side="l"><div class="label">Shadow <span>· a ray against the stick</span></div></div>
+    <div class="ann" data-x="79" data-y="52" data-lx="97.5" data-ly="74" data-side="l"><div class="label">Stick <span>· a lit capsule</span></div></div>
+  </div>
+</div>
+
+<div class="meta">
+  <div><div class="k">Project</div><div class="v">Sand Drawing,<br />a playground prototype</div></div>
+  <div><div class="k">Timeline</div><div class="v">10 rounds of feedback<br />Nov 2026</div></div>
+  <div><div class="k">Stack</div><div class="v">Expo SDK 58<br />expo-gl (WebGL2)<br />GLSL shaders</div></div>
+  <div><div class="k">Made of</div><div class="v">~4,800 lines<br />46 tests<br />0 image assets</div></div>
+</div>
+
+<section style="padding-top:72px">
+  <h2>A beach you can draw in</h2>
+  <p>You draw in almost-wet sand and it carves real grooves, with sand piled up beside them. Pull the sea down from the top and a wave washes over the beach, takes your drawing and leaves it smooth again. Everything on screen is computed every frame: there isn't a single photo or texture file in the app.</p>
+  <p>This page explains how, for a beginner, in the order the ideas build on each other. The first experiment is a tiny shader written for teaching. The rest run the app itself: the same engine and shader files your phone runs, from <code>sand-drawing/src/engine/</code>, with your settings, drawing into the page.</p>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="answer">
+  <div class="eyebrow">The Question</div>
+  <h2>A height map, drawn by fragment shaders. Not Skia.</h2>
+  <p>You asked whether the sand is a height map in a fragment shader or built in Skia. It's the first, and the reason it isn't Skia is the most important idea in the whole project: the sand has to <b>remember</b>.</p>
+  <div class="cards two">
+    <div class="card"><div class="t">The shape is a height map</div><p>A grid of numbers, one per point of the screen (402 × 874 on your iPhone), each saying how high the sand is there. It lives on the GPU as a texture of 16-bit decimals. Your finger stamps into it; the sea rewrites it flat.</p></div>
+    <div class="card"><div class="t">The look is a fragment shader</div><p>Every frame, a program runs once per pixel, 3.2 million times. It reads the height map, works out the slope, lights it with a low sun, and invents the grains, water, foam, glitter and the stick.</p></div>
+    <div class="card"><div class="t">It runs on expo-gl</div><p>expo-gl gives JavaScript the WebGL2 API. In the browser it's WebGL2; on your iPhone it's OpenGL ES 3.0, which Apple runs on Metal. The same shader code runs in both, so the web lab matches the phone.</p></div>
+    <div class="card"><div class="t">Why not Skia</div><p>React Native Skia runs shaders too, and is great for stateless effects like a shimmer. But the sand needs a texture the GPU rewrites every frame and reads back the next. Skia's web build copies that through the CPU in 8-bit colour, so the lab would be slow and wouldn't match the phone.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="shader">
+  <div class="eyebrow">The Basics</div>
+  <h2>Millions of tiny programs, all at once</h2>
+  <p>Your phone's GPU has thousands of small cores. They're bad at branching logic but superb at running the <b>same calculation for millions of inputs in parallel</b>. A shader is that calculation.</p>
+  <p>A <b>vertex shader</b> places the corners of triangles; here it just draws one triangle that covers the screen. A <b>fragment shader</b> then runs once for every pixel the triangle covers and returns that pixel's colour. That's where all the sand happens.</p>
+  <p>The catch: a fragment shader can't see what its neighbours are computing. It only gets its own position (<code>gl_FragCoord</code>), <b>uniforms</b> (values JavaScript sets each frame, like your sliders and the time) and <b>textures</b> (images it can read anywhere). So think of it as <b>a function from position, uniforms and textures to a colour</b>, run everywhere at once.</p>
+
+  <div class="demo" id="demo-first">
+    <div class="view" style="aspect-ratio: 824 / 420">
+      <canvas class="toy" aria-label="Shader output"></canvas>
+      <canvas class="real" aria-label="The app's real sand shader" style="visibility: hidden"></canvas>
+    </div>
+    <div class="controls">
+      <div class="bar"><div class="seg" data-steps>
+        <button data-step="0" class="on">1 · Position</button>
+        <button data-step="1">2 · Noise</button>
+        <button data-step="2">3 · Light</button>
+        <button data-step="3">4 · The real one</button>
+      </div></div>
+      <div class="sliders"><div class="ctl"><div class="lab">Noise scale <b data-v="scale"></b></div><input type="range" min="2" max="30" step="0.5" value="9" data-u="scale" /></div>
+      <div class="ctl"><div class="lab">Sun direction <b data-v="az"></b></div><input type="range" min="0" max="360" step="1" value="210" data-u="az" /></div>
+      <div class="ctl"><div class="lab">Sun height <b data-v="el"></b></div><input type="range" min="5" max="85" step="1" value="25" data-u="el" /></div></div>
+    </div>
+    <div class="codewrap"><div class="code"><div class="file" data-file></div><pre><code class="glsl" data-code></code></pre></div></div>
+  </div>
+  <div class="cap"><div class="t" data-cap-t>Experiment 1 · Your first fragment shader</div><p data-explain></p></div>
+
+  <h3>Reading GLSL</h3>
+  <p><code>float</code> is a decimal number, and <code>vec2</code>, <code>vec3</code>, <code>vec4</code> are groups of 2 to 4 of them, like a position or a colour. <code>uv.x</code> picks one part and <code>col.rgb</code> picks three. The built-ins you'll see everywhere: <code>mix(a, b, t)</code> blends, <code>smoothstep(a, b, x)</code> gives a soft ramp from 0 to 1, <code>dot</code> measures how aligned two directions are, and <code>normalize</code> makes a direction length 1.</p>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="frame">
+  <div class="eyebrow">The Pipeline</div>
+  <h2>Seven passes make a frame</h2>
+  <p>One shader can't do everything at once, so each frame is a short assembly line of shaders, called <b>passes</b>. Each pass writes into a texture the next one reads.</p>
+  <div class="asset">
+    <div class="flow">
+      <div class="node"><div class="box">Touch</div><ul><li>finger path</li><li>capsules</li><li>pressure</li></ul></div>
+      <div class="node"><div class="box">Stamp</div><ul><li>carve (MIN)</li><li>pile (ADD)</li><li>collapse on lift</li></ul></div>
+      <div class="node"><div class="box">Sim</div><ul><li>sea resets sand</li><li>wet age</li><li>4 Hz drying</li></ul></div>
+      <div class="node"><div class="box">Derive</div><ul><li>slopes</li><li>sun shadows</li><li>occlusion</li></ul></div>
+      <div class="node"><div class="box">Render</div><ul><li>grains, wet</li><li>water, foam</li><li>glitter, stick</li></ul></div>
+      <div class="node"><div class="box">Present</div><ul><li>flip rows</li><li>to the screen</li></ul></div>
+    </div>
+  </div>
+  <div class="cap"><div class="t">What runs when</div><p>Stamp runs while you draw. Derive is expensive (it walks toward the sun from every point), so it only runs when heights change. Render, about 600 lines of GLSL, runs every frame and decides everything you see. Present flips the image, because OpenGL counts rows from the bottom and our textures count from the top.</p></div>
+
+  <h3>Ping-pong: how a GPU remembers</h3>
+  <p>A pass can draw into a texture instead of the screen; that's a <b>render target</b>. But a shader can't read and write the same texture in one pass. So the sand keeps <b>two copies</b>: each frame the sim reads one and writes the new state into the other, then they swap. It's like two whiteboards, read from one and write the update on the other. That's how a chip that forgets everything between frames ends up with a memory.</p>
+  <div class="rows">
+    <div class="row-card"><div class="t">Why 16-bit floats, not normal 8-bit colour</div><p>A normal image has 256 levels per channel, from 0 to 1. A groove is −14.3 pt deep and drying adds a tiny bit every tick. In 8 bits heights band into steps, negatives don't exist, and small changes round to zero. So the state is <b>RGBA16F</b>, 16-bit floating point. Even that rounded drying away, which is why drying happens four times a second, in bigger steps.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="height">
+  <div class="eyebrow">The Memory</div>
+  <h2>Four memories in one texture</h2>
+  <p>One texture holds everything the beach remembers. Each of its colour channels stores a different memory, and the sand's height is simply <code>min(R, A)</code>.</p>
+  <div class="chan">
+    <div class="card"><div class="sw" style="background:#ff5a4a"></div><div class="k">R · carve</div><p>The groove being dug now. Written with MIN, so the deepest cut wins.</p></div>
+    <div class="card"><div class="sw" style="background:#3cc177"></div><div class="k">G · wet age</div><p>0 = the water just left, 1 = dry again. Drives darkening and sheen.</p></div>
+    <div class="card"><div class="sw" style="background:#3f8cff"></div><div class="k">B · foam</div><p>Bubbles left on the sand. Off by default: you wanted a clean reset.</p></div>
+    <div class="card"><div class="sw" style="background:#9a9a9a"></div><div class="k">A · height</div><p>Ridges and finished grooves. Written with ADD, so sand piles up.</p></div>
+  </div>
+  <p>Two blend modes give you a surprising amount of physics for free. With <b>MIN for digging</b>, drawing the same line twice doesn't dig it deeper: <code>min(−14, −14)</code> is still −14, like pressing a stamp. With <b>ADD for piling</b>, the sand a groove displaces is added beside it, so the ridge between two close grooves rises higher. When your finger lifts, a <b>collapse</b> pass bakes <code>min(R, A)</code> into A, so a new stroke cuts cleanly through old ridges.</p>
+  <div class="code"><div class="file">src/engine/SandEngine.js · runStamps</div><pre><code class="js">// R (carve) keeps the minimum, A (pile) adds up; G and B are left alone
+pass(gl, tgt, tgt.w, tgt.h, { blend: 'stamp', mask: [true, false, false, true] })
+// inside pass(): gl.blendEquationSeparate(gl.MIN, gl.FUNC_ADD)</code></pre></div>
+
+  <div class="demo" id="demo-height" data-real>
+    <div class="view" style="aspect-ratio: 824 / 500"><canvas aria-label="The app's height map: draw in it"></canvas></div>
+    <div class="controls">
+      <div class="bar"><div class="seg" data-views>
+        <button data-view="0">Height</button>
+        <button data-view="1">Slope</button>
+        <button data-view="2">Light</button>
+        <button data-view="3" class="on">Sand</button>
+      </div>
+      <button class="btn" data-act="clear">Clear</button><button class="btn" data-act="sun">Draw a sun</button><button class="tog on" data-act="ripples">Ripples</button></div>
+      <div class="sliders"><div class="ctl"><div class="lab">Brush <b data-v="brush"></b></div><input type="range" min="12" max="120" step="1" value="48" data-u="brush" /></div>
+      <div class="ctl"><div class="lab">Depth <b data-v="depth"></b></div><input type="range" min="2" max="30" step="0.5" value="14" data-u="depth" /></div>
+      <div class="ctl"><div class="lab">Pile-up <b data-v="pile"></b></div><input type="range" min="0" max="1" step="0.01" value="0.4" data-u="pile" /></div>
+      <div class="ctl"><div class="lab">Sun height <b data-v="el"></b></div><input type="range" min="5" max="85" step="1" value="25" data-u="el" /></div>
+      <div class="ctl"><div class="lab">Sun direction <b data-v="az"></b></div><input type="range" min="0" max="360" step="1" value="210" data-u="az" /></div></div>
+    </div>
+  </div>
+  <div class="cap"><div class="t">Experiment 2 · Draw in the real height map, then light it</div><p>This is the app's own engine with your settings, so the brush is a fingertip at life size. Drag on the sand. <b>Height</b> shows the height map itself: dark is low and light is high, so you'll see the groove, the ridges beside it, the heap where you stopped, and the long ripples. <b>Slope</b> is the normal the derive pass works out, shown as colour, and <b>Light</b> is just the sun on those normals, with the marched shadows. Slide the sun down to about 5°: a height map is just numbers until light reaches it.</p></div>
+
+  <div class="cards two" style="margin-top:34px">
+    <div><div class="asset"><img src="img/piles.jpg" alt="Grooves without and with piled ridges" /></div><div class="cap"><div class="t">The sand piles up</div><p>Round 3: grooves only (left), then ADD-blended ridges (right).</p></div></div>
+    <div><div class="asset"><img src="img/pressure.jpg" alt="Strokes of different widths and two dimples" style="max-height:420px" /></div><div class="cap"><div class="t">Pressure from time</div><p>Phones can't sense force, so a slow or resting finger counts as pressing harder: wider and deeper.</p></div></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="light">
+  <div class="eyebrow">The Light</div>
+  <h2>Low sun, readable sand</h2>
+  <p>A height map is invisible until light hits it. The recipe is the same one behind game terrain and the glossy sheen on a card in a banking app: <b>height, slope, normal, light, shadow, ambient</b>.</p>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>1.</i>The normal: which way is this sand facing?</div><p>Compare each point with its neighbours, called finite differences. If the point to the right is higher than the one to the left, the sand slopes up to the right, so it faces left. The result is an arrow pointing out of the surface: the <b>normal</b>.</p></div>
+    <div class="row-card"><div class="t"><i>2.</i>Diffuse light: how directly does the sun hit it?</div><p>Brightness is <code>dot(N, L)</code>, the cosine of the angle between the normal and the sun. The real shader uses Oren–Nayar, the rough-surface version, which gives sand its flat, chalky look.</p></div>
+    <div class="row-card"><div class="t"><i>3.</i>Raking light: why the sun is low</div><p>At noon a 1 pt bump barely changes the lighting. At 25° it's lit on one side and shaded on the other. Photographers shoot sand at golden hour for this reason, and your default sun height does the same job.</p></div>
+    <div class="row-card"><div class="t"><i>4.</i>Shadows: marching toward the sun</div><p>From each point, the derive pass takes 16 steps toward the sun across the height map. If any sand on the way rises above that line, the point is in shadow.</p></div>
+    <div class="row-card"><div class="t"><i>5.</i>Ambient light and bounce</div><p>A groove's floor sees less sky, so it gets less blue light: that's ambient occlusion. And sunlit sand bounces warm light into nearby shadows, which is why they're tinted, never grey.</p></div>
+  </div>
+  <div class="code"><div class="file">derive pass, simplified</div><pre><code class="glsl">float hx = height(p + vec2(1, 0)) - height(p - vec2(1, 0));   // slope left → right
+float hy = height(p + vec2(0, 1)) - height(p - vec2(0, 1));   // slope top → bottom
+vec3 N = normalize(vec3(-hx, -hy, 2.0));                       // the arrow out of the sand
+float light = max(dot(N, sunDir), 0.0);                        // Lambert</code></pre></div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="grains">
+  <div class="eyebrow">The Detail</div>
+  <h2>Grains are invented, never stored</h2>
+  <p>Grains are 1.3 pt across, about a quarter of a millimetre on your phone, which is real sand at life size. A screen holds millions of them and none are stored anywhere. The shader invents each one from its position, identically every frame.</p>
+  <div class="cards">
+    <div class="card"><div class="t">A hash</div><p>Turns a grid cell's number into random but repeatable values ("this grain is pink, tilted left"), so nothing flickers. It's an integer hash, which gives identical results on every GPU.</p></div>
+    <div class="card"><div class="t">Voronoi cells</div><p>One random point per grid square, and each pixel finds its nearest point. That makes irregular cells, the grains, and each one gets a little dome-shaped slope of its own.</p></div>
+    <div class="card"><div class="t">Glints</div><p>A few grains have a mirror-like facet. When one lines up between the sun and your eye, it sparkles. Tilting your phone moves the virtual camera, so different grains catch the light.</p></div>
+  </div>
+
+  <div class="demo" id="demo-grains" data-real>
+    <div class="view" style="aspect-ratio: 824 / 440"><canvas aria-label="The app's sand, magnified"></canvas></div>
+    <div class="controls">
+      <div class="bar" data-layers>
+        <button class="tog on" data-layer="gaps">Gaps</button>
+        <button class="tog on" data-layer="domes">Domes</button>
+        <button class="tog on" data-layer="colour">Colours</button>
+        <button class="tog on" data-layer="glints">Glints</button>
+      </div>
+      <div class="sliders"><div class="ctl"><div class="lab">Zoom <b data-v="zoom"></b></div><input type="range" min="1" max="10" step="0.5" value="6" data-u="zoom" /></div>
+      <div class="ctl"><div class="lab">Grain size <b data-v="grain"></b></div><input type="range" min="0.6" max="4" step="0.05" value="1.3" data-u="grain" /></div>
+      <div class="ctl"><div class="lab">Sun height <b data-v="el"></b></div><input type="range" min="5" max="85" step="1" value="25" data-u="el" /></div>
+      <div class="ctl"><div class="lab">Sun direction <b data-v="az"></b></div><input type="range" min="0" max="360" step="1" value="210" data-u="az" /></div></div>
+    </div>
+  </div>
+  <div class="cap"><div class="t">Experiment 3 · The real grains, one layer at a time</div><p>The app's sand, magnified six times. Turn every layer off and you're left with the light on the ripples and lumps underneath, then add them back one at a time. <b>Gaps</b> darkens the cracks between neighbouring grains, <b>Domes</b> gives each grain its own tilted slope, <b>Colours</b> makes each one a mineral (quartz, feldspar, the odd dark grain or bit of shell) and <b>Glints</b> are the rare facets that flash. Then set the zoom to 1× and the grain size to its smallest: each grain is now about a pixel, and the shader fades the detail out rather than let it shimmer.</p></div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="water">
+  <div class="eyebrow">The Water</div>
+  <h2>Real optics, simplified</h2>
+  <p>Most of the realism here is real optics, kept simple. Because every effect has a physical reason behind it, each one could be tuned with a slider instead of fiddled with.</p>
+  <div class="cards">
+    <div class="card"><div class="t">Wet sand is darker</div><p>Water fills the gaps between grains, so light that would bounce straight back out scatters inside and is absorbed. It ends up about half as bright and a bit more saturated.</p></div>
+    <div class="card"><div class="t">Sheen and Fresnel</div><p>A thin film of water is a rough mirror, and its highlight uses GGX, the standard gloss model. Everything also reflects more at grazing angles; that's Fresnel.</p></div>
+    <div class="card"><div class="t">Refraction</div><p>You see the sand through the water, shifted. The shader looks up the sand a few pt away, in the direction the water surface tilts.</p></div>
+    <div class="card"><div class="t">Depth tint</div><p>Water absorbs red faster than blue, more the deeper it gets. One exponential per colour channel shifts the water from clear to tinted (Beer–Lambert).</p></div>
+    <div class="card"><div class="t">Caustics</div><p>Ripples focus sunlight into wobbling bright threads on the bottom. They're ridged, warped noise; a first version used Voronoi and looked like cracked mud.</p></div>
+    <div class="card"><div class="t">Foam with holes</div><p>Foam is a white sheet with bubble-holes punched in it, not paint. It's stretched along the shore, because stretching it down the flow read as drips.</p></div>
+  </div>
+  <div class="cards two" style="margin-top:22px">
+    <div><div class="asset"><img src="img/fill.jpg" alt="Water racing ahead along drawn grooves" /></div><div class="cap"><div class="t">The wave reads your drawing</div><p>Grooves are low, so water races ahead along your lines and fills them just before the wave itself arrives.</p></div></div>
+    <div><div class="asset"><img src="img/presets.jpg" alt="The same scene in four looks" /></div><div class="cap"><div class="t">Four looks, one shader</div><p>Your tune, golden hour, wet shore and dark wet. When the physics is right, a look is just a set of numbers.</p></div></div>
+  </div>
+  <div class="rows">
+    <div class="row-card"><div class="t">The hard reset</div><p>Under the water, the sand's height decays to exactly zero in a fraction of a second. The first version simulated erosion, and you called the result "really droopy, really weird clumps". You wanted it to be "a hard reset back to what it was before", so the simulation went.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="glitter">
+  <div class="eyebrow">The Sparkle</div>
+  <h2>One number for every sunbeam</h2>
+  <p><b>Glitter is a statistics problem.</b> The water's surface is covered in wavelets too small to see, each a tiny tilted mirror, and a sparkle is one tilted exactly right to bounce the sun into your eye. So the shader gives every 1.9 pt cell of water one imaginary facet with a random tilt from a bell curve, steeper where the water is choppy. It flashes when the tilt lines up the sun with your eye, and the tilts re-roll every 0.1–0.3 s, so the sparkles twinkle and ride along with the flow.</p>
+  <p><b>Cloud shadows are one multiplier.</b> Drifting noise, cut at a cover threshold, gives soft blobs hundreds of points across, and with them <code>sunVis</code>: how much direct sun reaches each point. Every sun-dependent effect multiplies by that one number: the sand's light, the grain glints, the caustics, the glitter and the stick's shadow. So when a cloud passes, they all change together.</p>
+
+  <div class="demo" id="demo-glitter" data-real>
+    <div class="view" style="aspect-ratio: 824 / 440"><canvas aria-label="The app's sea, glittering under drifting clouds"></canvas></div>
+    <div class="controls">
+      <div class="sliders"><div class="ctl"><div class="lab">Glitter <b data-v="glitter"></b></div><input type="range" min="0" max="2" step="0.01" value="2" data-u="glitter" /></div>
+      <div class="ctl"><div class="lab">Sun height <b data-v="el"></b></div><input type="range" min="5" max="85" step="1" value="25" data-u="el" /></div>
+      <div class="ctl"><div class="lab">Clouds <b data-v="clouds"></b></div><input type="range" min="0" max="1" step="0.01" value="0.35" data-u="clouds" /></div>
+      <div class="ctl"><div class="lab">Tilt the phone <b data-v="tilt"></b></div><input type="range" min="-1" max="1" step="0.01" value="0" data-u="tilt" /></div></div>
+    </div>
+  </div>
+  <div class="cap"><div class="t">Experiment 4 · Glitter and cloud shadows, on the real sea</div><p>The app's water, magnified and with the sea resting lower so there's more of it. Drag <b>Tilt</b> and different facets line up, the way they do when you tilt your phone, because tilt moves the virtual camera. Raise <b>Clouds</b> and wait for a shadow to drift through: the sparkle, the caustics and the light on the sand all dim together, because each one is multiplied by the same <code>sunVis</code>.</p></div>
+
+  <div class="cards two" style="margin-top:34px">
+    <div><div class="asset"><img src="img/glitter.jpg" alt="Sparkles on swash water" /></div><div class="cap"><div class="t">Tiny points, not discs</div><p>The first sparkles were so bright that every one saturated into the same soft disc. Real glitter is tiny points of varied brightness.</p></div></div>
+    <div><div class="asset"><img src="img/clouds.jpg" alt="Sand with and without cloud shadows" /></div><div class="cap"><div class="t">A cloud passing</div><p>Cloud shadow on the left. The diagonal bands in all three are your 24 pt ripples, which I briefly mistook for a bug.</p></div></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="sea">
+  <div class="eyebrow">The Physics</div>
+  <h2>One body of water, with momentum</h2>
+  <p>The sea took four rounds to get right, and why it was hard is the most valuable lesson on this page.</p>
+  <div class="versions">
+    <div class="row-card"><div class="t"><i>Round 1</i>Pre-planned curves</div><p>Each wave followed a scripted curve over time: run up, pause, run back. It looked fine in screenshots.</p></div>
+    <div class="row-card"><div class="t"><i>Round 5</i>"Super not smooth… very static… fake"</div><p>I studied real swash (Shen &amp; Meyer's ballistic run-up, Masselink &amp; Puleo's review) and turned waves into a train of events, with every point along the shore running on its own timing.</p></div>
+    <div class="row-card"><div class="t"><i>Round 9</i>"Still a bit jerky"</div><p>I built an instrument to read the real shader's water edge every frame. It measured 36 abrupt speed changes per point per minute: curves started at full speed and stopped dead. After fixing the curves, it measured 0.7.</p></div>
+    <div class="row-card now"><div class="t"><i>Round 10</i>"It should use that same momentum"</div><p>The problem was the model itself. Separate waves stacked on each other can't have one edge or carry momentum. I replaced them with one body of water, moved by forces.</p></div>
+  </div>
+
+  <h3>How the sea works now</h3>
+  <p>The waterline is a row of 14 points across the shore. Each has a position and a speed, and 240 times a second each one feels a few forces:</p>
+  <div class="cards">
+    <div class="card"><div class="t">Gravity on the slope</div><p>Pulls the water back down the beach, harder the further up it is, so small laps are gentle and full washes come back fast.</p></div>
+    <div class="card"><div class="t">The sea beyond the line</div><p>Water rushing back runs into the incoming sea and is braked hard. Then the sea refills slowly, like a weak spring.</p></div>
+    <div class="card"><div class="t">Neighbours</div><p>Each point pulls on the ones beside it, so the edge stays smooth and a push spreads along the shore.</p></div>
+    <div class="card"><div class="t">Waves are pushes</div><p>Smooth force pulses at irregular times and strengths. A full wash is one big push, sized to carry past the bottom of the screen.</p></div>
+    <div class="card"><div class="t">Your finger</div><p>A stiff spring toward where you've pulled, strongest right under it, so the water bulges there and keeps sloshing.</p></div>
+    <div class="card mint"><div class="t">Smooth by construction</div><p>Only forces change, so speeds can't jump. Momentum is what carries the backwash off the top of the screen before the sea slowly refills.</p></div>
+  </div>
+  <div class="code"><div class="file">src/engine/wave.js · restoring()</div><pre><code class="js">export function restoring(y, v, k) {
+  // up the beach: the slope pulls it back (more the further up); past the line: the sea refills
+  const spring = y > 0 ? G0 * smooth01(y / 4) + WB * WB * y : WS * WS * y
+  // braking blends in past the resting line: none on the sand, full 60 pt beyond it
+  const sea = 1 - smooth01((y + 60) / 80)
+  const drag = CB + ((v < 0 ? CS : CI) - CB) * sea
+  return -spring * k * k - drag * k * v
+}</code></pre></div>
+
+  <div class="demo split" id="demo-sea" data-real>
+    <div class="stage">
+      <div class="view" style="aspect-ratio: 340 / 520"><canvas class="gl" aria-label="The app's sea: pull it down from the top"></canvas><canvas class="ov" aria-hidden="true"></canvas></div>
+      <div class="controls">
+        <div class="bar"><button class="btn" data-act="wave">Send a wave</button><button class="btn" data-act="wash">Full wash</button><button class="btn" data-act="calm">Calm</button></div>
+        <div class="bar"><button class="tog on" data-act="points">Show points</button><button class="tog on" data-act="momentum">Momentum</button></div>
+        <div class="sliders"><div class="ctl"><div class="lab">Slope pull <b data-v="wb"></b></div><input type="range" min="0.4" max="2.5" step="0.01" value="1.28" data-u="wb" /></div>
+        <div class="ctl"><div class="lab">Sea braking <b data-v="cs"></b></div><input type="range" min="0.3" max="10" step="0.1" value="4.2" data-u="cs" /></div>
+        <div class="ctl"><div class="lab">Refill <b data-v="ws"></b></div><input type="range" min="0.2" max="2" step="0.01" value="0.72" data-u="ws" /></div></div>
+        <div class="readout" data-readout></div>
+      </div>
+    </div>
+  </div>
+  <div class="cap"><div class="t">Experiment 5 · The real sea, with its 14 points showing</div><p>The app's sea and shader, with the waterline's 14 points drawn on top. Draw something, then press <b>Full wash</b>: the water flows past the bottom, swings back past the line and off the top, then slowly washes back in. Turn <b>Momentum</b> off and try again. Now it's critically damped, so it slides back to the line and stops there, which is what you called out. Drag down from the top of the beach to pull the sea yourself.</p></div>
+
+  <div style="margin-top:34px"><div class="asset"><img src="img/wash-momentum.jpg" alt="Twelve frames of a full wash" /></div><div class="cap"><div class="t">A full wash, frame by frame</div><p>It flows over the drawing and past the bottom (0.3–1.5 s), swings back (2 s), is fully off the top (2.6–4.6 s), and the sea returns to its line (5.6–7.6 s).</p></div></div>
+  <div style="margin-top:34px"><div class="asset"><img src="img/hold.jpg" alt="Four frames of the pulled sea bulging under a finger" /></div><div class="cap"><div class="t">Held, it stays alive</div><p>Four frames half a second apart, with a finger holding the sea at the left. It bulges under the finger and keeps sloshing, where before it sat static.</p></div></div>
+
+  <div class="rows">
+    <div class="row-card"><div class="t">Animate forces, not positions</div><p>If something should feel physical, animate what pushes it, not where it is. Springs, gravity and drag give you smooth motion, overshoot and settling for free, while scripted curves will jerk somewhere eventually. The same is true of sheets, cards and anything else you drag in a UI.</p></div>
+    <div class="row-card"><div class="t">Measure motion, don't eyeball it</div><p>"Jerky" is hard to fix by looking. Reading the edge every frame and measuring how much its speed changed between frames turned a feeling into a number, and showed exactly when the jumps happened. The same instrument later reported a jump that wasn't real, because the edge was clamped at the top of the screen. Check your instruments too.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="extras">
+  <div class="eyebrow">The Extras</div>
+  <h2>A stick, a fizz and a photo</h2>
+  <div class="cards two">
+    <div><div class="asset" style="padding:24px 0 0"><img src="img/stick.jpg" alt="The stick held, drawing" style="max-height:440px" /></div></div>
+    <div>
+      <p><b>The stick is plain JS plus a GPU drawing.</b> <code>stick.js</code> tracks its pose, the spring that lifts it, the towing when you drag it, and the floating when a wash takes it, all unit-tested without a GPU. The shader only draws it: a capsule (a line segment with a radius), lit like a cylinder and wrapped in wood grain.</p>
+      <p><b>Its shadow is exact.</b> For each bit of sand, the shader checks whether the ray toward the sun passes within the stick's radius. That's the closest distance between two lines in 3D, so the held stick's long shadow starts right at the tip.</p>
+      <p><b>The pencil grip.</b> Held, the tip sits 62 pt up and to the left of your finger so the finger doesn't hide the line: a UX decision dressed up as realism.</p>
+    </div>
+  </div>
+  <div class="cards two" style="margin-top:22px">
+    <div class="card"><div class="t">A fizz made of taps</div><p>expo-haptics only plays single taps, never a continuous buzz. So the fizz is a random train of the lightest ticks, never closer than 18 ms. The water haptics read the sea every frame: ticks as you pull, a click at the point of no return, a thump, a thinning rush, and fizz on the backwash.</p></div>
+    <div class="card"><div class="t">A photo without the buttons</div><p>The frame is rendered into an offscreen texture first, and expo-gl reads that texture straight into a JPEG. The buttons are separate views layered on top, so they were never in it. One gotcha: the rows had to be flipped.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="details">
+  <div class="eyebrow">Gotchas</div>
+  <h2>What only the phone could teach</h2>
+  <p>On your phone, every wave left dark spots, and each wave made them darker. In the browser there was nothing. The cause was <code>smoothstep(b, a, x)</code> with its edges reversed, a common shortcut for a falling ramp. The GLSL spec says the result is <b>undefined</b>. Browsers happen to draw the mirrored ramp; your iPhone's GPU returned garbage, and the garbage fed back into the foam memory with every wave.</p>
+  <div class="asset">
+    <div class="svgfig">
+      <svg viewBox="0 0 360 200" width="100%" role="img" aria-label="smoothstep curves">
+        <rect x="0" y="0" width="360" height="200" rx="14" fill="#fff" />
+        <line x1="36" y1="164" x2="336" y2="164" stroke="#d6d6d6" />
+        <line x1="36" y1="28" x2="36" y2="164" stroke="#d6d6d6" />
+        <path id="ss-up" fill="none" stroke="#000" stroke-width="2.5" />
+        <path id="ss-down" fill="none" stroke="#9a7cff" stroke-width="2.5" stroke-dasharray="6 5" />
+        <text x="50" y="22" font-size="11.5" font-family="Geist Mono, monospace" fill="#000">smoothstep(0.2, 0.8, x) defined</text>
+        <text x="50" y="188" font-size="11.5" font-family="Geist Mono, monospace" fill="#7a5ce0">smoothstep(0.8, 0.2, x) undefined</text>
+      </svg>
+      <p>The dashed curve is what a browser draws for the reversed version, but nothing promises it, and an A19 GPU disagreed. The fix is a <code>smoothfall()</code> helper, plus an automated check that fails the tests if a reversed smoothstep ever comes back. "Works on my machine" includes "works on my GPU".</p>
+    </div>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="t">mediump means 16-bit</div><p>On Apple GPUs, lower precision really is 16-bit, while desktops quietly use 32. So everything here is pinned to <code>highp</code>.</p></div>
+    <div class="card"><div class="t">A missing uniform overwrites another</div><p>In expo-gl, an unused uniform's location becomes location 0, some other uniform. The engine only sets the uniforms it found.</p></div>
+    <div class="card"><div class="t">Frames can pile up</div><p>On the phone, GPU work can queue without limit and latency grows. A blocking flush at the start of each frame acts as back-pressure.</p></div>
+    <div class="card"><div class="t">The simulator has no GPU</div><p>The iOS Simulator renders on the CPU: 20–50 s per frame for this shader. Test there at 25% resolution; the phone is the real test.</p></div>
+    <div class="card"><div class="t">A one-character bug</div><p>expo-gl's snapshot code uses <code>a || b</code> in C, which returns 1, not one of the values. So we snapshot our own render target instead.</p></div>
+    <div class="card"><div class="t">Not every pattern is a bug</div><p>The diagonal bands were your ripples, not shadows. Toggle one thing at a time before fixing anything.</p></div>
+  </div>
+  <div class="cards two" style="margin-top:22px">
+    <div><div class="asset"><img src="img/shadow-line.jpg" alt="The old dark wet band in front of the water's edge" /></div><div class="cap"><div class="t">Perception beats physics</div><p>Round 2: "the wet sand in front of it makes it look too much like a shadow". The dark wet line was physically motivated but read as a shadow, so it went.</p></div></div>
+    <div><div class="asset"><img src="img/day-one.jpg" alt="The first version of the app" style="max-height:440px" /></div><div class="cap"><div class="t">Day one</div><p>The first render: the same pipeline, much wetter and darker. Every round after this was taste, tuning and physics.</p></div></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="stack">
+  <div class="eyebrow">The Stack</div>
+  <h2>What's actually doing the work</h2>
+  <div class="table">
+    <table>
+      <tr><th>Layer</th><th>Technology</th><th>What it does here</th></tr>
+      <tr><td>App shell</td><td>Expo SDK 58 · React Native 0.88 · React 19.3</td><td>One codebase for the browser and Expo Go</td></tr>
+      <tr><td>GPU</td><td>expo-gl, the WebGL2 API</td><td>OpenGL ES 3.0 on iPhone (Apple's, on Metal), WebGL2 in the browser</td></tr>
+      <tr><td>Shaders</td><td>GLSL ES 3.00, ~1,200 lines</td><td>Stamp, collapse, bake, sim, derive, render, present</td></tr>
+      <tr><td>Simulation</td><td>Plain JavaScript</td><td>The sea, strokes and pressure, the stick, the gesture router</td></tr>
+      <tr><td>Gestures</td><td>react-native-gesture-handler 3</td><td>Raw touches into a tested router: draw, pull, two-finger wash, stick</td></tr>
+      <tr><td>Haptics</td><td>expo-haptics</td><td>iOS impact and selection feedback: the fizz, ratchet and thump</td></tr>
+      <tr><td>Motion</td><td>expo-sensors</td><td>Tilt moves the virtual camera, so glints move</td></tr>
+      <tr><td>Photos</td><td>expo-gl snapshot + expo-media-library</td><td>Save to Photos with add-only permission</td></tr>
+      <tr><td>Testing</td><td>node:test + a shader lint</td><td>46 tests for the sea, gestures, strokes, stick, haptics and shader rules</td></tr>
+      <tr><td>Seeing</td><td>puppeteer + Chrome's software GPU</td><td>Headless screenshots, slow-motion films, edge traces, height-map readback</td></tr>
+    </table>
+  </div>
+  <div class="cards two">
+    <div><div class="asset" style="padding:24px 0 0"><img src="img/panel.jpg" alt="The tuning panel" style="max-height:440px" /></div><div class="cap"><div class="t">The tuning panel</div><p>Every number behind the look, live on the phone.</p></div></div>
+    <div><div class="asset" style="padding:24px 0 0"><img src="img/simulator.jpg" alt="The app in the iOS Simulator" style="max-height:440px" /></div><div class="cap"><div class="t">The native path</div><p>The iOS Simulator, mid-wash: the same shaders through OpenGL ES.</p></div></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="prompting">
+  <div class="eyebrow">Your Prompting</div>
+  <h2>What you did right</h2>
+  <p>The result is good because the feedback was good. These are your own messages, and what each one made possible.</p>
+  <div class="asset mood">
+    <figure><img src="../../.context/attachments/RauCnW/image.jpg" alt="A sun drawn in sand" /></figure>
+    <figure><img src="../../.context/attachments/C9gPBH/image.png" alt="Black and white ripple macro" /></figure>
+    <figure><img src="../../.context/attachments/t7Dc4n/image.png" alt="Dry golden ripples" /></figure>
+    <figure><img src="../../.context/attachments/9r5gJz/image.png" alt="Lacy swash foam" /></figure>
+    <figure><img src="../../.context/attachments/B7ViyX/image.png" alt="Top-down foam rim" /></figure>
+  </div>
+  <div class="cap"><div class="t">You started with pictures</div><p>Five photos did more than five paragraphs could, giving targets for colour, grain, ripple and foam, and something to hold every screenshot against. They're linked from <code>.context</code>, so they only show on your Mac and never go into the repo.</p></div>
+
+  <div class="thread">
+    <div class="msg"><div class="bubble">Every time a wave comes on, it becomes like a dark mark in the sand. I wanted it to reset into a beautiful sandy ground.</div><div class="why"><div class="tag">Describing the feeling you wanted</div><p>Not "fix the wet shader" but the result you wanted. That left room to change the cause (the drying time, the wet line) instead of patching a symptom.</p></div></div>
+    <div class="msg"><div class="bubble">When the waves come they leave dark spots that keep compounding when the wave flows over it again.</div><div class="why"><div class="tag">Reporting behaviour over time</div><p>"Compounding" was the clue. Anything that gets worse with every wave is accumulating state, not a lighting mistake, and that led straight to the undefined smoothstep.</p></div></div>
+    <div class="msg"><div class="bubble">It should be a hard reset back to what it was before.</div><div class="why"><div class="tag">Naming the principle</div><p>One sentence deleted an entire erosion simulation. You said what you value, predictability over simulated realism, and it guided every later call.</p></div></div>
+    <div class="msg"><div class="bubble">recede and extend, recede and extend, going in front of the going, down and up</div><div class="why"><div class="tag">Describing motion with rhythm</div><p>Motion is the hardest thing to put into words, and rhythm words carry it. This became continuous, overlapping laps.</p></div></div>
+    <div class="msg"><div class="bubble">It should use that same momentum and go off the screen and then slowly come back in, like washing in and out.</div><div class="why"><div class="tag">Pushing back on physics, plainly</div><p>That wasn't a tweak, it was a description of the right model. It's what finally replaced the architecture instead of a fourth round of tuning.</p></div></div>
+    <div class="msg"><div class="bubble">Actually no, let's not do that for now. Just let's fix the wave.</div><div class="why"><div class="tag">Scoping</div><p>Saying no to the shell kept the round on the thing that mattered most.</p></div></div>
+  </div>
+
+  <h3>To get even more out of it</h3>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>1.</i>Send motion references</div><p>A five-second video of real waves, or of an app you like, beats any description of movement. Words for motion are ambiguous; video isn't.</p></div>
+    <div class="row-card"><div class="t"><i>2.</i>Ask "how will you know it's right?"</div><p>Asking how something will be measured gets the instruments built early. The edge trace should have existed in round 5, not round 9.</p></div>
+    <div class="row-card"><div class="t"><i>3.</i>Rank what matters</div><p>"Smoothness over realism" or "60 fps is non-negotiable" settles trade-offs before they're made the wrong way.</p></div>
+    <div class="row-card"><div class="t"><i>4.</i>Call the pattern after three misses</div><p>When something fails three rounds running, ask whether the approach is wrong. That question would have brought round 10 forward.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="lessons">
+  <div class="eyebrow">Lessons</div>
+  <h2>Patterns worth reusing</h2>
+  <div class="cards">
+    <div class="card"><div class="t">The GPU can remember</div><p>State in a texture, plus a pass that updates it, turns shaders into simulations. Paint, snow, fog, ink and sand all work this way.</p></div>
+    <div class="card"><div class="t">Height plus light is cheap 3D</div><p>Most "3D-looking" 2D surfaces are a height map lit from one side. You don't need a 3D engine to get depth.</p></div>
+    <div class="card"><div class="t">Invent detail, don't store it</div><p>Noise, Voronoi and hashes give endless, stable detail. Fade it with pixel size so it never shimmers.</p></div>
+    <div class="card"><div class="t">Forces, not positions</div><p>For anything that should feel physical, use springs, gravity and drag. Every snapped value is a jerk someone will feel.</p></div>
+    <div class="card"><div class="t">Keep the logic pure</div><p>The sea, strokes, gestures, haptics and stick are plain JS, with 46 fast tests. Rendering is the thin layer on top.</p></div>
+    <div class="card"><div class="t">The device is the truth</div><p>Precision, undefined behaviour and speed differ on the phone, so make checking there cheap: dev links, readable logs, a send-frame button.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="applications">
+  <div class="eyebrow">Applications</div>
+  <h2>Same blocks, other experiences</h2>
+  <p>A memory texture, a sim pass, a lighting pass, forces and haptics recombine into many other experiences.</p>
+  <div class="cards">
+    <div class="card"><div class="t">Fog on a mirror</div><p>Wipe it with a finger and it slowly fogs back, with refraction and droplets.</p></div>
+    <div class="card"><div class="t">Scratch-off reveal</div><p>Foil grain and glints over a hidden layer, with haptic grit as you scratch.</p></div>
+    <div class="card"><div class="t">Watercolour and ink</div><p>Pigment diffuses and dries with darker edges, the way real watercolour does.</p></div>
+    <div class="card"><div class="t">A zen garden</div><p>A rake is a brush with four tines; stones are height stamps the sand settles around.</p></div>
+    <div class="card"><div class="t">Liquid that sloshes</div><p>The sea's 14 points, driven by the phone's tilt instead of waves: a glass of water you can slosh.</p></div>
+    <div class="card"><div class="t">Terrain from data</div><p>Draw a year of spending as a height map, light it low, and the peaks read instantly.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="design">
+  <div class="eyebrow">Product Design</div>
+  <h2>Where it meets the product</h2>
+  <p>The craft here isn't really graphics; it's how an interaction feels. That carries over to ordinary product surfaces.</p>
+  <div class="cards two">
+    <div class="card mint"><div class="t">Clearing as a ritual</div><p>"Wash it away" says <i>reset</i> or <i>done</i> more satisfyingly than a trash icon: inbox zero, a finished checklist, a month closed.</p></div>
+    <div class="card mint"><div class="t">A felt point of no return</div><p>The pull ratchet plus a click at the commit point suits any irreversible action. "Pull to confirm a transfer" can tell your thumb you've committed, not just your eyes.</p></div>
+    <div class="card mint"><div class="t">Empty states with a pulse</div><p>Idle waves give a screen life without demanding attention: a calmer alternative to spinners and skeletons.</p></div>
+    <div class="card mint"><div class="t">Haptics that match motion</div><p>When the vibration follows what the eye sees, UI feels made of something. Design for it in onboarding and celebrations.</p></div>
+    <div class="card mint"><div class="t">Impermanence as a feature</div><p>Things that wash away lower the stakes: a worry journal ("write it, let the sea take it"), ephemeral notes, quick sketches.</p></div>
+    <div class="card mint"><div class="t">Tuning as the hand-off</div><p>Sliders, presets and logged values let a designer tune feel on the device, and the numbers become the spec.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="native">
+  <div class="eyebrow">Going Native</div>
+  <h2>Taking it to native iOS</h2>
+  <p>The ideas are portable; only the tools change. Here are the options, from fastest to most native.</p>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>1.</i>Expo and expo-gl, what we used</div><p>It's the fastest loop: the browser and the phone share code, and there's no dev build. The limits are that OpenGL ES has been deprecated on iOS since 2018 (it still works, translated onto Metal), rendering runs on the JS thread, and haptics are taps only. For prototypes it's a great trade.</p></div>
+    <div class="row-card"><div class="t"><i>2.</i>SwiftUI shader effects (iOS 17+)</div><p><code>.colorEffect</code>, <code>.distortionEffect</code> and <code>.layerEffect</code> run a Metal shader on any view. They're perfect for stateless effects: a glint across a card, a ripple from a tap, a wet sheen.</p></div>
+    <div class="row-card"><div class="t"><i>3.</i>MetalKit for effects with memory</div><p>For memory like the sand's, use an <code>MTKView</code> with two <code>rgba16Float</code> textures you ping-pong between, the same pipeline as here. Compute shaders make the sim pass even simpler.</p></div>
+  </div>
+  <div class="code"><div class="file">Shaders.metal</div><pre><code class="swift">#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+// a band of light sweeping across whatever view it's applied to
+[[ stitchable ]] half4 sheen(float2 position, half4 color, float2 size, float t) {
+  float x = position.x / size.x - fract(t * 0.3) * 1.6 + 0.3;
+  float band = 1.0 - smoothstep(0.0, 0.12, abs(x));   // Metal has smoothstep too, same rules
+  return color + half4(half3(0.35 * band) * color.a, 0.0);
+}</code></pre></div>
+  <div class="code"><div class="file">ContentView.swift</div><pre><code class="swift">TimelineView(.animation) { timeline in
+  let t = timeline.date.timeIntervalSinceReferenceDate
+  CardView()
+    .colorEffect(ShaderLibrary.sheen(.float2(CGSize(width: 340, height: 210)), .float(t)))
+}</code></pre></div>
+  <div class="table">
+    <table>
+      <tr><th>GLSL (here)</th><th>Metal</th><th>Watch out for</th></tr>
+      <tr><td><code>vec2 / vec3 / vec4</code></td><td><code>float2 / float3 / float4</code></td><td><code>half</code> is 16-bit: the same trap as mediump</td></tr>
+      <tr><td><code>texture(tex, uv)</code></td><td><code>tex.sample(s, uv)</code></td><td>Samplers are explicit objects</td></tr>
+      <tr><td><code>uniform float u_x;</code></td><td>A struct in a constant buffer</td><td>Keep the memory layout aligned</td></tr>
+      <tr><td><code>gl_FragCoord</code></td><td><code>[[position]]</code></td><td>Metal's y runs top-down, GL's bottom-up</td></tr>
+      <tr><td><code>mod(x, y)</code></td><td><code>fmod(x, y)</code></td><td>They differ for negative numbers</td></tr>
+    </table>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="t">Core Haptics</div><p><code>CHHapticEngine</code> plays continuous haptics whose intensity and sharpness you can change live, so the fizz could follow the water exactly.</p></div>
+    <div class="card"><div class="t">CoreMotion</div><p>Device motion for tilt glints, sloshing liquid and parallax, faster and with less lag than from JS.</p></div>
+    <div class="card"><div class="t">An Expo dev build</div><p>The middle path: keep React Native for the UI and write the heavy bits (a Metal view, Core Haptics) as a small native module.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="reflection">
+  <div class="eyebrow">Reflection</div>
+  <h2>What I would do differently</h2>
+  <div class="rows">
+    <div class="row-card"><div class="t"><i>1.</i>Build the instruments in round one</div><p>Screenshots caught looks; only measurement caught motion. A frame-by-frame edge trace from the start would have exposed the jerks three rounds earlier.</p></div>
+    <div class="row-card"><div class="t"><i>2.</i>Choose a physical model for motion up front</div><p>Scripted curves felt fine in stills and wrong in motion. For anything you drag or that settles, start with forces.</p></div>
+    <div class="row-card"><div class="t"><i>3.</i>Test the phone's GPU rules first</div><p>Precision and undefined behaviour broke only on the iPhone. A tiny "does this GPU agree?" test on day one is cheaper than a week of phone-only bugs.</p></div>
+  </div>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="glossary">
+  <div class="eyebrow">Glossary</div>
+  <h2>The words, in plain English</h2>
+  <dl class="gloss">
+    <dt>Shader</dt><dd>A small program the GPU runs in parallel, once per vertex or per pixel.</dd>
+    <dt>Fragment shader</dt><dd>The per-pixel kind: its inputs go in, a colour comes out.</dd>
+    <dt>Uniform</dt><dd>A value set from JavaScript for one draw, the same for every pixel.</dd>
+    <dt>Texture</dt><dd>An image on the GPU. It can hold any numbers; here, heights and wetness.</dd>
+    <dt>Render target</dt><dd>A texture you draw into instead of the screen.</dd>
+    <dt>Pass</dt><dd>One shader drawing over a target. A frame is a chain of passes.</dd>
+    <dt>Ping-pong</dt><dd>Two copies of a texture: read one, write the other, swap. It gives the GPU memory.</dd>
+    <dt>Height map</dt><dd>A texture where each value is a height.</dd>
+    <dt>Normal</dt><dd>The direction a surface faces, worked out from the slopes.</dd>
+    <dt>Lambert</dt><dd>Matte lighting: brightness from the angle between the surface and the light.</dd>
+    <dt>Fresnel</dt><dd>Reflection getting stronger at grazing angles.</dd>
+    <dt>Ambient occlusion</dt><dd>Darkening where a surface sees less sky, like creases and grooves.</dd>
+    <dt>Noise</dt><dd>Smooth random-looking variation that's the same every time for the same input.</dd>
+    <dt>Voronoi</dt><dd>Cells around scattered points: grains, pebbles, bubbles.</dd>
+    <dt>Hash</dt><dd>A function that scrambles a number into a random-looking one, repeatably.</dd>
+    <dt>smoothstep</dt><dd>A soft ramp between two edges, which must go from low to high.</dd>
+    <dt>Undefined behaviour</dt><dd>Anything the spec doesn't define: it can work in one place and fail in another.</dd>
+    <dt>Spring and damper</dt><dd>A force toward a target and a force against speed. Together they make smooth, settling motion.</dd>
+    <dt>Catmull-Rom</dt><dd>A smooth curve through every control point; it draws the sea's edge.</dd>
+  </dl>
+</section>
+
+<!-- ======================================================================================== -->
+<section id="more">
+  <div class="eyebrow">Keep Learning</div>
+  <h2>Where to go next</h2>
+  <div class="rows">
+    <div class="row-card"><div class="t"><a href="https://thebookofshaders.com">The Book of Shaders</a></div><p>The gentlest introduction to fragment shaders, with live editors on every page.</p></div>
+    <div class="row-card"><div class="t"><a href="https://www.shadertoy.com">Shadertoy</a></div><p>Thousands of shaders with source. Pick one you like and read it line by line.</p></div>
+    <div class="row-card"><div class="t"><a href="https://iquilezles.org/articles/">Inigo Quilez's articles</a></div><p>Noise, Voronoi, distance functions and lighting, from the person who popularised most of these tricks.</p></div>
+    <div class="row-card"><div class="t"><a href="https://learnopengl.com">LearnOpenGL</a></div><p>Framebuffers, lighting and normal mapping, step by step. The ideas map one-to-one onto WebGL2.</p></div>
+    <div class="row-card"><div class="t"><a href="https://natureofcode.com">The Nature of Code</a></div><p>Forces, springs and particles, for motion that feels physical.</p></div>
+  </div>
+  <h3>Reading this project's code</h3>
+  <p>In order: <code>src/config.js</code> (every number), <code>src/engine/wave.js</code> (the sea), <code>shaders/common.glsl.js</code> (hash, noise, Voronoi), <code>shaders/passes.glsl.js</code> (stamp, sim, derive), <code>shaders/render.glsl.js</code> (the look; start with <code>shadeSand()</code>), then <code>SandEngine.js</code>.</p>
+  <p>A first exercise: in <code>render.glsl.js</code>, find <code>mix(1.0, 0.52, wet)</code>, which sets how much darker wet sand gets. Change 0.52 to 0.2, save, and watch your phone update. Then put it back. Small, reversible experiments like that are how shader intuition gets built.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="box">
+    <div><h2>Go play with it</h2><p>Open the real thing with <code>cd sand-drawing</code> then <code>npx expo start</code>, and press <code>w</code> for the browser or scan the code with your iPhone.</p></div>
+    <div><p>Written for David, November 2026, alongside the Sand Drawing prototype. Experiment 1 is a teaching shader in <code>learn/demos.js</code>. The others load the app's engine from <code>src/engine/</code> through <code>learn/real.js</code>, which is why the page needs <code>npm run learn</code>.</p></div>
+  </div>
+</footer>
+
+<div class="scrim" aria-hidden="true">
+  <div class="scrim__blur scrim__blur--1"></div>
+  <div class="scrim__blur scrim__blur--2"></div>
+  <div class="scrim__blur scrim__blur--3"></div>
+  <div class="scrim__blur scrim__blur--4"></div>
+</div>
+<nav class="island-root" aria-label="Page">
+  <div class="island" data-open="false" data-mini="false">
+    <div class="island__bg" aria-hidden="true"></div>
+    <div class="island-bar">
+      <div class="island-bar__row">
+        <div class="island-track" role="group" aria-label="Reading progress" data-scrub="true">
+          <span class="island-track__tip" data-show="false" aria-hidden="true"></span>
+        </div>
+        <button type="button" class="island-icon island-expand" aria-label="Sections" aria-expanded="false" aria-controls="island-menu">
+          <svg class="island-glyph" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8.5 17 2.1 2.1a2 2 0 0 0 2.8 0l2.1-2.1M8.5 7l2.1-2.1a2 2 0 0 1 2.8 0L15.5 7"></path></svg>
+        </button>
+      </div>
+    </div>
+    <div class="island-panel" id="island-menu">
+      <div class="island-list"></div>
+    </div>
+  </div>
+</nav>
+
+<script src="demos.js"></script>
+<script type="module" src="real.js"></script>
+</body>
+</html>
