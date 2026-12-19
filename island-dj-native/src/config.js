@@ -1,3 +1,9 @@
+// One hold length for the whole app: holding the island opens it, holding a
+// cover in the album grid zooms in and plays it.
+export const HOLD_MS = 300
+// How far a finger can drift and still count as holding (pt). Beyond it, it's a drag.
+export const HOLD_SLOP = 14
+
 // Tuned shader/grid params (baked from the web app's DialKit-tuned defaults).
 export const DEFAULT_PARAMS = {
   effect: 'Metaballs', // merged blobs; each blob is a centre→edge radial gradient

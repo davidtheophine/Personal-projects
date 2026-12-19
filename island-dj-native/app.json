@@ -1,8 +1,11 @@
 {
   "expo": {
-    "name": "island-dj-native",
+    "name": "Island DJ",
     "slug": "island-dj-native",
     "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,10 +18,29 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-image",
+      "expo-audio"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "06676aae-2a2e-4e88-ac36-5613393afeeb"
+      }
+    },
+    "owner": "davidtheophine",
+    "updates": {
+      "url": "https://u.expo.dev/06676aae-2a2e-4e88-ac36-5613393afeeb"
     }
   }
 }

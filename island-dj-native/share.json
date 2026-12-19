@@ -1,0 +1,14 @@
+{
+  "name": "Island DJ",
+  "tagline": "Steer the DJ from Dynamic Island",
+  "description": "A home screen with a song in the Dynamic Island. Tap or hold it to open the player, then the grid button to steer the DJ: drag through album covers and hold one to hear a 30-second preview, or switch the bottom panel to Genre and drag across a map of genres. Tap outside the island to close it.",
+  "needs": [],
+  "webUrl": null,
+  "sdk": 58,
+  "runtimeVersion": "exposdk:58.0.0",
+  "channel": "preview",
+  "projectId": "06676aae-2a2e-4e88-ac36-5613393afeeb",
+  "expoGoUrl": "exp://u.expo.dev/06676aae-2a2e-4e88-ac36-5613393afeeb?runtime-version=exposdk%3A58.0.0&channel-name=preview",
+  "qr": "https://qr.expo.dev/eas-update?projectId=06676aae-2a2e-4e88-ac36-5613393afeeb&runtimeVersion=exposdk%3A58.0.0&channel=preview",
+  "publishedAt": "2026-11-27T02:04:13.102Z"
+}
