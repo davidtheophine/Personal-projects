@@ -1,0 +1,727 @@
+/* The photograph's moment (PhotoFlash.jsx) and the Gallery (Gallery.jsx). Every colour is one of
+   site.css's tokens: the body's grey, the screen's black, the words cut into the body. */
+
+/* --- the moment -------------------------------------------------------------------------------- */
+.pf-flash {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+.pf-note {
+  position: absolute;
+  left: 50%;
+  top: 18px;
+  z-index: 4;
+  width: max-content;
+  max-width: calc(100% - 40px);
+  margin: 0;
+  transform: translateX(-50%);
+  color: var(--on-screen);
+  font-size: 14px;
+  line-height: 1.35;
+  text-align: center;
+  text-wrap: balance;
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.9),
+    0 0 12px rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+}
+.pf-layer {
+  position: fixed;
+  z-index: 40;
+  pointer-events: none;
+}
+.pf-clip {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--screen);
+  will-change: transform;
+}
+.pf-picture {
+  position: absolute;
+  display: block;
+}
+.pf-main {
+  position: fixed;
+  z-index: 41;
+  background: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* the newest photograph on the Gallery key's face */
+.gallery-thumb {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--screen);
+  box-shadow:
+    inset 0 0 0 0.5px rgba(0, 0, 0, 0.35),
+    0 1px 0 var(--lip);
+}
+.gallery-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- the Gallery: a sheet of the body's grey over the page ---------------------------------------- */
+.gl {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  color: var(--ink);
+  outline: none;
+}
+/* while it grows or closes, the panel lifts off the page a little */
+.gl[data-moving] {
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.12)) drop-shadow(0 8px 22px rgba(0, 0, 0, 0.12));
+}
+.gl-panel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--body);
+}
+.gl-body {
+  --gl-w: min(1180px, calc(100vw - 48px));
+  position: relative;
+  height: 100%;
+  width: var(--gl-w);
+  margin: 0 auto;
+  padding-top: max(8px, env(safe-area-inset-top));
+  display: flex;
+  flex-direction: column;
+}
+.gl-bar {
+  flex: none;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.gl-title {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  min-width: 0;
+}
+.gl-title h2 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  color: var(--print-strong);
+  text-shadow: 0 1px 0 var(--lip);
+}
+.gl-kept {
+  font-size: 13px;
+  color: var(--print);
+}
+.gl-back svg path {
+  stroke-width: 1.6;
+}
+.gl .small-key:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.gl-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px 0 calc(56px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  scrollbar-width: thin;
+}
+
+/* the treatments: a strip of the newest photograph in each */
+.gl-treats {
+  flex: none;
+  margin-bottom: 22px;
+}
+.gl-strip {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.gl-treat {
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  color: var(--print);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.gl-treat-pic {
+  position: relative;
+  display: block;
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--screen);
+  box-shadow:
+    0 0 0 0.5px rgba(0, 0, 0, 0.18),
+    0 1px 0 var(--lip);
+  transition:
+    box-shadow 160ms ease,
+    transform 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+.gl-treat:active .gl-treat-pic {
+  transform: scale(0.97);
+}
+.gl-treat-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* the picked one: a ring inside its edge (nothing outside it, so no parent has to make room) */
+.gl-treat[aria-pressed='true'] {
+  color: var(--ink);
+}
+.gl-treat-pic::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  transition: box-shadow 160ms ease;
+}
+.gl-treat[aria-pressed='true'] .gl-treat-pic::after {
+  box-shadow:
+    inset 0 0 0 2px var(--ink),
+    inset 0 0 0 3.5px var(--body);
+}
+.gl-treat:focus-visible {
+  outline: none;
+}
+.gl-treat:focus-visible .gl-treat-name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* in the viewer's side: four across its width */
+.gl-strip-small {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.gl-strip-small .gl-treat {
+  min-width: 0;
+}
+.gl-strip-small .gl-treat-pic {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 8px;
+}
+.gl-strip-small .gl-treat {
+  font-size: 12px;
+}
+.gl-original {
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.gl-original:hover {
+  text-decoration-color: currentColor;
+}
+.gl-hint {
+  margin: 12px 0 0;
+  max-width: 62ch;
+  min-height: 2.8em;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+/* the contact sheet: rows of one height, each photograph its own shape, growing to fill the row; the
+   last row keeps its size */
+.gl-grid {
+  --row: 220px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 24px 16px;
+}
+.gl-grid::after {
+  content: '';
+  flex: 999 1 0;
+}
+.gl-tile {
+  display: grid;
+  gap: 8px;
+  flex: var(--a) 1 calc(var(--a) * var(--row));
+  max-width: calc(var(--a) * var(--row) * 1.45);
+  min-width: 0;
+  margin: 0;
+}
+.gl-shot-wrap {
+  position: relative;
+}
+.gl-shot {
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--a);
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--screen);
+  box-shadow:
+    0 0 0 0.5px rgba(0, 0, 0, 0.18),
+    0 1px 0 var(--lip);
+  cursor: zoom-in;
+  transition: transform 160ms cubic-bezier(0.2, 0, 0, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+.gl-shot:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.gl-shot:active {
+  transform: scale(0.985);
+}
+.gl-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Delete on a tile: on hover with a mouse, always on touch */
+.gl-tile-delete {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(18, 18, 20, 0.62);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;
+  transition:
+    opacity 140ms ease,
+    background-color 140ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.gl-shot-wrap:hover .gl-tile-delete,
+.gl-tile-delete:focus-visible {
+  opacity: 1;
+}
+.gl-tile-delete:hover {
+  background: rgba(18, 18, 20, 0.85);
+}
+.gl-tile-delete:focus-visible {
+  outline: 2px solid var(--print-strong);
+  outline-offset: 2px;
+}
+@media (hover: none) {
+  .gl-tile-delete {
+    opacity: 1;
+    width: 36px;
+    height: 36px;
+    top: 6px;
+    right: 6px;
+  }
+}
+/* a print is on paper: while it's being made, the tile is a quiet neutral, not the screen's black */
+.gl-on-ink,
+.gl-on-cyanotype {
+  background: var(--tile-art, #c9c9cc);
+}
+.gl-tile figcaption {
+  display: grid;
+  gap: 1px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.gl-tile time {
+  color: var(--ink);
+  font-weight: 500;
+}
+.gl-cap-song {
+  color: var(--ink-2);
+}
+
+.gl-empty {
+  margin: auto;
+  max-width: 30ch;
+  padding-bottom: 8vh;
+  font-size: 17px;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--ink-2);
+}
+.gl-error {
+  margin: 20px 0 0;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+/* deleted, with its Undo */
+.gl-undo {
+  position: fixed;
+  left: 50%;
+  bottom: max(24px, calc(env(safe-area-inset-bottom) + 12px));
+  z-index: 2;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 6px 6px 18px;
+  border-radius: 999px;
+  background: var(--screen);
+  color: var(--on-screen);
+  font-size: 14px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.25),
+    0 8px 24px rgba(0, 0, 0, 0.18);
+  animation: gl-rise 260ms cubic-bezier(0.2, 0, 0, 1);
+}
+.gl-undo button {
+  appearance: none;
+  margin: 0;
+  padding: 7px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--on-screen);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.gl-undo-inline {
+  position: static;
+  transform: none;
+  width: auto;
+  max-width: none;
+  flex-basis: 100%;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  box-shadow: none;
+  animation-name: gl-rise-inline;
+}
+@keyframes gl-rise-inline {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes gl-rise {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+}
+
+/* --- the viewer: the picture on a black screen, its song and keys beside it ----------------------- */
+.gl-view {
+  --pad-b: max(24px, env(safe-area-inset-bottom));
+  flex: 1;
+  min-height: 0;
+  container-type: size;
+  display: grid;
+  /* the picture as big as fits, and its words right beside it */
+  grid-template-columns: auto minmax(320px, 1fr);
+  gap: 24px;
+  padding: 10px 0 var(--pad-b);
+}
+.gl-stage {
+  position: relative;
+  min-height: 0;
+  /* the picture's own shape, as big as fits, so no stage shows round a print's paper */
+  width: min(100cqw - 344px, (100cqh - 10px - var(--pad-b)) * var(--a, 1));
+  aspect-ratio: var(--a, 1);
+  justify-self: start; /* on the back button's edge */
+  align-self: start;
+  border-radius: 22px;
+  overflow: hidden;
+  /* the photographs' own black (photo.js GROUND), so a picture narrower than the stage has no seam */
+  background: #0b0b0c;
+  display: grid;
+  place-items: center;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  box-shadow:
+    0 1px 0 var(--lip),
+    0 -0.5px 0 var(--cut);
+}
+/* the whole picture, contained and centred, at every size (a print's paper is the picture's own, so
+   the stage stays black round it) */
+.gl-big-wrap,
+.gl-big-wrap.gl-on-ink,
+.gl-big-wrap.gl-on-cyanotype {
+  position: absolute;
+  inset: 0;
+  background: none;
+}
+.gl-big {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  -webkit-user-drag: none;
+}
+.gl-arrow {
+  position: absolute;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  /* a dark chip, so it reads on the black salt and on a print's white paper alike */
+  background: rgba(14, 14, 16, 0.42);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--on-screen);
+  cursor: pointer;
+  transition:
+    opacity 160ms ease,
+    background-color 160ms ease;
+}
+.gl-arrow:hover {
+  background: rgba(14, 14, 16, 0.6);
+}
+.gl-arrow:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+.gl-newer {
+  left: 14px;
+}
+.gl-older {
+  right: 14px;
+}
+.gl-side {
+  min-width: 0;
+  max-width: 360px;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 4px;
+}
+.gl-song {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: center;
+  gap: 13px;
+  color: inherit;
+  text-decoration: none;
+}
+.gl-song-art {
+  display: block;
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--tile-art, #c9c9cc);
+}
+.gl-song-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gl-song-bare {
+  grid-template-columns: minmax(0, 1fr);
+}
+.gl-song-words {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.gl-song-title {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.gl-song-artist {
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+a.gl-song:hover .gl-song-title {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gl-when {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.gl-side-strip .gl-hint {
+  margin-top: 10px;
+}
+.gl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.gl .gl-key {
+  padding: 0 16px;
+}
+.gl .gl-delete {
+  padding: 0 16px 0 12px;
+}
+/* the gallery's keys keep their words at every width */
+.gl .small-key span {
+  display: inline;
+}
+
+/* --- narrow windows: the viewer stacked, the picture as big as fits ------------------------------ */
+@media (max-width: 900px) {
+  .gl-view {
+    grid-template-columns: minmax(0, 1fr);
+    /* (max-content: the rows never squeeze the picture when the side runs long) */
+    grid-template-rows: max-content max-content;
+    align-content: start;
+    overflow-x: hidden;
+    overflow-y: auto;
+    gap: 18px;
+  }
+  .gl-view {
+    container-type: normal;
+  }
+  .gl-stage {
+    width: min(100%, 72vh * var(--a, 1));
+    justify-self: center;
+  }
+  .gl-side {
+    max-width: none;
+    overflow: visible;
+  }
+}
+
+/* --- phones: two columns, the viewer stacked ------------------------------------------------------ */
+@media (max-width: 640px) {
+  .gl-body {
+    --gl-w: calc(100vw - 32px);
+  }
+  .gl-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+  }
+  .gl-grid::after {
+    display: none;
+  }
+  .gl-tile {
+    max-width: none;
+  }
+  /* six treatments: two rows of three */
+  .gl-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 72px);
+    gap: 12px 18px;
+  }
+  .gl-stage {
+    border-radius: 20px;
+  }
+  .gl-arrow {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gl-undo {
+    animation: none;
+  }
+}
+
+/* --- motion between the grid and the viewer ---------------------------------------------------- */
+/* a tile grows into the viewer's picture and shrinks back into its tile (Gallery.jsx show(): a view
+   transition on the one picture); the rest of the page crossfades quickly under it */
+::view-transition-group(gl-photo) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-drawer);
+}
+::view-transition-old(gl-photo),
+::view-transition-new(gl-photo) {
+  height: 100%;
+  object-fit: contain;
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-drawer);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: var(--ease-out);
+}
+.gl-big-wrap {
+  view-transition-name: gl-photo;
+}
+/* stepping in the viewer: the next picture comes in from the side it was asked from */
+.gl-big {
+  transition:
+    opacity 240ms var(--ease-out),
+    translate 300ms var(--ease-out);
+}
+@starting-style {
+  .gl-big {
+    opacity: 0;
+    translate: calc(var(--from, 0) * 6%) 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  @starting-style {
+    .gl-big {
+      translate: 0 0;
+    }
+  }
+}

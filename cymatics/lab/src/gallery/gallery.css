@@ -1,0 +1,301 @@
+/* The Gallery: the photographs as a contact sheet on the lab's ground; one opens over it. */
+.g {
+  /* the bar, the versions row under it and the words under that */
+  --g-top: 120px;
+  min-height: 100%;
+  background: var(--ground);
+}
+
+/* the bar across the top (the labs · the family of looks · how many), under it the family's versions
+   (the row kept even when it has none, so nothing moves), and under that what the control under the
+   pointer does */
+.g-top {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 3;
+  background: var(--ground);
+}
+.g-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  height: 52px;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--line);
+}
+.g-bar .x-siblings {
+  justify-self: start;
+}
+.g-looks {
+  justify-self: center;
+}
+/* a segmented row that never squeezes a word */
+.g-looks button,
+.g-versions button {
+  flex: 0 0 auto;
+  padding: 0 12px;
+  overflow: visible;
+}
+.g-sub {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  padding: 0 16px;
+}
+.g-versions button {
+  height: 24px;
+}
+.g-status {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--faint);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.g-status span:first-child:not(:only-child) {
+  color: var(--muted);
+}
+.g-line {
+  min-height: 34px;
+  margin: 0;
+  padding: 9px 24px 6px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+}
+.g-error {
+  color: #f2a7b4;
+}
+
+/* the contact sheet: rows of a level height, each photograph its own shape (a square, or a row of
+   plates side by side), growing together to fill the row; the last row keeps its size */
+.g-grid {
+  --row: 232px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 26px 18px;
+  padding: calc(var(--g-top) + 18px) 28px 56px;
+}
+.g-grid::after {
+  content: '';
+  flex: 999 1 0;
+}
+.g-tile {
+  display: grid;
+  gap: 9px;
+  flex: var(--a) 1 calc(var(--a) * var(--row));
+  min-width: 0;
+  margin: 0;
+}
+.g-shot {
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--a);
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--raised);
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
+  cursor: zoom-in;
+  transition:
+    outline-color 140ms ease,
+    transform 160ms var(--ease-out);
+}
+.g-shot:hover {
+  outline-color: rgba(255, 255, 255, 0.22);
+}
+.g-shot:active {
+  transform: scale(0.99);
+}
+.g-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* while a print is being made, the tile is its paper */
+.g-shot.look-salt,
+.g-shot.look-sand,
+.g-shot.look-looks {
+  background: var(--ground);
+}
+.g-shot.look-ink {
+  background: #f4f3ef;
+}
+.g-shot.look-cyanotype {
+  background: #183a68;
+}
+.g-shot.look-engraving {
+  background: #f4f3ef;
+}
+.g-shot.look-mercury,
+.g-shot.look-foil,
+.g-shot.look-caustics {
+  background: #050506;
+}
+.g-tile figcaption {
+  display: grid;
+  gap: 2px;
+  padding: 0 2px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.g-tile figcaption span {
+  color: var(--text);
+  text-wrap: pretty;
+}
+.g-tile figcaption time,
+.g-name time {
+  color: var(--faint);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.g-empty {
+  flex: 1 1 100%;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 16vh 24px 0;
+  text-align: center;
+}
+.g-empty p {
+  max-width: 440px;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.g-empty p:first-child {
+  color: var(--text);
+  font-size: 15px;
+}
+.g-empty a {
+  color: var(--text);
+}
+
+/* one photograph, as big as the room allows, over the sheet */
+.g-view {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  background: var(--ground);
+}
+.g-stage {
+  position: absolute;
+  inset: calc(var(--g-top) + 12px) 88px 88px;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+.g-big {
+  display: block;
+  width: min(100cqw, 100cqh * var(--a));
+  height: auto;
+  aspect-ratio: var(--a);
+  border-radius: 6px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  user-select: none;
+}
+.g-arrow {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  padding: 0;
+  border: 0;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    opacity 140ms ease;
+}
+.g-arrow:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.g-arrow:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+.g-newer {
+  left: 22px;
+}
+.g-older {
+  right: 22px;
+}
+.g-foot {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 88px;
+  padding: 0 28px;
+}
+.g-name {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.g-name span {
+  color: var(--text);
+  text-wrap: pretty;
+}
+.g-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .g-shot,
+  .g-arrow {
+    transition: none;
+  }
+}
+.g-status .x-button {
+  color: var(--text);
+}
+
+/* a narrow window: the families get a row of their own under the labs */
+@media (max-width: 1320px) {
+  .g {
+    --g-top: 158px;
+  }
+  .g-bar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'labs status'
+      'looks looks';
+    row-gap: 10px;
+    height: auto;
+    padding: 10px 16px;
+  }
+  .g-bar .x-siblings {
+    grid-area: labs;
+  }
+  .g-looks {
+    grid-area: looks;
+  }
+  .g-status {
+    grid-area: status;
+  }
+}

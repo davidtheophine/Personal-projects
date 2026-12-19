@@ -1,0 +1,294 @@
+/* The Writer: the machine on its felt fills the screen; a small dark dock floats at its foot (as the
+   Wall's), its words light on the felt. The one colour is the record light's red. */
+.writer {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #121212; /* about the felt, so the page meets the canvas while it fades in */
+}
+.writer-canvas {
+  position: absolute;
+  inset: 0;
+}
+.writer-note {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  color: rgba(236, 235, 231, 0.82);
+  font-size: 15px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* the empty Rolls' words, on the felt where the rolls will stand (placed by Writer.jsx) */
+.writer-rolls-note {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  color: rgba(236, 235, 231, 0.6);
+  font-size: 15px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+
+.writer-dock {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 12px;
+  padding: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  background: rgba(22, 22, 24, 0.92);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.3),
+    0 10px 28px rgba(0, 0, 0, 0.32);
+  /* the shared controls, inked for a dark ground */
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #ecebe7;
+  --muted: rgba(236, 235, 231, 0.58);
+  color: var(--text);
+  transition:
+    opacity 420ms ease,
+    transform 420ms ease;
+}
+/* nothing to do while the machine moves on its own: no dock, only its words */
+.writer-dock.empty {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+/* the pointer is still: the dock fades and the machine has the screen (the pointer too) */
+.writer-dock.asleep {
+  opacity: 0;
+  transform: translate(-50%, 10px);
+  pointer-events: none;
+}
+.writer.asleep {
+  cursor: none;
+}
+.writer-btn {
+  height: 30px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.writer-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.writer-btn.on {
+  background: #ecebe7;
+  color: #141416;
+}
+.writer-play {
+  min-width: 64px; /* Play and Pause the same width: the dock doesn't shift */
+}
+.writer-count {
+  margin-left: 6px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.writer-btn.on .writer-count {
+  color: rgba(20, 20, 22, 0.56);
+}
+/* the time: mono, steady figures; while it records, the red light before it */
+.writer-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 30px;
+  padding: 0 6px 0 8px;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.writer-time .of {
+  color: var(--muted);
+}
+.writer-rec {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff1f2e;
+}
+/* the roll picked in the Rolls: its name, how long */
+.writer-picked {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 0 4px 0 6px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.writer-picked .of {
+  color: var(--muted);
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 12px;
+}
+.writer-dock .x-segmented,
+.writer-dock .x-siblings {
+  background: rgba(255, 255, 255, 0.05);
+}
+.writer-dock .x-segmented button,
+.writer-dock .x-siblings a {
+  color: var(--muted);
+}
+.writer-dock .x-segmented button.on,
+.writer-dock .x-siblings a.on {
+  background: #ecebe7;
+  color: #141416;
+}
+.writer-dock .x-segmented button:not(.on):hover,
+.writer-dock .x-siblings a:not(.on):hover {
+  color: var(--text);
+}
+/* segmented rows that never squeeze a word */
+.writer-fixed button {
+  flex: 0 0 auto;
+  padding: 0 9px;
+  overflow: visible;
+}
+/* the machine's finishes: a round swatch each, the column's colour as it renders; the kept one ringed
+   white, a hair off it */
+.writer-swatches {
+  display: flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 3px;
+}
+.writer-swatch {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+.writer-swatch::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--swatch);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+.writer-swatch:not(.on):hover::before {
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 0 0 2px rgba(22, 22, 24, 1),
+    0 0 0 3px rgba(236, 235, 231, 0.4);
+}
+.writer-swatch.on::before {
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 0 0 2px rgba(22, 22, 24, 1),
+    0 0 0 3.5px #ecebe7;
+}
+.writer-swatch:focus-visible {
+  outline: none;
+}
+.writer-swatch:focus-visible::before {
+  outline: 1.5px solid rgba(236, 235, 231, 0.7);
+  outline-offset: 5px;
+}
+.writer-sep {
+  width: 1px;
+  height: 18px;
+  background: rgba(255, 255, 255, 0.1);
+}
+/* what the control under the pointer does: words on the felt over the dock */
+.writer-hint {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(600px, calc(100vw - 48px));
+  margin: 0;
+  color: rgba(236, 235, 231, 0.88);
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+  pointer-events: none;
+}
+.writer-error {
+  color: #ff9aa6;
+}
+@media (prefers-reduced-motion: reduce) {
+  .writer-dock,
+  .writer-rolls-note {
+    transition: none;
+  }
+}
+
+/* the open roll's clips: small prints in a row, in the paper's order, after the roll's controls */
+.writer-clips {
+  display: flex;
+  gap: 4px;
+  max-width: 40vw;
+  padding-left: 12px;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-block: 3px; /* room for the prints' shadows inside the scroller, */
+  margin-block: -3px; /* without making the dock taller */
+}
+.writer-clip {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #050505;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+.writer-clip img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.writer-clip:hover {
+  outline: 1.5px solid #ecebe7;
+  outline-offset: 1px;
+}
+/* its copy is still on its way */
+.writer-clip.arriving {
+  opacity: 0;
+}
+/* a clip's copy between the paper and the tray (Writer.jsx clipFlights) */
+.writer-flyer {
+  position: absolute;
+  z-index: 5;
+  margin: 0;
+  pointer-events: none;
+  transform-origin: 0 0;
+  background: #050505 center / cover no-repeat;
+}

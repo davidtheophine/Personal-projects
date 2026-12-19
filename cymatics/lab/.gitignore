@@ -1,0 +1,15 @@
+node_modules/
+dist/
+# the lab's working files: Claude's inbox, backups of David's files, scratch copies for tests
+.lab/
+# recordings and audio clips stay on this Mac (public repo)
+clips/
+*.wav
+.DS_Store
+# David's photographs of the plate (PNGs, megabytes each; the Gallery): they stay on this Mac
+data/*/photos/
+data/*/photos.json
+# the Writer's rolls: his recordings and the film they printed (his audio): they stay on this Mac
+data/writer/
+# the public site's build (npm run build:site)
+dist-site/

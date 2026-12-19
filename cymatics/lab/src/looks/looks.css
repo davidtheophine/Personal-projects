@@ -1,0 +1,128 @@
+/* The Look Lab: the figure in the room the panels leave, one line under it and a small transport.
+   The look owns its ground (the canvas covers the window in it), so the shell's ground switch is off. */
+html[data-lab='looks'] .x-viewbar {
+  display: none;
+}
+.x-stage-art > .look-stage {
+  position: absolute;
+  inset: 0;
+}
+.look-room {
+  position: absolute;
+  left: var(--free-l);
+  right: var(--free-r);
+  top: var(--free-t);
+  bottom: calc(var(--free-b) + 84px);
+  display: grid;
+  place-items: center;
+  container-type: size;
+  pointer-events: none;
+}
+.look-plate {
+  width: min(100cqw, 100cqh);
+  aspect-ratio: 1;
+}
+.look-caption {
+  position: absolute;
+  z-index: 2;
+  left: var(--free-l);
+  right: var(--free-r);
+  bottom: calc(var(--free-b) + 52px);
+  margin: 0;
+  padding: 0 28px;
+  text-align: center;
+  text-wrap: balance;
+  font: 400 12.5px/1.5 var(--dk-sans);
+  color: rgba(255, 255, 255, 0.56);
+  pointer-events: none;
+}
+.look-caption-lead {
+  color: rgba(255, 255, 255, 0.9);
+}
+/* a pale ground (Paper, Porcelain, Aluminium): the words round the figure in ink */
+.look-stage.on-pale .look-caption,
+.look-stage.on-pale .rig-wait {
+  color: rgba(20, 22, 28, 0.6);
+}
+.look-stage.on-pale .look-caption-lead {
+  color: rgba(20, 22, 28, 0.92);
+}
+.look-transport {
+  position: absolute;
+  z-index: 3;
+  left: calc((var(--free-l) + 100% - var(--free-r)) / 2);
+  bottom: calc(var(--free-b) + 6px);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px 4px 4px;
+  border: 1px solid var(--dk-border);
+  border-radius: 999px;
+  background: var(--dk-panel);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  font-family: var(--dk-sans);
+}
+.look-transport .rig-file {
+  border-radius: 999px;
+}
+.look-transport .rig-link {
+  margin-left: 4px;
+}
+
+/* the palettes: a chip of each one's colours, dark to bright */
+.look-palrow {
+  padding-right: 8px;
+}
+.look-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 6px 0;
+}
+.look-chips button {
+  display: flex;
+  width: 28px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+  transition: box-shadow 150ms ease;
+}
+.look-chips button i {
+  flex: 1 1 0;
+}
+.look-chips button:hover {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+.look-chips button.on {
+  box-shadow:
+    0 0 0 1.5px #212121,
+    0 0 0 3px #fff;
+}
+.look-palname {
+  margin: 3px 10px 0 0;
+  text-align: right;
+  font: 500 11px/1.3 var(--dk-sans);
+  color: var(--dk-dim);
+}
+
+/* a ground's colour beside its name */
+.look-ground {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.look-ground i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.32);
+}
+.look-thumb-wait {
+  background: #0d1b3c;
+}

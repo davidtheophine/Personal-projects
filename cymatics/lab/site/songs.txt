@@ -1,0 +1,30 @@
+# The site's shelf: Apple Music links, one per line, in the order you want them. A song's link
+# (music.apple.com/…/song/…/<id>) or an album link with ?i=<id> both work; so does a bare track id.
+# After it, "Title · Artist" is the name the shelf shows (Apple's names can run long).
+# Then run `npm run site-songs`, which writes src/site/songs.generated.js.
+#
+# With no links here, the shelf is placeholder songs: Apple's results for a search for "cymatics".
+#
+# David's picks (2026-12-17): a wide spread to click around, mixed so neighbours differ.
+696886431     Around the World · Daft Punk
+1146195714    Pink + White · Frank Ocean
+1817427287    Strobe · deadmau5
+6789293455    Ithaca · Ludwig Göransson
+1422656474    The Girl from Ipanema · Stan Getz & João Gilberto
+1791204480    I'll Take It · Sophia Stel
+1440787349    Levels · Avicii
+941446534     Puer natus est nobis · The monks of Silos
+193085790     Take Five · The Dave Brubeck Quartet
+1299241645    Maria También · Khruangbin
+203709340     Dancing in the Dark · Bruce Springsteen
+1622045626    Después de la Playa · Bad Bunny
+1572046444    Nothing Else Matters · Metallica
+1146195725    White Ferrari · Frank Ocean
+1404025209    Being So Normal · Peach Pit
+1640463908    Delilah (pull me out of this) · Fred again..
+268443097     So What · Miles Davis
+1434876882    Águas de Março · Elis Regina & Antônio Carlos Jobim
+381515553     Cello Suite No. 1: Prélude · Yo-Yo Ma
+1436310304    MALAMENTE · ROSALÍA
+1440882165    HUMBLE. · Kendrick Lamar
+1098176721    People Everywhere (Still Alive) · Khruangbin

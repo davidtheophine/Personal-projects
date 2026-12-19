@@ -1,0 +1,436 @@
+/* The Pattern Rig's stage, dock and spectrum, on the lab's floating shell (shell.css, dials.css).
+   The plain rig-* pieces (rig-play, rig-link, rig-honesty, rig-bent, rig-error) are the Wall's too. */
+
+/* --- shared with the Wall --- */
+.rig-play {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #0b0b0c;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+.rig-play:active {
+  transform: scale(0.94);
+}
+.rig-link {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--dk-dim, var(--muted));
+  font: 500 12px/1.3 var(--dk-sans, inherit);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 150ms ease;
+}
+.rig-link:hover {
+  color: var(--dk-text, var(--text));
+}
+.rig-dim {
+  color: var(--faint);
+}
+.rig-honesty {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.rig-honesty-lead {
+  color: var(--text);
+  font-weight: 600;
+}
+.rig-bent {
+  color: #e8a0ae;
+  font-weight: 600;
+}
+.rig-error {
+  margin: 0;
+  font-size: 11.5px;
+  color: #e8a0ae;
+}
+
+/* --- the stage: the plate in the room the panels leave, its words on the picture --- */
+.x-stage-art > .rig-stage {
+  position: absolute;
+  inset: 0;
+}
+.rig-views {
+  position: absolute;
+  left: var(--free-l);
+  right: var(--free-r);
+  top: var(--free-t);
+  bottom: calc(var(--free-b) + var(--hears-h, 58px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  padding: 0 14px;
+}
+.rig-views-sand,
+.rig-views-schematic {
+  grid-template-columns: minmax(0, 1fr);
+}
+/* each view is the plate's own box (square, or a row of plates side by side) with its caption right
+   under it, the two centred in the room the panels leave */
+.rig-view {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  margin: 0;
+  pointer-events: none;
+  container-type: size;
+}
+.rig-view[hidden] {
+  display: none;
+}
+.rig-plate {
+  --aspect: 1;
+  position: relative;
+  flex: 0 0 auto;
+  width: min(100cqw, (100cqh - 44px) * var(--aspect));
+  aspect-ratio: var(--aspect);
+}
+.rig-view figcaption {
+  flex: 0 0 auto;
+  padding: 8px 8px 0;
+  text-align: center;
+  font: 400 12.5px/1.4 var(--dk-sans);
+  color: rgba(255, 255, 255, 0.5);
+}
+.rig-view figcaption > span:first-child {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.86);
+}
+.rig-view figcaption .rig-dim {
+  color: inherit;
+}
+.rig-stage .rig-honesty {
+  position: absolute;
+  z-index: 2;
+  left: var(--free-l);
+  right: var(--free-r);
+  bottom: calc(var(--free-b) + 6px);
+  margin: 0 auto;
+  max-width: 940px;
+  padding: 0 28px;
+  text-align: center;
+  text-wrap: balance;
+  font: 400 12.5px/1.5 var(--dk-sans);
+  color: rgba(255, 255, 255, 0.56);
+  pointer-events: none;
+}
+.rig-stage .rig-honesty-lead {
+  color: rgba(255, 255, 255, 0.9);
+}
+.rig-stage.on-light .rig-view figcaption,
+.rig-stage.on-light .rig-honesty {
+  color: rgba(22, 22, 22, 0.56);
+}
+.rig-stage.on-light .rig-view figcaption > span:first-child,
+.rig-stage.on-light .rig-honesty-lead {
+  color: rgba(22, 22, 22, 0.9);
+}
+.rig-stage.on-light .rig-bent {
+  color: #a3243b;
+}
+.rig-wait {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  font: 400 13px/1.4 var(--dk-sans);
+  color: rgba(255, 255, 255, 0.56);
+  pointer-events: none;
+}
+/* words on a still plate (the Schematic is white when nothing moves), in pencil on the plate */
+.rig-still {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 58%;
+  margin: 0;
+  display: grid;
+  gap: 3px;
+  justify-items: center;
+  text-align: center;
+  font: 400 13px/1.3 var(--dk-sans);
+  color: rgba(21, 21, 21, 0.62);
+  pointer-events: none;
+}
+.rig-still span {
+  font-size: 12px;
+  color: rgba(21, 21, 21, 0.42);
+}
+
+/* --- the dock: the transport and the timeline --- */
+.rig-dock {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  min-height: 0;
+  padding: 9px 12px 10px;
+}
+.rig-transport {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  min-width: 0;
+  padding-right: 30px;
+}
+.rig-sources {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.rig-sources .dk-row {
+  min-height: 30px;
+}
+.rig-sources .dk-seg button {
+  height: 26px;
+  padding: 0 8px;
+}
+.rig-file {
+  height: 30px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--dk-radius);
+  background: var(--dk-surface);
+  color: var(--dk-label);
+  font: 500 12.5px/1 var(--dk-sans);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+.rig-file:hover,
+.rig-file.on {
+  color: var(--dk-text);
+}
+.rig-file.on {
+  background: var(--dk-fill);
+}
+.rig-rec {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 30px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--dk-radius);
+  background: var(--dk-surface);
+  color: var(--dk-label);
+  font: 500 12.5px/1 var(--dk-sans);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.rig-rec i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c41e3a;
+}
+.rig-rec.on {
+  color: var(--dk-text);
+}
+.rig-rec.on i {
+  animation: rig-blink 1s steps(2, start) infinite;
+}
+@keyframes rig-blink {
+  to {
+    opacity: 0.25;
+  }
+}
+.rig-clock {
+  font: 500 12px/1 var(--dk-mono);
+  color: var(--dk-label);
+  white-space: nowrap;
+}
+.rig-gap {
+  flex: 1 1 auto;
+}
+.rig-transport .dk-item.compact {
+  flex: 0 0 auto;
+}
+.rig-timeline {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.rig-timeline canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.rig-timeline canvas.seekable {
+  cursor: text;
+}
+/* Score | Ribbon and the look, in the timeline's corner: dim until the pointer is on the timeline */
+.rig-tl-mode {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  display: flex;
+  gap: 14px;
+  opacity: 0.5;
+  transition: opacity 160ms ease;
+}
+.rig-tl-mode > div {
+  display: flex;
+  gap: 2px;
+}
+.rig-timeline:hover .rig-tl-mode {
+  opacity: 1;
+}
+.rig-tl-mode button {
+  appearance: none;
+  border: 0;
+  background: none;
+  padding: 2px 5px;
+  font: inherit;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.42);
+  text-shadow: 0 0 5px rgba(11, 11, 12, 0.95), 0 0 2px rgba(11, 11, 12, 0.95);
+  cursor: pointer;
+}
+.rig-tl-mode button.on {
+  color: rgba(255, 255, 255, 0.92);
+}
+.rig-tl-mode button:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* --- the spectrum, at the top of Pitch --- */
+.rig-spectrum {
+  margin: 0 0 4px;
+}
+.rig-spectrum canvas {
+  display: block;
+  width: 100%;
+  height: 66px;
+}
+.rig-spectrum figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 12px;
+  margin-top: 2px;
+  font: 400 11px/1.3 var(--dk-sans);
+  color: var(--dk-dim);
+}
+.rig-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.rig-key::before {
+  content: '';
+  width: 12px;
+  height: 1.5px;
+  background: rgba(255, 255, 255, 0.32);
+}
+.rig-key.hears::before {
+  background: rgba(255, 255, 255, 0.95);
+}
+.rig-key.res::before {
+  width: 1.5px;
+  height: 9px;
+  background: rgba(111, 143, 216, 0.85);
+}
+
+/* the thumbnails, while they render */
+.rig-thumb-wait {
+  width: 76px;
+  height: 76px;
+  border-radius: 4px;
+}
+
+/* Start mic, then Record and Stop mic, with every panel hidden (LiveMic.jsx): a small pill in the
+   corner, on both the rig (H) and the Wall (its hidden dock) */
+.live-mic {
+  position: absolute;
+  z-index: 6;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  gap: 8px;
+}
+.live-mic.inline {
+  position: static;
+}
+.live-mic-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(20, 20, 22, 0.9);
+  color: rgba(255, 255, 255, 0.88);
+  font: 500 12px/1 var(--dk-sans, inherit);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.live-mic-btn:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+.live-mic-btn.rec i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c41e3a;
+}
+.live-mic-btn.rec.on i {
+  animation: rig-blink 1s steps(2, start) infinite;
+}
+/* the mic is on: a steady red dot */
+.live-mic-btn.live i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c41e3a;
+}
+
+/* Photograph (P): in the transport, and in the corner with the panels hidden */
+.rig-photo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.rig-photo svg {
+  flex: 0 0 auto;
+}
+.rig-photo:disabled {
+  cursor: progress;
+}
+.rig-photo.is-kept {
+  color: var(--dk-text);
+}
+.rig-photo.is-failed {
+  color: var(--dk-bent, #e7a2b4);
+}
+.rig-bare {
+  position: absolute;
+  z-index: 6;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  gap: 8px;
+}
