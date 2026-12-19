@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Playground",
+    "slug": "playground-native",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#FFFFFF",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "CADisableMinimumFrameDurationOnPhone": true,
+        "NSCameraUsageDescription": "Pointillist turns the live camera into a painting of dots. Frames are processed on-device and never uploaded.",
+        "NSPhotoLibraryAddUsageDescription": "Save your drawings and pointillist photos to your camera roll."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Pointillist turns the live camera into a painting of dots. Frames are processed on-device and never uploaded."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "savePhotosPermission": "Save your drawings and pointillist photos to your camera roll.",
+          "photosPermission": "Save your drawings and pointillist photos to your camera roll.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ],
+      "expo-image",
+      "expo-audio",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7b9a2cbb-77f5-49f6-92e4-8a6a5f2c9e09"
+      }
+    },
+    "owner": "davidtheophine",
+    "updates": {
+      "url": "https://u.expo.dev/7b9a2cbb-77f5-49f6-92e4-8a6a5f2c9e09"
+    }
+  }
+}

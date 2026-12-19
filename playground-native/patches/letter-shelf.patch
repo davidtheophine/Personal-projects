@@ -1,0 +1,94 @@
+diff -ruN -x *.png -x *.jpg -x *.jpeg -x *.ttf -x *.otf -x .source.json -x .DS_Store a/src/components/MailShelf.jsx b/src/components/MailShelf.jsx
+--- a/src/components/MailShelf.jsx
++++ b/src/components/MailShelf.jsx
+@@ -63,17 +63,52 @@
+   for (let i = 0; i < 4; i++) setTimeout(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light), 30 + i * 55)
+ }
+ 
++// [playground] In the hub this screen mounts again on every visit. The paper
++// shaders, fonts, (absent) portraits and the stamps' artworks don't change
++// between visits, so they're made once for the process; the envelopes are
++// still baked per visit.
++let effectsOnce = null
++let fontsOnce = null
++let portraitsOnce = null
++let artworksOnce = null
++
++// [playground] Free what a visit baked, once the UI thread has let go of it:
++// the envelope faces and captions, and the letters still cached. RN Skia
++// reports a shader to the GC as 256 bytes, so left alone these (tens of MB,
++// up to ~200) can outlive the visit by a long way. The font kit, the compiled
++// effects, the artworks and the tiny colour shaders are shared, so they're kept.
++function disposeVisit(art, letters) {
++  const kill = (x) => {
++    try {
++      x?.dispose?.()
++    } catch {}
++  }
++  if (art) {
++    Object.values(art.faces).forEach(kill)
++    Object.values(art.captions).forEach(kill)
++  }
++  for (const f of letters) {
++    kill(f.front)
++    kill(f.back)
++    Object.values(f.env ?? {}).forEach(kill)
++  }
++}
++
+ const MailShelf = forwardRef(function MailShelf({ tuning, view, reduce, dev, theme = 'dark', dialHidden = false, onDeleted, onRestored, onOpenChange }, ref) {
+   // Everything printed on paper: fonts, portraits and the stamps' artworks load once, then every
+   // envelope is baked in its own set (look/looks.js).
+   const [kit, setKit] = useState(null)
+   const [portraits, setPortraits] = useState(null)
+   const [artworks, setArtworks] = useState(null)
+-  const effects = useMemo(() => compileEffects(), [])
++  const effects = useMemo(() => (effectsOnce ??= compileEffects()), [])
+   useEffect(() => {
+-    loadFonts().then(setKit)
+-    loadPortraits().then(setPortraits)
+-    loadArtworks().then(setArtworks)
++    let live = true
++    ;(fontsOnce ??= loadFonts()).then((k) => live && setKit(k))
++    ;(portraitsOnce ??= loadPortraits()).then((p) => live && setPortraits(p))
++    ;(artworksOnce ??= loadArtworks()).then((a) => live && setArtworks(a))
++    return () => {
++      live = false
++    }
+   }, [])
+   // the tuning panel's Envelopes: each its own, or every one the same type (look/envelopeTypes.js).
+   // The new set is baked a beat after the choice, so the panel shows it at once and the shelf follows
+@@ -719,6 +754,33 @@
+     prepareFocus(ids[((i % ids.length) + ids.length) % ids.length])
+     // eslint-disable-next-line react-hooks/exhaustive-deps
+   }, [art])
++
++  // [playground] Leaving (the hub unmounts this screen): stop the letter bake
++  // (pending or mid-way: it checks `want` and `artRef` between its steps),
++  // stop the animations (their callbacks fire haptics), let the UI thread drop
++  // the baked images, and free them a moment later.
++  useEffect(
++    () => () => {
++      const b = baking.current
++      clearTimeout(b.timer)
++      b.want = null
++      const lastArt = artRef.current
++      artRef.current = null
++      const letters = [...cache.current.values()]
++      cache.current.clear()
++      for (const v of [s, sTarget, u, openMs, closeMs, turnMs, flapSV, swipeX, shredT, gap, zoom]) cancelAnimation(v)
++      scheduleOnUI(() => {
++        'worklet'
++        artSV.set(null)
++        focus.set(null)
++        shred.set(null)
++      })
++      setTimeout(() => disposeVisit(lastArt, letters), 400)
++    },
++    // shared values and refs are stable for the component's life
++    // eslint-disable-next-line react-hooks/exhaustive-deps
++    [],
++  )
+ 
+   // --- gestures ------------------------------------------------------------------------------------
+   const gesture = useMemo(() => {

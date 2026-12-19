@@ -1,0 +1,74 @@
+diff -ruN -x *.png -x *.jpg -x *.jpeg -x *.ttf -x *.otf -x .source.json -x .DS_Store a/App.js b/App.js
+--- a/App.js
++++ b/App.js
+@@ -50,7 +50,8 @@
+ 
+   const [gridMode, setGridMode] = useState('albums') // 'genre' | 'albums' (driven by the control panel)
+   const [genre, setGenre] = useState(() => nearestGenre(INITIAL_CURSOR.x, INITIAL_CURSOR.y))
+-  const lastIdx = useSharedValue(-1)
++  // [playground] Start at the opening genre, so mounting doesn't tick a haptic.
++  const lastIdx = useSharedValue(GENRE_POINTS.indexOf(genre))
+   const setGenreIdx = (i) => setGenre(GENRE_POINTS[i])
+ 
+   // dev-only: ?mode=genre|albums picks the grid's interaction (Simulator screenshots)
+diff -ruN -x *.png -x *.jpg -x *.jpeg -x *.ttf -x *.otf -x .source.json -x .DS_Store a/src/audio/audio.js b/src/audio/audio.js
+--- a/src/audio/audio.js
++++ b/src/audio/audio.js
+@@ -26,6 +26,7 @@
+   }
+ 
+   init(onPlaying) {
++    this._disposed = false // [playground] the same engine can be re-initialised (Fast Refresh)
+     this.onPlaying = onPlaying
+     this._ensurePlayers()
+     // Play with the iOS ringer off; best-effort (don't block the first play on it).
+@@ -33,19 +34,27 @@
+   }
+ 
+   dispose() {
++    // [playground] Silence before letting go. remove() only drops a player
++    // from expo-audio's registry; the native player keeps playing until its JS
++    // object is garbage-collected. In the hub this screen unmounts whenever
++    // you go back to the carousel. Once disposed, nothing makes new players:
++    // AlbumGrid's unmount cleanup calls play() after this has run.
++    this._disposed = true
+     if (!this.players) return
+     for (const k of ['a', 'b']) {
+-      this._cancelReady(this.players[k])
+-      this._clearFade(this.players[k])
+-      try {
+-        this.players[k].remove()
+-      } catch {}
++      const p = this.players[k]
++      this._cancelReady(p)
++      this._clearFade(p)
++      this._setVol(p, 0)
++      this._safePause(p)
++      this._safe(() => p.remove())
++      this._safe(() => p.release?.())
+     }
+     this.players = null
+   }
+ 
+   _ensurePlayers() {
+-    if (this.players || this._initFailed) return
++    if (this.players || this._initFailed || this._disposed) return
+     try {
+       this.players = { a: createAudioPlayer(null), b: createAudioPlayer(null) }
+       this.players.a.loop = true
+@@ -164,6 +173,7 @@
+   // is instant instead of silent-until-buffered. Called as you browse/hover, and
+   // on grid open — the ~300ms long-press hold is plenty of load time.
+   prepare(idx) {
++    if (this._disposed) return
+     this._ensurePlayers()
+     const url = PREVIEWS[idx]
+     if (!url || idx === this.currentIdx || idx === this._preparedIdx) return
+@@ -178,6 +188,7 @@
+ 
+   // Make `idx` the sounding track (playing), crossfading from whatever's current.
+   _play(idx, fadeMs) {
++    if (this._disposed) return
+     this._ensurePlayers()
+     this._setPlaying(true)
+     const url = PREVIEWS[idx]

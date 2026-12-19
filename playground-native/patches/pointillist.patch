@@ -1,0 +1,127 @@
+diff -ruN -x *.png -x *.jpg -x *.jpeg -x *.ttf -x *.otf -x .source.json -x .DS_Store a/App.js b/App.js
+--- a/App.js
++++ b/App.js
+@@ -1,4 +1,4 @@
+-import { useCallback, useEffect, useRef, useState } from 'react'
++import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+ import {
+   ActivityIndicator,
+   Alert,
+@@ -152,6 +152,14 @@
+   height: PixelRatio.getPixelSizeForLayoutSize(height || 0),
+ })
+ 
++// [playground] In the hub this screen unmounts when you go back to the
++// carousel. A save or a photo load still in flight then has nobody to tell,
++// so its alert would pop up over the carousel; skip it instead.
++let studioMounted = false
++function alertIfOpen(...args) {
++  if (studioMounted) Alert.alert(...args)
++}
++
+ function Studio() {
+   const insets = useSafeAreaInsets()
+   const window = useWindowDimensions()
+@@ -495,8 +503,14 @@
+       // give it a few tries before declaring failure.
+       for (let attempt = 0; attempt < 4 && !cancelled; attempt++) {
+         try {
+-          const texture = await glViewRef.current.createCameraTextureAsync(cameraRef.current)
+-          if (cancelled) return
++          const view = glViewRef.current
++          const texture = await view.createCameraTextureAsync(cameraRef.current)
++          if (cancelled) {
++            // [playground] Unmounted (or re-run) mid-await: nobody will hold
++            // this one, so hand it straight back to expo-gl.
++            view.destroyObjectAsync(texture).catch(() => {})
++            return
++          }
+           textureRef.current = texture
+           setTextureReady(true)
+           return
+@@ -528,7 +542,7 @@
+       throw new Error('Photos access is off. Enable "Add Photos Only" for Expo Go in Settings.')
+     }
+     await writeToLibrary(uri)
+-    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {})
++    if (studioMounted) Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {})
+   }, [])
+ 
+   // --- clips ---------------------------------------------------------------
+@@ -585,7 +599,7 @@
+       await file.write(bytes)
+       await saveToRoll(file.uri)
+     } catch (e) {
+-      Alert.alert('Could not save that clip', e?.message ? String(e.message) : 'Unknown error')
++      alertIfOpen('Could not save that clip', e?.message ? String(e.message) : 'Unknown error')
+     } finally {
+       setEncoding(false)
+       pausedRef.current = false
+@@ -692,6 +706,31 @@
+ 
+   useEffect(() => () => rendererRef.current?.dispose(), [])
+ 
++  // [playground] Let go of the GL work while the GLView still exists: a layout
++  // cleanup runs before the native view is removed (a passive one may not).
++  // The camera texture matters most. expo-gl's object manager is a
++  // process-wide singleton, and until destroyObjectAsync it keeps the texture
++  // and, through it, the camera view, a shared EAGLContext and the video
++  // output, one set per visit.
++  useLayoutEffect(() => {
++    studioMounted = true
++    return () => {
++      studioMounted = false
++      const camera = textureRef.current
++      textureRef.current = null
++      if (camera) glViewRef.current?.destroyObjectAsync(camera).catch(() => {})
++      const gl = glRef.current
++      if (gl && photoTexRef.current) {
++        try {
++          gl.deleteTexture(photoTexRef.current)
++        } catch {}
++      }
++      photoTexRef.current = null
++      rendererRef.current?.dispose()
++      rendererRef.current = null
++    }
++  }, [])
++
+   // expo-gl cannot report its own surface size, so we tell it. Window dimensions
+   // land immediately and survive rotation; `onLayout` refines them if the view
+   // ever stops being exactly full screen.
+@@ -754,7 +793,7 @@
+         rect: { x: 0, y: 0, width, height },
+       })
+     } catch (e) {
+-      Alert.alert('Could not save that photo', e?.message ? String(e.message) : 'Unknown error')
++      alertIfOpen('Could not save that photo', e?.message ? String(e.message) : 'Unknown error')
+       return
+     } finally {
+       pausedRef.current = false
+@@ -794,7 +833,7 @@
+       }
+       await saveToRoll(uri)
+     } catch (e) {
+-      Alert.alert('Could not save that photo', e?.message ? String(e.message) : 'Unknown error')
++      alertIfOpen('Could not save that photo', e?.message ? String(e.message) : 'Unknown error')
+     } finally {
+       for (const handle of handles) {
+         try {
+@@ -894,7 +933,7 @@
+         setPickedUri(file.uri)
+         setSource('photo')
+       } catch (e) {
+-        Alert.alert('Could not load that photo', String(e?.message ?? e))
++        alertIfOpen('Could not load that photo', String(e?.message ?? e))
+       } finally {
+         // Native image buffers are held until released, and a decoded original
+         // is the biggest allocation this app makes.
+@@ -918,7 +957,7 @@
+     try {
+       result = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 1 })
+     } catch (e) {
+-      Alert.alert('Could not open the camera roll', String(e?.message ?? e))
++      alertIfOpen('Could not open the camera roll', String(e?.message ?? e))
+       return
+     }
+     if (result.canceled || !result.assets?.length) return

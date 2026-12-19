@@ -1,0 +1,17 @@
+{
+  "name": "Playground",
+  "tagline": "Five prototypes in one app",
+  "description": "A carousel of five interaction prototypes: Letter Shelf, Sand Drawing, Pointillist, Genre Explorer and Island DJ. Swipe between the cards and tap the one in the middle to open it; to come back, tap “Playground” at the top left or swipe in from the left edge.",
+  "needs": [
+    "camera",
+    "photos"
+  ],
+  "webUrl": null,
+  "sdk": 58,
+  "runtimeVersion": "exposdk:58.0.0",
+  "channel": "preview",
+  "projectId": "7b9a2cbb-77f5-49f6-92e4-8a6a5f2c9e09",
+  "expoGoUrl": "exp://u.expo.dev/7b9a2cbb-77f5-49f6-92e4-8a6a5f2c9e09?runtime-version=exposdk%3A58.0.0&channel-name=preview",
+  "qr": "https://qr.expo.dev/eas-update?projectId=7b9a2cbb-77f5-49f6-92e4-8a6a5f2c9e09&runtimeVersion=exposdk%3A58.0.0&channel=preview",
+  "publishedAt": "2026-11-27T19:10:18.987Z"
+}

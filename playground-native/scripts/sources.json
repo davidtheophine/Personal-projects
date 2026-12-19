@@ -1,0 +1,8 @@
+{
+  "//": "Where each prototype lives, relative to playground-native/. These are David's Conductor workspaces; each one stays the source of truth. `npm run import` copies App.js, src/ and assets/ from here into prototypes/<id>/.",
+  "letter-shelf": "../../port-of-spain/letter-shelf",
+  "sand-drawing": "../../philadelphia/sand-drawing",
+  "pointillist": "../../bilbao/pointillist-native",
+  "genre-explorer": "../../jackson/discovery-native",
+  "island-dj": "../../los-angeles/island-dj-native"
+}

@@ -1,0 +1,87 @@
+diff -ruN -x *.png -x *.jpg -x *.jpeg -x *.ttf -x *.otf -x .source.json -x .DS_Store a/src/components/ExploreGrid.jsx b/src/components/ExploreGrid.jsx
+--- a/src/components/ExploreGrid.jsx
++++ b/src/components/ExploreGrid.jsx
+@@ -41,6 +41,9 @@
+ import { DIAL_INNER, DIAL_LAYOUT, DIAL_SIZE, DIAL_TEXT } from './dialFace.js'
+ import { EXPLORE, FAB, GLASS, GRID, SHUFFLE, SNAP, TAP, TUNING, ZOOM } from '../config.js'
+ 
++// [playground] The hub listens for this (src/hub/Hub.jsx in playground-native).
++const introDone = () => globalThis.__playgroundReady?.('genre-explorer')
++
+ // Full-screen honeycomb of album covers seen through a fisheye, each inside a glass ball: the
+ // cover at the screen centre is the largest and the focused album, and sizes fall off radially
+ // to the smallest in the corners. The content follows the finger; a throw coasts and lands so
+@@ -398,9 +401,16 @@
+   const startIntro = () => {
+     if (introStarted.current) return
+     introStarted.current = true
+-    intro.set(withTiming(INTRO_END, { duration: GRID.introMs, easing: Easing.bezier(0.23, 1, 0.32, 1) }))
++    // [playground] Tell the hub once the intro has played: it holds its cover
++    // (this screen, settled) over the grid until then.
++    intro.set(
++      withTiming(INTRO_END, { duration: GRID.introMs, easing: Easing.bezier(0.23, 1, 0.32, 1) }, (finished) => {
++        if (finished) scheduleOnRN(introDone)
++      }),
++    )
+   }
+   useEffect(() => {
++    if (reduce) introDone() // [playground] no intro under Reduce Motion
+     const t = setTimeout(startIntro, GRID.introWaitMs)
+     return () => clearTimeout(t)
+   }, [])
+diff -ruN -x *.png -x *.jpg -x *.jpeg -x *.ttf -x *.otf -x .source.json -x .DS_Store a/src/components/Player.jsx b/src/components/Player.jsx
+--- a/src/components/Player.jsx
++++ b/src/components/Player.jsx
+@@ -108,6 +108,7 @@
+ // the player's cover once the glass has gone. The player asks for its song and both
+ // neighbours, so a skip lands on art that's already here.
+ const sharpArt = new Map() // album → SkImage, or null while it loads (or if it failed)
++const SHARP_KEEP = 24 // [playground] the song, its neighbours, and recent ones
+ function useSharpArt(albums) {
+   const [, loaded] = useState(0)
+   const key = albums.join()
+@@ -118,10 +119,20 @@
+       sharpArt.set(album, null)
+       const c = COVERS[album]
+       if (!c) continue
+-      loadData(typeof c === 'number' ? c : c.uri, (data) => Skia.Image.MakeImageFromEncoded(data), () => {}).then((image) => {
+-        sharpArt.set(album, image)
+-        if (live && image) loaded((n) => n + 1)
+-      })
++      loadData(typeof c === 'number' ? c : c.uri, (data) => Skia.Image.MakeImageFromEncoded(data), () => {})
++        .then((image) => {
++          // [playground] A failed load (offline, say) is forgotten so it can be
++          // retried, and only the newest SHARP_KEEP stay: in the hub this map
++          // outlives every visit.
++          if (!image) {
++            sharpArt.delete(album)
++            return
++          }
++          sharpArt.set(album, image)
++          while (sharpArt.size > SHARP_KEEP) sharpArt.delete(sharpArt.keys().next().value)
++          if (live) loaded((n) => n + 1)
++        })
++        .catch(() => sharpArt.delete(album))
+     }
+     return () => {
+       live = false
+diff -ruN -x *.png -x *.jpg -x *.jpeg -x *.ttf -x *.otf -x .source.json -x .DS_Store a/src/components/useCoverPaints.js b/src/components/useCoverPaints.js
+--- a/src/components/useCoverPaints.js
++++ b/src/components/useCoverPaints.js
+@@ -73,8 +73,14 @@
+     const worker = async () => {
+       while (!stopped && next < order.length) {
+         const album = order[next++]
+-        const source = sourceOf(album)
+-        const image = source == null ? null : await loadData(source, (data) => Skia.Image.MakeImageFromEncoded(data), () => {})
++        // [playground] In the hub this screen mounts again on every visit, and
++        // `loaded` still holds the last visit's covers: reuse them rather than
++        // download all 240 again while the old ones stay in memory.
++        let image = loaded[album] ?? null
++        if (!image) {
++          const source = sourceOf(album)
++          image = source == null ? null : await loadData(source, (data) => Skia.Image.MakeImageFromEncoded(data), () => {})
++        }
+         if (stopped) return
+         if (image) {
+           images.current[album] = image
