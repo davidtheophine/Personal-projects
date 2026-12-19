@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FORME 3D: spike</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body { margin: 0; height: 100%; background: #ebebea; overflow: hidden; }
+      canvas { display: block; touch-action: none; }
+      #hud { position: fixed; left: 16px; bottom: 14px; font: 500 12px/1.4 -apple-system, system-ui, sans-serif;
+             letter-spacing: 0.02em; color: #57534e; user-select: none; }
+      #hud button { font: inherit; margin-right: 6px; padding: 6px 10px; border-radius: 999px; border: 1px solid #d6d3d1;
+                    background: #fafaf9; color: #292524; cursor: pointer; }
+      #hud button[aria-pressed="true"] { background: #292524; color: #fafaf9; border-color: #292524; }
+      #hud .row { display: flex; align-items: center; gap: 6px; margin-top: 8px; }
+      #hud .row span { width: 150px; color: #78716c; }
+      #hud .swatch { width: 26px; height: 26px; padding: 0; border-radius: 50%; border: 2px solid #fafaf9; box-shadow: 0 0 0 1px #d6d3d1; }
+      #hud .swatch[aria-pressed="true"] { box-shadow: 0 0 0 2px #292524; }
+      body.bare #hud { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="hud"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

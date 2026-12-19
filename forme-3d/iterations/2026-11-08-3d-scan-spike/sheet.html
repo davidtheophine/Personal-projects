@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+  body { margin: 0; background: #ebebea; font: 15px/1.45 -apple-system, system-ui, sans-serif; color: #292524; width: 1920px; }
+  header { padding: 28px 36px 18px; display: flex; justify-content: space-between; align-items: baseline; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; font-weight: 650; }
+  .meta { color: #78716c; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 36px; }
+  figure { margin: 0; background: #e4e3e1; border-radius: 10px; overflow: hidden; }
+  figure img { display: block; width: 100%; aspect-ratio: 1280 / 832; object-fit: cover; }
+  figcaption { padding: 8px 12px 10px; color: #57534e; font-size: 13px; }
+  footer { padding: 18px 36px 30px; color: #57534e; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  footer b { color: #292524; }
+</style></head><body>
+  <header>
+    <h1>FORME, iteration 2: photoreal scan + free 3D garments</h1>
+    <span class="meta">Phase 0 spike · three.js · 8 Nov 2026</span>
+  </header>
+  <div class="grid">
+    <figure><img src="01-full-front.jpg"><figcaption>Front: knit sweater (ecru), jeans, Khronos sneaker</figcaption></figure>
+    <figure><img src="05-full-side.jpg"><figcaption>Side: grey marl tint, beanie</figcaption></figure>
+    <figure><img src="06-full-back.jpg"><figcaption>Back: brown marl tint</figcaption></figure>
+    <figure><img src="02-head.jpg"><figcaption>Head: Ten24 free studio scan</figcaption></figure>
+    <figure><img src="03-sweep-mid.jpg"><figcaption>Colour swap mid-sweep: ecru → navy (Zara colours)</figcaption></figure>
+    <figure><img src="09-fisherman.jpg"><figcaption>Second top: fisherman sweater</figcaption></figure>
+  </div>
+  <footer>
+    <div><b>Built:</b> Ten24 scan in the browser; free MakeHuman garments fitted to it in plain JS (no Blender, $0); scanned clothes hidden under worn garments; hems resting on sneakers; Zara colourways swept across the sweater; five camera shots and a turntable.</div>
+    <div><b>Verdict:</b> rejected. The fit looked wrong at the sleeves and hems, recolouring one sweater isn't real variety, and there were no outfit carousels. Next direction: carousels of real Zara products with AI try-on on a photo.</div>
+  </footer>
+</body></html>

@@ -1,0 +1,10 @@
+# Third-party assets (scan, MakeHuman downloads, retailer photos) stay local:
+# this repo is public. Every one of these is re-fetchable by a pipeline script.
+node_modules/
+pipeline/raw/
+spike/public/assets/
+public/assets/
+catalog.json
+pipeline/spend.log
+dist/
+.DS_Store
