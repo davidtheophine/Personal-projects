@@ -1,0 +1,9 @@
+{
+  "name": "focus-grid-kit",
+  "private": true,
+  "type": "module",
+  "description": "The focus grid's layout and gesture maths, lifted from discovery-native: plain modules, no dependencies",
+  "scripts": {
+    "test": "node --test lib/*.test.mjs"
+  }
+}

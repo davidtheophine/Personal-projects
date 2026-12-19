@@ -1,0 +1,14 @@
+{
+  "name": "Genre Explorer",
+  "tagline": "Albums in glass, mapped by genre",
+  "description": "A honeycomb of album covers in glass balls, one for each genre, with the one in the middle the biggest. Drag to wander, tap a cover to bring it to the middle, and tap the middle one to open its song (there's no sound yet). Pinch out and the board curves into a globe with the genres mapped on it; swipe the pill at the bottom to jump somewhere new, or to turn the globe region by region.",
+  "needs": [],
+  "webUrl": null,
+  "sdk": null,
+  "runtimeVersion": null,
+  "channel": null,
+  "projectId": null,
+  "expoGoUrl": null,
+  "qr": null,
+  "publishedAt": null
+}
