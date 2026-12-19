@@ -1,0 +1,278 @@
+/* The film's page: the stage (1920 × 1080, the release page's dark card), and under it the scenes and
+   a few controls in his dials. On the stage nothing moves on its own clock: the film poses every
+   part each frame, so the release page's transitions are off here. */
+html,
+body,
+#root {
+  overflow: hidden;
+}
+.film {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 14px;
+  height: 100%;
+  padding: 20px 24px;
+}
+.film-fit {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+#film-stage {
+  position: relative;
+  overflow: hidden;
+  background: var(--card);
+  color: var(--ink);
+  font-family: 'Geist', system-ui, sans-serif;
+  pointer-events: none;
+  user-select: none;
+}
+#film-stage *,
+#film-stage *::after {
+  transition: none !important;
+  animation: none !important;
+}
+#film-stage .lv canvas {
+  cursor: default;
+}
+/* the levels' names as the release page sets them (its 14 and 12.5 px, its line heights, a hair between
+   name and line, its padding), scaled with the stack: the film's is about 1.38 times the page's */
+#film-stage .lv-name {
+  margin-left: -11px;
+  padding: 8px 11px;
+}
+#film-stage .lv-words {
+  gap: 1.5px;
+}
+#film-stage .lv-name b {
+  font-size: 19.5px;
+}
+#film-stage .lv-words span {
+  font-size: 17.25px;
+}
+
+/* the stage's layers: the print's shadow on the page, the story, the levels' print (its words come in
+   with it), and the 3D levels over them all */
+.film-shade,
+.film-story,
+.film-paper {
+  position: absolute;
+}
+.film-shade {
+  /* the release page's own shadow under a print on the page (Levels.jsx setRect copies it) */
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.22),
+    0 12px 30px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  transform-origin: 50% 50%;
+}
+.film-story {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.film-paper {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.film-guides i {
+  position: absolute;
+  pointer-events: none;
+}
+.film-safe {
+  inset: 54px 96px;
+  border: 1px dashed rgba(255, 255, 255, 0.28);
+}
+.film-cross {
+  width: 0;
+  height: 0;
+}
+.film-cross::before,
+.film-cross::after {
+  content: '';
+  position: absolute;
+  background: rgba(255, 255, 255, 0.6);
+}
+.film-cross::before {
+  left: -24px;
+  width: 48px;
+  top: -0.5px;
+  height: 1px;
+}
+.film-cross::after {
+  top: -24px;
+  height: 48px;
+  left: -0.5px;
+  width: 1px;
+}
+.film-wait {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  text-align: center;
+  font-size: 22px;
+  color: var(--grey);
+}
+
+/* --- under the stage --- */
+/* the timeline and the controls, in his dials (dials.jsx), in the page's one face: the stage's Geist */
+.film-bar {
+  --dk-sans: 'Geist', system-ui, sans-serif;
+  display: grid;
+  gap: 10px;
+}
+
+/* the timeline (timeline.jsx): a lane for the times, then the scenes as clips, each its name over its
+   frames; press anywhere on it and drag */
+.film-time {
+  position: relative;
+  height: calc(var(--lane) + var(--name) + var(--strip));
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: pointer;
+  outline: none;
+}
+.film-clip {
+  position: absolute;
+  top: var(--lane);
+  bottom: 0;
+  border-radius: 6px;
+  background: var(--dk-surface);
+  overflow: hidden;
+}
+.film-clip.on {
+  background: var(--dk-fill-active);
+}
+.film-clip-name {
+  display: block;
+  height: var(--name);
+  padding: 0 8px;
+  font: 400 12px/var(--name) var(--dk-sans);
+  color: var(--dk-label);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.film-clip.on .film-clip-name {
+  color: var(--dk-text);
+}
+.film-strip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--strip);
+}
+.film-strip img {
+  position: absolute;
+  top: 0;
+  display: block;
+  height: 100%;
+  pointer-events: none;
+}
+/* the playhead, white, edged so it shows on the white frames too; where a click lands, faint */
+.film-line {
+  position: absolute;
+  left: 0;
+  top: var(--lane);
+  bottom: 0;
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 1px;
+  background: #fff;
+  box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+.film-line.ghost {
+  width: 1px;
+  margin-left: -0.5px;
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: none;
+  mix-blend-mode: difference;
+  animation: film-in 120ms var(--dk-ease);
+}
+.film-stamp {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: var(--lane);
+  font: 500 12px/var(--lane) var(--dk-sans);
+  font-variant-numeric: tabular-nums;
+  color: var(--dk-text);
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 120ms var(--dk-ease);
+}
+.film-stamp.ghost {
+  color: var(--dk-dim);
+  animation: film-in 120ms var(--dk-ease);
+}
+.film-stamp.hid {
+  opacity: 0;
+}
+.film-time:focus-visible::after {
+  content: '';
+  position: absolute;
+  inset: calc(var(--lane) - 3px) -3px -3px;
+  border-radius: 9px;
+  box-shadow: 0 0 0 1.5px #fff;
+  pointer-events: none;
+}
+@keyframes film-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* the controls: play and its speed, then how it looks */
+.film-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.film-gap {
+  flex: 1 1 0;
+}
+.film-play {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dk-surface);
+  color: var(--dk-icon);
+  cursor: pointer;
+  transition:
+    background-color 140ms var(--dk-ease),
+    transform 120ms var(--dk-ease);
+}
+.film-play:hover {
+  background: var(--dk-surface-hover);
+}
+.film-play:active {
+  transform: scale(0.96);
+}
+.film-play:focus-visible {
+  outline: 1.5px solid #fff;
+  outline-offset: 2px;
+}
+.film-seg {
+  flex: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .film-line.ghost,
+  .film-stamp,
+  .film-play {
+    animation: none;
+    transition: none;
+  }
+}

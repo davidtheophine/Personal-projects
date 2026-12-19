@@ -74,7 +74,7 @@ const homeOf = (key) => (key === 'ground' ? { pitch: 46, yaw: -26 * RAD } : { pi
 const tilt = (pitch, yaw, out = new THREE.Quaternion()) => out.setFromAxisAngle(X, -(90 - pitch) * RAD).multiply(new THREE.Quaternion().setFromAxisAngle(Z, yaw))
 
 // a spring toward a target, set as Apple sets one: the time it takes and its bounce
-class Spring {
+export class Spring {
   constructor(x, duration = 0.6, bounce = 0) {
     this.x = x
     this.v = 0
@@ -227,11 +227,14 @@ const THEMES = {
   light: { frost: '#000000', frostA: 0.045, edge: '#000000', filmEdgeA: 0.26, sheetEdgeA: 0.1, ink: '#0B0B0C', rgb: '11, 11, 12', lit: '#E1E2E4', shade: '#4A4D53', line: '#23262D' },
 }
 
-class View {
+export class View {
   constructor(canvas, hooks) {
     this.canvas = canvas
     this.hooks = hooks
     this.reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    // where its words land on the screen: on whole pixels, so they're crisp at rest (the launch film,
+    // film/, moves them a fraction of a pixel a frame, and lets them land between)
+    this.px = Math.round
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true })
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
     renderer.outputColorSpace = THREE.SRGBColorSpace
@@ -920,7 +923,7 @@ class View {
       at[i] = y
       const el = els[i]
       if (!el) continue
-      el.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px) translateY(-50%)`
+      el.style.transform = `translate(${this.px(x)}px, ${this.px(y)}px) translateY(-50%)`
       el.style.opacity = String(shows[i])
       el.style.visibility = shows[i] > 0.01 ? 'visible' : 'hidden'
       const words = el.firstElementChild
@@ -956,7 +959,7 @@ class View {
       ctx.fill()
     }
     // the sizes: each just out from its line (away from its level's middle), the ruler's beside its top
-    ctx.font = '400 10.5px "IBM Plex Mono", ui-monospace, monospace'
+    ctx.font = `400 ${this.sizePx || 10.5}px "IBM Plex Mono", ui-monospace, monospace`
     ctx.textAlign = 'center'
     ctx.textBaseline = 'middle'
     for (const L of this.drawing.labels(this.items)) {
@@ -975,7 +978,7 @@ class View {
       }
       const off = 8 + (Math.abs(dx) * tw) / 2 + Math.abs(dy) * 6
       ctx.fillStyle = ink4(0.66 * L.a)
-      ctx.fillText(L.text, Math.round(ax + dx * off), Math.round(ay + dy * off))
+      ctx.fillText(L.text, this.px(ax + dx * off), this.px(ay + dy * off))
     }
   }
 

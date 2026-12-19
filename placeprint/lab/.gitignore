@@ -4,3 +4,5 @@ dist/
 .lab/
 # his lab's saved and state files stay on this Mac (they hold where he is; the repo is public)
 data/
+# the launch film's renders (scripts/film-export.mjs)
+film/out/

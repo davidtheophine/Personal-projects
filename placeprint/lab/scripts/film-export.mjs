@@ -1,0 +1,542 @@
+// The launch film, exported frame by frame. film/?export is the bare stage (window.__film): each frame is
+// seeked, shot as a PNG of #film-stage (1920 × 1080 css px at 2×: 3840 × 2160) and piped into one ffmpeg,
+// which writes the master and the 1080 cut from the same pictures (BT.709 throughout); then the files are
+// checked. Its own dev server on 6290 with its own Vite cache (an export's server already on 6290 is
+// reused; 5196 is David's and never touched), and one Chrome profile it keeps: the page caches its map
+// tiles per origin, so later runs start quicker.
+//   node scripts/film-export.mjs                  the film, in film/out/: placeprint-16x9-2160.mp4 (the master,
+//                                                 3840 × 2160), placeprint-16x9.mp4 (1920 × 1080),
+//                                                 placeprint-16x9-poster.png (frame 0, for a <video poster>, so
+//                                                 nothing jumps as it starts), placeprint-16x9-cover.png (a frame
+//                                                 for a post's thumbnail), contact.png (every 10th frame), seam.png
+//                                                 (the loop's last 10 frames over its first 10), and the checks
+//   node scripts/film-export.mjs --frames 0-59    a range, for a quick test: film/out/placeprint-16x9-test.mp4 alone
+//   node scripts/film-export.mjs --pngs DIR       also keep the PNGs, DIR/frame-0000.png …
+//   node scripts/film-export.mjs --at 0,2500      stills only: film/out/still-0.png, still-2500.png
+// Exits non-zero if the export fails or a file isn't what it should be (frames, duration, rate, size, pixel
+// format, profile, colour tags); the seam, blank or stuck frames and the colour round trip only warn. The
+// seam is checked as the stage says it is (data-seam): "cut" is a cut the film makes there on purpose, so
+// it's reported, not warned of; otherwise the film moves across it and it should step like its neighbours.
+import puppeteer from 'puppeteer-core'
+import { createServer } from 'vite'
+import { spawn } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { once } from 'node:events'
+import { mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs'
+import { basename, dirname, join, relative, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const OUT = join(root, 'film', 'out')
+const FFMPEG = process.env.FFMPEG || '/opt/homebrew/bin/ffmpeg'
+const FFPROBE = process.env.FFPROBE || '/opt/homebrew/bin/ffprobe'
+const PORT = 6290
+const BASE = `http://localhost:${PORT}/` // (always this origin, so the page's tile cache carries over)
+const VIEW = { width: 1920, height: 1080, deviceScaleFactor: 2 }
+const FPS = 60
+// (an expression, passed as a string: a function here would be truthy at once)
+const READY = '(window.__film && (window.__film.ready || window.__film.error)) || window.__error'
+const READY_MS = 10 * 60_000 // (the first run downloads terrain)
+// s: where something always moves (film/script.js): the places (the slow push in through the cuts, to
+// HOME 4.5), the story (from the ground's first rise to the eye's landing, LAND 8.5 on its own clock),
+// the levels' open, turn, looks and close (its last frames settle under a pixel: POSTER is 16.4) and the
+// last print's light running on (from rest, so its first frames move under a pixel); between them the
+// print rests
+const MOVING = [[0, 4.48], [4.55, 12.98], [13.27, 16.35], [16.7, 17.48]]
+const COVER = 11.75 // s: the cover: the coloured ground whole, still risen, before it presses flat
+const THUMB = { w: 384, h: 216 } // what the frame checks measure, and the contact sheet's tiles
+const GROUND = 0.2126 * 0x14 + 0.7152 * 0x14 + 0.0722 * 0x16 // the stage's ground, #141416, as luma
+const FILES = {
+  master: 'placeprint-16x9-2160.mp4',
+  cut: 'placeprint-16x9.mp4',
+  test: 'placeprint-16x9-test.mp4',
+  poster: 'placeprint-16x9-poster.png',
+  cover: 'placeprint-16x9-cover.png',
+  contact: 'contact.png',
+  seam: 'seam.png',
+}
+const HELP = 'node scripts/film-export.mjs [--frames a-b] [--pngs DIR] [--at ms,ms]'
+// the sheets' frame numbers, under each tile (this ffmpeg has no drawtext): a 3 × 5 pixel font
+const DIGITS = ['111101101101111', '010110010010111', '111001111100111', '111001111001111', '101101111001001', '111100111001111', '111100111101111', '111001001001001', '111101111101111', '111101111001111']
+const LABEL = { h: 26, scale: 3, colour: [142, 142, 148] }
+
+// --- the options ---
+const opts = {}
+{
+  const argv = process.argv.slice(2)
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === '--help' || argv[i] === '-h') {
+      console.log(HELP)
+      process.exit(0)
+    }
+    const k = argv[i].startsWith('--') ? argv[i].slice(2) : ''
+    if (!['frames', 'pngs', 'at'].includes(k) || argv[i + 1] == null) die(`what's ${argv[i]}?\n${HELP}`)
+    opts[k] = argv[++i]
+  }
+}
+let range = null
+if (opts.frames != null) {
+  const m = /^(\d+)(?:-(\d+))?$/.exec(opts.frames)
+  if (!m || Number(m[2] ?? m[1]) < Number(m[1])) die(`--frames wants a-b (as 0-59), not ${opts.frames}`)
+  range = [Number(m[1]), Number(m[2] ?? m[1])]
+}
+const stills = opts.at == null ? null : opts.at.split(',').map((s) => s.trim()).filter(Boolean)
+if (stills && (!stills.length || stills.some((s) => !/^\d+(\.\d+)?$/.test(s)))) die(`--at wants times in ms (as 0,2500), not ${opts.at}`)
+if (stills && (range || opts.pngs)) die('--at only writes stills: leave out --frames and --pngs')
+const pngDir = opts.pngs ? resolve(opts.pngs) : null
+
+// --- the export ---
+const t0 = Date.now()
+const errors = []
+const errs = () => (errors.length ? `\n  ${errors.slice(0, 6).join('\n  ')}` : '')
+let server = null
+let browser = null
+let enc = null
+let outs = []
+let code = 0
+try {
+  if (await serving()) console.log(`(reusing the dev server already on ${PORT})`)
+  else {
+    server = await createServer({
+      root,
+      configFile: join(root, 'vite.config.js'),
+      cacheDir: join(root, 'node_modules', '.vite-film-export'),
+      logLevel: 'error',
+      server: { port: PORT, strictPort: true, open: false, hmr: false },
+    })
+    await server.listen()
+  }
+  browser = await puppeteer.launch({
+    executablePath: process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    headless: 'new',
+    userDataDir: '/tmp/pp-film-export-profile',
+    args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'],
+  })
+  const page = await browser.newPage()
+  await page.setViewport(VIEW)
+  page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`))
+  page.on('console', (m) => m.type() === 'error' && errors.push(`console error: ${m.text()}`))
+  await page.goto(`${BASE}film/?export`, { waitUntil: 'domcontentloaded', timeout: 180_000 })
+
+  // ready: polled, each look a short call (one long wait would run into the protocol's timeout), and
+  // what the stage says it's making printed as it changes
+  const tw = Date.now()
+  let said = ''
+  const look = (what) => page.evaluate(what).catch((e) => {
+    if (/context was destroyed|Cannot find context/i.test(e.message)) return null // (it navigated: look again)
+    throw e
+  })
+  for (let n = 0; ; n++) {
+    if (await look(READY)) break
+    if (Date.now() - tw > READY_MS) throw new Error(`the film wasn't ready after ${READY_MS / 60_000} min (it said: ${said || 'nothing'})${errs()}`)
+    if (n % 4 === 0) {
+      const s = await look(() => (document.querySelector('.film-wait') || {}).textContent || '')
+      if (s && s !== said) console.log(`  ${(said = s)}`)
+    }
+    await new Promise((r) => setTimeout(r, 250))
+  }
+  const failure = await page.evaluate(() => window.__error || (window.__film && window.__film.error) || null)
+  if (failure) throw new Error(`the film page failed: ${failure}${errs()}`)
+  const tReady = (Date.now() - tw) / 1000
+  console.log(`ready in ${tReady.toFixed(1)} s`)
+
+  // the stage: where it is, and the loop's length
+  const stage = await page.evaluate(() => {
+    const el = document.getElementById('film-stage')
+    if (!el) return null
+    const r = el.getBoundingClientRect()
+    return { x: r.x, y: r.y, width: r.width, height: r.height, loopMs: Number(el.dataset.loopMs), seam: el.dataset.seam || '', dpr: window.devicePixelRatio }
+  })
+  if (!stage) throw new Error('the page has no #film-stage')
+  if (!(stage.loopMs > 0)) throw new Error(`#film-stage has no data-loop-ms (it reads ${stage.loopMs})`)
+  const near = (p, q) => Math.abs(p - q) < 0.5
+  const box = `${stage.width}×${stage.height} at ${stage.x},${stage.y}`
+  if (stage.x < 0 || stage.y < 0 || stage.x + stage.width > VIEW.width + 0.5 || stage.y + stage.height > VIEW.height + 0.5)
+    throw new Error(`#film-stage (${box}) isn't inside the ${VIEW.width}×${VIEW.height} viewport`)
+  const whole = near(stage.x, 0) && near(stage.y, 0) && near(stage.width, VIEW.width) && near(stage.height, VIEW.height)
+  if (!whole) console.log(`warn: #film-stage is ${box}, not ${VIEW.width}×${VIEW.height} at the top left: shooting its box`)
+  const clip = whole ? null : { x: stage.x, y: stage.y, width: stage.width, height: stage.height }
+  const shoot = async (fast = true) => {
+    const u8 = await page.screenshot({ type: 'png', optimizeForSpeed: fast, captureBeyondViewport: false, ...(clip ? { clip } : {}) })
+    return Buffer.from(u8.buffer, u8.byteOffset, u8.byteLength)
+  }
+  const seek = (ms) => page.evaluate((ms) => window.__film.seek(ms), ms)
+  const N = Math.round((stage.loopMs * FPS) / 1000)
+  if (Math.abs(N - (stage.loopMs * FPS) / 1000) > 1e-6) console.log(`warn: the loop (${stage.loopMs} ms) isn't a whole number of frames; ${N} it is`)
+
+  if (stills) {
+    // --- stills ---
+    mkdirSync(OUT, { recursive: true })
+    for (const s of stills) {
+      if (!(Number(s) < stage.loopMs)) throw new Error(`--at ${s} is past the loop (${stage.loopMs} ms)`)
+      await seek(Number(s))
+      const file = join(OUT, `still-${s}.png`)
+      writeFileSync(file, await shoot(false))
+      console.log(rel(file))
+    }
+  } else {
+    // --- frames, into ffmpeg ---
+    const [a, b] = range || [0, N - 1] // (never frame N: it's frame 0 again)
+    if (b > N - 1) throw new Error(`--frames goes to ${b}, but the loop's frames are 0–${N - 1}`)
+    const full = !range
+    const count = b - a + 1
+    mkdirSync(OUT, { recursive: true })
+    if (pngDir) mkdirSync(pngDir, { recursive: true })
+    const W = Math.round((clip ? clip.width : VIEW.width) * VIEW.deviceScaleFactor)
+    const H = Math.round((clip ? clip.height : VIEW.height) * VIEW.deviceScaleFactor)
+    outs = (full ? [{ name: FILES.master, crf: 14 }, { name: FILES.cut, crf: 16, size: [W / 2, H / 2] }] : [{ name: FILES.test, crf: 14 }]).map((o) => ({
+      ...o,
+      w: o.size ? o.size[0] : W,
+      h: o.size ? o.size[1] : H,
+      file: join(OUT, o.name),
+      part: join(OUT, `${o.name}.part`), // (renamed once ffmpeg is done, so a failed run leaves the last good file)
+    }))
+    const luma = new Float64Array(count)
+    const thumbs = new Map()
+    const keep = (i) => full && (i % 10 === 0 || i < 10 || i >= N - 10)
+    enc = encoder(outs, (k, px) => {
+      let s = 0
+      for (let j = 0; j < px.length; j += 3) s += 0.2126 * px[j] + 0.7152 * px[j + 1] + 0.0722 * px[j + 2]
+      luma[k] = s / (px.length / 3)
+      if (keep(a + k)) thumbs.set(a + k, px)
+    })
+    console.log(`frames ${a}–${b} of 0–${N - 1}, ${W}×${H} → ${outs.map((o) => rel(o.file)).join(', ')}`)
+
+    await seek((a * 1000) / FPS) // (the page drew t = 0 at ready; once more before the first shot)
+    const poster = full ? await shoot(false) : null
+    const coverAt = Math.round(COVER * FPS)
+    let cover = null
+    const hashes = []
+    const edges = new Map() // (the PNGs either side of the seam, for its check)
+    let first = null
+    const tf = Date.now()
+    for (let i = a; i <= b; i++) {
+      await seek((i * 1000) / FPS)
+      const png = await shoot()
+      if (i === a) {
+        const [pw, ph] = pngSize(png)
+        if (pw !== W || ph !== H) throw new Error(`the stage shot is ${pw}×${ph}, not ${W}×${H} (devicePixelRatio ${stage.dpr})`)
+        first = png
+      }
+      if (full && (i < 10 || i >= N - 10)) edges.set(i, png)
+      if (full && i === coverAt) cover = png
+      hashes.push(createHash('sha1').update(png).digest('hex'))
+      await enc.feed(png)
+      if (pngDir) writeFileSync(join(pngDir, `frame-${String(i).padStart(4, '0')}.png`), png)
+      const done = i - a + 1
+      if (done % 30 === 0 || done === count) {
+        const fps = done / ((Date.now() - tf) / 1000)
+        console.log(`  frame ${String(i).padStart(3)} (${done}/${count}) · ${fps.toFixed(2)} fps · ETA ${clock((count - done) / fps)}`)
+      }
+    }
+    const tFrames = (Date.now() - tf) / 1000
+    const tt = Date.now()
+    const got = await enc.end()
+    const tTail = (Date.now() - tt) / 1000
+    if (got !== count) throw new Error(`ffmpeg gave back ${got} small frames for the checks, not ${count}`)
+    for (const o of outs) renameSync(o.part, o.file)
+    if (poster) writeFileSync(join(OUT, FILES.poster), poster)
+    if (cover) writeFileSync(join(OUT, FILES.cover), cover)
+    await browser.close()
+    browser = null
+
+    // --- the checks ---
+    const tc = Date.now()
+    console.log('\nchecks')
+    const line = (state, words) => console.log(`  ${state.padEnd(4)} ${words}`)
+    for (const o of outs) {
+      const r = await probe(o.file, { frames: count, w: o.w, h: o.h })
+      line(r.bad.length ? 'FAIL' : 'ok', r.line + (r.bad.length ? `\n       ${r.bad.join('; ')}` : ''))
+      if (r.bad.length) code = 1
+    }
+    if (full) {
+      // the seam: if the film moves across it, N − 1 → 0 should be a step like its neighbours' (N − 10 …
+      // N − 1, 0 … 9, frame to frame), not nothing and not a jump; if the stage says it cuts there
+      // (data-seam="cut"), the jump is the cut, and only its size is reported
+      const seq = [...Array(10)].map((_, k) => N - 10 + k).concat([...Array(10)].map((_, k) => k))
+      const steps = []
+      let prev = await rgb(edges.get(seq[0]))
+      for (let k = 1; k < seq.length; k++) {
+        const cur = await rgb(edges.get(seq[k]))
+        steps.push(diff(prev, cur))
+        prev = cur
+      }
+      const avg = (d) => (d.mean[0] + d.mean[1] + d.mean[2]) / 3
+      const seam = steps[9]
+      const s = avg(seam)
+      const before = steps.slice(0, 9).map(avg)
+      const after = steps.slice(10).map(avg)
+      const near = [...before, ...after].sort((p, q) => p - q)
+      const median = (near[(near.length - 1) >> 1] + near[near.length >> 1]) / 2
+      const top = near[near.length - 1]
+      const cut = stage.seam === 'cut'
+      const outlier = !cut && s > 1.5 * top + 0.01
+      const span = (xs) => `${Math.min(...xs).toFixed(3)}–${Math.max(...xs).toFixed(3)}`
+      const same = edges.get(N - 1).equals(edges.get(0)) ? ', the same PNG' : ''
+      line(
+        outlier ? 'warn' : 'ok',
+        `seam ${N - 1} → 0: mean |Δ| ${s.toFixed(3)} (R ${seam.mean[0].toFixed(3)} G ${seam.mean[1].toFixed(3)} B ${seam.mean[2].toFixed(3)}), max ${Math.max(...seam.max)}${same}` +
+          `\n       frame to frame beside it: ${N - 10}–${N - 1} ${span(before)}, 0–9 ${span(after)} (median ${median.toFixed(3)})` +
+          `\n       ${cut ? `a cut, as the stage says (data-seam="cut"): ${top > 0 ? `${(s / top).toFixed(1)}× the biggest step beside it` : 'all still beside it'}` : outlier ? `an outlier: ${(s / top).toFixed(2)}× the biggest step beside it` : `in line with them: ${median > 0 ? `${(s / median).toFixed(2)}× the median` : 'all still'}`}`,
+      )
+    }
+    const dark = []
+    for (let k = 0; k < count; k++) if (luma[k] < GROUND) dark.push(a + k)
+    let lo = 0
+    let hi = 0
+    for (let k = 0; k < count; k++) {
+      if (luma[k] < luma[lo]) lo = k
+      if (luma[k] > luma[hi]) hi = k
+    }
+    line(dark.length ? 'warn' : 'ok', `blank frames: ${dark.length ? `${dark.length} darker than the ground: ${spans(dark)}` : 'none'} (mean luma ${luma[lo].toFixed(1)} at ${a + lo} … ${luma[hi].toFixed(1)} at ${a + hi}; the ground ${GROUND.toFixed(1)})`)
+    const stuck = []
+    for (const [s0, s1] of MOVING) {
+      const [m0, m1] = [s0, s1].map((s) => Math.ceil(s * FPS - 1e-9))
+      for (let i = Math.max(a + 1, m0); i <= Math.min(b, m1 - 1); i++) if (hashes[i - a] === hashes[i - a - 1]) stuck.push(i)
+    }
+    const where = MOVING.map(([s0, s1]) => `${s0}–${s1}`).join(', ')
+    line(stuck.length ? 'warn' : 'ok', `stuck frames in ${where} s: ${stuck.length ? `${stuck.length} the same as the one before: ${spans(stuck)}` : 'none'}`)
+    {
+      const o = outs[0]
+      const back = await run(FFMPEG, ['-v', 'error', '-i', o.file, '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', 'pipe:1'])
+      const d = diff(await rgb(first), back)
+      const sg = (v) => `${v >= 0 ? '+' : '−'}${Math.abs(v).toFixed(2)}`
+      line(d.bias.some((v) => Math.abs(v) > 1) ? 'warn' : 'ok', `colour round trip (${o.name} frame ${a}, decoded by its tags, against its PNG): mean Δ R ${sg(d.bias[0])} G ${sg(d.bias[1])} B ${sg(d.bias[2])}, mean |Δ| ${((d.mean[0] + d.mean[1] + d.mean[2]) / 3).toFixed(2)}`)
+    }
+    if (full) {
+      const tiles = []
+      for (let i = 0; i < N; i += 10) tiles.push(i)
+      await sheet(join(OUT, FILES.contact), tiles, 10, thumbs)
+      const seamTiles = [...Array(10)].map((_, k) => N - 10 + k).concat([...Array(10)].map((_, k) => k))
+      await sheet(join(OUT, FILES.seam), seamTiles, 10, thumbs)
+      line('ok', `wrote ${rel(join(OUT, FILES.contact))} (every 10th frame) and ${rel(join(OUT, FILES.seam))} (${N - 10}–${N - 1} over 0–9)`)
+    }
+    const tChecks = (Date.now() - tc) / 1000
+    console.log(`\nwrote ${[...outs.map((o) => o.file), ...(poster ? [join(OUT, FILES.poster)] : []), ...(cover ? [join(OUT, FILES.cover)] : [])].map(rel).join(', ')}${pngDir ? ` and the PNGs in ${rel(pngDir)}` : ''}`)
+    console.log(`time: ready ${tReady.toFixed(1)} s · ${count} frames ${clock(tFrames)} (${(count / tFrames).toFixed(2)} fps) · ffmpeg's tail ${tTail.toFixed(1)} s · checks ${tChecks.toFixed(1)} s`)
+  }
+} catch (e) {
+  console.error(`\nfilm-export: ${e && e.message ? e.message : e}`)
+  code = 1
+} finally {
+  if (enc) enc.stop()
+  for (const o of outs) rmSync(o.part, { force: true })
+  if (browser) await browser.close().catch(() => {})
+  if (server) await server.close().catch(() => {})
+  if (errors.length) console.log(`\nthe page's errors (${errors.length}):\n  ${errors.slice(0, 8).join('\n  ')}`)
+  console.log(`total ${clock((Date.now() - t0) / 1000)}`)
+}
+process.exit(code)
+
+// --- helpers ---
+
+function die(words) {
+  console.error(`film-export: ${words}`)
+  process.exit(2)
+}
+function rel(f) {
+  const r = relative(process.cwd(), f)
+  return r && !r.startsWith('..') ? r : f
+}
+function clock(s) {
+  const r = Math.round(s)
+  return `${Math.floor(r / 60)}:${String(r % 60).padStart(2, '0')}`
+}
+/** frame numbers as runs: 30–45, 60 */
+function spans(xs) {
+  const out = []
+  for (let k = 0; k < xs.length; k++) {
+    let e = k
+    while (e + 1 < xs.length && xs[e + 1] === xs[e] + 1) e++
+    out.push(e > k ? `${xs[k]}–${xs[e]}` : `${xs[k]}`)
+    k = e
+  }
+  return out.length > 10 ? `${out.slice(0, 10).join(', ')}, …` : out.join(', ')
+}
+function pngSize(b) {
+  return b.length > 24 && b.toString('latin1', 12, 16) === 'IHDR' ? [b.readUInt32BE(16), b.readUInt32BE(20)] : [0, 0]
+}
+
+/** is an export's dev server already on the port? (false: nothing there; throws if something else is) */
+async function serving() {
+  let r
+  try {
+    r = await fetch(`${BASE}film/`, { signal: AbortSignal.timeout(3000) })
+  } catch {
+    return false
+  }
+  const text = await r.text().catch(() => '')
+  if (r.ok && text.includes('film.jsx')) return true
+  throw new Error(`port ${PORT} answers, but not with the lab's film page (HTTP ${r.status}); stop what's on it`)
+}
+
+/** run a command to the end: its stdout, or a throw with its stderr */
+function run(cmd, args, input) {
+  return new Promise((res, rej) => {
+    const p = spawn(cmd, args, { stdio: ['pipe', 'pipe', 'pipe'] })
+    const out = []
+    let err = ''
+    p.stdout.on('data', (d) => out.push(d))
+    p.stderr.on('data', (d) => (err += d))
+    p.on('error', rej)
+    p.on('close', (c) => (c === 0 ? res(Buffer.concat(out)) : rej(new Error(`${basename(cmd)} exited with ${c}: ${err.trim()}`))))
+    p.stdin.on('error', () => {})
+    p.stdin.end(input)
+  })
+}
+/** a PNG's pixels, rgb24 */
+function rgb(png) {
+  return run(FFMPEG, ['-v', 'error', '-f', 'image2pipe', '-c:v', 'png', '-i', 'pipe:0', '-f', 'rawvideo', '-pix_fmt', 'rgb24', 'pipe:1'], png)
+}
+/** per channel: the mean |y − x|, the mean y − x, the largest |y − x| */
+function diff(x, y) {
+  if (x.length !== y.length) throw new Error(`can't compare ${x.length} bytes with ${y.length}`)
+  const abs = [0, 0, 0]
+  const sum = [0, 0, 0]
+  const max = [0, 0, 0]
+  for (let j = 0; j < x.length; j += 3)
+    for (let c = 0; c < 3; c++) {
+      const d = y[j + c] - x[j + c]
+      const m = d < 0 ? -d : d
+      sum[c] += d
+      abs[c] += m
+      if (m > max[c]) max[c] = m
+    }
+  const n = x.length / 3
+  return { mean: abs.map((v) => v / n), bias: sum.map((v) => v / n), max }
+}
+
+/**
+ * One ffmpeg for the whole film: PNGs in on stdin (image2pipe), split to each output (BT.709: the RGB →
+ * YUV matrix and the tags agree; setparams, because ffmpeg 9 tags primaries and transfer from the frames,
+ * not from -color_primaries / -color_trc), and a 384 × 216 rgb24 copy of every frame (THUMB) out on fd 3 for the
+ * checks and the contact sheet. feed() waits for the pipe to drain; end() for ffmpeg to finish.
+ */
+function encoder(outs, onThumb) {
+  const yuv = (size) =>
+    `scale=${size ? `${size[0]}:${size[1]}:` : ''}flags=lanczos+accurate_rnd+full_chroma_int:out_color_matrix=bt709:out_range=tv,` +
+    'format=yuv420p,setparams=colorspace=bt709:color_primaries=bt709:color_trc=bt709:range=tv'
+  const graph = [
+    `[0:v]split=${outs.length + 1}${outs.map((_, k) => `[in${k}]`).join('')}[inT]`,
+    ...outs.map((o, k) => `[in${k}]${yuv(o.size)}[v${k}]`),
+    `[inT]scale=${THUMB.w}:${THUMB.h}:flags=area,format=rgb24[t]`,
+  ].join(';')
+  const args = ['-hide_banner', '-nostats', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', 'pipe:0', '-filter_complex', graph]
+  for (const [k, o] of outs.entries())
+    args.push(
+      ...['-map', `[v${k}]`, '-c:v', 'libx264', '-preset', 'slow', '-crf', String(o.crf), '-profile:v', 'high', '-tune', 'film', '-pix_fmt', 'yuv420p'],
+      ...['-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-fps_mode', 'cfr', '-r', String(FPS)],
+      ...['-movflags', '+faststart', '-f', 'mp4', o.part],
+    )
+  args.push('-map', '[t]', '-f', 'rawvideo', 'pipe:3')
+  const p = spawn(FFMPEG, args, { stdio: ['pipe', 'ignore', 'pipe', 'pipe'] })
+  let stderr = ''
+  let spawnError = null
+  p.stderr.on('data', (d) => (stderr = (stderr + d).slice(-20000)))
+  p.stdin.on('error', () => {}) // (an early exit shows in its code and its words)
+  const exited = new Promise((res) => {
+    p.on('close', (c, signal) => res({ c, signal }))
+    p.on('error', (e) => res({ c: null, signal: null, e: (spawnError = e) }))
+  })
+  const failed = exited.then(({ c, signal }) => {
+    throw spawnError || new Error(`ffmpeg ${signal ? `was stopped (${signal})` : `exited with ${c}`}${stderr.trim() ? `: ${stderr.trim()}` : ''}`)
+  })
+  failed.catch(() => {})
+  // the small copies, a frame at a time as they come out
+  const size = THUMB.w * THUMB.h * 3
+  let buf = Buffer.alloc(size)
+  let fill = 0
+  let n = 0
+  p.stdio[3].on('data', (chunk) => {
+    for (let off = 0; off < chunk.length; ) {
+      const k = Math.min(size - fill, chunk.length - off)
+      chunk.copy(buf, fill, off, off + k)
+      fill += k
+      off += k
+      if (fill === size) {
+        onThumb(n++, buf)
+        buf = Buffer.alloc(size)
+        fill = 0
+      }
+    }
+  })
+  let drain = null
+  return {
+    async feed(png) {
+      if (drain) await drain
+      if (p.exitCode !== null || p.signalCode !== null || spawnError) await failed
+      drain = p.stdin.write(png) ? null : Promise.race([once(p.stdin, 'drain').catch(() => failed), failed])
+    },
+    async end() {
+      if (drain) await drain
+      p.stdin.end()
+      const { c } = await exited
+      if (c !== 0) await failed
+      return n
+    },
+    stop() {
+      if (p.exitCode === null && p.signalCode === null) p.kill('SIGKILL')
+    },
+  }
+}
+
+/** ffprobe a film: what it is, and what's wrong with it */
+async function probe(file, want) {
+  const entries = 'stream=profile,level,width,height,pix_fmt,r_frame_rate,avg_frame_rate,nb_read_frames,duration,color_space,color_primaries,color_transfer,color_range:format=duration,size'
+  const j = JSON.parse(String(await run(FFPROBE, ['-v', 'error', '-count_frames', '-select_streams', 'v:0', '-show_entries', entries, '-of', 'json', file])))
+  const s = (j.streams && j.streams[0]) || {}
+  const secs = want.frames / FPS
+  const dur = Number(s.duration)
+  const fdur = Number(j.format && j.format.duration)
+  const bad = []
+  if (Number(s.nb_read_frames) !== want.frames) bad.push(`${s.nb_read_frames} frames, not ${want.frames}`)
+  if (!(Math.abs(dur - secs) <= 0.001)) bad.push(`the stream lasts ${dur} s, not ${secs.toFixed(3)}`)
+  if (!(Math.abs(fdur - secs) <= 0.001)) bad.push(`the file lasts ${fdur} s, not ${secs.toFixed(3)}`)
+  if (s.r_frame_rate !== `${FPS}/1` || s.avg_frame_rate !== `${FPS}/1`) bad.push(`${s.r_frame_rate} fps (on average ${s.avg_frame_rate}), not ${FPS}/1`)
+  if (s.width !== want.w || s.height !== want.h) bad.push(`${s.width}×${s.height}, not ${want.w}×${want.h}`)
+  if (s.pix_fmt !== 'yuv420p') bad.push(`${s.pix_fmt}, not yuv420p`)
+  if (s.profile !== 'High') bad.push(`the ${s.profile} profile, not High`)
+  const tags = [s.color_space, s.color_primaries, s.color_transfer]
+  if (tags.some((t) => t !== 'bt709') || s.color_range !== 'tv') bad.push(`tagged ${tags.join('/')} ${s.color_range}, not bt709/bt709/bt709 tv`)
+  const mb = (Number(j.format && j.format.size) / 1e6).toFixed(1)
+  return {
+    bad,
+    line: `${basename(file)}: ${s.nb_read_frames} frames, ${dur.toFixed(3)} s, ${s.r_frame_rate} fps, ${s.width}×${s.height}, ${s.pix_fmt}, ${s.profile} ${s.level / 10}, ${tags.join('/')} ${s.color_range}, ${mb} MB`,
+  }
+}
+
+// --- the sheets: tiles of the small copies, each with its frame number drawn under it, tiled by ffmpeg ---
+function label(raw, base, W, top, text) {
+  const S = LABEL.scale
+  const step = 4 * S
+  let x = Math.round((W - (text.length * step - S)) / 2)
+  const y = top + Math.round((LABEL.h - 5 * S) / 2)
+  for (const ch of text) {
+    const g = DIGITS[ch.charCodeAt(0) - 48] || ''
+    for (let r = 0; r < 5; r++)
+      for (let c = 0; c < 3; c++) {
+        if (g[r * 3 + c] !== '1') continue
+        for (let dy = 0; dy < S; dy++)
+          for (let dx = 0; dx < S; dx++) {
+            const p = base + ((y + r * S + dy) * W + x + c * S + dx) * 3
+            raw[p] = LABEL.colour[0]
+            raw[p + 1] = LABEL.colour[1]
+            raw[p + 2] = LABEL.colour[2]
+          }
+      }
+    x += step
+  }
+}
+async function sheet(file, frames, cols, thumbs) {
+  const W = THUMB.w
+  const H = THUMB.h + LABEL.h
+  const raw = Buffer.alloc(W * H * 3 * frames.length)
+  frames.forEach((i, k) => {
+    const base = k * W * H * 3
+    const t = thumbs.get(i)
+    if (t) t.copy(raw, base) // (same width, so its rows land as the tile's top rows)
+    label(raw, base, W, THUMB.h, String(i))
+  })
+  const rows = Math.ceil(frames.length / cols)
+  await run(FFMPEG, ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', `${W}x${H}`, '-framerate', '1', '-i', 'pipe:0', '-vf', `tile=${cols}x${rows}:padding=4:margin=8:color=black`, '-frames:v', '1', '-update', '1', file], raw)
+}
