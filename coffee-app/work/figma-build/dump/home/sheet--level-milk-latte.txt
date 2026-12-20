@@ -1,0 +1,28 @@
+# sheet--level-milk-latte  "Milk, a latte's 200 ml"  section: The circles, open  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x773  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      div.machineCut_147 @0,0 402x773  clip:inset(0px) | pos:absolute
+        div[part=machine].machine_37 @1,72 400x402  pos:absolute
+          img @1,72 400x402  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div.amount_36 @0,0 402x773  pos:absolute
+        div.readout_38 {align=center} @0,532 402x88  pos:absolute | flex:column gap 4px jc normal ai center
+          span.readName_53 @154.7,532 92.6x20
+            TEXT "Milk" @154.7,532 30.7x20 + "per cup" @185.4,532 61.9x20  font:400 16px/20px Inter color:rgba(0, 0, 0, 0.5) align:center
+          span.readValue_59 @127.8,556 146.5x64  flex:row gap 7.68px jc normal ai baseline
+            TEXT "200" @127.8,549 113x77  font:500 64px/64px Inter color:rgb(0, 0, 0) ls:-1.28px align:center
+            span.readUnit_68 @248.4,591 25.9x24
+              TEXT "ml" @248.4,588 25.9x29  font:400 24px/24px Inter color:rgba(0, 0, 0, 0.5) align:center
+      div[part=level-ruler].ruler_25 aria="Milk per cup" @0,630 402x150  pos:absolute
+        svg @0,630 402x150  SVG(15985 chars, in json)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=key].key_277.backKey_139 aria="Back" {ground=black} @16,799 52x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center
+        svg @32,815 20x20  overflow:hidden  SVG(488 chars, in json)
+      button[part=primary].primary_178 {ground=black action=done} @76,799 310x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @211,817 40x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+          TEXT "Done" @211,815 40x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

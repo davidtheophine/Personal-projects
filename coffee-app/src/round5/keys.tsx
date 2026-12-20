@@ -1,5 +1,3 @@
-import { machineHead, saysHow } from "./ideas/menu"
-import { usualCards, usualSentences } from "./ideas/home"
 import { beforeAfter, inSentence, onCircles } from "./ideas/taste"
 import { part as menu } from "./menu"
 import { part as sheet } from "./sheet"
@@ -23,7 +21,9 @@ export const KEYS: KeyScreen[] = [
     views: ["menu"],
     flow: "menu",
     shots: ["menu", "menu-water"],
-    ideas: [fromLook(menu, "pages"), { id: "says", ...saysHow }, { id: "machine-head", ...machineHead }],
+    // just the pages: his "Just drop the other variances out… Let's use just the pages" (Pages that say how it is and
+    // The machine at the head are gone)
+    ideas: [fromLook(menu, "pages")],
   },
   {
     id: "home",
@@ -31,7 +31,8 @@ export const KEYS: KeyScreen[] = [
     views: ["home", "sentence"],
     flow: "home",
     shots: ["home-ready", "home-water", "home-descale"],
-    ideas: [fromLook(sheet, "ruler", "The sentence"), { id: "usual-sentences", ...usualSentences }, { id: "usual-cards", ...usualCards }],
+    // the sentence only: his usuals ideas (side by side, cards above) are gone ("I don't want to pursue that anymore")
+    ideas: [fromLook(sheet, "ruler", "The sentence")],
   },
   {
     id: "rated",

@@ -1,0 +1,15 @@
+{
+ "_status": "done",
+ "_page": "↳ Ondo · 03 First run (2779:2139), section Parts · first-run (2791:4405)",
+ "Pair card": {
+  "id": "2791:4409",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Name": "TEXT",
+   "Detail": "TEXT"
+  },
+  "size": "386x452",
+  "use": "pairing--pair-found div[part=pair-card] @8,414 386x452: c = createInstance(); phone.appendChild(c); c.x = 8; c.y = 414, over a 'Scrim' rect (402x874, #000 64 %). Holds the Machine (298 wide at 48,-8), the name (Ondo/Wheel 40, ink on sheet) and detail (Ondo/Body 17, dim on sheet) centred at card y 280, and its bar (Not now | Connect, sheet ground) at card y 385."
+ }
+}

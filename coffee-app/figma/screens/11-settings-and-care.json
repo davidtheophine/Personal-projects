@@ -1,0 +1,5134 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2147",
+  "name": "↳ Ondo · 11 Settings & care"
+ },
+ "top": [
+  {
+   "chars": "Settings & care",
+   "h": 72,
+   "id": "2819:15746",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 446,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "Settings holds the few things you set once, on a sheet over the app. Care is for looking after the machine: water, beans and descaling. I wanted Care to say plainly how the machine is, and when it needs something, to make the fix the one button you see.",
+   "h": 136,
+   "id": "2819:15747",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "Settings",
+     "h": 40,
+     "id": "2819:15749",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 125,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "A sheet over the app, opened from the foot of the menu: the machine's name, four switches, and Forget this machine.",
+     "h": 28,
+     "id": "2819:15750",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2791:2271",
+     "name": "settings · Sheet over the app",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Settings",
+     "h": 24,
+     "id": "2819:15751",
+     "name": "Name · Settings",
+     "type": "TEXT",
+     "w": 72,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "chars": "First run · page 03",
+     "h": 24,
+     "id": "2819:15752",
+     "name": "Exit · First run · page 03",
+     "type": "TEXT",
+     "w": 158,
+     "x": 802,
+     "y": 838
+    },
+    {
+     "h": 0,
+     "id": "2819:15753",
+     "name": "Arrow · Forget this machine",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 538,
+     "y": 850
+    },
+    {
+     "h": 32,
+     "id": "2819:15754",
+     "name": "Arrow label · Forget this machine",
+     "type": "INSTANCE",
+     "w": 157,
+     "x": 583.5,
+     "y": 834
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:15756",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 802,
+     "y": 1097
+    },
+    {
+     "h": 0,
+     "id": "2819:15757",
+     "name": "Arrow · Done",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15758",
+     "name": "Arrow label · Done",
+     "type": "INSTANCE",
+     "w": 60,
+     "x": 632,
+     "y": 1093
+    },
+    {
+     "h": 108,
+     "id": "2819:15760",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 120,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:15748",
+   "name": "Settings",
+   "type": "SECTION",
+   "w": 1240,
+   "x": 0,
+   "y": 352
+  },
+  {
+   "children": [
+    {
+     "chars": "Filling the tank",
+     "h": 40,
+     "id": "2819:15763",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 220,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "When the tank runs low, Care says so and its button becomes the fix. Ondo reads the level as you pour.",
+     "h": 28,
+     "id": "2819:15764",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2791:2421",
+     "name": "care · Low on water",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Needs water",
+     "h": 24,
+     "id": "2819:15765",
+     "name": "Name · Needs water",
+     "type": "TEXT",
+     "w": 110,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2313",
+     "name": "care-water · 1 cup",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "Water for 1 cup",
+     "h": 24,
+     "id": "2819:15766",
+     "name": "Name · Water for 1 cup",
+     "type": "TEXT",
+     "w": 130,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2322",
+     "name": "care-water · 5 cups",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "Coming up",
+     "h": 24,
+     "id": "2819:15767",
+     "name": "Name · Coming up",
+     "type": "TEXT",
+     "w": 93,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2331",
+     "name": "care-water · Full",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1926,
+     "y": 284
+    },
+    {
+     "chars": "Full",
+     "h": 24,
+     "id": "2819:15768",
+     "name": "Name · Full",
+     "type": "TEXT",
+     "w": 30,
+     "x": 1926,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2298",
+     "name": "care · All it needs",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 2528,
+     "y": 284
+    },
+    {
+     "chars": "All it needs",
+     "h": 24,
+     "id": "2819:15769",
+     "name": "Name · All it needs",
+     "type": "TEXT",
+     "w": 96,
+     "x": 2528,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:15770",
+     "name": "Arrow · Fill the tank",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15771",
+     "name": "Arrow label · Fill the tank",
+     "type": "INSTANCE",
+     "w": 102,
+     "x": 571,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:15773",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:15774",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1742,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:15775",
+     "name": "Arrow · Done",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 2344,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15776",
+     "name": "Arrow label · Done",
+     "type": "INSTANCE",
+     "w": 60,
+     "x": 2398,
+     "y": 1093
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:15778",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 3210,
+     "y": 1097
+    },
+    {
+     "h": 0,
+     "id": "2819:15779",
+     "name": "Arrow · Done",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 2946,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15780",
+     "name": "Arrow label · Done",
+     "type": "INSTANCE",
+     "w": 60,
+     "x": 3040,
+     "y": 1093
+    },
+    {
+     "h": 108,
+     "id": "2819:15782",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 120,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:15762",
+   "name": "Filling the tank",
+   "type": "SECTION",
+   "w": 3467,
+   "x": 0,
+   "y": 1962
+  },
+  {
+   "children": [
+    {
+     "chars": "Adding beans",
+     "h": 40,
+     "id": "2819:15785",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 208,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Tap Beans on Care to fill the hopper. Ondo weighs the beans as you pour them in.",
+     "h": 28,
+     "id": "2819:15786",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2791:2344",
+     "name": "care-beans · 1 cup",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Beans for 1 cup",
+     "h": 24,
+     "id": "2819:15787",
+     "name": "Name · Beans for 1 cup",
+     "type": "TEXT",
+     "w": 132,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2353",
+     "name": "care-beans · 12 cups",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "Coming up",
+     "h": 24,
+     "id": "2819:15788",
+     "name": "Name · Coming up",
+     "type": "TEXT",
+     "w": 93,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2362",
+     "name": "care-beans · Full",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "Full",
+     "h": 24,
+     "id": "2819:15789",
+     "name": "Name · Full",
+     "type": "TEXT",
+     "w": 30,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:15790",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:15791",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 721
+    }
+   ],
+   "h": 1278,
+   "id": "2819:15784",
+   "name": "Adding beans",
+   "type": "SECTION",
+   "w": 1846,
+   "x": 0,
+   "y": 3572
+  },
+  {
+   "children": [
+    {
+     "chars": "Descaling",
+     "h": 40,
+     "id": "2819:15793",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 148,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Now and then the machine needs descaling. It takes about 20 minutes: a rinse, the descale, and a rinse again.",
+     "h": 28,
+     "id": "2819:15794",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2791:2437",
+     "name": "care · Descale due",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Descale due",
+     "h": 24,
+     "id": "2819:15795",
+     "name": "Name · Descale due",
+     "type": "TEXT",
+     "w": 107,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2375",
+     "name": "descale · Due now",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "Time to descale",
+     "h": 24,
+     "id": "2819:15796",
+     "name": "Name · Time to descale",
+     "type": "TEXT",
+     "w": 137,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2388",
+     "name": "descale-run · Rinsing",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "Rinsing",
+     "h": 24,
+     "id": "2819:15797",
+     "name": "Name · Rinsing",
+     "type": "TEXT",
+     "w": 63,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2489",
+     "name": "descale-run · Descaling",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1926,
+     "y": 284
+    },
+    {
+     "chars": "Descaling",
+     "h": 24,
+     "id": "2819:15798",
+     "name": "Name · Descaling",
+     "type": "TEXT",
+     "w": 85,
+     "x": 1926,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2500",
+     "name": "descale-run · Rinsing again",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 2528,
+     "y": 284
+    },
+    {
+     "chars": "Rinsing again",
+     "h": 24,
+     "id": "2819:15799",
+     "name": "Name · Rinsing again",
+     "type": "TEXT",
+     "w": 115,
+     "x": 2528,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2406",
+     "name": "descale-done · Descaled",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 3130,
+     "y": 284
+    },
+    {
+     "chars": "Descaled",
+     "h": 24,
+     "id": "2819:15800",
+     "name": "Name · Descaled",
+     "type": "TEXT",
+     "w": 80,
+     "x": 3130,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:15801",
+     "name": "Arrow · Descale",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15802",
+     "name": "Arrow label · Descale",
+     "type": "INSTANCE",
+     "w": 78,
+     "x": 583,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:15804",
+     "name": "Arrow · Start",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15805",
+     "name": "Arrow label · Start",
+     "type": "INSTANCE",
+     "w": 58,
+     "x": 1195,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:15807",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1742,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:15808",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 2344,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:15809",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 2946,
+     "y": 721
+    },
+    {
+     "h": 108,
+     "id": "2819:15810",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 1324,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:15792",
+   "name": "Descaling",
+   "type": "SECTION",
+   "w": 3652,
+   "x": 0,
+   "y": 5010
+  },
+  {
+   "children": [
+    {
+     "chars": "Water first, or descale early",
+     "h": 40,
+     "id": "2819:15813",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 412,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "If the tank is low, Ondo asks for water before it descales. And you can descale before it's due.",
+     "h": 28,
+     "id": "2819:15814",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2791:2448",
+     "name": "care · Low on water, descale due",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Needs water and a descale",
+     "h": 24,
+     "id": "2819:15815",
+     "name": "Name · Needs water and a descale",
+     "type": "TEXT",
+     "w": 234,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2463",
+     "name": "descale · Tank low",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 284
+    },
+    {
+     "chars": "Due, but the tank is low",
+     "h": 24,
+     "id": "2819:15816",
+     "name": "Name · Due, but the tank is low",
+     "type": "TEXT",
+     "w": 202,
+     "x": 642,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2791:2474",
+     "name": "descale · Not due yet",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1164,
+     "y": 284
+    },
+    {
+     "chars": "Not due yet",
+     "h": 24,
+     "id": "2819:15817",
+     "name": "Name · Not due yet",
+     "type": "TEXT",
+     "w": 101,
+     "x": 1164,
+     "y": 248
+    }
+   ],
+   "h": 1278,
+   "id": "2819:15812",
+   "name": "Water first, or descale early",
+   "type": "SECTION",
+   "w": 1686,
+   "x": 0,
+   "y": 6620
+  }
+ ],
+ "screens": [
+  {
+   "h": 874,
+   "id": "2791:2271",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2271",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8178",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8179",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2792:8182",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:8069",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "fill": [
+      "#0000008C"
+     ],
+     "id": "2792:8200",
+     "p": "Scrim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      806
+     ],
+     "fill": [
+      "#121212FF"
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF24 0,0.5 r0",
+      "DROP_SHADOW #00000066 0,-1 r2"
+     ],
+     "id": "2815:3389",
+     "inst": {
+      "key": "06d21062ec3c1fa48591ebc122b0503e0704ec72",
+      "main": "Over sheet",
+      "props": {
+       "Title": "Settings"
+      }
+     },
+     "p": "Over sheet",
+     "t": "INSTANCE",
+     "vars": {
+      "topLeftRadius": "radius/sheet-foot",
+      "topRightRadius": "radius/sheet-foot"
+     }
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      180,
+      370,
+      69
+     ],
+     "id": "2815:3392",
+     "inst": {
+      "key": "db4d2067dcca8ea6ae1e2f6f93157fa503fb4597",
+      "main": "Settings row",
+      "props": {
+       "Label": "Name",
+       "Show bottom rule": false,
+       "Value": "Ondo"
+      }
+     },
+     "p": "Settings row",
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "each": {
+      "b": [
+       [
+        16,
+        249,
+        370,
+        69
+       ],
+       [
+        16,
+        318,
+        370,
+        69
+       ],
+       [
+        16,
+        387,
+        370,
+        69
+       ],
+       [
+        16,
+        456,
+        370,
+        70
+       ]
+      ],
+      "id": [
+       "2815:3400",
+       "2815:3411",
+       "2815:3422",
+       "2815:3437"
+      ],
+      "props": [
+       {
+        "Detail": "As your brew finishes",
+        "Label": "Tell me when it's ready",
+        "Show bottom rule": false,
+        "Show detail": true
+       },
+       {
+        "Detail": "Water, beans or a descale",
+        "Label": "Tell me when it needs care",
+        "Show bottom rule": false,
+        "Show detail": true
+       },
+       {
+        "Detail": "So a brew starts in seconds",
+        "Label": "Keep it warm",
+        "Show bottom rule": false,
+        "Show detail": true
+       },
+       {
+        "Detail": "A chime as it starts and finishes",
+        "Label": "Sounds",
+        "Show bottom rule": true,
+        "Show detail": true
+       }
+      ],
+      "modes": [
+       {
+        "Ondo · Icon ink": "White"
+       },
+       {
+        "Ondo · Icon ink": "White"
+       },
+       {
+        "Ondo · Icon ink": "White"
+       },
+       {
+        "Ondo · Icon ink": "White"
+       }
+      ]
+     },
+     "inst": {
+      "key": "afaee62d9fcfce6400703014b021d62bd66c2299",
+      "main": "Settings toggle"
+     },
+     "p": "Settings toggle",
+     "run": 4,
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      538,
+      370,
+      56
+     ],
+     "id": "2815:3448",
+     "inst": {
+      "key": "7ae633e99bb97059d03f785c34d41b0e6b45c6cf",
+      "main": "Settings forget row",
+      "props": {
+       "Label": "Forget this machine"
+      }
+     },
+     "p": "Settings forget row",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8085",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8207",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "settings · Sheet over the app",
+   "section": "Settings",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2421",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2421",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      613
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8251",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8252",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      -32,
+      59,
+      467,
+      467
+     ],
+     "id": "2792:8255",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      498,
+      402,
+      80
+     ],
+     "id": "2793:8107",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      650,
+      370,
+      112
+     ],
+     "id": "2792:8273",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      650,
+      370,
+      112
+     ],
+     "id": "2792:8274",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      650,
+      370,
+      24
+     ],
+     "id": "2792:8275",
+     "inst": {
+      "key": "cc57d1d759921c6de6bdf92146dd9ec8add36b80",
+      "main": "Warning",
+      "props": {
+       "Text": "Not enough water for 2 cups"
+      }
+     },
+     "p": "Block / Lead / Warning",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      682,
+      370,
+      48
+     ],
+     "chars": "Ondo needs water",
+     "id": "2792:8277",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      376,
+      24
+     ],
+     "chars": "There's water for 1 cup. Fill the tank to the line.",
+     "id": "2792:8278",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8127",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8279",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care · Low on water",
+   "section": "Filling the tank",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2313",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2313",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      573
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8644",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8645",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      41,
+      67,
+      320,
+      320
+     ],
+     "id": "2792:8648",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      455,
+      402,
+      92
+     ],
+     "id": "2803:9067",
+     "inst": {
+      "key": "b972a34143b77d2e807dbf52d0b2c7dfa0aec523",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Water 1"
+      }
+     },
+     "p": "Top sheet / Fill gauge",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      363,
+      402,
+      80
+     ],
+     "id": "2803:9097",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Water in the tank",
+       "Show unit": true,
+       "Unit": "cup",
+       "Value": "1"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Readout",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8671",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8672",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      610,
+      370,
+      96
+     ],
+     "chars": "Fill the tank\nwith water",
+     "id": "2792:8673",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      370,
+      48
+     ],
+     "chars": "Up to the line is about 8 cups. Ondo reads the\nlevel as you pour.",
+     "id": "2792:8674",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8180",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8675",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care-water · 1 cup",
+   "section": "Filling the tank",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2322",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2322",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      573
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8684",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8685",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      41,
+      67,
+      320,
+      320
+     ],
+     "id": "2792:8688",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      455,
+      402,
+      92
+     ],
+     "id": "2803:9102",
+     "inst": {
+      "key": "f7ff57384f49b88c822754c2caa92f5af99444b7",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Water 5"
+      }
+     },
+     "p": "Top sheet / Fill gauge",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      363,
+      402,
+      80
+     ],
+     "id": "2803:9132",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Water in the tank",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "5"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Readout",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8711",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8712",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      610,
+      370,
+      96
+     ],
+     "chars": "Fill the tank\nwith water",
+     "id": "2792:8713",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      370,
+      48
+     ],
+     "chars": "Up to the line is about 8 cups. Ondo reads the\nlevel as you pour.",
+     "id": "2792:8714",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8185",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8715",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care-water · 5 cups",
+   "section": "Filling the tank",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2331",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2331",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      621
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8724",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8725",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      11,
+      60,
+      381,
+      381
+     ],
+     "id": "2792:8728",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      503,
+      402,
+      92
+     ],
+     "id": "2803:9137",
+     "inst": {
+      "key": "d482ebf43c96cbbebc6ea6133f76f552f35c685b",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Water 8"
+      }
+     },
+     "p": "Top sheet / Fill gauge",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      411,
+      402,
+      80
+     ],
+     "id": "2803:9167",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Water in the tank",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "8"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Readout",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8751",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8752",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      658,
+      370,
+      48
+     ],
+     "chars": "The tank is full",
+     "id": "2792:8753",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      370,
+      48
+     ],
+     "chars": "Up to the line is about 8 cups. Ondo reads the\nlevel as you pour.",
+     "id": "2792:8754",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8190",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8755",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care-water · Full",
+   "section": "Filling the tank",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1926,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2298",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2298",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      621
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8216",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8217",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      -32,
+      63,
+      467,
+      467
+     ],
+     "id": "2792:8220",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      506,
+      402,
+      80
+     ],
+     "id": "2793:8088",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8238",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8239",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      658,
+      370,
+      48
+     ],
+     "chars": "Ondo has all it needs",
+     "id": "2792:8240",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      322,
+      48
+     ],
+     "chars": "Water for 6 cups, beans for 14. The next\ndescale is in 12 brews.",
+     "id": "2792:8241",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8104",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8242",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care · All it needs",
+   "section": "Filling the tank",
+   "type": "FRAME",
+   "w": 402,
+   "x": 2528,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2344",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2344",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      573
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8764",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8765",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      41,
+      67,
+      320,
+      320
+     ],
+     "id": "2792:8768",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      455,
+      402,
+      92
+     ],
+     "id": "2803:9172",
+     "inst": {
+      "key": "5f9905f680964c118708f7eb8321bdf46ad472b3",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Beans 1"
+      }
+     },
+     "p": "Top sheet / Fill gauge",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      363,
+      402,
+      80
+     ],
+     "id": "2803:9202",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Beans in the hopper",
+       "Show unit": true,
+       "Unit": "cup",
+       "Value": "1"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Readout",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8791",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8792",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      610,
+      370,
+      96
+     ],
+     "chars": "Fill the hopper\nwith beans",
+     "id": "2792:8793",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      361,
+      48
+     ],
+     "chars": "Up to the line is about 20 cups. Ondo weighs\nthem as you pour.",
+     "id": "2792:8794",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8195",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8795",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care-beans · 1 cup",
+   "section": "Adding beans",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2353",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2353",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      573
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8804",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8805",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      41,
+      67,
+      320,
+      320
+     ],
+     "id": "2792:8808",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      455,
+      402,
+      92
+     ],
+     "id": "2803:9207",
+     "inst": {
+      "key": "c80222655e3b8f5b4e107bf714185ffbd00e5611",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Beans 12"
+      }
+     },
+     "p": "Top sheet / Fill gauge",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      363,
+      402,
+      80
+     ],
+     "id": "2803:9237",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Beans in the hopper",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "12"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Readout",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8831",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      152
+     ],
+     "id": "2792:8832",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      610,
+      370,
+      96
+     ],
+     "chars": "Fill the hopper\nwith beans",
+     "id": "2792:8833",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      361,
+      48
+     ],
+     "chars": "Up to the line is about 20 cups. Ondo weighs\nthem as you pour.",
+     "id": "2792:8834",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8200",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8835",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care-beans · 12 cups",
+   "section": "Adding beans",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2362",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2362",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      621
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8844",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8845",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      11,
+      60,
+      381,
+      381
+     ],
+     "id": "2792:8848",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      503,
+      402,
+      92
+     ],
+     "id": "2803:9242",
+     "inst": {
+      "key": "769745aefda2b67de778741984c4d590b515fb5a",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Beans 20"
+      }
+     },
+     "p": "Top sheet / Fill gauge",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      411,
+      402,
+      80
+     ],
+     "id": "2803:9272",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Beans in the hopper",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "20"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Readout",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8871",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8872",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      658,
+      370,
+      48
+     ],
+     "chars": "The hopper is full",
+     "id": "2792:8873",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      361,
+      48
+     ],
+     "chars": "Up to the line is about 20 cups. Ondo weighs\nthem as you pour.",
+     "id": "2792:8874",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8205",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8875",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care-beans · Full",
+   "section": "Adding beans",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2437",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2437",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      645
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8288",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8289",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      -32,
+      75,
+      467,
+      467
+     ],
+     "id": "2792:8292",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      530,
+      402,
+      80
+     ],
+     "id": "2793:8130",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      682,
+      370,
+      80
+     ],
+     "id": "2792:8310",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      682,
+      370,
+      80
+     ],
+     "id": "2792:8311",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      682,
+      370,
+      48
+     ],
+     "chars": "Time to descale",
+     "id": "2792:8312",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      320,
+      24
+     ],
+     "chars": "About 20 minutes. It brews until you do.",
+     "id": "2792:8313",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8150",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8314",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care · Descale due",
+   "section": "Descaling",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2375",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2375",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      505
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8361",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8362",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      -32,
+      51,
+      467,
+      467
+     ],
+     "id": "2792:8365",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      542,
+      370,
+      220
+     ],
+     "id": "2792:8383",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      542,
+      370,
+      104
+     ],
+     "id": "2792:8384",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      542,
+      370,
+      48
+     ],
+     "chars": "Time to descale",
+     "id": "2792:8385",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      598,
+      355,
+      48
+     ],
+     "chars": "Scale from the water dulls the taste. It takes\nabout 20 minutes, and Ondo does t…",
+     "id": "2792:8386",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      666,
+      219,
+      96
+     ],
+     "chars": "You'll need\na bottle of descaler\nthe tank filled to the line\na 1 litre jug under…",
+     "id": "2792:8387",
+     "p": "Block / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8210",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8388",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "descale · Due now",
+   "section": "Descaling",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2388",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2388",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      581
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8471",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -32,
+      89,
+      467,
+      467
+     ],
+     "id": "2792:8472",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap3.704866647720337 pad0,0,0,0",
+     "b": [
+      69.25,
+      158.77,
+      124.97,
+      152.34
+     ],
+     "id": "2792:8490",
+     "inst": {
+      "key": "ef887d490aa23a6e050f7aa6d0079465ac2b9571",
+      "main": "Countdown display",
+      "props": {
+       "Label": "Rinsing",
+       "Time": "19:12"
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      618,
+      370,
+      144
+     ],
+     "id": "2792:8493",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      618,
+      370,
+      96
+     ],
+     "chars": "Rinsing\n19:12 left",
+     "id": "2792:8494",
+     "p": "Block / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,0,0,0",
+     "b": [
+      16,
+      734,
+      370,
+      28
+     ],
+     "id": "2792:8495",
+     "inst": {
+      "key": "e10495d8e5c05705d31f91a56814b4075840bf94",
+      "main": "Stage line",
+      "setKey": "ff0bda25bf286a06a06cbe216955045d9d598dc4",
+      "variant": {
+       "Stage": "Rinse"
+      }
+     },
+     "p": "Block / Stage line",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8225",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8508",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "descale-run · Rinsing",
+   "section": "Descaling",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2489",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2489",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      581
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8517",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -32,
+      89,
+      467,
+      467
+     ],
+     "id": "2792:8518",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap3.704866647720337 pad0,0,0,0",
+     "b": [
+      69.25,
+      158.77,
+      124.97,
+      152.34
+     ],
+     "id": "2792:8536",
+     "inst": {
+      "key": "ef887d490aa23a6e050f7aa6d0079465ac2b9571",
+      "main": "Countdown display",
+      "props": {
+       "Label": "Descaling",
+       "Time": "11:00"
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      618,
+      370,
+      144
+     ],
+     "id": "2792:8539",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      618,
+      370,
+      96
+     ],
+     "chars": "Descaling\n11:00 left",
+     "id": "2792:8540",
+     "p": "Block / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,0,0,0",
+     "b": [
+      16,
+      734,
+      370,
+      28
+     ],
+     "id": "2792:8541",
+     "inst": {
+      "key": "49ff8446cc7eb21d07f04ba708a035cf44501d8b",
+      "main": "Stage line",
+      "setKey": "ff0bda25bf286a06a06cbe216955045d9d598dc4",
+      "variant": {
+       "Stage": "Descale"
+      }
+     },
+     "p": "Block / Stage line",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8228",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8554",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "descale-run · Descaling",
+   "section": "Descaling",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1926,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2500",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2500",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      581
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8563",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -32,
+      89,
+      467,
+      467
+     ],
+     "id": "2792:8564",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap3.704866647720337 pad0,0,0,0",
+     "b": [
+      69.25,
+      158.77,
+      124.97,
+      152.34
+     ],
+     "id": "2792:8582",
+     "inst": {
+      "key": "ef887d490aa23a6e050f7aa6d0079465ac2b9571",
+      "main": "Countdown display",
+      "props": {
+       "Label": "Rinsing again",
+       "Time": "2:00"
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      618,
+      370,
+      144
+     ],
+     "id": "2792:8585",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      618,
+      370,
+      96
+     ],
+     "chars": "Rinsing again\n2:00 left",
+     "id": "2792:8586",
+     "p": "Block / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,0,0,0",
+     "b": [
+      16,
+      734,
+      370,
+      28
+     ],
+     "id": "2792:8587",
+     "inst": {
+      "key": "04f62231b24c98b9f85c2062e235a5aa3940c535",
+      "main": "Stage line",
+      "setKey": "ff0bda25bf286a06a06cbe216955045d9d598dc4",
+      "variant": {
+       "Stage": "Rinse again"
+      }
+     },
+     "p": "Block / Stage line",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8231",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8600",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "descale-run · Rinsing again",
+   "section": "Descaling",
+   "type": "FRAME",
+   "w": 402,
+   "x": 2528,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2406",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2406",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      621
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8609",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -32,
+      109,
+      467,
+      467
+     ],
+     "id": "2792:8610",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap3.704866647720337 pad0,0,0,0",
+     "b": [
+      69.25,
+      178.77,
+      124.97,
+      152.34
+     ],
+     "id": "2792:8628",
+     "inst": {
+      "key": "ef887d490aa23a6e050f7aa6d0079465ac2b9571",
+      "main": "Countdown display",
+      "props": {
+       "Label": "Descaled",
+       "Time": "Ready"
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8631",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      658,
+      370,
+      104
+     ],
+     "id": "2792:8632",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      658,
+      370,
+      48
+     ],
+     "chars": "Descaled and rinsed",
+     "id": "2792:8633",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      373,
+      48
+     ],
+     "chars": "Empty the jug and fill the tank. The next one is\nin 60 brews.",
+     "id": "2792:8634",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8234",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8635",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "descale-done · Descaled",
+   "section": "Descaling",
+   "type": "FRAME",
+   "w": 402,
+   "x": 3130,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2448",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2448",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      545
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8323",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8324",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      -2,
+      57,
+      406,
+      406
+     ],
+     "id": "2792:8327",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      430,
+      402,
+      80
+     ],
+     "id": "2793:8153",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      582,
+      370,
+      180
+     ],
+     "id": "2792:8345",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      582,
+      370,
+      112
+     ],
+     "id": "2792:8346",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      582,
+      370,
+      24
+     ],
+     "id": "2792:8347",
+     "inst": {
+      "key": "cc57d1d759921c6de6bdf92146dd9ec8add36b80",
+      "main": "Warning",
+      "props": {
+       "Text": "Not enough water for 2 cups"
+      }
+     },
+     "p": "Block / Lead / Warning",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      614,
+      370,
+      48
+     ],
+     "chars": "Ondo needs water",
+     "id": "2792:8349",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      670,
+      376,
+      24
+     ],
+     "chars": "There's water for 1 cup. Fill the tank to the line.",
+     "id": "2792:8350",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      320,
+      48
+     ],
+     "chars": "Time to descale\nAbout 20 minutes. It brews until you do.",
+     "id": "2792:8351",
+     "p": "Block / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8177",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8352",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "care · Low on water, descale due",
+   "section": "Water first, or descale early",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2463",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2463",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      461
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8397",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8398",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      -6,
+      56,
+      415,
+      415
+     ],
+     "id": "2792:8401",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      498,
+      370,
+      264
+     ],
+     "id": "2792:8419",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      498,
+      370,
+      104
+     ],
+     "id": "2792:8420",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      498,
+      370,
+      48
+     ],
+     "chars": "Time to descale",
+     "id": "2792:8421",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      554,
+      355,
+      48
+     ],
+     "chars": "Scale from the water dulls the taste. It takes\nabout 20 minutes, and Ondo does t…",
+     "id": "2792:8422",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      622,
+      219,
+      96
+     ],
+     "chars": "You'll need\na bottle of descaler\nthe tank filled to the line\na 1 litre jug under…",
+     "id": "2792:8423",
+     "p": "Block / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      738,
+      370,
+      24
+     ],
+     "id": "2792:8424",
+     "inst": {
+      "key": "cc57d1d759921c6de6bdf92146dd9ec8add36b80",
+      "main": "Warning",
+      "props": {
+       "Text": "Fill the tank first: there's water for 1 cup."
+      }
+     },
+     "p": "Block / Warning",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8215",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8426",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "descale · Tank low",
+   "section": "Water first, or descale early",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2791:2474",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2791:2474",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      481
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:8435",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:8436",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      -19,
+      53,
+      440,
+      440
+     ],
+     "id": "2792:8439",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap20 pad0,0,0,0",
+     "b": [
+      16,
+      518,
+      370,
+      244
+     ],
+     "id": "2792:8457",
+     "p": "Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      518,
+      370,
+      128
+     ],
+     "id": "2792:8458",
+     "p": "Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      518,
+      370,
+      48
+     ],
+     "chars": "Descale Ondo",
+     "id": "2792:8459",
+     "p": "Block / Lead / Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      574,
+      354,
+      72
+     ],
+     "chars": "Scale from the water dulls the taste; it's due\nin 12 brews. It takes about 20 mi…",
+     "id": "2792:8460",
+     "p": "Block / Lead / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      666,
+      219,
+      96
+     ],
+     "chars": "You'll need\na bottle of descaler\nthe tank filled to the line\na 1 litre jug under…",
+     "id": "2792:8461",
+     "p": "Block / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8220",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:8462",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "descale · Not due yet",
+   "section": "Water first, or descale early",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1164,
+   "y": 284
+  }
+ ],
+ "nonOndoBindings": []
+}

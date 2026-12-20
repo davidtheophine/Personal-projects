@@ -1,0 +1,38 @@
+# pairing--setup-fill-beans  "Beans coming up: 12 cups"  section: Fill it  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x571  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=sheet} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(479 chars, in json)
+      div[part=machine].machine_37 @26,41 351x353  pos:absolute
+        img @26,41 351x353  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div.hero_30 @0,363 402x200  pos:absolute
+        div.gauge_38 @0,363 402x200
+          div.readout_42 @0,363 402x80  pos:absolute | flex:column gap 4px jc normal ai center
+            span.readName_52 @125.8,363 150.3x20
+              TEXT "Beans in the hopper" @125.8,363 150.3x20  font:400 16px/20px Inter color:rgba(0, 0, 0, 0.5)
+            span.readValue_58 @139.6,387 122.8x56  flex:row gap 6px jc normal ai baseline
+              TEXT "12" @139.6,381 70x68  font:500 56px/56px Inter color:rgb(0, 0, 0) ls:-1.12px num:tabular-nums
+              span.readUnit_68 @215.6,417 46.8x21
+                TEXT "cups" @215.6,415 46.8x25  font:400 21px/21px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+          svg @0,449 402x92  pos:absolute  SVG(10044 chars, in json)
+    div[part=fit].fit_243 @16,608 370x154  pos:absolute
+      div @16,608 370x154
+        p[part=sentence].sentence_249 @16,608 370x98
+          span.line_11 @16,608 370x49
+            TEXT "Fill the hopper" @16,608 251.5x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+          span.on_5 @16,657 193.4x49
+            TEXT "with beans" @16,657 193.4x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+        p.detail_16 @16,714 370x48
+          TEXT "Up to the line is about 20 cups. Ondo weighs them as you pour." @16,716 355.1x44 (2 lines)  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=key].key_277 {ground=black} @16,799 78.7x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+        TEXT "Later" @36,815 38.7x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+      button[part=primary].primary_178 {ground=black action=done} @102.7,799 283.3x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @224.4,817 40x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+          TEXT "Done" @224.4,815 40x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

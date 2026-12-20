@@ -1,0 +1,95 @@
+# lit-glass--depth  "Depth"  section: Lit glass  1200x760  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 1200x760  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div.depth_127 @0,0 1200x760  pos:absolute | flex:column gap 16px jc normal ai normal | pad:40px 32px 40px 32px
+    div.drow_136 @32,40 1136x50  flex:row gap 16px jc normal ai center
+      div.dlabel_141 @32,65 200x0  flex:column gap 2px jc normal ai normal
+      div.dhead_155 @248,40 222x50  flex:column gap 2px jc normal ai center
+        span.name_50 @324,40 70x18
+          TEXT "Pressed in" @324,40 70x17  font:500 14px/18px Inter color:rgb(255, 255, 255) align:center
+        span.recipe_55 @248,60 222x30  opacity:0.5
+          TEXT "Inner shadows only: dark line top, light line bottom" @248.2,60 221.7x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255) align:center
+      div.dhead_155 @486,47.5 222x35  flex:column gap 2px jc normal ai center
+        span.name_50 @569.8,47.5 54.3x18
+          TEXT "Pressed" @569.8,47.5 54.3x17  font:500 14px/18px Inter color:rgb(255, 255, 255) align:center
+        span.recipe_55 @500.4,67.5 193.1x15  opacity:0.5
+          TEXT "The rest's layers, a black wash, 97 %" @500.4,67.5 193.1x14  font:400 11px/15px Inter color:rgb(255, 255, 255) align:center
+      div.dhead_155 @724,40 222x50  flex:column gap 2px jc normal ai center
+        span.name_50 @810,40 50x18
+          TEXT "Resting" @810,40 50x17  font:500 14px/18px Inter color:rgb(255, 255, 255) align:center
+        span.recipe_55 @724,60 222x30  opacity:0.5
+          TEXT "Body + rims + 0.5 outline (on black no drop: it can't show)" @736.2,60 197.5x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255) align:center
+      div.dhead_155 @962,40 222x50  flex:column gap 2px jc normal ai center
+        span.name_50 @1050.5,40 44.9x18
+          TEXT "Raised" @1050.5,40 44.9x17  font:500 14px/18px Inter color:rgb(255, 255, 255) align:center
+        span.recipe_55 @962,60 222x30  opacity:0.5
+          TEXT "Picked: the other glass (light on black, dark on the sheet)" @974,60 198x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255) align:center
+    div.drow_136.band_164 @32,106 1136x139.1  flex:row gap 16px jc normal ai center
+      div.dlabel_141 @32,150.5 200x50  flex:column gap 2px jc normal ai normal
+        span.name_50 @32,150.5 200x18
+          TEXT "On black" @32,150.5 58.9x17  font:500 14px/18px Inter color:rgb(255, 255, 255)
+        span.recipe_55 @32,170.5 200x30  opacity:0.5
+          TEXT "A key, 80 × 52; the well is the segmented control's track" @32,170.5 152.8x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255)
+      div.dcell_148 @248,149.5 222x52  flex:row gap normal jc center ai center
+        div[part=segmented].well_175 {ground=black} @319,149.5 80x52  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset
+      div.dcell_148 @486,149.5 222x52  flex:row gap normal jc center ai center
+        button[part=key].key_277 {ground=black gx-press} @558.2,150.3 77.6x50.4  bgi:linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.32)), linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | transform:matrix(0.97, 0, 0, 0.97, 0, 0) | flex:row gap normal jc center ai center
+          span.minus_109 @589.4,167.8 15.2x15.5
+            TEXT "+" @589.4,161 15.2x28.1  font:500 24px/16px Inter color:rgb(255, 255, 255) align:center
+      div.dcell_148 @724,149.5 222x52  flex:row gap normal jc center ai center
+        button[part=key].key_277 {ground=black} @795,149.5 80x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center
+          span.minus_109 @827.2,167.5 15.6x16
+            TEXT "+" @827.2,160.5 15.6x29  font:500 24px/16px Inter color:rgb(255, 255, 255) align:center
+      div.dcell_148 @962,149.5 222x52  flex:row gap normal jc center ai center
+        button[part=key].key_277 {ground=black on=true} @1033,149.5 80x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:row gap normal jc center ai center
+          span.minus_109 @1065.2,167.5 15.6x16
+            TEXT "+" @1065.2,160.5 15.6x29  font:500 24px/16px Inter color:rgb(0, 0, 0) align:center
+    div.drow_136.bandSheet_167 @8,261.1 1160x158.9  bg:rgb(242, 242, 242) | radius:24px | flex:row gap 16px jc normal ai center | pad:0px 0px 0px 24px
+      div.dlabel_141 @32,315.5 200x50  flex:column gap 2px jc normal ai normal
+        span.name_50 @32,315.5 200x18
+          TEXT "On the sheet" @32,315.5 85.2x17  font:500 14px/18px Inter color:rgb(0, 0, 0)
+        span.recipe_55 @32,335.5 200x30  opacity:0.5
+          TEXT "A circle, 80; the well is a circle locked while brewing" @32,335.5 195.3x29 (2 lines)  font:400 11px/15px Inter color:rgb(0, 0, 0)
+      div.dcell_148 @248,300.5 222x80  flex:row gap normal jc center ai center
+        button[part=circle].circle_137.circle_9.locked_11 aria="Water" {locked=true} @319,300.5 80x80  bg:rgb(237, 237, 237) | radius:80px | shadow:rgba(0, 0, 0, 0.09) 0px 1px 1.5px 0px inset, rgb(255, 255, 255) 0px -1px 0px 0px inset | flex:column gap 1px jc center ai center
+          span.value_12 @331.2,318.5 55.7x29  flex:row gap 2px jc normal ai baseline
+            TEXT "250" @331.2,318.5 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @372.7,321.5 14.1x26  opacity:0.5
+              TEXT "ml" @372.7,326.5 14.1x16  font:400 13px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+          span.cname_14 @342.4,348.5 33.3x14  opacity:0.5
+            TEXT "Water" @342.4,347.5 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+      div.dcell_148 @486,300.5 222x80  flex:row gap normal jc center ai center
+        button[part=circle].circle_137.circle_9 aria="Water" {gx-press} @557,300.5 80x80  bgi:linear-gradient(rgba(0, 0, 0, 0.07), rgba(0, 0, 0, 0.07)), linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 1px 0px 0px inset, rgb(200, 200, 200) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.08) 0px 0.5px 1px 0px | flex:column gap 1px jc center ai center
+          span.value_12 @569.2,318.5 55.7x29  flex:row gap 2px jc normal ai baseline
+            TEXT "250" @569.2,318.5 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @610.7,321.5 14.1x26  opacity:0.5
+              TEXT "ml" @610.7,326.5 14.1x16  font:400 13px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+          span.cname_14 @580.4,348.5 33.3x14  opacity:0.5
+            TEXT "Water" @580.4,347.5 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+      div.dcell_148 @724,300.5 222x80  flex:row gap normal jc center ai center
+        button[part=circle].circle_137.circle_9 aria="Water" @795,300.5 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_12 @807.2,318.5 55.7x29  flex:row gap 2px jc normal ai baseline
+            TEXT "250" @807.2,318.5 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @848.7,321.5 14.1x26  opacity:0.5
+              TEXT "ml" @848.7,326.5 14.1x16  font:400 13px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+          span.cname_14 @818.4,348.5 33.3x14  opacity:0.5
+            TEXT "Water" @818.4,347.5 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+      div.dcell_148 @962,300.5 222x80  flex:row gap normal jc center ai center
+        button[part=circle].circle_137.circle_9.open_10 aria="Water" {open=true} @1033,300.5 80x80  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:80px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset, rgb(0, 0, 0) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.14) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.1) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_12 @1045.2,318.5 55.7x29  flex:row gap 2px jc normal ai baseline
+            TEXT "250" @1045.2,318.5 39.6x26  font:500 22px/26px Inter color:rgb(255, 255, 255) ls:-0.22px align:center
+            span.unit_13 @1086.7,321.5 14.1x26  opacity:0.5
+              TEXT "ml" @1086.7,326.5 14.1x16  font:400 13px/26px Inter color:rgb(255, 255, 255) ls:-0.22px align:center
+          span.cname_14 @1056.4,348.5 33.3x14  opacity:0.5
+            TEXT "Water" @1056.4,347.5 33.3x15  font:400 12px/14px Inter color:rgb(255, 255, 255) align:center
+    div.drow_136 @32,460 1136x260  flex:row gap 16px jc normal ai flow-start
+      div.dlabel_141 @32,460 200x110  flex:column gap 2px jc normal ai normal
+        span.name_50 @32,460 200x18
+          TEXT "The sheet over the black" @32,460 165x17  font:500 14px/18px Inter color:rgb(255, 255, 255)
+        span.recipe_55 @32,480 200x90  opacity:0.5
+          TEXT "The sheet's foot: inner #fff 1.5 at its edge, black 4.5 % 2.5 above it (its thickness), and an outer white 28 % 0.5 where it meets the black. Shadows can't fall on black, so the sheet rises by its lit lip, not a drop." @32,480 187x89 (6 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255)
+      div.edgeZoom_180 @248,460 920x260  bg:rgb(0, 0, 0) | radius:16px | overflow:hidden
+        div[part=top-sheet].edgeSheet_188 @272,420 750x300  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:0px 0px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | transform:matrix(2.5, 0, 0, 2.5, 0, 0) | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 1200x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @1106,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

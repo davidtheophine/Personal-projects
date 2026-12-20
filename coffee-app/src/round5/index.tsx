@@ -280,7 +280,12 @@ const phoneFrame = (p: Part, sh: Shot): FrameSpec =>
 
 /** a key screen's shots in one idea: a section of their own, "<step> · <idea>", so the ideas sit side by side */
 const ideaFrames = (k: KeyScreen, idea: Idea, shots: Shot[]): FrameSpec[] =>
-  shots.map((sh) => shotFrame(`k-${k.id}-${idea.id}--${shotId(sh)}`, sh.name, `${k.name} · ${idea.label}`, () => <R5App still ideas={{ [k.id]: idea.id }} {...start(sh)} />))
+  shots.map((sh) => ({
+    ...shotFrame(`k-${k.id}-${idea.id}--${shotId(sh)}`, sh.name, `${k.name} · ${idea.label}`, () => <R5App still ideas={{ [k.id]: idea.id }} {...start(sh)} />),
+    // the first idea is the app's own (the main flow); the others are variants, tagged so on the canvas (his "I need
+    // some sort of indication to show that something is a variant rather than part of the main flow")
+    variant: idea.id !== k.ideas[0].id,
+  }))
 
 const ALL_SHOTS = (): Shot[] => PARTS.flatMap((p) => p.shots)
 /** the key screen a shot on the canvas belongs to: its view, in the key's row */

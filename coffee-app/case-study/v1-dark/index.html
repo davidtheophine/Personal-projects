@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ondo: a companion app for specialty coffee. David Theophine</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* page-specific placement only; every value comes from the system in style.css */
+  .cover .phones { gap: 20px; align-items: center; }
+  .cover .phones .phone:nth-child(2) { transform: translateY(-36px); }
+  .meta { display: grid; grid-template-columns: repeat(4, auto); gap: 40px; justify-content: start; }
+  .meta .label { display: block; margin-bottom: 6px; }
+  .meta .small { color: var(--ink); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 96px; row-gap: 72px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 48px; }
+  .hmw { margin-top: auto; padding: 48px 56px; border-radius: 32px; }
+  .hmw .label { display: block; margin-bottom: 14px; }
+  .persona { width: 1010px; flex: none; padding: 48px 56px; align-self: flex-start; }
+  .persona .grid2 { column-gap: 56px; row-gap: 32px; margin-top: 40px; }
+  .persona .quote { margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(0,0,0,.1); }
+  .scen .phones { display: flex; gap: 16px; margin-top: 28px; }
+  .wire-box { position: relative; width: 1696px; }
+  .lofi .phone .scr { box-shadow: none; background: #f2f2f2; }
+  .lofi .wide .scr { width: calc(var(--w) * 824 / 402); }
+  .lofi .wide { width: calc(var(--w) * 824 / 402); }
+  .trio { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: center; padding: 20px 28px; border-radius: 28px; }
+  .trio img { width: 100%; border-radius: 16px; display: block; }
+  .r3 .grp { display: flex; flex-direction: column; gap: 20px; }
+  .r3 .phones { display: flex; gap: 16px; }
+  .r3 .phone .scr.chosen { box-shadow: 0 0 0 2px #fff; }
+  .col-list { display: grid; gap: 0; }
+  .col-list .it { padding: 18px 0; border-top: 1px solid var(--line); }
+  .col-list .it .h3 { font-size: 22px; line-height: 28px; }
+  .col-list .it .small { margin-top: 4px; font-size: 17px; line-height: 24px; }
+  .prio .grow > .label { display: block; margin-bottom: 16px; }
+  .specimen .line { display: grid; grid-template-columns: 200px 1fr; align-items: baseline; gap: 32px; padding: 20px 0; border-top: 1px solid var(--line); }
+  .specimen .line:first-child { border-top: 0; padding-top: 0; }
+  .crop { background: #000; border-radius: 24px; padding: 28px; }
+  .crop img { display: block; width: 100%; }
+  .crop.pale { background: var(--sheet); }
+  .big-list .col-list .it { padding: 24px 0; }
+  .big-list .col-list .it .h3 { font-size: 26px; line-height: 32px; }
+  .big-list .col-list .it .small { font-size: 20px; line-height: 29px; margin-top: 6px; }
+  .principles .col-list .it { padding: 44px 0; }
+  .principles .col-list .it .h3 { font-size: 32px; line-height: 38px; }
+  .principles .col-list .it .small { font-size: 22px; line-height: 32px; margin-top: 0; }
+  .specimen .line > span:last-child { zoom: 1.5; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Cover -->
+<section class="page cover">
+  <div class="row grow">
+    <div class="col between" style="width:700px;flex:none">
+      <div>
+        <p class="h3">Ondo</p>
+        <p class="label" style="margin-top:6px">A case study by David Theophine · December 2026</p>
+      </div>
+      <div>
+        <h1 class="display" style="font-size:132px;line-height:124px">Make me<br><b>2 cups</b> of<br><b>Geisha</b></h1>
+        <p class="body" style="margin-top:40px;max-width:640px">A companion app for Ondo, a grind-and-brew machine made for specialty coffee. You ask for coffee in a sentence and say how it tasted. <b>Ondo works out the numbers.</b></p>
+      </div>
+      <div class="meta">
+        <div><span class="label">Role</span><p class="small">Product design<br>end to end</p></div>
+        <div><span class="label">Time</span><p class="small">3 days<br>5 rounds</p></div>
+        <div><span class="label">Scope</span><p class="small">13 flows<br>125 frames</p></div>
+        <div><span class="label">Made in</span><p class="small">Figma and a<br>coded prototype</p></div>
+      </div>
+    </div>
+    <div class="row grow end center phones">
+      <figure class="phone" style="--w:304px"><div class="scr"><img src="assets/final/home.png"></div></figure>
+      <figure class="phone" style="--w:304px"><div class="scr"><img src="assets/final/brew-pouring.png"></div></figure>
+      <figure class="phone" style="--w:304px"><div class="scr"><img src="assets/final/coffee-geisha.png"></div></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · In short -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow">In short</p>
+    <h2 class="h1">The story in <b>four lines</b>.</h2>
+  </div>
+  <div class="fill" style="align-items:center">
+    <div class="grid2" style="width:100%">
+      <div class="point"><span class="n">01 · The problem</span><p class="statement"><b>Specialty coffee is fragile.</b> Each bag needs its own recipe, and the people who buy it rarely have time to find it.</p></div>
+      <div class="point"><span class="n">02 · The product</span><p class="statement"><b>Ondo holds several coffees at once</b>, grinds to order, and brews each one its own way.</p></div>
+      <div class="point"><span class="n">03 · The app</span><p class="statement"><b>You ask in a sentence and say how it tasted.</b> Ondo sets the numbers, and the next cup comes closer to how you like it.</p></div>
+      <div class="point"><span class="n">04 · The business</span><p class="statement"><b>Every cup you rate sharpens what Ondo can recommend</b>, so the next bag you buy comes from the same company.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · The product -->
+<section class="page">
+  <div class="row grow" style="gap:96px">
+    <div class="col" style="width:700px;flex:none">
+      <p class="eyebrow">The product</p>
+      <h2 class="h1">A machine built around <b>specialty coffee</b>.</h2>
+      <p class="body" style="margin-top:32px">Ondo holds several coffees at once and grinds each one to order. It makes drip coffee, espresso drinks and steamed milk, and sets the water, grind and timing for each coffee on its own.</p>
+      <p class="body">Its display shows what it's doing. The app is how you ask, schedule, and teach it what you like.</p>
+      <div class="col-list" style="margin-top:auto">
+        <div class="it"><p class="h3">Several coffees, ready at once</p><p class="small">Switch from a Geisha to a natural without emptying a hopper.</p></div>
+        <div class="it"><p class="h3">A recipe for every coffee</p><p class="small">Temperature, grind and bloom, set from the coffee's roast and process.</p></div>
+        <div class="it"><p class="h3">It learns from each cup</p><p class="small">Tell it a cup was sour or bitter, and it changes the next one.</p></div>
+      </div>
+    </div>
+    <div class="grow plate sheet" style="display:flex;align-items:center;justify-content:center;padding:56px">
+      <img src="assets/final/machine.png" style="width:780px;display:block">
+    </div>
+  </div>
+</section>
+
+<!-- 4 · The app, in three screens -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow">The app</p>
+    <h2 class="h1">Say what you want. Say how it was. <b>Ondo does the rest.</b></h2>
+  </div>
+  <div class="fill" style="justify-content:space-between;align-items:flex-start">
+    <figure class="phone" style="--w:258px"><div class="scr"><img src="assets/final/home.png"></div><figcaption class="cap"><b>Ask in a sentence</b>The whole order on one line. You change the white words.</figcaption></figure>
+    <figure class="phone" style="--w:258px"><div class="scr"><img src="assets/final/brew-pouring.png"></div><figcaption class="cap"><b>Watch it brew</b>The coffee's mark builds on the machine as it goes.</figcaption></figure>
+    <figure class="phone" style="--w:258px"><div class="scr"><img src="assets/final/rate.png"></div><figcaption class="cap"><b>Say how it was</b>One slide, from sour to bitter. Ondo changes the next cup.</figcaption></figure>
+    <figure class="phone" style="--w:258px"><div class="scr"><img src="assets/final/coffee-geisha.png"></div><figcaption class="cap"><b>See what it tastes of</b>Every coffee has a mark: its shape is its taste.</figcaption></figure>
+    <figure class="phone" style="--w:258px"><div class="scr"><img src="assets/final/scan-found.png"></div><figcaption class="cap"><b>Add a bag by scanning it</b>Ondo reads the label and sets the recipe.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 5 · The why -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>01</b>Empathize · The why</p>
+    <h2 class="h1">Great coffee is <b>fragile</b>. The people who love it are <b>busy</b>.</h2>
+  </div>
+  <div class="fill" style="gap:120px">
+    <div class="col" style="width:760px;flex:none">
+      <p class="body">Specialty coffee comes in small lots from a single farm, and it tastes of that place. A washed Geisha from Panama tastes of jasmine and white peach. A wet-hulled coffee from Sumatra tastes of cedar and dark cocoa.</p>
+      <p class="body">Each one needs its own water temperature, grind and ratio to taste like itself. <b>Brew a $30 bag like any other coffee, and you lose what you paid for.</b> By the time you've worked it out, the lot may be gone.</p>
+      <p class="body">The people who buy these coffees know this. They also have jobs, early starts and no time to weigh and time every cup.</p>
+    </div>
+    <div class="col grow" style="gap:48px">
+      <div class="fact"><span class="big">46%</span><p class="small">of US adults drank specialty coffee the day before, more than drank traditional coffee. <b>74% of them made it at home.</b> <span class="src">NCA, 2025</span></p></div>
+      <div class="fact"><span class="big">3 weeks</span><p class="small">is about how long whole beans stay fresh after roasting. A bag can't wait for a slow dial-in. <span class="src">SCA</span></p></div>
+      <div class="fact"><span class="big">$30,204</span><p class="small">a kilo, paid for a 20 kg lot of washed Geisha at Best of Panama. These coffees are scarce and precious. <span class="src">Sprudge, 2025</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Pain points + HMW -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>01</b>Define · The pain</p>
+    <h2 class="h1">Four things stand between the bag and a <b>good cup</b>.</h2>
+  </div>
+  <div class="fill col" style="gap:0">
+    <div class="grid4">
+      <div class="point"><span class="n">01</span><p class="h3">Every bag is a new recipe</p><p class="small">The bag lists tasting notes, not how to brew it. The first cups of every new coffee are guesses.</p></div>
+      <div class="point"><span class="n">02</span><p class="h3">Guessing costs coffee</p><p class="small">Each try uses a dose from a small lot that may never come back.</p></div>
+      <div class="point"><span class="n">03</span><p class="h3">Taste is hard to put into words</p><p class="small">People know a cup is off. Few can say if it was sour or bitter, or what to change because of it.</p></div>
+      <div class="point"><span class="n">04</span><p class="h3">Machines speak in numbers</p><p class="small">Connected machines ask for degrees, grams and seconds, and their apps repeat the buttons on the machine.</p></div>
+    </div>
+    <div class="hmw sheet plate">
+      <span class="label">How might we</span>
+      <p class="h2" style="max-width:1400px">help a busy connoisseur brew <b>every coffee at its best</b>, and <b>grow their taste</b>, without fiddling every morning?</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Persona -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>01</b>Empathize · Persona</p>
+    <h2 class="h1">Designed for the <b>busy connoisseur</b>.</h2>
+  </div>
+  <div class="fill" style="gap:64px">
+    <div class="persona plate sheet">
+      <p class="h2"><b>Maya, 34</b></p>
+      <p class="body" style="margin-top:8px">Product lead. Long days, early starts, a small kitchen and a good grinder.</p>
+      <div class="grid2">
+        <div><p class="h3" style="font-size:22px;line-height:28px">Buys</p><p class="small">Two or three bags a month from small roasters. A Geisha one week, an Ethiopian natural the next.</p></div>
+        <div><p class="h3" style="font-size:22px;line-height:28px">Knows</p><p class="small">Washed from natural, light from medium roast. Gave up on pour-over on weekdays.</p></div>
+        <div><p class="h3" style="font-size:22px;line-height:28px">Wants</p><p class="small">Each coffee to taste like the notes on its bag. To know what they like, and why.</p></div>
+        <div><p class="h3" style="font-size:22px;line-height:28px">Struggles with</p><p class="small">Losing the first cups of a bag. Apps full of settings. Forgetting which coffee they loved.</p></div>
+      </div>
+      <div class="quote"><p class="statement" style="font-size:30px;line-height:38px"><b>“I pay for the farm. I want to taste the farm, not my mistakes.”</b></p></div>
+    </div>
+    <div class="col grow" style="gap:40px">
+      <div><p class="label">Jobs to be done</p>
+        <p class="small" style="margin-top:12px"><b>When a new bag arrives,</b> help me brew it right the first time.</p>
+        <p class="small"><b>When I'm short on time,</b> have coffee ready without thinking about it.</p>
+        <p class="small"><b>When a cup is off,</b> tell me what to change, in words.</p>
+      </div>
+      <hr class="rule">
+      <div><p class="label">What success looks like</p><p class="small" style="margin-top:12px">Good on the first cup, better by the third. And a shelf of coffees Maya can tell apart.</p></div>
+      <hr class="rule">
+      <div><p class="label">Who it isn't for</p><p class="small" style="margin-top:12px">Someone who wants one coffee, made the same way every day. A capsule machine serves them well. Designing for the connoisseur lets the app assume curiosity, and spend its words on taste.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Scenarios -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>01</b>Empathize · Scenarios</p>
+    <h2 class="h1">Three moments the app has to get <b>right</b>.</h2>
+  </div>
+  <div class="fill grid3 scen" style="display:grid">
+    <div>
+      <p class="label">Friday, noon</p>
+      <p class="h3" style="margin-top:8px">Coffee ready when the guests arrive</p>
+      <p class="small" style="margin-top:10px">Friends are coming at six. Maya sets 2 cups of Geisha for 6:00pm. Ondo brews on its own, and the lock screen follows it.</p>
+      <div class="phones">
+        <figure class="phone" style="--w:240px"><div class="scr"><img src="assets/final/scheduled.png"></div></figure>
+        <figure class="phone" style="--w:240px"><div class="scr"><img src="assets/final/lock-brewing.png"></div></figure>
+      </div>
+    </div>
+    <div>
+      <p class="label">A new bag arrives</p>
+      <p class="h3" style="margin-top:8px">The right recipe before the first cup</p>
+      <p class="small" style="margin-top:10px">A Kenyan from a new roaster. Maya scans the label. Ondo reads the process and roast, and sets the recipe.</p>
+      <div class="phones">
+        <figure class="phone" style="--w:240px"><div class="scr"><img src="assets/final/scan-found.png"></div></figure>
+        <figure class="phone" style="--w:240px"><div class="scr"><img src="assets/final/scan-sentence.png"></div></figure>
+      </div>
+    </div>
+    <div>
+      <p class="label">The first cup was a little sour</p>
+      <p class="h3" style="margin-top:8px">Better the next morning</p>
+      <p class="small" style="margin-top:10px">Ondo asks how it was. Maya slides toward sour. Ondo answers in words: 1° hotter and a finer grind next time.</p>
+      <div class="phones">
+        <figure class="phone" style="--w:240px"><div class="scr"><img src="assets/final/rate.png"></div></figure>
+        <figure class="phone" style="--w:240px"><div class="scr"><img src="assets/final/rated-sour.png"></div></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · The business -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>01</b>Define · The business</p>
+    <h2 class="h1">The machine sells once. The <b>beans</b> sell every month.</h2>
+  </div>
+  <div class="fill" style="gap:96px">
+    <div style="position:relative;width:640px;height:600px;flex:none" id="flywheel"></div>
+    <div class="col grow" style="gap:0">
+      <p class="body" style="max-width:none">Ondo's maker sells beans too. The app is where that business grows, without turning into a shop.</p>
+      <div class="col-list" style="margin-top:28px">
+        <div class="it"><p class="h3">Collecting makes taste visible</p><p class="small">Every coffee gets its own mark, and its shape is its taste. A shelf of marks shows what you like, the way a record shelf does, and makes the next one worth finding.</p></div>
+        <div class="it"><p class="h3">Sell at the moment of need</p><p class="small">Ondo knows when the beans run low. That's when to offer the same coffee again, or one with a similar shape.</p></div>
+        <div class="it"><p class="h3">Open, so it's trusted</p><p class="small">Any bag can be scanned. A machine that only takes its own pods sells pods; one that works with every roaster earns its recommendations.</p></div>
+      </div>
+      <p class="small" style="margin-top:auto">It works elsewhere: Breville's bean service grew subscriptions 97% in half a year with no marketing, and Nespresso credits its app with bigger baskets and more frequent orders. <span class="src">Breville 1H FY26, Nestlé 2025</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · Competitive audit -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>02</b>Competitive audit</p>
+    <h2 class="h1">Others solve <b>part</b> of it.</h2>
+  </div>
+  <div class="fill" style="margin-top:40px">
+    <table class="audit">
+      <thead><tr><th>Product</th><th style="width:430px">How the recipe works</th><th>What works</th><th>What feels broken</th></tr></thead>
+      <tbody>
+        <tr><td>Breville + Beanz<span>Connected machines, beans</span></td><td>Beans come with the machine: free bags at sign-up and a shop in the app.</td><td>Bean subscriptions grew 97% in half a year, with no marketing.</td><td>The beans and the recipe never meet. The app repeats the machine's own buttons.</td></tr>
+        <tr><td>Fellow Aiden + Drops<span>Brewer and coffee drops</span></td><td>Each coffee's recipe downloads to the brewer before the bag arrives.</td><td>The coffee and its recipe arrive together.</td><td>Recipes can't be edited and vanish after about 7 weeks. Schedules don't run.</td></tr>
+        <tr><td>xBloom<span>Pod brewer</span></td><td>A tag on each pod holds the roaster's recipe.</td><td>Tap the pod and it brews.</td><td>Closed: you can't write your own recipe, and pods cost more than beans.</td></tr>
+        <tr><td>Nespresso Vertuo<span>Capsule machine</span></td><td>A barcode on the capsule sets the brew.</td><td>No effort at all, and it drives the company's growth.</td><td>Locked in: your own roaster's bag can't get in.</td></tr>
+        <tr><td>De'Longhi, Jura<span>Bean-to-cup apps</span></td><td>Remote brewing and saved drinks.</td><td>Waking up to coffee.</td><td>Pairing and network failures. One review: “smart functions are completely useless”.</td></tr>
+        <tr><td>Beanconqueror<span>Brew tracker</span></td><td>You log up to 30 values for every brew.</td><td>Loved by hobbyists for its depth.</td><td>About five minutes of typing for every new bag.</td></tr>
+        <tr><td>Trade Coffee<span>Subscription</span></td><td>A quiz matches you to roasters.</td><td>“They match my flavor profile.”</td><td>The first match often misses.</td></tr>
+        <tr><td>Vivino<span>Wine, as a comparison</span></td><td>Scan a label, rate it, buy it.</td><td>Its match gets sharper with every rating you add.</td><td>Late orders, and a paywall on the features people want.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 11 · Positioning -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>02</b>Competitive audit · The gap</p>
+    <h2 class="h1">The gap: <b>any bag</b>, brewed by <b>taste</b>.</h2>
+  </div>
+  <div class="fill" style="gap:96px">
+    <div style="position:relative;width:700px;height:620px;flex:none" id="map"></div>
+    <div class="col grow">
+      <p class="label">What I took from it</p>
+      <div class="col-list" style="margin-top:16px">
+        <div class="it"><p class="h3">Let the recipe travel with any bag</p><p class="small">Scan the label and the recipe is set, and stays yours to change.</p></div>
+        <div class="it"><p class="h3">Ask one question, after every cup</p><p class="small">A taste check takes a second. Thirty fields take five minutes.</p></div>
+        <div class="it"><p class="h3">Earn the reorder; don't lock it in</p><p class="small">Recommend from the user's own ratings, the way Vivino does for wine.</p></div>
+        <div class="it"><p class="h3">Work without the phone</p><p class="small">The machine has its own display. The app never copies its buttons; it does what the machine can't.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · Process -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>03</b>Ideation · The process</p>
+    <h2 class="h1">Five rounds in three days. Fidelity followed <b>confidence</b>.</h2>
+    <p class="body" style="max-width:1300px">I worked wide and rough while I was unsure, and added detail only once a direction had earned it. Each round was a clickable prototype on one canvas, so I could compare ideas side by side, vote and comment.</p>
+  </div>
+  <div class="fill" style="align-items:flex-end;margin-top:40px">
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:24px;width:100%">
+      <div class="point" style="display:flex;flex-direction:column"><span class="n">Sketches</span><span class="fact"><span class="big" style="font-size:56px;line-height:56px">5</span></span><p class="small" style="margin-top:8px">wireframes of Home</p><p class="small" style="margin-top:6px"><b>What belongs on Home?</b></p>
+        <figure class="phone lo lofi" style="--w:150px;margin-top:auto;padding-top:22px"><div class="scr" style="box-shadow:none"><img src="assets/lofi/lofi-3-frame2.png"></div></figure></div>
+      <div class="point" style="display:flex;flex-direction:column"><span class="n">Round 1</span><span class="fact"><span class="big" style="font-size:56px;line-height:56px">10</span></span><p class="small" style="margin-top:8px">directions</p><p class="small" style="margin-top:6px"><b>What should it feel like?</b></p>
+        <figure class="phone mid" style="--w:150px;margin-top:auto;padding-top:22px"><div class="scr"><img src="assets/r1/objects.png"></div></figure></div>
+      <div class="point" style="display:flex;flex-direction:column"><span class="n">Round 2</span><span class="fact"><span class="big" style="font-size:56px;line-height:56px">4 + 8</span></span><p class="small" style="margin-top:8px">homes, and ways to show a coffee</p><p class="small" style="margin-top:6px"><b>How do we show a coffee?</b></p>
+        <figure class="phone mid" style="--w:150px;margin-top:auto;padding-top:22px"><div class="scr"><img src="assets/r2/studio.png"></div></figure></div>
+      <div class="point" style="display:flex;flex-direction:column"><span class="n">Round 3</span><span class="fact"><span class="big" style="font-size:56px;line-height:56px">6</span></span><p class="small" style="margin-top:8px">parts, three to five looks each</p><p class="small" style="margin-top:6px"><b>Which control for each job?</b></p>
+        <figure class="phone " style="--w:150px;margin-top:auto;padding-top:22px"><div class="scr"><img src="assets/r3/sheet-ruler.png"></div></figure></div>
+      <div class="point" style="display:flex;flex-direction:column"><span class="n">Round 4</span><span class="fact"><span class="big" style="font-size:56px;line-height:56px">13</span></span><p class="small" style="margin-top:8px">flows, every screen</p><p class="small" style="margin-top:6px"><b>Does every path work?</b></p>
+        <figure class="phone " style="--w:150px;margin-top:auto;padding-top:22px"><div class="scr"><img src="assets/r3/r4-home.png"></div></figure></div>
+      <div class="point" style="display:flex;flex-direction:column"><span class="n">Round 5</span><span class="fact"><span class="big" style="font-size:56px;line-height:56px">125</span></span><p class="small" style="margin-top:8px">frames in one app</p><p class="small" style="margin-top:6px"><b>How does it all connect?</b></p>
+        <figure class="phone " style="--w:150px;margin-top:auto;padding-top:22px"><div class="scr"><img src="assets/final/menu.png"></div></figure></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · Lo-fi -->
+<section class="page lofi">
+  <div class="head">
+    <p class="eyebrow"><b>03</b>Ideation · Sketches</p>
+    <h2 class="h1">Home, sketched in grey boxes <b>first</b>.</h2>
+  </div>
+  <div class="fill" style="gap:28px;align-items:flex-start">
+    <figure class="phone" style="--w:250px"><div class="scr"><img src="assets/lofi/lofi-1-frame23.png"></div><figcaption class="cap"><b>A picture and two tiles</b>Routines and scheduling under the machine</figcaption></figure>
+    <figure class="phone" style="--w:250px"><div class="scr"><img src="assets/lofi/lofi-2-frame22.png"></div><figcaption class="cap"><b>Six doors</b>Every feature as a tile: too many for a coffee machine</figcaption></figure>
+    <figure class="phone" style="--w:250px"><div class="scr"><img src="assets/lofi/lofi-3-frame2.png"></div><figcaption class="cap"><b>The machine as the hero</b>Coffee and levels underneath</figcaption></figure>
+    <figure class="phone" style="--w:250px"><div class="scr"><img src="assets/lofi/lofi-4-phone.png"></div><figcaption class="cap"><b>Coffees in a row</b>Levels as a strip, coffees as a carousel that runs off the edge</figcaption></figure>
+    <figure class="phone" style="--w:250px"><div class="scr"><img src="assets/lofi/lofi-6-frame17.png"></div><figcaption class="cap"><b>Brew in the middle</b>Levels around one big button</figcaption></figure>
+  </div>
+  <p class="small" style="max-width:1300px;margin-top:8px"><b>What I learned:</b> tiles of features read like a settings page. The machine was the one thing worth looking at, so the question became: what is the least I can put under it?</p>
+</section>
+
+<!-- 14 · Mid-fi idea -->
+<section class="page">
+  <div class="row grow" style="gap:96px">
+    <div class="col" style="width:620px;flex:none">
+      <p class="eyebrow"><b>03</b>Ideation · The idea</p>
+      <h2 class="h1">The idea that held: the order is a <b>sentence</b>.</h2>
+      <p class="body" style="margin-top:32px">One line holds the whole order: how many, what, which coffee, and when. Words you can change are white; the rest stay quiet.</p>
+      <p class="body">It reads like asking someone for a coffee, and it's quicker to scan than a form.</p>
+      <p class="small" style="margin-top:auto">These mid-fidelity frames set the bones of every screen after them: the machine on a pale sheet, three circles for water, coffee and milk, and one bar for the main action.</p>
+    </div>
+    <div class="row grow end" style="gap:32px;align-items:flex-start">
+      <figure class="phone" style="--w:300px"><div class="scr"><img src="assets/lofi/midfi-1.png"></div><figcaption class="cap"><b>The machine and three circles</b></figcaption></figure>
+      <figure class="phone" style="--w:300px"><div class="scr"><img src="assets/lofi/midfi-2.png"></div><figcaption class="cap"><b>Make me 2 cups of Geisha today at 6:00pm</b></figcaption></figure>
+      <figure class="phone" style="--w:300px"><div class="scr"><img src="assets/lofi/midfi-3.png"></div><figcaption class="cap"><b>Coffees under the machine</b></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 15 · Round 1 -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>03</b>Ideation · Round 1</p>
+    <h2 class="h1">Ten directions in a day, to find the <b>feel</b>.</h2>
+  </div>
+  <div class="fill" style="gap:64px">
+    <div class="row mid" style="gap:40px;align-items:flex-start">
+      <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/r1/objects.png"></div><figcaption class="cap"><b>Studio objects</b>Kept: soft, tactile buttons and pill-shaped taste checks. Dropped: the 3D machine as the hero, with no clear next step.</figcaption></figure>
+      <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/r1/night.png"></div><figcaption class="cap"><b>Night console</b>Kept: the near-black ground. Dropped: a diagram of the machine that carried too much.</figcaption></figure>
+      <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/r1/liquid.png"></div><figcaption class="cap"><b>Taste you can see</b>Kept: colour that stands for what the coffee tastes of. Dropped: it read as a discovery app, not a machine's app.</figcaption></figure>
+    </div>
+    <div class="col grow" style="gap:28px;padding-top:8px">
+      <p class="body">Round 1 asked one question: what should a specialty coffee app feel like? I made ten quick directions and judged them side by side.</p>
+      <p class="small">Shown in greyscale: these were sketches in code, made to compare feelings, not finished designs.</p>
+      <p class="small" style="margin-top:auto"><b>Also tried:</b> Instrument, Roaster's print, Home, Number, Poster, Player and Bold.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 16 · Round 2 -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>03</b>Ideation · Round 2</p>
+    <h2 class="h1">Home four ways, to find the <b>one thing</b> it leads with.</h2>
+  </div>
+  <div class="fill" style="gap:64px">
+    <div class="row mid" style="gap:40px;align-items:flex-start">
+      <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/r2/studio.png"></div><figcaption class="cap"><b>The coffee as a card</b>Calm, but the card said nothing about the coffee.</figcaption></figure>
+      <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/r2/night.png"></div><figcaption class="cap"><b>Cups as a ring</b>Clear for a number, but only for a number.</figcaption></figure>
+      <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/r2/lens.png"></div><figcaption class="cap"><b>A disc of the coffee's colours</b>Lovely, and hard to read at a glance.</figcaption></figure>
+    </div>
+    <div class="col grow" style="gap:28px;padding-top:8px">
+      <p class="body">Each Home led with one big thing, which was right. But none of them said what you would get.</p>
+      <p class="body"><b>That's what pushed me to the sentence</b>: lead with the order itself, and let the machine be the picture.</p>
+      <p class="small" style="margin-top:auto">Alongside, I drew the coffee itself eight ways. The next page shows three.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 17 · Visual system -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>03</b>Ideation · Visual system</p>
+    <h2 class="h1">Three ways to show a coffee. One <b>scaled</b>.</h2>
+  </div>
+  <div class="fill" style="gap:64px;margin-top:40px">
+    <div class="col" style="width:560px;flex:none">
+      <p class="body">The same three coffees, drawn three ways. Read across a row to compare, down a column to see if the coffees stay apart.</p>
+      <div class="col-list" style="margin-top:auto">
+        <div class="it"><p class="h3">Radar</p><p class="small">Exact, but it reads as a chart.</p></div>
+        <div class="it"><p class="h3">Wheel</p><p class="small">Names every note, but every coffee looks alike.</p></div>
+        <div class="it"><p class="h3">Contour <span class="tag" style="margin-left:10px;vertical-align:4px">Chosen</span></p><p class="small">Its shape is its taste, its colours its flavours, its depth its roast. Nine coffees, nine marks you can tell apart, at any size.</p></div>
+      </div>
+    </div>
+    <div class="row grow end" style="gap:24px;align-items:flex-start">
+      <div><p class="label" style="margin-bottom:12px"><b>Radar</b></p><div class="plate" style="background:#fff;padding:14px 20px;border-radius:24px;display:flex;flex-direction:column;gap:6px"><img src="assets/cv/radar-0.png" style="width:300px;display:block"><img src="assets/cv/radar-1.png" style="width:300px;display:block"><img src="assets/cv/radar-2.png" style="width:300px;display:block"></div></div>
+      <div><p class="label" style="margin-bottom:12px"><b>Wheel</b></p><div class="plate" style="background:#fff;padding:14px 20px;border-radius:24px;display:flex;flex-direction:column;gap:6px"><img src="assets/cv/wheel-0.png" style="width:300px;display:block"><img src="assets/cv/wheel-1.png" style="width:300px;display:block"><img src="assets/cv/wheel-2.png" style="width:300px;display:block"></div></div>
+      <div><p class="label" style="margin-bottom:12px"><b>Contour</b></p><div class="plate chosen" style="background:#fff;padding:14px 20px;border-radius:24px;display:flex;flex-direction:column;gap:6px"><img src="assets/cv/contour-0.png" style="width:300px;display:block"><img src="assets/cv/contour-1.png" style="width:300px;display:block"><img src="assets/cv/contour-2.png" style="width:300px;display:block"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 · Round 3 -->
+<section class="page r3">
+  <div class="head">
+    <p class="eyebrow"><b>03</b>Ideation · Round 3</p>
+    <h2 class="h1">Then each part, three ways, <b>on its own</b>.</h2>
+    <p class="body" style="max-width:1200px">With the direction set, I split the app into parts and tried each one three ways, keeping everything else the same.</p>
+  </div>
+  <div class="fill" style="gap:56px;margin-top:44px">
+    <div class="grp grow">
+      <p class="label"><b>Setting an amount</b></p>
+      <div class="phones">
+        <figure class="phone" style="--w:166px"><div class="scr chosen"><img src="assets/r3/sheet-ruler.png"></div><figcaption class="cap" style="margin-top:12px"><b>Ruler</b>Chosen</figcaption></figure>
+        <figure class="phone mid" style="--w:166px"><div class="scr"><img src="assets/r3/sheet-dial.png"></div><figcaption class="cap" style="margin-top:12px"><b>Dial</b></figcaption></figure>
+        <figure class="phone mid" style="--w:166px"><div class="scr"><img src="assets/r3/sheet-vessel.png"></div><figcaption class="cap" style="margin-top:12px"><b>Vessel</b></figcaption></figure>
+      </div>
+      <p class="small">The ruler is the most precise, and sits low enough to reach with a thumb.</p>
+    </div>
+    <div class="grp grow">
+      <p class="label"><b>Changing a word</b></p>
+      <div class="phones">
+        <figure class="phone" style="--w:166px"><div class="scr chosen"><img src="assets/r3/sent-wheel.png"></div><figcaption class="cap" style="margin-top:12px"><b>Wheel</b>Chosen</figcaption></figure>
+        <figure class="phone mid" style="--w:166px"><div class="scr"><img src="assets/r3/sent-inplace.png"></div><figcaption class="cap" style="margin-top:12px"><b>In place</b></figcaption></figure>
+        <figure class="phone mid" style="--w:166px"><div class="scr"><img src="assets/r3/sent-big.png"></div><figcaption class="cap" style="margin-top:12px"><b>Big time</b></figcaption></figure>
+      </div>
+      <p class="small">The wheel was the most intuitive. Editing in place was distracting, so the other words now step aside.</p>
+    </div>
+    <div class="grp grow">
+      <p class="label"><b>While it brews</b></p>
+      <div class="phones">
+        <figure class="phone" style="--w:166px"><div class="scr chosen"><img src="assets/r3/brew-rings.png"></div><figcaption class="cap" style="margin-top:12px"><b>Rings</b>Chosen, with steps</figcaption></figure>
+        <figure class="phone mid" style="--w:166px"><div class="scr"><img src="assets/r3/brew-steps.png"></div><figcaption class="cap" style="margin-top:12px"><b>Steps</b></figcaption></figure>
+        <figure class="phone mid" style="--w:166px"><div class="scr"><img src="assets/r3/brew-countdown.png"></div><figcaption class="cap" style="margin-top:12px"><b>Countdown</b></figcaption></figure>
+      </div>
+      <p class="small">The coffee's mark builds on the machine's display, and the steps say what it's doing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 19 · Rounds 4 and 5 -->
+<section class="page">
+  <div class="row grow" style="gap:96px">
+    <div class="col" style="width:700px;flex:none">
+      <p class="eyebrow"><b>03</b>Ideation · Rounds 4 and 5</p>
+      <h2 class="h1">Every flow, then one app, tied together by a <b>menu</b>.</h2>
+      <p class="body" style="margin-top:32px">Round 4 built every flow, with variants only on the key screens. Round 5 kept what won and tied it together: a menu in place of the settings button, so coffees, brews and care are each one tap from Home.</p>
+      <p class="label" style="margin-top:auto">What I cut along the way</p>
+      <div class="col-list" style="margin-top:12px">
+        <div class="it"><p class="small"><b>Rooms.</b> Putting the machine in a room added a setup step and nothing to the coffee.</p></div>
+        <div class="it"><p class="small"><b>Usuals on Home.</b> The sentence already remembers your last order.</p></div>
+        <div class="it"><p class="small"><b>An alarm button.</b> A time in the sentence is the schedule.</p></div>
+        <div class="it"><p class="small"><b>A second material.</b> One lit glass for everything you press.</p></div>
+      </div>
+    </div>
+    <div class="row grow end" style="gap:40px;align-items:center">
+      <figure class="phone" style="--w:330px"><div class="scr"><img src="assets/final/home.png"></div><figcaption class="cap"><b>Home</b>The menu sits top left.</figcaption></figure>
+      <figure class="phone" style="--w:330px"><div class="scr"><img src="assets/final/menu.png"></div><figcaption class="cap"><b>The menu</b>Every page that changes the machine, in one place.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 20 · Core flow -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>04</b>User flows · The core loop</p>
+    <h2 class="h1">From “I want coffee” to a <b>better cup</b> next time.</h2>
+    <p class="body" style="max-width:1200px">Two taps to brew your last order: open the app, then Brew. One slide afterwards to tell Ondo how it was.</p>
+  </div>
+  <div class="fill" style="margin-top:40px">
+    <div class="wire-box" id="flow" style="height:600px"></div>
+  </div>
+</section>
+
+<!-- 21 · App map -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>04</b>User flows · The app</p>
+    <h2 class="h1">Everything is <b>one tap</b> from Home.</h2>
+  </div>
+  <div class="fill" style="margin-top:48px">
+    <div class="wire-box" id="appmap" style="height:640px"></div>
+  </div>
+</section>
+
+<!-- 22 · Prioritization -->
+<section class="page prio big-list">
+  <div class="head">
+    <p class="eyebrow"><b>04</b>Feature prioritization</p>
+    <h2 class="h1">Two questions decided <b>what made it in</b>.</h2>
+    <p class="body" style="max-width:1300px">Does it make the next cup better? Does it make the morning shorter? A feature that did neither waited.</p>
+  </div>
+  <div class="fill" style="gap:64px;margin-top:44px">
+    <div class="grow"><span class="label"><b>Now</b> · the core loop, built</span>
+      <div class="col-list">
+        <div class="it"><p class="h3">Brew in a sentence</p><p class="small">The main action, two taps from opening the app.</p></div>
+        <div class="it"><p class="h3">Taste check and recalibration</p><p class="small">The only way the cup gets better without numbers.</p></div>
+        <div class="it"><p class="h3">Scan a bag</p><p class="small">A new coffee's recipe, with no typing.</p></div>
+        <div class="it"><p class="h3">Schedules and care</p><p class="small">Coffee on time, and a reason whenever it can't brew.</p></div>
+        <div class="it"><p class="h3">Coffees and their marks, the lock screen</p><p class="small">Tell coffees apart; follow a brew without opening the app.</p></div>
+      </div>
+    </div>
+    <div class="grow"><span class="label"><b>Next</b> · grow taste and the business</span>
+      <div class="col-list">
+        <div class="it"><p class="h3">Reorder when beans run low</p><p class="small">The business moment, at the moment of need.</p></div>
+        <div class="it"><p class="h3">More like this</p><p class="small">Recommendations by shape, from your own ratings.</p></div>
+        <div class="it"><p class="h3">Roaster and farm pages</p><p class="small">The story behind each lot, for the curious.</p></div>
+        <div class="it"><p class="h3">Share a coffee</p><p class="small">Send a mark and its recipe to a friend with an Ondo.</p></div>
+      </div>
+    </div>
+    <div class="grow"><span class="label"><b>Not now</b> · and why</span>
+      <div class="col-list">
+        <div class="it"><p class="h3">Rooms and locations</p><p class="small">A setup step that adds nothing to the coffee.</p></div>
+        <div class="it"><p class="h3">Raw numbers up front</p><p class="small">Degrees and grams sit one step down, for those who want them.</p></div>
+        <div class="it"><p class="h3">A brew journal</p><p class="small">Rating each cup builds the record without the typing.</p></div>
+        <div class="it"><p class="h3">A shop tab</p><p class="small">Sell when the beans run low, not in a tab nobody opens.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 23 · Home -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>05</b>The app · Home</p>
+    <h2 class="h1">The machine, three amounts and <b>one sentence</b>.</h2>
+  </div>
+  <div class="fill" style="gap:0;margin-top:40px">
+    <div style="position:relative;width:900px;flex:none" id="home-ann">
+      <figure class="phone" style="--w:290px;position:absolute;left:0;top:0"><div class="scr"><img src="assets/final/home.png"></div></figure>
+    </div>
+    <div class="row grow end" style="gap:28px;align-items:flex-start">
+      <figure class="phone" style="--w:220px"><div class="scr"><img src="assets/final/edit-cups.png"></div><figcaption class="cap"><b>Cups, on a wheel</b>The other words step aside while you edit.</figcaption></figure>
+      <figure class="phone" style="--w:220px"><div class="scr"><img src="assets/final/edit-drink.png"></div><figcaption class="cap"><b>The drink, on a wheel</b>The same wheel turns on the machine's display.</figcaption></figure>
+      <figure class="phone" style="--w:220px"><div class="scr"><img src="assets/final/level-water.png"></div><figcaption class="cap"><b>An amount, on a ruler</b>The circles leave while you pick.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 24 · First run -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>05</b>The app · First run</p>
+    <h2 class="h1">Set up in six screens, with <b>no sign-up</b> and no rooms.</h2>
+  </div>
+  <div class="fill" style="gap:24px;margin-top:48px;align-items:flex-start">
+    <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/final/fr-hello.png"></div><figcaption class="cap"><b>Plug it in</b>Keep the phone close.</figcaption></figure>
+    <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/final/fr-found.png"></div><figcaption class="cap"><b>Ondo finds you</b>A card rises, the way AirPods do.</figcaption></figure>
+    <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/final/fr-connected.png"></div><figcaption class="cap"><b>Connected</b>Next, fill it.</figcaption></figure>
+    <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/final/fr-water.png"></div><figcaption class="cap"><b>Fill the tank</b>Ondo reads the level as you pour.</figcaption></figure>
+    <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/final/fr-full.png"></div><figcaption class="cap"><b>Fill the hopper</b>Ready for its first coffee.</figcaption></figure>
+    <figure class="phone" style="--w:264px"><div class="scr"><img src="assets/final/fr-coffee.png"></div><figcaption class="cap"><b>First coffee</b>Scan its bag, or pick one.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 25 · Brewing -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>05</b>The app · Brewing</p>
+    <h2 class="h1">While it brews, the coffee's <b>mark</b> builds on the machine.</h2>
+  </div>
+  <div class="fill" style="gap:64px;margin-top:48px">
+    <div class="row" style="gap:24px;align-items:flex-start;flex:none">
+      <figure class="phone" style="--w:206px"><div class="scr"><img src="assets/final/brew-grinding.png"></div><figcaption class="cap"><b>Grinding</b>The step in words, and the time left</figcaption></figure>
+      <figure class="phone" style="--w:206px"><div class="scr"><img src="assets/final/brew-pouring.png"></div><figcaption class="cap"><b>Pouring</b>Each ring is a stage</figcaption></figure>
+      <figure class="phone" style="--w:206px"><div class="scr"><img src="assets/final/brew-done.png"></div><figcaption class="cap"><b>Ready to pour</b>Rate it, or Done</figcaption></figure>
+      <figure class="phone" style="--w:206px"><div class="scr"><img src="assets/final/lock-brewing.png"></div><figcaption class="cap"><b>On the lock screen</b>A Live Activity follows it</figcaption></figure>
+    </div>
+    <div class="col grow" style="gap:24px">
+      <p class="body">The app and the machine say the same thing in the same way. The display draws the coffee's mark ring by ring, so you can read the progress from across the kitchen.</p>
+      <p class="small">No circles while it brews: nothing can change mid-brew, so nothing looks like it can.</p>
+      <div class="plate" style="padding:20px;margin-top:auto"><p class="label" style="margin-bottom:14px"><b>On the machine</b> · scheduled, heating, blooming, pouring, drawdown, ready</p><img class="img" src="assets/final/display-rings.png" style="width:100%"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 26 · Taste check -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>05</b>The app · Taste check</p>
+    <h2 class="h1">One question after each cup: <b>how was it?</b></h2>
+  </div>
+  <div class="fill" style="gap:72px;margin-top:48px">
+    <div class="col" style="width:560px;flex:none">
+      <p class="body">Sour sits at the bottom, bitter at the top, and just right in the middle. You don't need the words for what went wrong, only where the cup sat.</p>
+      <p class="body">Ondo answers in plain words, “1° hotter and a finer grind”, and draws the next cup's shape over this one.</p>
+      <div class="plate sheet" style="margin-top:auto;padding:32px 36px"><p class="small"><b>Why it matters.</b> It's the one thing the app asks every day. Each answer makes the next cup better and gives Ondo a clearer picture of your taste.</p></div>
+    </div>
+    <div class="row grow end" style="gap:28px;align-items:flex-start">
+      <figure class="phone" style="--w:236px"><div class="scr"><img src="assets/final/rate.png"></div><figcaption class="cap"><b>How was it?</b>A vertical arc, sour to bitter</figcaption></figure>
+      <figure class="phone" style="--w:236px"><div class="scr"><img src="assets/final/rated-sour.png"></div><figcaption class="cap"><b>A touch sour</b>Hotter and finer next time</figcaption></figure>
+      <figure class="phone" style="--w:236px"><div class="scr"><img src="assets/final/rated-bitter.png"></div><figcaption class="cap"><b>Bitter</b>Cooler and coarser next time</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 27 · Coffees -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>05</b>The app · Coffees</p>
+    <h2 class="h1">Every coffee has a mark you can <b>read</b>.</h2>
+  </div>
+  <div class="fill" style="justify-content:space-between;margin-top:48px;align-items:flex-start">
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/carousel.png"></div><figcaption class="cap"><b>Pick a coffee</b>The coffees in the machine, under it</figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/library.png"></div><figcaption class="cap"><b>Your coffees</b>And the ones you've had before</figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/coffee-geisha.png"></div><figcaption class="cap"><b>A coffee</b>Its five axes, its families, its recipe</figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/tune.png"></div><figcaption class="cap"><b>Tune the taste</b>Pull the shape; the recipe follows</figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/guide.png"></div><figcaption class="cap"><b>What the taste means</b>The key, in plain words</figcaption></figure>
+  </div>
+</section>
+
+<!-- 28 · Scan -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>05</b>The app · A new bag</p>
+    <h2 class="h1">A new coffee in <b>one scan</b>, and no typing.</h2>
+  </div>
+  <div class="fill" style="justify-content:space-between;margin-top:48px;align-items:flex-start">
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/scan.png"></div><figcaption class="cap"><b>Show me the label</b></figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/scan-reading.png"></div><figcaption class="cap"><b>Reading the label</b>Farm, process, roast</figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/scan-found.png"></div><figcaption class="cap"><b>Kiambu AA</b>Recipe set from its roast and process</figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/scan-added.png"></div><figcaption class="cap"><b>It joins your coffees</b></figcaption></figure>
+    <figure class="phone" style="--w:290px"><div class="scr"><img src="assets/final/scan-sentence.png"></div><figcaption class="cap"><b>Ready to brew</b>Already in the sentence</figcaption></figure>
+  </div>
+</section>
+
+<!-- 29 · Care -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>05</b>The app · Care and settings</p>
+    <h2 class="h1">When something's needed, Ondo says what, and <b>why</b>.</h2>
+  </div>
+  <div class="fill" style="justify-content:space-between;margin-top:48px;align-items:flex-start">
+    <figure class="phone" style="--w:260px"><div class="scr"><img src="assets/final/home-water.png"></div><figcaption class="cap"><b>Needs water</b>Yellow only for what blocks a brew</figcaption></figure>
+    <figure class="phone" style="--w:260px"><div class="scr"><img src="assets/final/care-water.png"></div><figcaption class="cap"><b>The fix is the main action</b>Never a dead Brew button</figcaption></figure>
+    <figure class="phone" style="--w:260px"><div class="scr"><img src="assets/final/descale.png"></div><figcaption class="cap"><b>Time to descale</b>What you'll need, then Start</figcaption></figure>
+    <figure class="phone" style="--w:260px"><div class="scr"><img src="assets/final/care.png"></div><figcaption class="cap"><b>All it needs</b>Levels in cups, not litres</figcaption></figure>
+    <figure class="phone" style="--w:260px"><div class="scr"><img src="assets/final/settings.png"></div><figcaption class="cap"><b>Settings</b>Each switch says what it does</figcaption></figure>
+  </div>
+</section>
+
+<!-- 30 · Principles -->
+<section class="page principles">
+  <div class="head">
+    <p class="eyebrow"><b>06</b>Visual execution · Principles</p>
+    <h2 class="h1">Five rules kept 125 frames <b>consistent</b>.</h2>
+  </div>
+  <div class="fill col" style="margin-top:40px">
+    <div class="col-list">
+      <div class="it row" style="gap:48px"><p class="h3" style="width:520px;flex:none">One action per screen</p><p class="small grow">The main button appears once. A second choice is a smaller key beside it: Cancel and Brew, Rate and Done.</p></div>
+      <div class="it row" style="gap:48px"><p class="h3" style="width:520px;flex:none">Words first, numbers one step down</p><p class="small grow">“Make me 2 cups of Geisha.” Degrees and grams are there when you open a circle, never in the way.</p></div>
+      <div class="it row" style="gap:48px"><p class="h3" style="width:520px;flex:none">The coffee is the only colour</p><p class="small grow">The interface is black, white and one pale grey. Colour always means what a coffee tastes of.</p></div>
+      <div class="it row" style="gap:48px"><p class="h3" style="width:520px;flex:none">Never a dead button</p><p class="small grow">If Ondo can't brew, it says why in yellow, and the main action becomes the fix.</p></div>
+      <div class="it row" style="gap:48px"><p class="h3" style="width:520px;flex:none">Same job, same part</p><p class="small grow">Every choice is a wheel. Every amount is a ruler. Every page title sits in the same place, at the same size.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 31 · Type -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>06</b>Visual execution · Type</p>
+    <h2 class="h1">One typeface, <b>two weights</b>, a short scale.</h2>
+    <p class="body">Shown at 150%.</p>
+  </div>
+  <div class="fill" style="gap:96px;margin-top:48px">
+    <div class="specimen grow">
+      <div class="line"><span class="label">Sentence · 40 Medium</span><span style="font-size:40px;line-height:48px;font-weight:500;color:rgba(255,255,255,.38)">Make me <b style="color:#fff;font-weight:500">2 cups</b> of <b style="color:#fff;font-weight:500">Geisha</b></span></div>
+      <div class="line"><span class="label">Page title · 26 Medium</span><span style="font-size:26px;line-height:32px;font-weight:500">Your coffees</span></div>
+      <div class="line"><span class="label">Figure · 22 Medium</span><span style="font-size:22px;line-height:28px;font-weight:500;font-variant-numeric:tabular-nums">250 <span style="font-size:13px;opacity:.5">ml</span></span></div>
+      <div class="line"><span class="label">Detail · 17 Regular</span><span style="font-size:17px;line-height:24px;color:rgba(255,255,255,.6)">There's water for 1 cup. Fill the tank to the line.</span></div>
+      <div class="line"><span class="label">Warning · 17 Medium</span><span style="font-size:17px;line-height:24px;font-weight:500;color:var(--warn)">Not enough water for 2 cups</span></div>
+      <div class="line"><span class="label">Button · 16 Medium</span><span style="font-size:16px;line-height:20px;font-weight:500">Brew</span></div>
+      <div class="line"><span class="label">Label · 13 Regular</span><span style="font-size:13px;line-height:16px;color:rgba(255,255,255,.6)">Water</span></div>
+    </div>
+    <div class="col" style="width:560px;flex:none;gap:32px">
+      <p class="body"><b>Inter</b> is built for screens: open shapes, a tall lowercase, and tabular figures for numbers that change while you watch.</p>
+      <p class="body">Two weights do all the ranking: Medium for what you act on, Regular for what you read.</p>
+      <div class="col-list" style="margin-top:auto">
+        <div class="it row between"><span class="small"><b>White</b> · what matters</span><span class="small num" style="white-space:nowrap">21 : 1</span></div>
+        <div class="it row between"><span class="small"><b>White at 60%</b> · detail</span><span class="small num" style="white-space:nowrap">7.4 : 1</span></div>
+        <div class="it row between"><span class="small"><b>White at 38%</b> · the sentence's quiet words, only at 40 px</span><span class="small num" style="white-space:nowrap">3.4 : 1</span></div>
+      </div>
+      <p class="cap">Contrast on black. The quiet words pass WCAG AA for large text; everything you read at body size passes AAA.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 32 · Colour -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>06</b>Visual execution · Colour</p>
+    <h2 class="h1">Colour means one thing: what the coffee <b>tastes of</b>.</h2>
+  </div>
+  <div class="fill" style="gap:72px;margin-top:44px">
+    <div class="col" style="width:330px;flex:none;gap:18px">
+      <p class="label"><b>The interface</b></p>
+      <div class="sw"><i style="background:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)"></i><div class="t">Ground<span>#000000</span></div></div>
+      <div class="sw"><i style="background:#f2f2f2"></i><div class="t">Sheet<span>#F2F2F2</span></div></div>
+      <div class="sw"><i style="background:#242424"></i><div class="t">Key<span>#242424</span></div></div>
+      <div class="sw"><i style="background:#efd186"></i><div class="t">Warning<span>#EFD186 · softened for black</span></div></div>
+      <div class="sw"><i style="background:#f47b74"></i><div class="t">Danger<span>#F47B74 · Forget this machine</span></div></div>
+    </div>
+    <div class="col" style="width:380px;flex:none;gap:18px">
+      <p class="label"><b>Seven flavour families</b>, round one hue wheel</p>
+      <div class="sw"><i style="background:#f9e44d"></i><div class="t">Citrus<span>#F9E44D</span></div></div>
+      <div class="sw"><i style="background:#4ad8c1"></i><div class="t">Tea &amp; herbal<span>#4AD8C1</span></div></div>
+      <div class="sw"><i style="background:#2f72b1"></i><div class="t">Roast &amp; spice<span>#112359, #2F72B1 on black</span></div></div>
+      <div class="sw"><i style="background:#817eff"></i><div class="t">Berry &amp; wine<span>#5E52DA, #817EFF on black</span></div></div>
+      <div class="sw"><i style="background:#d5a7fb"></i><div class="t">Floral<span>#CB9EF1, #D5A7FB on black</span></div></div>
+      <div class="sw"><i style="background:#af3679"></i><div class="t">Caramel &amp; cocoa<span>#932070, #AF3679 on black</span></div></div>
+      <div class="sw"><i style="background:#f86680"></i><div class="t">Fruit<span>#F25776, #F86680 on black</span></div></div>
+    </div>
+    <div class="col grow" style="gap:24px">
+      <img src="assets/final/nine.png" style="width:560px;display:block;border-radius:20px">
+      <p class="small"><b>One gradient per coffee</b>, lightest to deepest. Neighbouring colours blend straight; far-apart ones meet through white, so no mark goes muddy. No brown: cocoa became wine, and roast a navy ink.</p>
+      <p class="small"><b>Accessible on black.</b> Every tone keeps at least 3:1 against the ground, families within a coffee stay apart for colour-blind eyes, and words always sit beside a mark.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 33 · Components -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow"><b>06</b>Visual execution · Components</p>
+    <h2 class="h1">One material, <b>lit glass</b>, for everything you press.</h2>
+    <p class="body" style="max-width:1300px">Light glass on black, raised glass on the pale sheet: one material on two grounds. Every screen has 24 px corners, 16 px margins and its main action in the same place.</p>
+  </div>
+  <div class="fill" style="gap:24px;margin-top:36px">
+    <div class="col grow" style="gap:16px">
+      <div class="crop" style="padding:22px 26px"><p class="label" style="margin-bottom:12px"><b>The main action</b> · rest, pressed, disabled</p><img src="assets/final/c-brew.png" style="height:96px;width:auto"></div>
+      <div class="crop" style="padding:22px 26px"><p class="label" style="margin-bottom:12px"><b>Keys</b> · beside the main action, or a step</p><img src="assets/final/c-keys.png" style="height:92px;width:auto"></div>
+      <div class="row" style="gap:16px">
+        <div class="crop grow" style="padding:22px 26px"><p class="label" style="margin-bottom:12px"><b>Segmented</b></p><img src="assets/final/c-seg.png" style="height:92px;width:auto"></div>
+        <div class="crop" style="padding:22px 26px"><p class="label" style="margin-bottom:12px"><b>Coffee cards</b> · picked turns light</p><img src="assets/final/c-cards.png" style="height:150px;width:auto"></div>
+      </div>
+    </div>
+    <div class="col grow" style="gap:16px">
+      <div class="crop pale" style="padding:22px 26px"><p class="label" style="margin-bottom:12px;color:rgba(0,0,0,.42)"><b style="color:#000">The circles</b> · always the value and its unit</p><img src="assets/final/c-circles.png" style="height:128px;width:auto"></div>
+      <div class="crop pale" style="padding:22px 26px"><p class="label" style="margin-bottom:12px;color:rgba(0,0,0,.42)"><b style="color:#000">Keys on the sheet</b></p><img src="assets/final/c-keys-sheet.png" style="height:92px;width:auto"></div>
+      <div class="crop pale" style="padding:22px 26px"><p class="label" style="margin-bottom:12px;color:rgba(0,0,0,.42)"><b style="color:#000">Segmented on the sheet</b></p><img src="assets/final/c-seg-sheet.png" style="height:92px;width:auto"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 34 · Next -->
+<section class="page big-list">
+  <div class="head">
+    <p class="eyebrow">Closing</p>
+    <h2 class="h1">What I'd do <b>next</b>.</h2>
+  </div>
+  <div class="fill" style="gap:96px;margin-top:56px">
+    <div class="grow">
+      <div class="col-list">
+        <div class="it"><p class="h3">Test the taste check</p><p class="small">Five connoisseurs, two weeks, their own beans. Does each coffee taste better by the third cup?</p></div>
+        <div class="it"><p class="h3">Design the reorder moment</p><p class="small">Beans low, then the same coffee or one with a similar shape. Measure how many reorder from it.</p></div>
+        <div class="it"><p class="h3">An accessibility pass</p><p class="small">VoiceOver for the wheels and the taste arc, and the sentence at large text sizes.</p></div>
+        <div class="it"><p class="h3">The machine's own display</p><p class="small">Design it alongside the app, so the two keep saying the same thing.</p></div>
+      </div>
+    </div>
+    <div class="col" style="width:620px;flex:none">
+      <p class="label">What I learned</p>
+      <p class="statement" style="margin-top:16px"><b>Fidelity should follow confidence.</b> Rough and wide while I was unsure; detailed once a direction had earned it.</p>
+      <p class="statement" style="margin-top:32px"><b>Cutting made the loop obvious.</b> Rooms, usuals and a second material all went, and the app got easier to explain.</p>
+      <p class="body" style="margin-top:auto">Thank you for reading. <b>David Theophine</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- 35 · Sources -->
+<section class="page">
+  <div class="head">
+    <p class="eyebrow">Sources</p>
+    <h2 class="h2">Where the facts come from</h2>
+  </div>
+  <div class="fill" style="gap:72px;margin-top:40px">
+    <div class="grow">
+      <p class="cap"><b>The market</b>National Coffee Association, specialty coffee consumption, June 2025 · ncausa.org/Newsroom/Specialty-coffee-consumption-hits-14-year-high</p>
+      <p class="cap" style="margin-top:14px">SCA, Coffee Decoded: fresh coffee · sca.coffee/sca-news/coffee-decoded-9-fresh-coffee</p>
+      <p class="cap" style="margin-top:14px">Sprudge, Best of Panama price record, August 2025 · sprudge.com/a-panama-gesha-broke-price-records-again-390362.html</p>
+      <p class="cap" style="margin-top:28px"><b>The business</b>Breville Group 1H FY26 results (Beanz), February 2026 · investing.com</p>
+      <p class="cap" style="margin-top:14px">Nestlé full-year results 2025 (Nespresso) · finance.yahoo.com</p>
+    </div>
+    <div class="grow">
+      <p class="cap"><b>The audit</b>Breville Fast Track and the Breville+ app · breville.com, apps.apple.com/us/app/breville-coffee/id6483936106</p>
+      <p class="cap" style="margin-top:14px">Fellow help centre, Aiden with Drops · help.fellowproducts.com; Fellow app reviews · apps.apple.com/us/app/fellow-brew-with-aiden/id6612024910</p>
+      <p class="cap" style="margin-top:14px">xBloom Studio reviews · seattlecoffeegear.com, coffeegeek.co</p>
+      <p class="cap" style="margin-top:14px">Nespresso Vertuo barcode · tastingtable.com; K-fee case · news.bloomberglaw.com</p>
+      <p class="cap" style="margin-top:14px">De'Longhi Coffee Link and Jura J.O.E. reviews · apps.apple.com/us/app/delonghi-coffee-link/id1045591728, apps.apple.com/us/app/j-o-e/id1364370646</p>
+      <p class="cap" style="margin-top:14px">Beanconqueror · apps.apple.com/us/app/beanconqueror/id1445297158, home-barista.com</p>
+      <p class="cap" style="margin-top:14px">Trade Coffee · drinktrade.com, trustpilot.com/review/drinktrade.com</p>
+      <p class="cap" style="margin-top:14px">Vivino Match for You · vivino.com/en/wine-news; reviews · trustpilot.com/review/vivino.com</p>
+    </div>
+  </div>
+</section>
+
+<script src="diagrams.js"></script>
+<script>
+  // page numbers in the foot of every page but the cover
+  document.querySelectorAll(".page").forEach((p, i) => {
+    if (i === 0) return
+    const f = document.createElement("div")
+    f.className = "foot"
+    f.innerHTML = `<span>Ondo · David Theophine</span><span>${String(i + 1).padStart(2, "0")}</span>`
+    p.appendChild(f)
+  })
+</script>
+</body>
+</html>

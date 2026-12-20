@@ -1,0 +1,4 @@
+{
+ "_status": "done",
+ "_notes": "Page 04 (Home & the menu) has no parts of its own any more: its Level readout (2792:2981) and the 'Parts · home-menu' section were removed once the design system's Level readout (registry-ds-b.json, 2797:8253, Size=Sheet) landed. Use that one."
+}

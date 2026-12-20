@@ -1,0 +1,31 @@
+# brewing--lock-brewing  "Brewing, on the lock screen"  section: Lock screen  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=lock-screen].lock_4 @0,0 402x874  bg:rgb(22, 22, 22) | overflow:hidden | pos:absolute
+      div.island_18 @138,11 126x37  bg:rgb(0, 0, 0) | radius:20px | pos:absolute
+      p.date_28 @0,70 402x24  pos:absolute
+        TEXT "Thursday, December 17" @91.5,70 218.9x24  font:500 20px/24px Inter color:rgba(255, 255, 255, 0.72) align:center
+      p.time_38 @0,92 402x112  pos:absolute
+        TEXT "3:40" @90.7,82 220.6x131  font:500 108px/112px Inter color:rgb(255, 255, 255) ls:-4.32px align:center num:tabular-nums
+      div.stack_50 @16,622 370x132  pos:absolute | flex:column gap 8px jc normal ai normal
+        button[part=live-activity].activity_90 aria="Pouring, 2 cups of Geisha, 1:16" @16,622 370x132  bg:rgb(0, 0, 0) | radius:24px | flex:column gap 16px jc normal ai normal | pad:18px 20px 20px 20px
+          span.diTop_200 @36,640 330x52  flex:row gap 14px jc normal ai center
+            svg @36,640 52x52  overflow:hidden  SVG(2707 chars, in json)
+            span.diText_205 @102,644 177.8x44  flex:column gap normal jc normal ai normal
+              span.diHead_211 @102,644 177.8x24
+                TEXT "Pouring" @102,644 72.2x24  font:500 20px/24px Inter color:rgb(255, 255, 255)
+              span.diSub_225 @102,668 177.8x20
+                TEXT "2 cups of" @102,668 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+                span.keep_216 @172.5,668 48.6x19
+                  TEXT "Geisha" @172.5,668 48.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.diBig_231 @293.8,646 72.2x40
+              TEXT "1:16" @293.8,645 72.2x41  font:500 34px/40px Inter color:rgb(255, 255, 255) ls:-0.68px num:tabular-nums
+          svg aria="Pouring" @36,708 330x26  SVG(21640 chars, in json)
+      span.corner_59 @46,780 50x50  bg:rgba(255, 255, 255, 0.12) | radius:50px | pos:absolute | grid:50px gap normal
+        svg @60,794 22x22  overflow:hidden  SVG(1094 chars, in json)
+      span.corner_59 @306,780 50x50  bg:rgba(255, 255, 255, 0.12) | radius:50px | pos:absolute | grid:50px gap normal
+        svg @320,794 22x22  overflow:hidden  SVG(845 chars, in json)
+      span.home_73 @134,861 134x5  bg:rgb(255, 255, 255) | radius:3px | pos:absolute
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=light} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusLevels_90 @308,21 78x22  bg:rgb(255, 255, 255) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

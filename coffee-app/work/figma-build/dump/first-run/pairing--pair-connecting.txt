@@ -1,0 +1,23 @@
+# pairing--pair-connecting  "Connecting"  section: Connected  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x644  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      div[part=machine].machine_37 @-32,110 467x470  pos:absolute
+        img @-32,110 467x470  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+    div[part=fit].fit_243 @16,681 370x81  pos:absolute
+      div @16,681 370x81
+        p[part=sentence].sentence_249 @16,681 370x49
+          TEXT "Connecting to" @16,681 260.9x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+          span.on_5 @276.9,681 97.8x49
+            TEXT "Ondo" @276.9,681 97.8x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+        p.detail_16 @16,738 370x24
+          TEXT "It takes a few seconds." @16,740 181.7x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=primary].primary_178 {ground=black action=connecting} @16,799 370x52  bg:rgba(255, 255, 255, 0.08) | radius:56px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @157.2,817 87.7x16
+          TEXT "Connecting" @157.2,815 87.7x20  font:500 16px/16px Inter color:rgba(255, 255, 255, 0.56) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

@@ -9,6 +9,13 @@ npm run dev      # the prototype; comments go to data/comments.json
 npm run check    # what Claude Code runs before showing it
 ```
 
+## Also in this folder
+
+- `case-study/`: the case-study PDF, its source and how to rebuild it (`case-study/README.md`)
+- `figma/`: the Figma file's Ondo design system and screens as data, and `figma/HANDOVER-DESIGN-SYSTEM.md`, the
+  brief for an agent to write the system into another file and attach it to its screens
+- `work/`: the working files behind it all: the Figma build, research, shots, round canvases, briefs
+
 ## Notes
 
 The companion app for a new grind-and-brew machine, Ondo. Due 2026-12-18 as a Figma file; explored here first.

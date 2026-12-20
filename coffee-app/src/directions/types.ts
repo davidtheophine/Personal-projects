@@ -33,6 +33,8 @@ export type FrameSpec = {
   fill?: string
   /** the frame's corner radius, when it's a screen with round corners */
   radius?: number
+  /** an idea that isn't the main flow (a key screen's other ideas): the canvas tags it "Variant" */
+  variant?: boolean
   render: () => ReactNode
 }
 

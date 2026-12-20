@@ -1,0 +1,28 @@
+{
+ "_status": "done",
+ "_page": "↳ Ondo · 07 Taste check (2779:2143), section Parts · taste (2792:5895)",
+ "Rating arc": {
+  "id": "2792:5896",
+  "type": "COMPONENT_SET",
+  "variants": { "State": ["At rest", "Held near sour", "Held near perfect", "Held near bitter"] },
+  "props": {},
+  "size": "192x639",
+  "use": "The rate screen's arc (Arc.tsx; the dump's full-screen svg in taste--rate*, taste-shape-held-*): a = set.children.find(c => c.name === 'State=At rest').createInstance(); phone.appendChild(a); a.x = 168; a.y = 141 (the variants are cropped to what they draw; in phone coordinates the pin sits at 222..290, y 476). At rest for taste--rate and taste--rate-pink; Held near sour / perfect / bitter for taste-shape-held--0.8 / 0.05 / 0.85. Layers: Ticks (group of Tick / Tick · major), Word · <name> (Inter Medium on the r 634 circle about 840,476), Pin, Pin dot, Pointer (hidden at rest)."
+ },
+ "Before and after mark": {
+  "id": "2792:10297",
+  "type": "COMPONENT_SET",
+  "variants": { "Rating": ["A touch sour", "Perfect", "Bitter", "Gayo · bitter"] },
+  "props": {},
+  "size": "402 wide; 335 / 282 / 282 / 235 tall (the dump's div.baMark boxes)",
+  "use": "k-rated-before-after--rated-*: div.baMark @x,y (sour 0,181.5; perfect 0,196; bitter 0,232.5; gayo 0,256). Variant by rating (--0.55 A touch sour, 0 Perfect, 0.8 Bitter, gayo Gayo · bitter). Layers: Axis (hairline + end, white 40 %), Rings (Ring 1..12, the coffee's own colours), This cup (dashed outline, white 85 %), Axis · name (Ondo/Small 13, white 70 %)."
+ },
+ "Before and after key": {
+  "id": "2792:10309",
+  "type": "COMPONENT_SET",
+  "variants": { "Items": ["Two", "One"] },
+  "props": {},
+  "size": "370x20",
+  "use": "div[part=before-after-key] @16,y 370x20: Items=Two (This cup dashed + Next time) when the rating changes something, Items=One ('This cup, and the next') for Perfect. The Next time swatch is Geisha's #FAED86; for another coffee override 'Swatch · next time' fill with the dump's i.swatch bg (Gayo #A0337C)."
+ }
+}

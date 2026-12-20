@@ -12,8 +12,8 @@ anything; notes about this prototype are in `README.md`.
 - **Leave the frame alone**: `src/frame/`, `src/App.tsx`, `src/main.tsx`, `src/index.css`, `src/vite-env.d.ts`,
   `public/frame.css`, `vite.config.ts`, `vite-prototype-files.ts`, `tsconfig.json`, `tsconfig.app.json`,
   `tsconfig.starter.json`, `tsconfig.node.json`, `checks/`, `scripts/gen-icons.mjs`, `GUIDE.md`, this file and
-  `CLAUDE.md`. It's the same in every prototype. If it needs a fix, make the smallest one, say so, and offer to port it
-  back to the workbench's template (the add-to-kit skill, "Porting an improvement back").
+  `CLAUDE.md`. It's the same in every prototype. If it needs a fix, make the smallest one, say so, and port it back to
+  the workbench's template and push it, without asking (the add-to-kit skill, "Porting an improvement back").
 - **The prototype's own**: `src/prototype.tsx`, `src/screens/`, `src/phone/`, `src/desktop/` and `app.html`,
   `src/screens/icons.json` (and the `src/frame/icons.ts` it generates), `prototype.config.ts`,
   `tsconfig.prototype.json`, `index.html`'s title, `package.json`'s name and dependencies, and `README.md`.

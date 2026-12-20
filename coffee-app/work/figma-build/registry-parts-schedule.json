@@ -1,0 +1,27 @@
+{
+ "_status": "done",
+ "_page": "↳ Ondo · 08 Schedule & your brews (2779:2144), section Parts · schedule (2794:9801)",
+ "_note": "Schedule parts: the machine's display while an order waits, the Your brews rows, and the coffee marks they show. Wheels, Circles, Bar, Machine and the buttons come from DS-A / DS-B.",
+ "Schedule/Display · Scheduled": {
+  "id": "2794:9877",
+  "type": "COMPONENT",
+  "props": { "Drink": "TEXT", "Time": "TEXT", "Coffee": "TEXT", "Starts": "TEXT", "Mark": "INSTANCE_SWAP (Schedule/Display mark · …)" },
+  "size": "270.8x330.1",
+  "use": "div.display_50 @65.4,101.2 inside the top sheet, over a Machine at -154,-50 scaled to 1012 with 'Show drinks' off: d = createInstance(); sheet.appendChild(d); d.x = 65.4; d.y = 101.2; props(d, { Drink: 'Latte', Time: '7:00am', Coffee: 'Hambela Natural', Starts: 'Starts in 15 h 20 min', Mark: '2794:9872' }). Examples: 3.1 2788:4130, 3.2 2788:4243, 3.3 2788:4259."
+ },
+ "Schedule/Display mark · Geisha": { "id": "2794:9868", "type": "COMPONENT", "size": "270.8x330.1", "use": "the coffee's white outline on the display; swap into Display · Scheduled's Mark." },
+ "Schedule/Display mark · Hambela Natural": { "id": "2794:9872", "type": "COMPONENT", "size": "270.8x330.1", "use": "as above." },
+ "Schedule/Display mark · Pink Bourbon": { "id": "2794:9876", "type": "COMPONENT", "size": "270.8x330.1", "use": "as above." },
+ "Schedule/Brews row": {
+  "id": "2794:9928",
+  "type": "COMPONENT_SET",
+  "variants": { "Kind": ["Routine · On", "Routine · Off", "Recent"] },
+  "props": { "Routine": "TEXT", "Order": "TEXT", "When": "TEXT", "Rated": "TEXT", "Mark": "INSTANCE_SWAP (Schedule/Coffee mark 40 · …)" },
+  "size": "370 wide; routines 69 tall, Recent 68 (each has a 10% white hairline on top)",
+  "use": "Your brews rows at x 16: routines at y 202 and 271, Recent from y 400 every 68. r = set.children.find(c => c.name === 'Kind=Recent').createInstance(); props(r, { Order: '2 cups of Geisha', When: 'Today, 7:00am', Rated: 'Just right', Mark: '2794:9819' }). Routines use Routine + Order. For 'Not rated' set the 'Rated' text's fill to color/ink/dim-on-black. Examples: 4.1 2788:4171, 4.2 2788:4274."
+ },
+ "Schedule/Coffee mark 40 · Geisha": { "id": "2794:9819", "type": "COMPONENT", "size": "40x40", "use": "a coffee's mark in a Recent row; swap into the Brews row's Mark." },
+ "Schedule/Coffee mark 40 · Pink Bourbon": { "id": "2794:9834", "type": "COMPONENT", "size": "40x40", "use": "as above." },
+ "Schedule/Coffee mark 40 · Hambela Natural": { "id": "2794:9849", "type": "COMPONENT", "size": "40x40", "use": "as above." },
+ "Schedule/Coffee mark 40 · Gayo Wet-Hulled": { "id": "2794:9864", "type": "COMPONENT", "size": "40x40", "use": "as above." }
+}

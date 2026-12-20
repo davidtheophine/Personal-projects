@@ -1,0 +1,142 @@
+# ruler--rest-rows  "The circles, drink by drink"  section: The circles at rest  402x736  box bg rgb(242, 242, 242)
+div.rows_83 @0,0 402x736
+  div.row_83 @0,16 402x120  pos:absolute
+    span.rowName_98 @16,16 56.4x16  pos:absolute
+      TEXT "Espresso" @16,16 56.4x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+    div.rowCircles_107 @0,42 402x80  pos:absolute | flex:row gap 32px jc center ai normal
+      div.circle_3.still_116.circle_2 @49,42 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @66.7,60 44.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "40" @66.7,60 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @96.7,63 14.5x26  opacity:0.5
+            TEXT "ml" @96.7,68 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @72.4,90 33.3x14  opacity:0.5
+          TEXT "Water" @72.4,89 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @161,42 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @182,60 38x29  flex:row gap 2px jc normal ai baseline
+          TEXT "18" @182,60 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @212,63 8x26  opacity:0.5
+            TEXT "g" @212,68 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @182,90 38x14  opacity:0.5
+          TEXT "Coffee" @182,89 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @273,42 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @297.6,61.5 30.9x26  flex:row gap 2px jc normal ai baseline
+          TEXT "Off" @297.6,61.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+        span.name_19 @301.4,88.5 23.3x14  opacity:0.5
+          TEXT "Milk" @301.4,87.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+  div.row_83 @0,136 402x120  pos:absolute
+    span.rowName_98 @16,136 66.4x16  pos:absolute
+      TEXT "Americano" @16,136 66.4x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+    div.rowCircles_107 @0,162 402x80  pos:absolute | flex:row gap 32px jc center ai normal
+      div.circle_3.still_116.circle_2 @49,162 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @59.7,180 58.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "200" @59.7,180 42x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @103.7,183 14.5x26  opacity:0.5
+            TEXT "ml" @103.7,188 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @72.4,210 33.3x14  opacity:0.5
+          TEXT "Water" @72.4,209 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @161,162 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @182,180 38x29  flex:row gap 2px jc normal ai baseline
+          TEXT "18" @182,180 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @212,183 8x26  opacity:0.5
+            TEXT "g" @212,188 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @182,210 38x14  opacity:0.5
+          TEXT "Coffee" @182,209 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @273,162 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @297.6,181.5 30.9x26  flex:row gap 2px jc normal ai baseline
+          TEXT "Off" @297.6,181.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+        span.name_19 @301.4,208.5 23.3x14  opacity:0.5
+          TEXT "Milk" @301.4,207.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+  div.row_83 @0,256 402x120  pos:absolute
+    span.rowName_98 @16,256 73.9x16  pos:absolute
+      TEXT "Cappuccino" @16,256 73.9x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+    div.rowCircles_107 @0,282 402x80  pos:absolute | flex:row gap 32px jc center ai normal
+      div.circle_3.still_116.circle_2 @49,282 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @66.7,300 44.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "40" @66.7,300 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @96.7,303 14.5x26  opacity:0.5
+            TEXT "ml" @96.7,308 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @72.4,330 33.3x14  opacity:0.5
+          TEXT "Water" @72.4,329 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @161,282 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @182,300 38x29  flex:row gap 2px jc normal ai baseline
+          TEXT "18" @182,300 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @212,303 8x26  opacity:0.5
+            TEXT "g" @212,308 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @182,330 38x14  opacity:0.5
+          TEXT "Coffee" @182,329 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @273,282 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @283.7,300 58.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "120" @283.7,300 42x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @327.7,303 14.5x26  opacity:0.5
+            TEXT "ml" @327.7,308 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @301.4,330 23.3x14  opacity:0.5
+          TEXT "Milk" @301.4,329 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+  div.row_83 @0,376 402x120  pos:absolute
+    span.rowName_98 @16,376 30.6x16  pos:absolute
+      TEXT "Latte" @16,376 30.6x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+    div.rowCircles_107 @0,402 402x80  pos:absolute | flex:row gap 32px jc center ai normal
+      div.circle_3.still_116.circle_2 @49,402 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @66.7,420 44.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "40" @66.7,420 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @96.7,423 14.5x26  opacity:0.5
+            TEXT "ml" @96.7,428 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @72.4,450 33.3x14  opacity:0.5
+          TEXT "Water" @72.4,449 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @161,402 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @182,420 38x29  flex:row gap 2px jc normal ai baseline
+          TEXT "18" @182,420 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @212,423 8x26  opacity:0.5
+            TEXT "g" @212,428 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @182,450 38x14  opacity:0.5
+          TEXT "Coffee" @182,449 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @273,402 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @283.7,420 58.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "200" @283.7,420 42x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @327.7,423 14.5x26  opacity:0.5
+            TEXT "ml" @327.7,428 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @301.4,450 23.3x14  opacity:0.5
+          TEXT "Milk" @301.4,449 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+  div.row_83 @0,496 402x120  pos:absolute
+    span.rowName_98 @16,496 68.1x16  pos:absolute
+      TEXT "Drip coffee" @16,496 68.1x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+    div.rowCircles_107 @0,522 402x80  pos:absolute | flex:row gap 32px jc center ai normal
+      div.circle_3.still_116.circle_2 @49,522 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @59.7,540 58.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "250" @59.7,540 42x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @103.7,543 14.5x26  opacity:0.5
+            TEXT "ml" @103.7,548 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @72.4,570 33.3x14  opacity:0.5
+          TEXT "Water" @72.4,569 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @161,522 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @182,540 38x29  flex:row gap 2px jc normal ai baseline
+          TEXT "15" @182,540 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @212,543 8x26  opacity:0.5
+            TEXT "g" @212,548 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @182,570 38x14  opacity:0.5
+          TEXT "Coffee" @182,569 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @273,522 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @297.6,541.5 30.9x26  flex:row gap 2px jc normal ai baseline
+          TEXT "Off" @297.6,541.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+        span.name_19 @301.4,568.5 23.3x14  opacity:0.5
+          TEXT "Milk" @301.4,567.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+  div.row_83 @0,616 402x120  pos:absolute
+    span.rowName_98 @16,616 82.7x16  pos:absolute
+      TEXT "Steamed milk" @16,616 82.7x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+    div.rowCircles_107 @0,642 402x80  pos:absolute | flex:row gap 32px jc center ai normal
+      div.circle_3.still_116.circle_2 @49,642 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @73.6,661.5 30.9x26  flex:row gap 2px jc normal ai baseline
+          TEXT "Off" @73.6,661.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+        span.name_19 @72.4,688.5 33.3x14  opacity:0.5
+          TEXT "Water" @72.4,687.5 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @161,642 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @185.6,661.5 30.9x26  flex:row gap 2px jc normal ai baseline
+          TEXT "Off" @185.6,661.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+        span.name_19 @182,688.5 38x14  opacity:0.5
+          TEXT "Coffee" @182,687.5 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0)
+      div.circle_3.still_116.circle_2 @273,642 80x80  bg:rgb(223, 223, 223) | radius:80px | overflow:hidden | flex:column gap 1px jc center ai center
+        span.value_5 @283.7,660 58.5x29  flex:row gap 2px jc normal ai baseline
+          TEXT "200" @283.7,660 42x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px
+          span.unit_13 @327.7,663 14.5x26  opacity:0.5
+            TEXT "ml" @327.7,668 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0)
+        span.name_19 @301.4,690 23.3x14  opacity:0.5
+          TEXT "Milk" @301.4,689 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0)

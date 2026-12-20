@@ -1,0 +1,3290 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2136",
+  "name": "↳ Ondo · 00 Cover"
+ },
+ "top": [
+  {
+   "h": 1080,
+   "id": "2792:2768",
+   "name": "Cover",
+   "type": "FRAME",
+   "w": 1920,
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "screens": [
+  {
+   "h": 1080,
+   "id": "2792:2768",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      1920,
+      1080
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2792:2768",
+     "p": "",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      112,
+      96,
+      68,
+      32
+     ],
+     "chars": "Ondo",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2819:7152",
+     "p": "Name",
+     "size": 26,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      112,
+      134,
+      406,
+      28
+     ],
+     "chars": "A coffee machine app, by David Theophine",
+     "fill": [
+      "#6E6E6EFF"
+     ],
+     "font": "Inter Regular",
+     "id": "2819:7153",
+     "p": "Byline",
+     "size": 20,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      112,
+      262,
+      510,
+      348
+     ],
+     "chars": "Make me\n2 cups of\nGeisha",
+     "font": "Inter Medium",
+     "id": "2819:7154",
+     "p": "Headline",
+     "segs": [
+      {
+       "fill": [
+        "#8A8A8AFF"
+       ],
+       "font": "Inter Medium",
+       "size": 124,
+       "t": "Make me\n"
+      },
+      {
+       "fill": [
+        "#111111FF"
+       ],
+       "font": "Inter Medium",
+       "size": 124,
+       "t": "2 cups "
+      },
+      {
+       "fill": [
+        "#8A8A8AFF"
+       ],
+       "font": "Inter Medium",
+       "size": 124,
+       "t": "of\n"
+      },
+      {
+       "fill": [
+        "#111111FF"
+       ],
+       "font": "Inter Medium",
+       "size": 124,
+       "t": "Geisha"
+      }
+     ],
+     "size": 124,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      112,
+      658,
+      660,
+      180
+     ],
+     "chars": "A companion app for Ondo, a grind-and-brew machine made for specialty coffee. Yo…",
+     "font": "Inter Regular",
+     "id": "2819:7155",
+     "p": "Lede",
+     "segs": [
+      {
+       "fill": [
+        "#5A5A5AFF"
+       ],
+       "font": "Inter Regular",
+       "size": 24,
+       "t": "A companion app for Ondo"
+      },
+      {
+       "fill": [
+        "#111111FF"
+       ],
+       "font": "Inter Regular",
+       "size": 24,
+       "t": "Ondo works out the numbe"
+      },
+      {
+       "fill": [
+        "#5A5A5AFF"
+       ],
+       "font": "Inter Regular",
+       "size": 24,
+       "t": ", and every cup comes a "
+      }
+     ],
+     "size": 24,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      112,
+      914,
+      41,
+      28
+     ],
+     "chars": "Role",
+     "fill": [
+      "#8A8A8AFF"
+     ],
+     "font": "Inter Regular",
+     "id": "2819:7156",
+     "p": "Role",
+     "size": 20,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      112,
+      946,
+      145,
+      28
+     ],
+     "chars": "Product design",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2819:7157",
+     "p": "Role · value",
+     "size": 20,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      296,
+      914,
+      80,
+      28
+     ],
+     "chars": "Platform",
+     "fill": [
+      "#8A8A8AFF"
+     ],
+     "font": "Inter Regular",
+     "id": "2819:7158",
+     "p": "Platform",
+     "size": 20,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      296,
+      946,
+      297,
+      28
+     ],
+     "chars": "iOS, with the machine's display",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2819:7159",
+     "p": "Platform · value",
+     "size": 20,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      615,
+      914,
+      31,
+      28
+     ],
+     "chars": "For",
+     "fill": [
+      "#8A8A8AFF"
+     ],
+     "font": "Inter Regular",
+     "id": "2819:7160",
+     "p": "For",
+     "size": 20,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      615,
+      946,
+      238,
+      28
+     ],
+     "chars": "Specialty coffee at home",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2819:7161",
+     "p": "For · value",
+     "size": 20,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      875.72,
+      329.36,
+      3.42,
+      26.81
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7163",
+     "p": "iPhone · Home / Action button",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      875.72,
+      391.98,
+      3.42,
+      50.69
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7164",
+     "p": "iPhone · Home / Volume up",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      875.72,
+      451.66,
+      3.42,
+      50.69
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7165",
+     "p": "iPhone · Home / Volume down",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1162.86,
+      376.46,
+      3.42,
+      79.61
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7166",
+     "p": "iPhone · Home / Side button",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      878,
+      243,
+      285,
+      597.15
+     ],
+     "fill": [
+      {
+       "g": "LINEAR",
+       "stops": [
+        "#8E8E93FF@0",
+        "#3D3D41FF@0.18",
+        "#6B6B70FF@0.5",
+        "#2F2F33FF@0.82",
+        "#1C1C1FFF@1"
+       ]
+      }
+     ],
+     "fx": [
+      "DROP_SHADOW #0000001A 0,3.42 r6.84",
+      "DROP_SHADOW #00000042 0,19.95 r39.9 s-8.55"
+     ],
+     "id": "2819:7167",
+     "p": "iPhone · Home / Body",
+     "r": 57.42537307739258,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      881.72,
+      246.72,
+      277.56,
+      589.71
+     ],
+     "fill": [
+      "#050505FF"
+     ],
+     "id": "2819:7168",
+     "p": "iPhone · Home / Body / Bezel",
+     "r": 53.7033576965332,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      887.57,
+      252.57,
+      265.86,
+      578.01
+     ],
+     "fill": [
+      "#000000FF"
+     ],
+     "id": "2819:7169",
+     "p": "iPhone · Home / Body / Screen",
+     "r": 46.79104232788086,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      887.57,
+      252.57,
+      265.86,
+      578.01
+     ],
+     "id": "2819:7170",
+     "p": "iPhone · Home / Body / Screen / Home",
+     "r": 15.87213134765625,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      887.57,
+      252.57,
+      265.86,
+      414.66
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.99 r0",
+      "INNER_SHADOW #0000000B 0,-1.65 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.33 r0"
+     ],
+     "id": "2819:7171",
+     "p": "iPhone · Home / Body / Screen / Home / Top sheet",
+     "r": [
+      15.87213134765625,
+      15.87213134765625,
+      26.45355224609375,
+      26.45355224609375
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      872.36,
+      300.19,
+      296.94,
+      296.94
+     ],
+     "id": "2819:7172",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "iPhone · Home / Body / Screen / Home / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      898.15,
+      293.57,
+      26.45,
+      26.45
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.32 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.1 r0",
+      "DROP_SHADOW #B4B4B4FF -0.88,0 r0 s-0.55",
+      "DROP_SHADOW #B4B4B4FF 0.88,0 r0 s-0.55",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.33",
+      "DROP_SHADOW #00000012 0,0.66 r0.99",
+      "DROP_SHADOW #0000000F 0,3.97 r9.26 s-1.32"
+     ],
+     "id": "2819:7173",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "iPhone · Home / Body / Screen / Home / Top sheet / Menu button",
+     "r": 26.45355224609375,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "H gap21.162841796875 pad0,0,0,0",
+     "b": [
+      887.57,
+      591.18,
+      265.86,
+      52.91
+     ],
+     "id": "2819:7174",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "iPhone · Home / Body / Screen / Home / Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      898.15,
+      691.7,
+      233.37,
+      66
+     ],
+     "id": "2819:7175",
+     "p": "iPhone · Home / Body / Screen / Home / Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      898.15,
+      691.7,
+      109,
+      33
+     ],
+     "chars": "Make me",
+     "font": "Inter Medium",
+     "id": "2819:7176",
+     "p": "iPhone · Home / Body / Screen / Home / Sentence / Make me",
+     "size": 26.45355224609375,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap7.274726867675781 pad0,0,0,0",
+     "b": [
+      898.15,
+      724.7,
+      233.37,
+      33
+     ],
+     "id": "2819:7177",
+     "p": "iPhone · Home / Body / Screen / Home / Sentence / Line · 2 cups of Geisha",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      898.15,
+      724.7,
+      197,
+      33
+     ],
+     "chars": "2 cups of Geisha",
+     "font": "Inter Medium",
+     "id": "2819:7178",
+     "p": "iPhone · Home / Body / Screen / Home / Sentence / Line · 2 cups of Geisha / 2 cups of Geisha",
+     "segs": [
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 26.45355224609375,
+       "t": "2 cups"
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/dim-on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 26.45355224609375,
+       "t": " of "
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 26.45355224609375,
+       "t": "Geisha"
+      }
+     ],
+     "size": 26.45355224609375,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      1102.43,
+      726.65,
+      29.1,
+      29.1
+     ],
+     "fillStyle": "Ondo/Glass/Dark",
+     "fx": [
+      "INNER_SHADOW #5C5C5CFF 0,0.22 r0",
+      "INNER_SHADOW #464646FF 0,0.67 r0",
+      "INNER_SHADOW #5C5C5CFF 0,-0.22 r0",
+      "INNER_SHADOW #464646FF 0,-0.67 r0"
+     ],
+     "id": "2819:7179",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "iPhone · Home / Body / Screen / Home / Sentence / Line · 2 cups of Geisha / Key · Schedule it",
+     "r": 26.45355224609375,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap5.29071044921875 pad0,10.5814208984375,0,10.5814208984375",
+     "b": [
+      887.57,
+      780.98,
+      265.86,
+      34.39
+     ],
+     "id": "2819:7180",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "iPhone · Home / Body / Screen / Home / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1.3226776123046875,10.5814208984375,0,10.5814208984375",
+     "b": [
+      887.57,
+      252.57,
+      265.86,
+      41
+     ],
+     "id": "2819:7181",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "iPhone · Home / Body / Screen / Home / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      978.89,
+      259.41,
+      83.22,
+      24.51
+     ],
+     "fill": [
+      "#000000FF"
+     ],
+     "id": "2819:7228",
+     "p": "iPhone · Home / Body / Dynamic Island",
+     "r": 660.677490234375,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1197.72,
+      289.36,
+      3.42,
+      26.81
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7230",
+     "p": "iPhone · Brewing / Action button",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1197.72,
+      351.98,
+      3.42,
+      50.69
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7231",
+     "p": "iPhone · Brewing / Volume up",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1197.72,
+      411.66,
+      3.42,
+      50.69
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7232",
+     "p": "iPhone · Brewing / Volume down",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1484.86,
+      336.46,
+      3.42,
+      79.61
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7233",
+     "p": "iPhone · Brewing / Side button",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1200,
+      203,
+      285,
+      597.15
+     ],
+     "fill": [
+      {
+       "g": "LINEAR",
+       "stops": [
+        "#8E8E93FF@0",
+        "#3D3D41FF@0.18",
+        "#6B6B70FF@0.5",
+        "#2F2F33FF@0.82",
+        "#1C1C1FFF@1"
+       ]
+      }
+     ],
+     "fx": [
+      "DROP_SHADOW #0000001A 0,3.42 r6.84",
+      "DROP_SHADOW #00000042 0,19.95 r39.9 s-8.55"
+     ],
+     "id": "2819:7234",
+     "p": "iPhone · Brewing / Body",
+     "r": 57.42537307739258,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1203.72,
+      206.72,
+      277.56,
+      589.71
+     ],
+     "fill": [
+      "#050505FF"
+     ],
+     "id": "2819:7235",
+     "p": "iPhone · Brewing / Body / Bezel",
+     "r": 53.7033576965332,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1209.57,
+      212.57,
+      265.86,
+      578.01
+     ],
+     "fill": [
+      "#000000FF"
+     ],
+     "id": "2819:7236",
+     "p": "iPhone · Brewing / Body / Screen",
+     "r": 46.79104232788086,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1209.57,
+      212.57,
+      265.86,
+      578.01
+     ],
+     "id": "2819:7237",
+     "p": "iPhone · Brewing / Body / Screen / Brewing",
+     "r": 15.87213134765625,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1209.57,
+      212.57,
+      265.86,
+      376.3
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.99 r0",
+      "INNER_SHADOW #0000000B 0,-1.65 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.33 r0"
+     ],
+     "id": "2819:7238",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Top sheet",
+     "r": [
+      15.87213134765625,
+      15.87213134765625,
+      26.45355224609375,
+      26.45355224609375
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1107.72,
+      179.5,
+      669.27,
+      669.27
+     ],
+     "id": "2819:7239",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap0 pad20.64667320251465,19.43177604675293,16.00356674194336,19.43177604675293",
+     "b": [
+      1252.82,
+      279.5,
+      179.09,
+      218.31
+     ],
+     "id": "2819:7240",
+     "inst": {
+      "key": "4aa3a3fe1647efc35161e25fa7eb373eeb208661",
+      "main": "Display/Brewing",
+      "props": {
+       "Coffee": "Geisha",
+       "Drink": "Drip coffee",
+       "Stage": "Pouring",
+       "Time left": "0:52"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      1220.15,
+      253.57,
+      26.45,
+      26.45
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.32 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.1 r0",
+      "DROP_SHADOW #B4B4B4FF -0.88,0 r0 s-0.55",
+      "DROP_SHADOW #B4B4B4FF 0.88,0 r0 s-0.55",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.33",
+      "DROP_SHADOW #00000012 0,0.66 r0.99",
+      "DROP_SHADOW #0000000F 0,3.97 r9.26 s-1.32"
+     ],
+     "id": "2819:7241",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Top sheet / Menu button",
+     "r": 26.45355224609375,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap13.226776123046875 pad0,0,0,0",
+     "b": [
+      1220.15,
+      613.34,
+      244.7,
+      103.55
+     ],
+     "id": "2819:7242",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap2.645355224609375 pad0,0,0,0",
+     "b": [
+      1220.15,
+      613.34,
+      244.7,
+      50.65
+     ],
+     "id": "2819:7243",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Words",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      1220.15,
+      613.34,
+      244.7,
+      32
+     ],
+     "id": "2819:7244",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Words / Statement",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1220.15,
+      613.34,
+      92,
+      32
+     ],
+     "chars": "Pouring",
+     "font": "Inter Medium",
+     "id": "2819:7245",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Words / Statement / Stage",
+     "size": 26.45355224609375,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1409.85,
+      613.34,
+      55,
+      32
+     ],
+     "chars": "0:52",
+     "font": "Inter Medium",
+     "id": "2819:7246",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Words / Statement / Time left",
+     "size": 26.45355224609375,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1220.15,
+      647.99,
+      214,
+      16
+     ],
+     "chars": "500 ml over the grounds, in slow circles",
+     "font": "Inter Medium",
+     "id": "2819:7247",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Words / Detail",
+     "size": 11.242759704589844,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap5.29071044921875 pad0,0,0,0",
+     "b": [
+      1220.15,
+      677.21,
+      244.7,
+      39.68
+     ],
+     "id": "2819:7248",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap4.812562465667725 pad0,0,0,0",
+     "b": [
+      1220.15,
+      677.21,
+      40.83,
+      39.62
+     ],
+     "id": "2819:7249",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.5475327968597412 pad0,0,0,0",
+     "b": [
+      1220.15,
+      677.21,
+      40.83,
+      23.81
+     ],
+     "id": "2819:7250",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1220.15,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FCF5B2FF"
+     ],
+     "id": "2819:7251",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1223.68,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FCF5B1FF"
+     ],
+     "id": "2819:7252",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1227.22,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FCF4AEFF"
+     ],
+     "id": "2819:7253",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1230.75,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FCF3A9FF"
+     ],
+     "id": "2819:7254",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1234.28,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FCF2A3FF"
+     ],
+     "id": "2819:7255",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1237.81,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBF19DFF"
+     ],
+     "id": "2819:7256",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1241.34,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBF096FF"
+     ],
+     "id": "2819:7257",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1244.87,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBEE8EFF"
+     ],
+     "id": "2819:7258",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1248.4,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAED88FF"
+     ],
+     "id": "2819:7259",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1251.94,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAEC82FF"
+     ],
+     "id": "2819:7260",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1255.47,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAEB7DFF"
+     ],
+     "id": "2819:7261",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1259,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAEB7BFF"
+     ],
+     "id": "2819:7262",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1220.15,
+      705.84,
+      33,
+      11
+     ],
+     "chars": "Heating",
+     "font": "Inter Medium",
+     "id": "2819:7263",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Heating / Label",
+     "size": 8.597404479980469,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap4.812562465667725 pad0,0,0,0",
+     "b": [
+      1266.27,
+      677.21,
+      45.56,
+      39.62
+     ],
+     "id": "2819:7264",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.3679794073104858 pad0,0,0,0",
+     "b": [
+      1266.27,
+      677.21,
+      45.56,
+      23.81
+     ],
+     "id": "2819:7265",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1266.27,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAEC82FF"
+     ],
+     "id": "2819:7266",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1269.63,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBEE8AFF"
+     ],
+     "id": "2819:7267",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1272.98,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBEF93FF"
+     ],
+     "id": "2819:7268",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1276.33,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBF19BFF"
+     ],
+     "id": "2819:7269",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1279.68,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBF2A1FF"
+     ],
+     "id": "2819:7270",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1283.03,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBF2A3FF"
+     ],
+     "id": "2819:7271",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1286.39,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBF3AEFF"
+     ],
+     "id": "2819:7272",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1289.74,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FBF5C3FF"
+     ],
+     "id": "2819:7273",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1293.09,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAF7DAFF"
+     ],
+     "id": "2819:7274",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1296.44,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAF9EEFF"
+     ],
+     "id": "2819:7275",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1299.79,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAFAF9FF"
+     ],
+     "id": "2819:7276",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1303.15,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FAF8FAFF"
+     ],
+     "id": "2819:7277",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1306.5,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#F8F1FBFF"
+     ],
+     "id": "2819:7278",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1309.85,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#F6E7FDFF"
+     ],
+     "id": "2819:7279",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1266.27,
+      705.84,
+      35,
+      11
+     ],
+     "chars": "Grinding",
+     "font": "Inter Medium",
+     "id": "2819:7280",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Grinding / Label",
+     "size": 8.597404479980469,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap4.812562465667725 pad0,0,0,0",
+     "b": [
+      1317.12,
+      677.21,
+      45.56,
+      39.62
+     ],
+     "id": "2819:7281",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.3679794073104858 pad0,0,0,0",
+     "b": [
+      1317.12,
+      677.21,
+      45.56,
+      23.81
+     ],
+     "id": "2819:7282",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1317.12,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#F1D3FFFF"
+     ],
+     "id": "2819:7283",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1320.48,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#F1D1FFFF"
+     ],
+     "id": "2819:7284",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1323.83,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#F0D0FFFF"
+     ],
+     "id": "2819:7285",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1327.18,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#EFCFFFFF"
+     ],
+     "id": "2819:7286",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1330.53,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#EECCFFFF"
+     ],
+     "id": "2819:7287",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1333.88,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#ECC9FEFF"
+     ],
+     "id": "2819:7288",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1337.24,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#EAC6FEFF"
+     ],
+     "id": "2819:7289",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1340.59,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#E8C3FEFF"
+     ],
+     "id": "2819:7290",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1343.94,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#E7C0FDFF"
+     ],
+     "id": "2819:7291",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1347.29,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#E5BEFDFF"
+     ],
+     "id": "2819:7292",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1350.64,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#E4BCFDFF"
+     ],
+     "id": "2819:7293",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1354,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#E3BBFDFF"
+     ],
+     "id": "2819:7294",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1357.35,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#E3BBFDFF"
+     ],
+     "id": "2819:7295",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1360.7,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#E3BAFCFF"
+     ],
+     "id": "2819:7296",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1317.12,
+      705.84,
+      39,
+      11
+     ],
+     "chars": "Blooming",
+     "font": "Inter Medium",
+     "id": "2819:7297",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Blooming / Label",
+     "size": 8.597404479980469,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap4.812562465667725 pad0,0,0,0",
+     "b": [
+      1367.98,
+      677.21,
+      46.02,
+      39.62
+     ],
+     "id": "2819:7298",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.4035593271255493 pad0,0,0,0",
+     "b": [
+      1367.98,
+      677.21,
+      46.02,
+      23.81
+     ],
+     "id": "2819:7299",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1367.98,
+      690.75,
+      1.98,
+      10.28
+     ],
+     "fill": [
+      "#E5B8FAFF"
+     ],
+     "id": "2819:7300",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1371.36,
+      690.16,
+      1.98,
+      10.86
+     ],
+     "fill": [
+      "#E7B6F8FF"
+     ],
+     "id": "2819:7301",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1374.75,
+      689.26,
+      1.98,
+      11.77
+     ],
+     "fill": [
+      "#E9B4F5FF"
+     ],
+     "id": "2819:7302",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1378.14,
+      688.03,
+      1.98,
+      13
+     ],
+     "fill": [
+      "#EAB2F2FF"
+     ],
+     "id": "2819:7303",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1381.53,
+      686.47,
+      1.98,
+      14.55
+     ],
+     "fill": [
+      "#EDB0EEFF"
+     ],
+     "id": "2819:7304",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1384.91,
+      684.6,
+      1.98,
+      16.42
+     ],
+     "fill": [
+      "#EFADEAFF"
+     ],
+     "id": "2819:7305",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1388.3,
+      682.4,
+      1.98,
+      18.62
+     ],
+     "fill": [
+      "#F1AAE6FF"
+     ],
+     "id": "2819:7306",
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Lit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1391.69,
+      682.4,
+      1.98,
+      18.62
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7307",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1395.08,
+      684.6,
+      1.98,
+      16.42
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7308",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1398.46,
+      686.47,
+      1.98,
+      14.55
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7309",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1401.85,
+      688.03,
+      1.98,
+      13
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7310",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1405.24,
+      689.26,
+      1.98,
+      11.77
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7311",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1408.63,
+      690.16,
+      1.98,
+      10.86
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7312",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1412.01,
+      690.75,
+      1.98,
+      10.28
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7313",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1367.98,
+      705.84,
+      32,
+      11
+     ],
+     "chars": "Pouring",
+     "font": "Inter Medium",
+     "id": "2819:7314",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Pouring / Label",
+     "size": 8.597404479980469,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap4.812562465667725 pad0,0,0,0",
+     "b": [
+      1419.29,
+      677.21,
+      45.56,
+      39.62
+     ],
+     "id": "2819:7315",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.3679794073104858 pad0,0,0,0",
+     "b": [
+      1419.29,
+      677.21,
+      45.56,
+      23.81
+     ],
+     "id": "2819:7316",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1419.29,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7317",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1422.64,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7318",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1425.99,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7319",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1429.34,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7320",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1432.7,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7321",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1436.05,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7322",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1439.4,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7323",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1442.75,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7324",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1446.1,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7325",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1449.46,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7326",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1452.81,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7327",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1456.16,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7328",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1459.51,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7329",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1462.86,
+      691.02,
+      1.98,
+      10
+     ],
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "id": "2819:7330",
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f",
+      "variant": {
+       "State": "Unlit"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.6613388061523438,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1419.29,
+      705.84,
+      44,
+      11
+     ],
+     "chars": "Drawdown",
+     "font": "Inter Medium",
+     "id": "2819:7331",
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Stage · Drawdown / Label",
+     "size": 8.597404479980469,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1389.99,
+      677.21,
+      1.98,
+      23.81
+     ],
+     "id": "2819:7332",
+     "inst": {
+      "key": "ce2db4576295972b8ba18c965f9e6ee80498b61b",
+      "main": "Brew ruler/Pin"
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Brew status / Ruler / Pin",
+     "r": 0.9920082092285156,
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap5.29071044921875 pad0,10.5814208984375,0,10.5814208984375",
+     "b": [
+      1209.57,
+      740.98,
+      265.86,
+      34.39
+     ],
+     "id": "2819:7333",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1.3226776123046875,10.5814208984375,0,10.5814208984375",
+     "b": [
+      1209.57,
+      212.57,
+      265.86,
+      41
+     ],
+     "id": "2819:7334",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "iPhone · Brewing / Body / Screen / Brewing / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1300.89,
+      219.41,
+      83.22,
+      24.51
+     ],
+     "fill": [
+      "#000000FF"
+     ],
+     "id": "2819:7370",
+     "p": "iPhone · Brewing / Body / Dynamic Island",
+     "r": 660.677490234375,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1519.72,
+      329.36,
+      3.42,
+      26.81
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7372",
+     "p": "iPhone · Geisha / Action button",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1519.72,
+      391.98,
+      3.42,
+      50.69
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7373",
+     "p": "iPhone · Geisha / Volume up",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1519.72,
+      451.66,
+      3.42,
+      50.69
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7374",
+     "p": "iPhone · Geisha / Volume down",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1806.86,
+      376.46,
+      3.42,
+      79.61
+     ],
+     "fill": [
+      "#2C2C30FF"
+     ],
+     "id": "2819:7375",
+     "p": "iPhone · Geisha / Side button",
+     "r": 1.3226776123046875,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1522,
+      243,
+      285,
+      597.15
+     ],
+     "fill": [
+      {
+       "g": "LINEAR",
+       "stops": [
+        "#8E8E93FF@0",
+        "#3D3D41FF@0.18",
+        "#6B6B70FF@0.5",
+        "#2F2F33FF@0.82",
+        "#1C1C1FFF@1"
+       ]
+      }
+     ],
+     "fx": [
+      "DROP_SHADOW #0000001A 0,3.42 r6.84",
+      "DROP_SHADOW #00000042 0,19.95 r39.9 s-8.55"
+     ],
+     "id": "2819:7376",
+     "p": "iPhone · Geisha / Body",
+     "r": 57.42537307739258,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1525.72,
+      246.72,
+      277.56,
+      589.71
+     ],
+     "fill": [
+      "#050505FF"
+     ],
+     "id": "2819:7377",
+     "p": "iPhone · Geisha / Body / Bezel",
+     "r": 53.7033576965332,
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      1531.57,
+      252.57,
+      265.86,
+      578.01
+     ],
+     "fill": [
+      "#000000FF"
+     ],
+     "id": "2819:7378",
+     "p": "iPhone · Geisha / Body / Screen",
+     "r": 46.79104232788086,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1531.57,
+      252.57,
+      265.86,
+      578.01
+     ],
+     "id": "2819:7379",
+     "p": "iPhone · Geisha / Body / Screen / Geisha",
+     "r": 15.87213134765625,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      1542.15,
+      293.57,
+      26.45,
+      26.45
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.32 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.1 r0",
+      "DROP_SHADOW #B4B4B4FF -0.88,0 r0 s-0.55",
+      "DROP_SHADOW #B4B4B4FF 0.88,0 r0 s-0.55",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.33",
+      "DROP_SHADOW #00000012 0,0.66 r0.99",
+      "DROP_SHADOW #0000000F 0,3.97 r9.26 s-1.32"
+     ],
+     "id": "2819:7380",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Back",
+     "r": 26.45355224609375,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      1542.15,
+      330.61,
+      244.7,
+      22
+     ],
+     "id": "2819:7381",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Geisha"
+      }
+     },
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1542.15,
+      351.77,
+      183,
+      16
+     ],
+     "chars": "Kite Hill Coffee · Boquete, Panama",
+     "font": "Inter Regular",
+     "id": "2819:7382",
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Roaster and origin",
+     "size": 11.242759704589844,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1531.57,
+      408.98,
+      265.86,
+      187.82
+     ],
+     "id": "2819:7383",
+     "inst": {
+      "key": "0c8f09cb8f9885b8d19b91f2a6bfaa4fdf3346b9",
+      "main": "Coffee mark hero/Geisha"
+     },
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Drawing",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap2.645355224609375 pad0,0,0,0",
+     "b": [
+      1542.15,
+      604.73,
+      244.7,
+      44.97
+     ],
+     "id": "2819:7384",
+     "inst": {
+      "key": "bdef3c1039662f7d0ae6627fbaa8d58eec835a35",
+      "main": "Coffee key",
+      "setKey": "d876f469b525dbdaaeb2b529dce4b08fb0ee05f2",
+      "variant": {
+       "Coffee": "Geisha"
+      }
+     },
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Key",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap7.936065673828125 pad0,0,0,0",
+     "b": [
+      1542.15,
+      691.04,
+      244.7,
+      71.94
+     ],
+     "id": "2819:7385",
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Words",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      1542.15,
+      691.04,
+      244.7,
+      32
+     ],
+     "id": "2819:7386",
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Words / From",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1542.15,
+      691.04,
+      102,
+      16
+     ],
+     "chars": "Washed, light roast",
+     "font": "Inter Regular",
+     "id": "2819:7387",
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Words / From / Process and roast",
+     "size": 11.242759704589844,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1542.15,
+      707.04,
+      179,
+      16
+     ],
+     "chars": "Brews at 94° · 45 s · Medium-fine",
+     "font": "Inter Regular",
+     "id": "2819:7388",
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Words / From / Settings line",
+     "size": 11.242759704589844,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1542.15,
+      730.97,
+      244.7,
+      32
+     ],
+     "chars": "Fragrant, bright and sweet; mild and light‑bodied.",
+     "font": "Inter Regular",
+     "id": "2819:7389",
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Words / Taste",
+     "size": 11.242759704589844,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap5.29071044921875 pad0,10.5814208984375,0,10.5814208984375",
+     "b": [
+      1531.57,
+      780.98,
+      265.86,
+      34.39
+     ],
+     "id": "2819:7390",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1.3226776123046875,10.5814208984375,0,10.5814208984375",
+     "b": [
+      1531.57,
+      252.57,
+      265.86,
+      41
+     ],
+     "id": "2819:7391",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "iPhone · Geisha / Body / Screen / Geisha / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1622.89,
+      259.41,
+      83.22,
+      24.51
+     ],
+     "fill": [
+      "#000000FF"
+     ],
+     "id": "2819:7450",
+     "p": "iPhone · Geisha / Body / Dynamic Island",
+     "r": 660.677490234375,
+     "t": "RECTANGLE"
+    }
+   ],
+   "name": "Cover",
+   "section": null,
+   "type": "FRAME",
+   "w": 1920,
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "nonOndoBindings": []
+}

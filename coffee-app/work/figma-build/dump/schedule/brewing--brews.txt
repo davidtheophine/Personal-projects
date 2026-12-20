@@ -1,0 +1,89 @@
+# brewing--brews  "Your brews"  section: Your brews  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=brews-page].page_2 @0,0 402x874  bg:rgb(0, 0, 0) | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=black} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(479 chars, in json)
+      h1[part=page-title].title_349 @16,118 370x32  pos:absolute
+        TEXT "Your brews" @16,118 131.2x31  font:500 26px/32px Inter color:rgb(255, 255, 255) ls:-0.13px
+      section.list_9 @16,174 370x166
+        h2.head_20 @16,174 370x24
+          TEXT "Routines" @16,176 69.9x20  font:500 17px/24px Inter color:rgba(255, 255, 255, 0.38)
+        div.row_27 @16,202 370x69  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+          span.text_45 @16,215 238x44  flex:column gap normal jc normal ai normal
+            span.main_58 @16,215 238x24  overflow:hidden
+              TEXT "Weekdays" @16,217 83.1x20 + "at" @99.1,217 24.2x20 + "7:00am" @123.3,217 60.3x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+            span.sub_68 @16,239 238x20
+              TEXT "2 cups of Geisha" @16,239 119.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+          div[part=segmented].segmented_305.switch_84 aria="Weekdays at 7:00am" {ground=black} @268,212 118x50  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset | flex:row gap 4px jc normal ai normal | pad:3px 3px 3px 3px
+            button[part=segment].segment_305 @271,215 54x44  radius:40px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+              TEXT "Off" @287.6,228 20.8x17  font:500 14px/16px Inter color:rgba(255, 255, 255, 0.6) align:center
+            button[part=segment].segment_305 {on=true} @329,215 54x44  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+              TEXT "On" @346.4,228 19.2x17  font:500 14px/16px Inter color:rgb(0, 0, 0) align:center
+        div.row_27 @16,271 370x69  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+          span.text_45 @16,284 238x44  flex:column gap normal jc normal ai normal
+            span.main_58 {off=true} @16,284 238x24  overflow:hidden
+              TEXT "Saturdays" @16,286 80.8x20 + "at" @96.8,286 24.2x20 + "9:30am" @121,286 61.6x20  font:500 17px/24px Inter color:rgba(255, 255, 255, 0.38)
+            span.sub_68 @16,308 238x20
+              TEXT "1 latte with Hambela Natural" @16,308 196.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+          div[part=segmented].segmented_305.switch_84 aria="Saturdays at 9:30am" {ground=black} @268,281 118x50  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset | flex:row gap 4px jc normal ai normal | pad:3px 3px 3px 3px
+            button[part=segment].segment_305 {on=true} @271,284 54x44  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+              TEXT "Off" @287.6,297 20.8x17  font:500 14px/16px Inter color:rgb(0, 0, 0) align:center
+            button[part=segment].segment_305 @329,284 54x44  radius:40px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+              TEXT "On" @346.4,297 19.2x17  font:500 14px/16px Inter color:rgba(255, 255, 255, 0.6) align:center
+      section.list_9 @16,372 370x300
+        h2.head_20 @16,372 370x24
+          TEXT "Recent" @16,374 56x20  font:500 17px/24px Inter color:rgba(255, 255, 255, 0.38)
+        button.row_27 aria="Make 2 cups of Geisha again" @16,400 370x68  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+          svg @16,414.5 40x40  overflow:hidden  SVG(5852 chars, in json)
+          span.text_45 @70,412.5 278x44  flex:column gap normal jc normal ai normal
+            span.main_58 @70,412.5 278x24  overflow:hidden
+              TEXT "2 cups of Geisha" @70,414.5 134.8x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+            span.sub_68 @70,436.5 278x20
+              TEXT "Today, 7:00am" @70,436.5 103.5x19 + "·" @173.5,436.5 12.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              span.rated_75 @186.1,436.5 66.6x19
+                TEXT "Just right" @186.1,436.5 66.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.72)
+          span.go_78 @362,422.5 24x24  grid:24px gap normal
+            svg @362,422.5 24x24  overflow:hidden  SVG(400 chars, in json)
+        button.row_27 aria="Make 1 espresso of Pink Bourbon again" @16,468 370x68  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+          svg @16,482.5 40x40  overflow:hidden  SVG(5812 chars, in json)
+          span.text_45 @70,480.5 278x44  flex:column gap normal jc normal ai normal
+            span.main_58 @70,480.5 278x24  overflow:hidden
+              TEXT "1 espresso of Pink Bourbon" @70,482.5 217.8x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+            span.sub_68 @70,504.5 278x20
+              TEXT "Yesterday, 2:15pm" @70,504.5 128.4x19 + "·" @198.4,504.5 12.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              span.rated_75 @211.1,504.5 33x19
+                TEXT "Sour" @211.1,504.5 33x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.72)
+          span.go_78 @362,490.5 24x24  grid:24px gap normal
+            svg @362,490.5 24x24  overflow:hidden  SVG(400 chars, in json)
+        button.row_27 aria="Make 1 latte with Hambela Natural again" @16,536 370x68  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+          svg @16,550.5 40x40  overflow:hidden  SVG(5772 chars, in json)
+          span.text_45 @70,548.5 278x44  flex:column gap normal jc normal ai normal
+            span.main_58 @70,548.5 278x24  overflow:hidden
+              TEXT "1 latte with Hambela Natural" @70,550.5 222.9x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+            span.sub_68 @70,572.5 278x20
+              TEXT "Yesterday, 7:00am" @70,572.5 130.5x19 + "·" @200.5,572.5 12.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              span.rated_75 @213.1,572.5 95.3x19
+                TEXT "A touch bitter" @213.1,572.5 95.3x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.72)
+          span.go_78 @362,558.5 24x24  grid:24px gap normal
+            svg @362,558.5 24x24  overflow:hidden  SVG(400 chars, in json)
+        button.row_27 aria="Make 4 cups of Gayo Wet-Hulled again" @16,604 370x68  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+          svg @16,618.5 40x40  overflow:hidden  SVG(5747 chars, in json)
+          span.text_45 @70,616.5 278x44  flex:column gap normal jc normal ai normal
+            span.main_58 @70,616.5 278x24  overflow:hidden
+              TEXT "4 cups of Gayo Wet-Hulled" @70,618.5 216.4x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+            span.sub_68 @70,640.5 278x20
+              TEXT "Sunday, 10:30am" @70,640.5 120.7x19 + "·" @190.7,640.5 12.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              span @203.4,640.5 65.9x19
+                TEXT "Not rated" @203.4,640.5 65.9x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+          span.go_78 @362,626.5 24x24  grid:24px gap normal
+            svg @362,626.5 24x24  overflow:hidden  SVG(400 chars, in json)
+      div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+        button[part=primary].primary_178 {ground=black action=new routine} @16,799 370x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+          span @155.2,817 91.7x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+            TEXT "New routine" @155.2,815 91.7x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=light} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(255, 255, 255)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(255, 255, 255) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

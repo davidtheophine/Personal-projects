@@ -1,0 +1,25 @@
+{
+  "_status": "done",
+  "_notes": "Parts only the coffees flow uses, on page 2779:2145 (Ondo · 09 Coffees), section Parts · Coffees 2792:6142. Instance them like the design system's: for a COMPONENT_SET pick the variant by name, e.g. set.children.find(c => c.name === 'State=Held').",
+  "Tune knob": {
+    "id": "2792:6148",
+    "type": "COMPONENT_SET",
+    "variants": { "State": ["Rest", "Held"] },
+    "size": "Rest 24x24, Held 28.8x28.8",
+    "use": "A point of the taste shape on Tune the taste (fill style Ondo/Glass/Light, the dump's own knob shadows incl. the 2.5 px black ring). Place at the dump's span[part=handle] box; Held for the one being pulled (data on)."
+  },
+  "Guide measure": {
+    "id": "2792:6199",
+    "type": "COMPONENT_SET",
+    "variants": { "Measure": ["Acidity", "Sweetness", "Body", "Bitterness", "Aroma"] },
+    "size": "370x40",
+    "use": "A row of What the taste means' first part: spoke + name + both ends (end words white, the rest white 56 %). Stack them 8 apart from y 230."
+  },
+  "Guide family": {
+    "id": "2792:6228",
+    "type": "COMPONENT_SET",
+    "variants": { "Family": ["Citrus", "Tea & herbal", "Roast & spice", "Berry & wine", "Floral", "Caramel & cocoa", "Fruit"] },
+    "size": "177x38",
+    "use": "A flavour family of What the taste means: 16 px square bound to color/family-on-black/<id>, name, one example note. Two columns 177 wide, gap 8 x 16."
+  }
+}

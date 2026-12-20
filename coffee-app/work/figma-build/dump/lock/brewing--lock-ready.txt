@@ -1,0 +1,28 @@
+# brewing--lock-ready  "Ready: the notification"  section: Lock screen  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=lock-screen].lock_4 @0,0 402x874  bg:rgb(22, 22, 22) | overflow:hidden | pos:absolute
+      div.island_18 @138,11 126x37  bg:rgb(0, 0, 0) | radius:20px | pos:absolute
+      p.date_28 @0,70 402x24  pos:absolute
+        TEXT "Thursday, December 17" @91.5,70 218.9x24  font:500 20px/24px Inter color:rgba(255, 255, 255, 0.72) align:center
+      p.time_38 @0,92 402x112  pos:absolute
+        TEXT "3:43" @90.7,82 220.6x131  font:500 108px/112px Inter color:rgb(255, 255, 255) ls:-4.32px align:center num:tabular-nums
+      div.stack_50 @16,666 370x88  pos:absolute | flex:column gap 8px jc normal ai normal
+        button[part=notification].note_108 @16,666 370x88  bg:rgb(42, 42, 42) | radius:22px | flex:row gap 12px jc normal ai flow-start | pad:14px 16px 14px 14px
+          svg @30,680 38x38  overflow:hidden  SVG(1034 chars, in json)
+          span.nText_126 @80,680 290x60  flex:column gap normal jc normal ai normal
+            span.nHead_132 @80,680 290x20  flex:row gap 8px jc space-between ai normal
+              span @80,680 219.7x20
+                TEXT "2 cups of Geisha" @80,680 119.9x19 + "ready to pour" @199.9,680 99.7x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+              span.nTime_139 @344.1,680 25.9x20
+                TEXT "now" @344.1,682 25.9x16  font:400 13px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.nBody_145 @80,700 290x40
+              TEXT "Pour it while it’s hot, then tell Ondo how it tastes." @80,700 277.9x39 (2 lines)  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.72)
+      span.corner_59 @46,780 50x50  bg:rgba(255, 255, 255, 0.12) | radius:50px | pos:absolute | grid:50px gap normal
+        svg @60,794 22x22  overflow:hidden  SVG(1094 chars, in json)
+      span.corner_59 @306,780 50x50  bg:rgba(255, 255, 255, 0.12) | radius:50px | pos:absolute | grid:50px gap normal
+        svg @320,794 22x22  overflow:hidden  SVG(845 chars, in json)
+      span.home_73 @134,861 134x5  bg:rgb(255, 255, 255) | radius:3px | pos:absolute
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=light} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusLevels_90 @308,21 78x22  bg:rgb(255, 255, 255) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

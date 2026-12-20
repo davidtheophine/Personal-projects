@@ -1,0 +1,59 @@
+# sentence--sentence-scheduled-long  "8 cups of Pink Bourbon tomorrow at 10:30pm"  section: With a time  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x549  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Menu" {ground=sheet} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(461 chars, in json)
+      div.machineCut_147 @0,0 402x549  clip:inset(0px) | pos:absolute
+        div[part=machine].machine_37 @17,72 368x370  pos:absolute
+          img @17,72 368x370  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div[part=circles].circles_137.circles_127 @0,434 402x80  pos:absolute | flex:row gap 32px jc center ai center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Water, 250 ml per cup" @49,434 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @60.9,452 56.1x29  flex:row gap 2px jc normal ai baseline
+            TEXT "250" @60.9,452 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @102.5,455 14.5x26  opacity:0.5
+              TEXT "ml" @102.5,460 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+          span.name_19 @72.4,482 33.3x14  opacity:0.5
+            TEXT "Water" @72.4,481 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Coffee, 15 g per cup" @161,434 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @185.3,452 31.3x29  flex:row gap 2px jc normal ai baseline
+            TEXT "15" @185.3,452 21.4x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @208.7,455 8x26  opacity:0.5
+              TEXT "g" @208.7,460 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+          span.name_19 @182,482 38x14  opacity:0.5
+            TEXT "Coffee" @182,481 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Milk, off per cup" @273,434 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @297.6,453.5 30.9x26  flex:row gap 2px jc normal ai baseline
+            TEXT "Off" @297.6,453.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+          span.name_19 @301.4,480.5 23.3x14  opacity:0.5
+            TEXT "Milk" @301.4,479.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+    div[part=fit].fit_243 @16,586 370x176  pos:absolute
+      p[part=sentence].sentence_249 @16,586 370x176
+        span @16,586 0x44
+        span @16,586 146.9x44
+          TEXT "Make me" @16,586 146.9x44  font:500 36px/normal Inter color:rgba(255, 255, 255, 0.38)
+        span.line_4 @16,630 370x132
+          button[part=word].word_259 aria="Cups" @16,630 21.3x44
+            TEXT "8" @16,630 21.3x44  font:500 36px/normal Inter color:rgb(255, 255, 255)
+          button[part=word].word_259.name_14 aria="Drink" @45.9,630 77.8x44
+            TEXT "cups" @45.9,630 77.8x44  font:500 36px/normal Inter color:rgb(255, 255, 255)
+          span.dim_21 @123.7,630 40.5x44
+            TEXT "of" @123.7,630 40.5x44  font:500 36px/normal Inter color:rgba(255, 255, 255, 0.38)
+          button[part=word].word_259.name_14 aria="Coffee" @16,674 214x44
+            TEXT "Pink Bourbon" @16,674 214x44  font:500 36px/normal Inter color:rgb(255, 255, 255)
+          span.group_7 @16,718 342.2x44
+            span @16,718 154.2x44
+              button[part=word].word_259 aria="When" @16,718 154.2x44
+                TEXT "tomorrow" @16,718 154.2x44  font:500 36px/normal Inter color:rgb(255, 255, 255)
+            span @170.2,718 188x44
+              button[part=word].word_259 @178.8,718 179.4x44
+                TEXT "at 10:30pm" @178.8,718 179.4x44  font:500 36px/normal Inter color:rgb(255, 255, 255)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=primary].primary_178 {ground=black action=schedule} @16,799 370x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @165.5,817 71x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+          TEXT "Schedule" @165.5,815 71x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

@@ -1,0 +1,1266 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "legend": {
+  "p": "layer path inside the screen",
+  "id": "node id",
+  "t": "node type",
+  "b": "[x, y, w, h] relative to the screen",
+  "fillStyle/strokeStyle/effectStyle/textStyle": "style name",
+  "vars": "bound variables by property (names)",
+  "fill/stroke/fx": "raw values where nothing is bound",
+  "sw": "stroke weight",
+  "r": "corner radius",
+  "al": "auto layout: direction, gap, padding T,R,B,L",
+  "chars/font/size/segs": "text content, raw font where no text style, styled segments",
+  "inst": "instance: main component (set) name, key, setKey, variant, props",
+  "run/each": "run of N siblings with the same path, type and main: shared fields on the record, per-item ones under each",
+  "screenRef": "board layer that is itself a screen (exported on its own)",
+  "modes": "explicit variable modes set on the layer, {collection: mode} (Ondo · Icon ink: White, Black or Ink)",
+  "nonOndo": "bound to a variable outside the Ondo collections: name only"
+ },
+ "pages": [
+  {
+   "page": "↳ Ondo · 00 Cover",
+   "id": "2779:2136",
+   "file": "screens/00-cover.json",
+   "screens": 0,
+   "boards": 1,
+   "items": [
+    {
+     "id": "2792:2768",
+     "name": "Cover",
+     "kind": "board",
+     "section": null,
+     "w": 1920,
+     "h": 1080,
+     "layers": 158
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 01 Start here",
+   "id": "2779:2137",
+   "file": "screens/01-start-here.json",
+   "screens": 1,
+   "boards": 6,
+   "items": [
+    {
+     "id": "2819:14713",
+     "name": "home · Ready",
+     "kind": "screen",
+     "section": "How Home works",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2819:14710",
+     "name": "How Home works",
+     "kind": "board",
+     "section": null,
+     "w": 1410,
+     "h": 1263,
+     "layers": 24
+    },
+    {
+     "id": "2819:14791",
+     "name": "The app at a glance",
+     "kind": "board",
+     "section": null,
+     "w": 2045,
+     "h": 1770,
+     "layers": 191
+    },
+    {
+     "id": "2819:15615",
+     "name": "What I was going for",
+     "kind": "board",
+     "section": null,
+     "w": 2045,
+     "h": 954,
+     "layers": 16
+    },
+    {
+     "id": "2843:2956",
+     "name": "The project",
+     "kind": "board",
+     "section": null,
+     "w": 2045,
+     "h": 504,
+     "layers": 10
+    },
+    {
+     "id": "2843:2978",
+     "name": "Finding your way",
+     "kind": "board",
+     "section": null,
+     "w": 2045,
+     "h": 924,
+     "layers": 30
+    },
+    {
+     "id": "2852:2958",
+     "name": "The app map",
+     "kind": "board",
+     "section": null,
+     "w": 2120,
+     "h": 1848,
+     "layers": 67
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 02 Design system",
+   "id": "2779:2138",
+   "file": "screens/02-design-system.json",
+   "screens": 0,
+   "boards": 4,
+   "items": [
+    {
+     "id": "2823:2347",
+     "name": "Colour",
+     "kind": "board",
+     "section": null,
+     "w": 1648,
+     "h": 604,
+     "layers": 27
+    },
+    {
+     "id": "2823:2374",
+     "name": "Type",
+     "kind": "board",
+     "section": null,
+     "w": 1240,
+     "h": 895,
+     "layers": 16
+    },
+    {
+     "id": "2823:2390",
+     "name": "Components",
+     "kind": "board",
+     "section": null,
+     "w": 1946,
+     "h": 1442,
+     "layers": 23
+    },
+    {
+     "id": "2823:2535",
+     "name": "The coffee picture",
+     "kind": "board",
+     "section": null,
+     "w": 1531,
+     "h": 828,
+     "layers": 17
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 03 First run",
+   "id": "2779:2139",
+   "file": "screens/03-first-run.json",
+   "screens": 10,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2787:2178",
+     "name": "pair-hello · Hello",
+     "kind": "screen",
+     "section": "Pairing the machine",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2787:2196",
+     "name": "pair-near · Searching",
+     "kind": "screen",
+     "section": "Pairing the machine",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2787:2210",
+     "name": "pair-found · Card up",
+     "kind": "screen",
+     "section": "Pairing the machine",
+     "w": 402,
+     "h": 874,
+     "layers": 11
+    },
+    {
+     "id": "2787:2240",
+     "name": "pair-connected · Connecting",
+     "kind": "screen",
+     "section": "Pairing the machine",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2787:2254",
+     "name": "pair-connected · Connected",
+     "kind": "screen",
+     "section": "Pairing the machine",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2787:2270",
+     "name": "setup-fill · Water, empty",
+     "kind": "screen",
+     "section": "Filling it up",
+     "w": 402,
+     "h": 874,
+     "layers": 10
+    },
+    {
+     "id": "2787:2289",
+     "name": "setup-fill · Water, 5 cups",
+     "kind": "screen",
+     "section": "Filling it up",
+     "w": 402,
+     "h": 874,
+     "layers": 10
+    },
+    {
+     "id": "2787:2303",
+     "name": "setup-fill · Beans, 12 cups",
+     "kind": "screen",
+     "section": "Filling it up",
+     "w": 402,
+     "h": 874,
+     "layers": 11
+    },
+    {
+     "id": "2787:2317",
+     "name": "setup-fill · Beans, full",
+     "kind": "screen",
+     "section": "Filling it up",
+     "w": 402,
+     "h": 874,
+     "layers": 11
+    },
+    {
+     "id": "2787:2335",
+     "name": "setup-coffee · First coffee",
+     "kind": "screen",
+     "section": "The first coffee",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 04 Home & the menu",
+   "id": "2779:2140",
+   "file": "screens/04-home-and-the-menu.json",
+   "screens": 10,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2788:4580",
+     "name": "home · Ready",
+     "kind": "screen",
+     "section": "Home",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2788:4621",
+     "name": "level-water · 250 ml",
+     "kind": "screen",
+     "section": "The circles, open",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:4737",
+     "name": "level-coffee · 15 g",
+     "kind": "screen",
+     "section": "The circles, open",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:4748",
+     "name": "level-milk · Off",
+     "kind": "screen",
+     "section": "The circles, open",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:4759",
+     "name": "level-milk · Latte, 200 ml",
+     "kind": "screen",
+     "section": "The circles, open",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:4770",
+     "name": "level-water · 400 ml, its most",
+     "kind": "screen",
+     "section": "The circles, open",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:4648",
+     "name": "menu · Ready",
+     "kind": "screen",
+     "section": "The menu",
+     "w": 402,
+     "h": 874,
+     "layers": 15
+    },
+    {
+     "id": "2788:4695",
+     "name": "home · Needs water",
+     "kind": "screen",
+     "section": "When it needs something",
+     "w": 402,
+     "h": 874,
+     "layers": 15
+    },
+    {
+     "id": "2788:4720",
+     "name": "home · Descale due",
+     "kind": "screen",
+     "section": "When it needs something",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:4785",
+     "name": "menu · Needs water",
+     "kind": "screen",
+     "section": "When it needs something",
+     "w": 402,
+     "h": 874,
+     "layers": 18
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 05 Making a coffee",
+   "id": "2779:2141",
+   "file": "screens/05-making-a-coffee.json",
+   "screens": 13,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2788:2208",
+     "name": "sentence · 2 cups of Geisha",
+     "kind": "screen",
+     "section": "Changing the order",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:2226",
+     "name": "cups · 2 cups",
+     "kind": "screen",
+     "section": "Changing the order",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:2240",
+     "name": "cups · 1 cup",
+     "kind": "screen",
+     "section": "Changing the order",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:2253",
+     "name": "drink · Drip coffee",
+     "kind": "screen",
+     "section": "Changing the order",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:2267",
+     "name": "drink · Latte",
+     "kind": "screen",
+     "section": "Changing the order",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:2280",
+     "name": "sentence · 1 latte with Geisha",
+     "kind": "screen",
+     "section": "Changing the order",
+     "w": 402,
+     "h": 874,
+     "layers": 14
+    },
+    {
+     "id": "2788:2497",
+     "name": "sentence · 3 steamed milks",
+     "kind": "screen",
+     "section": "Other orders",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:2508",
+     "name": "sentence · Needs water",
+     "kind": "screen",
+     "section": "Other orders",
+     "w": 402,
+     "h": 874,
+     "layers": 16
+    },
+    {
+     "id": "2788:2524",
+     "name": "sentence · 8 cups, not enough water",
+     "kind": "screen",
+     "section": "Other orders",
+     "w": 402,
+     "h": 874,
+     "layers": 17
+    },
+    {
+     "id": "2788:2544",
+     "name": "cups · 8 cups",
+     "kind": "screen",
+     "section": "The wheels at their ends",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:2555",
+     "name": "cups · 4 steamed milks",
+     "kind": "screen",
+     "section": "The wheels at their ends",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:2570",
+     "name": "drink · Steamed milk",
+     "kind": "screen",
+     "section": "The wheels at their ends",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:2581",
+     "name": "drink · Espresso",
+     "kind": "screen",
+     "section": "The wheels at their ends",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 06 Brewing",
+   "id": "2779:2142",
+   "file": "screens/06-brewing.json",
+   "screens": 16,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2788:3169",
+     "name": "brewing · Drip · Heating",
+     "kind": "screen",
+     "section": "A drip coffee, start to finish",
+     "w": 402,
+     "h": 874,
+     "layers": 98
+    },
+    {
+     "id": "2788:3188",
+     "name": "brewing · Drip · Grinding",
+     "kind": "screen",
+     "section": "A drip coffee, start to finish",
+     "w": 402,
+     "h": 874,
+     "layers": 36
+    },
+    {
+     "id": "2788:3202",
+     "name": "brewing · Drip · Blooming",
+     "kind": "screen",
+     "section": "A drip coffee, start to finish",
+     "w": 402,
+     "h": 874,
+     "layers": 36
+    },
+    {
+     "id": "2788:3211",
+     "name": "brewing · Drip · Pouring",
+     "kind": "screen",
+     "section": "A drip coffee, start to finish",
+     "w": 402,
+     "h": 874,
+     "layers": 36
+    },
+    {
+     "id": "2788:3225",
+     "name": "brewing · Drip · Drawdown",
+     "kind": "screen",
+     "section": "A drip coffee, start to finish",
+     "w": 402,
+     "h": 874,
+     "layers": 36
+    },
+    {
+     "id": "2788:3248",
+     "name": "done · Drip · Ready",
+     "kind": "screen",
+     "section": "A drip coffee, start to finish",
+     "w": 402,
+     "h": 874,
+     "layers": 33
+    },
+    {
+     "id": "2788:3778",
+     "name": "brewing · Latte · Extracting",
+     "kind": "screen",
+     "section": "Other drinks",
+     "w": 402,
+     "h": 874,
+     "layers": 32
+    },
+    {
+     "id": "2788:3789",
+     "name": "brewing · Latte · Steaming",
+     "kind": "screen",
+     "section": "Other drinks",
+     "w": 402,
+     "h": 874,
+     "layers": 32
+    },
+    {
+     "id": "2788:3800",
+     "name": "brewing · Espresso · Pre-infusing",
+     "kind": "screen",
+     "section": "Other drinks",
+     "w": 402,
+     "h": 874,
+     "layers": 28
+    },
+    {
+     "id": "2788:3815",
+     "name": "brewing · Milk · Heating",
+     "kind": "screen",
+     "section": "Other drinks",
+     "w": 402,
+     "h": 874,
+     "layers": 24
+    },
+    {
+     "id": "2788:3826",
+     "name": "brewing · Milk · Steaming",
+     "kind": "screen",
+     "section": "Other drinks",
+     "w": 402,
+     "h": 874,
+     "layers": 24
+    },
+    {
+     "id": "2788:3837",
+     "name": "done · Milk · Ready",
+     "kind": "screen",
+     "section": "Other drinks",
+     "w": 402,
+     "h": 874,
+     "layers": 21
+    },
+    {
+     "id": "2788:3852",
+     "name": "brewing · Drip · 8 cups · Pouring",
+     "kind": "screen",
+     "section": "Bigger brews and darker roasts",
+     "w": 402,
+     "h": 874,
+     "layers": 36
+    },
+    {
+     "id": "2788:3863",
+     "name": "done · Drip · 8 cups · Ready",
+     "kind": "screen",
+     "section": "Bigger brews and darker roasts",
+     "w": 402,
+     "h": 874,
+     "layers": 33
+    },
+    {
+     "id": "2788:3874",
+     "name": "brewing · Drip · Gayo · Drawdown",
+     "kind": "screen",
+     "section": "Bigger brews and darker roasts",
+     "w": 402,
+     "h": 874,
+     "layers": 36
+    },
+    {
+     "id": "2788:3885",
+     "name": "brewing · Latte · Gayo · Steaming",
+     "kind": "screen",
+     "section": "Bigger brews and darker roasts",
+     "w": 402,
+     "h": 874,
+     "layers": 32
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 07 Taste check",
+   "id": "2779:2143",
+   "file": "screens/07-taste-check.json",
+   "screens": 7,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2788:3317",
+     "name": "rate · At rest",
+     "kind": "screen",
+     "section": "Telling Ondo how it tasted",
+     "w": 402,
+     "h": 874,
+     "layers": 6
+    },
+    {
+     "id": "2788:3344",
+     "name": "rated · Before and after · A touch sour",
+     "kind": "screen",
+     "section": "Telling Ondo how it tasted",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:3527",
+     "name": "rate · Held near sour",
+     "kind": "screen",
+     "section": "Holding the arc",
+     "w": 402,
+     "h": 874,
+     "layers": 6
+    },
+    {
+     "id": "2788:3536",
+     "name": "rate · Held near perfect",
+     "kind": "screen",
+     "section": "Holding the arc",
+     "w": 402,
+     "h": 874,
+     "layers": 6
+    },
+    {
+     "id": "2788:3545",
+     "name": "rate · Held near bitter",
+     "kind": "screen",
+     "section": "Holding the arc",
+     "w": 402,
+     "h": 874,
+     "layers": 6
+    },
+    {
+     "id": "2788:3362",
+     "name": "rated · Before and after · Perfect",
+     "kind": "screen",
+     "section": "Just right, or bitter",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    },
+    {
+     "id": "2788:3375",
+     "name": "rated · Before and after · Bitter",
+     "kind": "screen",
+     "section": "Just right, or bitter",
+     "w": 402,
+     "h": 874,
+     "layers": 7
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 08 Schedule & your brews",
+   "id": "2779:2144",
+   "file": "screens/08-schedule-and-your-brews.json",
+   "screens": 10,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2788:4075",
+     "name": "when · Today at 6:00pm",
+     "kind": "screen",
+     "section": "Scheduling a brew",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:4100",
+     "name": "sentence · 2 cups of Geisha today at 6:00pm",
+     "kind": "screen",
+     "section": "Scheduling a brew",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:4130",
+     "name": "scheduled · 2 cups of Geisha",
+     "kind": "screen",
+     "section": "Scheduling a brew",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2788:4202",
+     "name": "when · Tomorrow at 7:30am",
+     "kind": "screen",
+     "section": "Other days and orders",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:4213",
+     "name": "when · From the clock key",
+     "kind": "screen",
+     "section": "Other days and orders",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:4228",
+     "name": "sentence · 8 cups of Pink Bourbon tomorrow at 10:30pm",
+     "kind": "screen",
+     "section": "Other days and orders",
+     "w": 402,
+     "h": 874,
+     "layers": 8
+    },
+    {
+     "id": "2788:4243",
+     "name": "scheduled · A latte tomorrow at 7:00am",
+     "kind": "screen",
+     "section": "Other days and orders",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2788:4259",
+     "name": "scheduled · 8 cups of Pink Bourbon",
+     "kind": "screen",
+     "section": "Other days and orders",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2788:4171",
+     "name": "brews · Your brews",
+     "kind": "screen",
+     "section": "Your brews",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:4274",
+     "name": "brews · After a taste check",
+     "kind": "screen",
+     "section": "Your brews",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 09 Coffees",
+   "id": "2779:2145",
+   "file": "screens/09-coffees.json",
+   "screens": 19,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2788:3592",
+     "name": "coffee · Geisha in focus",
+     "kind": "screen",
+     "section": "Choosing a coffee",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2788:3615",
+     "name": "coffee · Pink Bourbon in focus",
+     "kind": "screen",
+     "section": "Choosing a coffee",
+     "w": 402,
+     "h": 874,
+     "layers": 10
+    },
+    {
+     "id": "2788:3629",
+     "name": "coffee · Scan a bag",
+     "kind": "screen",
+     "section": "Choosing a coffee",
+     "w": 402,
+     "h": 874,
+     "layers": 10
+    },
+    {
+     "id": "2788:3645",
+     "name": "coffee · All coffees",
+     "kind": "screen",
+     "section": "Choosing a coffee",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2788:4373",
+     "name": "coffee · Gayo in focus",
+     "kind": "screen",
+     "section": "Choosing a coffee",
+     "w": 402,
+     "h": 874,
+     "layers": 10
+    },
+    {
+     "id": "2788:3658",
+     "name": "library · Three yours, six had before",
+     "kind": "screen",
+     "section": "Your whole library",
+     "w": 402,
+     "h": 874,
+     "layers": 20
+    },
+    {
+     "id": "2788:4388",
+     "name": "library · All nine yours",
+     "kind": "screen",
+     "section": "Your whole library",
+     "w": 402,
+     "h": 874,
+     "layers": 17
+    },
+    {
+     "id": "2788:3687",
+     "name": "coffee-info · Geisha",
+     "kind": "screen",
+     "section": "A coffee's page",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:4403",
+     "name": "coffee-info · Pink Bourbon",
+     "kind": "screen",
+     "section": "A coffee's page",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:4419",
+     "name": "coffee-info · Gayo Wet-Hulled",
+     "kind": "screen",
+     "section": "A coffee's page",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:4430",
+     "name": "coffee-info · Huehuetenango",
+     "kind": "screen",
+     "section": "A coffee's page",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:4441",
+     "name": "coffee-info · Kiambu AA",
+     "kind": "screen",
+     "section": "A coffee's page",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2788:3709",
+     "name": "taste · Geisha, as roasted",
+     "kind": "screen",
+     "section": "Tuning its taste",
+     "w": 402,
+     "h": 874,
+     "layers": 43
+    },
+    {
+     "id": "2788:3723",
+     "name": "taste · Pulling acidity out",
+     "kind": "screen",
+     "section": "Tuning its taste",
+     "w": 402,
+     "h": 874,
+     "layers": 44
+    },
+    {
+     "id": "2788:3737",
+     "name": "taste · Geisha, brighter and more fragrant",
+     "kind": "screen",
+     "section": "Tuning its taste",
+     "w": 402,
+     "h": 874,
+     "layers": 43
+    },
+    {
+     "id": "2788:4456",
+     "name": "taste · Gayo, softer and fuller",
+     "kind": "screen",
+     "section": "Tuning its taste",
+     "w": 402,
+     "h": 874,
+     "layers": 43
+    },
+    {
+     "id": "2788:4467",
+     "name": "taste · Pink Bourbon, every measure nudged",
+     "kind": "screen",
+     "section": "Tuning its taste",
+     "w": 402,
+     "h": 874,
+     "layers": 43
+    },
+    {
+     "id": "2788:3755",
+     "name": "taste-guide · Geisha",
+     "kind": "screen",
+     "section": "What the taste means",
+     "w": 402,
+     "h": 874,
+     "layers": 65
+    },
+    {
+     "id": "2788:4482",
+     "name": "taste-guide · Gayo",
+     "kind": "screen",
+     "section": "What the taste means",
+     "w": 402,
+     "h": 874,
+     "layers": 65
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 10 A new bag",
+   "id": "2779:2146",
+   "file": "screens/10-a-new-bag.json",
+   "screens": 7,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2789:2434",
+     "name": "scan · Over the library",
+     "kind": "screen",
+     "section": "Scanning a new bag",
+     "w": 402,
+     "h": 874,
+     "layers": 20
+    },
+    {
+     "id": "2789:2454",
+     "name": "scan-reading · Reading",
+     "kind": "screen",
+     "section": "Scanning a new bag",
+     "w": 402,
+     "h": 874,
+     "layers": 20
+    },
+    {
+     "id": "2789:2467",
+     "name": "scan-found · Kiambu AA",
+     "kind": "screen",
+     "section": "Scanning a new bag",
+     "w": 402,
+     "h": 874,
+     "layers": 26
+    },
+    {
+     "id": "2789:2485",
+     "name": "library · Kiambu AA added",
+     "kind": "screen",
+     "section": "Scanning a new bag",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2789:2499",
+     "name": "sentence · Kiambu AA, now",
+     "kind": "screen",
+     "section": "Brewing it straight away",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2789:2516",
+     "name": "scan · Over the carousel",
+     "kind": "screen",
+     "section": "From the carousel",
+     "w": 402,
+     "h": 874,
+     "layers": 19
+    },
+    {
+     "id": "2789:2533",
+     "name": "coffee · Kiambu AA in focus",
+     "kind": "screen",
+     "section": "From the carousel",
+     "w": 402,
+     "h": 874,
+     "layers": 10
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 11 Settings & care",
+   "id": "2779:2147",
+   "file": "screens/11-settings-and-care.json",
+   "screens": 18,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2791:2271",
+     "name": "settings · Sheet over the app",
+     "kind": "screen",
+     "section": "Settings",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2421",
+     "name": "care · Low on water",
+     "kind": "screen",
+     "section": "Filling the tank",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2313",
+     "name": "care-water · 1 cup",
+     "kind": "screen",
+     "section": "Filling the tank",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2322",
+     "name": "care-water · 5 cups",
+     "kind": "screen",
+     "section": "Filling the tank",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2331",
+     "name": "care-water · Full",
+     "kind": "screen",
+     "section": "Filling the tank",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2298",
+     "name": "care · All it needs",
+     "kind": "screen",
+     "section": "Filling the tank",
+     "w": 402,
+     "h": 874,
+     "layers": 11
+    },
+    {
+     "id": "2791:2344",
+     "name": "care-beans · 1 cup",
+     "kind": "screen",
+     "section": "Adding beans",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2353",
+     "name": "care-beans · 12 cups",
+     "kind": "screen",
+     "section": "Adding beans",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2362",
+     "name": "care-beans · Full",
+     "kind": "screen",
+     "section": "Adding beans",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2437",
+     "name": "care · Descale due",
+     "kind": "screen",
+     "section": "Descaling",
+     "w": 402,
+     "h": 874,
+     "layers": 11
+    },
+    {
+     "id": "2791:2375",
+     "name": "descale · Due now",
+     "kind": "screen",
+     "section": "Descaling",
+     "w": 402,
+     "h": 874,
+     "layers": 11
+    },
+    {
+     "id": "2791:2388",
+     "name": "descale-run · Rinsing",
+     "kind": "screen",
+     "section": "Descaling",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2791:2489",
+     "name": "descale-run · Descaling",
+     "kind": "screen",
+     "section": "Descaling",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2791:2500",
+     "name": "descale-run · Rinsing again",
+     "kind": "screen",
+     "section": "Descaling",
+     "w": 402,
+     "h": 874,
+     "layers": 9
+    },
+    {
+     "id": "2791:2406",
+     "name": "descale-done · Descaled",
+     "kind": "screen",
+     "section": "Descaling",
+     "w": 402,
+     "h": 874,
+     "layers": 10
+    },
+    {
+     "id": "2791:2448",
+     "name": "care · Low on water, descale due",
+     "kind": "screen",
+     "section": "Water first, or descale early",
+     "w": 402,
+     "h": 874,
+     "layers": 13
+    },
+    {
+     "id": "2791:2463",
+     "name": "descale · Tank low",
+     "kind": "screen",
+     "section": "Water first, or descale early",
+     "w": 402,
+     "h": 874,
+     "layers": 12
+    },
+    {
+     "id": "2791:2474",
+     "name": "descale · Not due yet",
+     "kind": "screen",
+     "section": "Water first, or descale early",
+     "w": 402,
+     "h": 874,
+     "layers": 11
+    }
+   ]
+  },
+  {
+   "page": "↳ Ondo · 12 Lock screen",
+   "id": "2779:2148",
+   "file": "screens/12-lock-screen.json",
+   "screens": 3,
+   "boards": 0,
+   "items": [
+    {
+     "id": "2788:4898",
+     "name": "lock-brewing · Pouring",
+     "kind": "screen",
+     "section": "While it brews, and when it's ready",
+     "w": 402,
+     "h": 874,
+     "layers": 3
+    },
+    {
+     "id": "2788:4914",
+     "name": "lock-ready · Ready",
+     "kind": "screen",
+     "section": "While it brews, and when it's ready",
+     "w": 402,
+     "h": 874,
+     "layers": 3
+    },
+    {
+     "id": "2788:4936",
+     "name": "lock-brewing · 2 lattes with Gayo",
+     "kind": "screen",
+     "section": "A longer order",
+     "w": 402,
+     "h": 874,
+     "layers": 3
+    }
+   ]
+  }
+ ]
+}

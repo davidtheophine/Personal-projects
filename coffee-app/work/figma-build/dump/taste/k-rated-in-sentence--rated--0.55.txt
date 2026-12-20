@@ -1,0 +1,45 @@
+# k-rated-in-sentence--rated--0.55  "A touch sour"  section: Recalibrated · In the next sentence  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x578  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      div[part=machine].machine_37 @2,72 398x400  pos:absolute
+        img @2,72 398x400  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div[part=circles].circles_137 @0,463 402x80  pos:absolute | flex:row gap 32px jc center ai center
+        div[part=circle].circle_137.disc_16 aria="Water, 250 ml per cup" @49,463 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.discValue_32 @59.7,481 58.5x29  flex:row gap 2px jc center ai baseline
+            TEXT "250" @59.7,481 42x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center num:tabular-nums
+            span.discUnit_50 @103.7,484 14.5x26  opacity:0.5
+              TEXT "ml" @103.7,489 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center num:tabular-nums
+          span.discName_56 @72.4,511 33.3x14  opacity:0.5
+            TEXT "Water" @72.4,510 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center num:tabular-nums
+        div[part=circle].circle_137.disc_16 aria="Coffee, 15 g per cup" @161,463 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.discValue_32 @182,481 38x29  flex:row gap 2px jc center ai baseline
+            TEXT "15" @182,481 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center num:tabular-nums
+            span.discUnit_50 @212,484 8x26  opacity:0.5
+              TEXT "g" @212,489 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center num:tabular-nums
+          span.discName_56 @182,511 38x14  opacity:0.5
+            TEXT "Coffee" @182,510 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center num:tabular-nums
+        div[part=circle].circle_137.disc_16 aria="Milk, off per cup" @273,463 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.discValue_32 @297.6,482.5 30.9x26  flex:row gap 2px jc center ai baseline
+            TEXT "Off" @297.6,482.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center num:tabular-nums
+          span.discName_56 @301.4,509.5 23.3x14  opacity:0.5
+            TEXT "Milk" @301.4,508.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center num:tabular-nums
+    div[part=fit].fit_243 @16,615 370x147  pos:absolute
+      p[part=sentence].sentence_249 @16,615 370x147
+        TEXT "Next time," @16,615 189.4x49 + "2 cups of Geisha" @16,615 353.3x98 (2 lines)  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+        span @148.5,664 221.2x49
+          span.on_135 @148.5,664 221.2x49
+            TEXT "a touch finer" @148.5,664 221.2x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+        span @16,713 222.3x49
+          TEXT "and" @16,713 76.1x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+          span.on_135 @92.1,713 146.2x49
+            TEXT "1° hotter" @92.1,713 146.2x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=primary].primary_178 {ground=black action=done} @16,799 370x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @181,817 40x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+          TEXT "Done" @181,815 40x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

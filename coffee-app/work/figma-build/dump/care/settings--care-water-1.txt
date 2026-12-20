@@ -1,0 +1,63 @@
+# settings--care-water-1  "Water for 1 cup"  section: Add water  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x580  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=sheet} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(479 chars, in json)
+      div.machineCut_147 @0,0 402x580  clip:inset(0px) | pos:absolute
+        div[part=machine].machine_37 @1,72 400x402  pos:absolute
+          img @1,72 400x402  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div[part=circles].circles_137.circles_127 @0,465 402x80  pos:absolute | flex:row gap 32px jc center ai center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Water, 250 ml per cup" @49,465 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @60.9,483 56.1x29  flex:row gap 2px jc normal ai baseline
+            TEXT "250" @60.9,483 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @102.5,486 14.5x26  opacity:0.5
+              TEXT "ml" @102.5,491 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+          span.name_19 @72.4,513 33.3x14  opacity:0.5
+            TEXT "Water" @72.4,512 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Coffee, 15 g per cup" @161,465 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @185.3,483 31.3x29  flex:row gap 2px jc normal ai baseline
+            TEXT "15" @185.3,483 21.4x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @208.7,486 8x26  opacity:0.5
+              TEXT "g" @208.7,491 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+          span.name_19 @182,513 38x14  opacity:0.5
+            TEXT "Coffee" @182,512 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Milk, off per cup" @273,465 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @297.6,484.5 30.9x26  flex:row gap 2px jc normal ai baseline
+            TEXT "Off" @297.6,484.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+          span.name_19 @301.4,511.5 23.3x14  opacity:0.5
+            TEXT "Milk" @301.4,510.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+    div[part=settings-page].page_9 {look=on-sheet} @0,0 402x874  bg:rgb(0, 0, 0) | pos:absolute
+      div[part=top-sheet].sheet_25 @0,0 402x573  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+        button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=sheet} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+          svg @26,72 20x20  overflow:hidden  SVG(479 chars, in json)
+        div[part=machine].machine_37 @41,67 320x322  pos:absolute
+          img @41,67 320x322  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+        div.hero_186 @0,363 402x210  pos:absolute
+          div.gauge_214 @0,363 402x210
+            div.readout_215 @0,363 402x80  pos:absolute | flex:column gap 4px jc normal ai center
+              span.readName_225 @137.7,363 126.7x20
+                TEXT "Water in the tank" @137.7,363 126.7x20  font:400 16px/20px Inter color:rgba(0, 0, 0, 0.5)
+              span.readValue_226 @162.4,387 77.1x56  flex:row gap 6px jc normal ai baseline
+                TEXT "1" @162.4,381 35x68  font:500 56px/56px Inter color:rgb(0, 0, 0) ls:-1.12px num:tabular-nums
+                span.readUnit_236 @203.4,417 36.1x21
+                  TEXT "cup" @203.4,415 36.1x25  font:400 21px/21px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+            svg @0,455 402x92  pos:absolute  SVG(10273 chars, in json)
+      div.block_181 @16,610 370x152  pos:absolute
+        p.statement_19 @16,610 370x96
+          TEXT "Fill the tank" @16,609 203.4x49  font:500 40px/48px Inter color:rgba(255, 255, 255, 0.38)
+          span.on_5 @16,657 185.3x49
+            TEXT "with water" @16,657 185.3x49  font:500 40px/48px Inter color:rgb(255, 255, 255)
+        p.detail_27.gapS_35 @16,714 370x48
+          TEXT "Up to the line is about 8 cups. Ondo reads the level as you pour." @16,716 362.7x44 (2 lines)  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+      div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+        button[part=key].key_277 {ground=black} @16,799 78.7x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+          TEXT "Later" @36,815 38.7x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+        button[part=primary].primary_178 {ground=black action=done} @102.7,799 283.3x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+          span @224.4,817 40x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+            TEXT "Done" @224.4,815 40x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

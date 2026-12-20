@@ -1,0 +1,32 @@
+# notification  "Ready: the notification"  section: Notification  852x206  box bg rgb(22, 22, 22)
+div.strip_241 @0,0 852x206  bg:rgb(22, 22, 22) | flex:row gap 32px jc normal ai flow-start | pad:40px 40px 40px 40px
+  div.cell_256 @40,40 370x118  flex:column gap 14px jc normal ai normal
+    button[part=notification].note_108 @40,40 370x88  bg:rgb(42, 42, 42) | radius:22px | flex:row gap 12px jc normal ai flow-start | pad:14px 16px 14px 14px
+      svg @54,54 38x38  overflow:hidden  SVG(1034 chars, in json)
+      span.nText_126 @104,54 290x60  flex:column gap normal jc normal ai normal
+        span.nHead_132 @104,54 290x20  flex:row gap 8px jc space-between ai normal
+          span @104,54 219.7x20
+            TEXT "2 cups of Geisha" @104,54 119.9x19 + "ready to pour" @223.9,54 99.7x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+          span.nTime_139 @368.1,54 25.9x20
+            TEXT "now" @368.1,56 25.9x16  font:400 13px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.nBody_145 @104,74 290x40
+          TEXT "Pour it while it’s hot, then tell Ondo how it tastes." @104,74 277.9x39 (2 lines)  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.72)
+    span.cap_261 @40,142 370x16
+      TEXT "opens Ready to pour" @82.7,142 127.6x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @40,142 39x16
+        TEXT "Ready" @40,142 39x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @442,40 370x138  flex:column gap 14px jc normal ai normal
+    button[part=notification].note_108 @442,40 370x108  bg:rgb(42, 42, 42) | radius:22px | flex:row gap 12px jc normal ai flow-start | pad:14px 16px 14px 14px
+      svg @456,54 38x38  overflow:hidden  SVG(1034 chars, in json)
+      span.nText_126 @506,54 290x80  flex:column gap normal jc normal ai normal
+        span.nHead_132 @506,54 290x40  flex:row gap 8px jc space-between ai normal
+          span @506,54 256.1x40
+            TEXT "8 cups of Pink Bourbon" @506,54 166.7x19 + "ready to pour" @506,54 229.4x39 (2 lines)  font:500 15px/20px Inter color:rgb(255, 255, 255)
+          span.nTime_139 @770.1,54 25.9x40
+            TEXT "now" @770.1,56 25.9x16  font:400 13px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.nBody_145 @506,94 290x40
+          TEXT "Pour it while it’s hot, then tell Ondo how it tastes." @506,94 277.9x39 (2 lines)  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.72)
+    span.cap_261 @442,162 370x16
+      TEXT "8 cups of Pink Bourbon" @519.1,162 144x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @442,162 73.5x16
+        TEXT "The longest" @442,162 73.5x16  font:500 13px/16px Inter color:rgb(255, 255, 255)

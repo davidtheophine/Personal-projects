@@ -109,6 +109,7 @@ const describe = (v: Version) => ({
 })
 ;(window as Window & { __prototype?: unknown }).__prototype = {
   title: PROTOTYPE.title,
+  commenter: PROTOTYPE.commenter?.trim() || null,
   comments: { where: commentStore.where, key: BROWSER_KEY },
   toasts: toastHistory,
   versions: VERSIONS.map((v) => ({ ...describe(v), twin: v.twin ? describe(v.twin) : null, canvas: v.canvas ? describe(v.canvas) : null })),

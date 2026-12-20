@@ -1,0 +1,8448 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2137",
+  "name": "↳ Ondo · 01 Start here"
+ },
+ "top": [
+  {
+   "chars": "Ondo",
+   "h": 72,
+   "id": "2819:14708",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 163,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "Ondo is an iPhone app for a grind-and-brew coffee machine, also called Ondo. This page introduces the project and the ideas behind it, then shows how to find your way around the file.",
+   "h": 102,
+   "id": "2819:14709",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "How Home works",
+     "h": 40,
+     "id": "2819:14711",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 265,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Everything starts here: the machine at the top, your order in words under it, and one button to make it.",
+     "h": 28,
+     "id": "2819:14712",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2819:14713",
+     "name": "home · Ready",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 504,
+     "y": 248
+    },
+    {
+     "h": 1,
+     "id": "2819:14771",
+     "name": "Line · The menu",
+     "type": "RECTANGLE",
+     "w": 62,
+     "x": 456,
+     "y": 329.5
+    },
+    {
+     "h": 10,
+     "id": "2819:14772",
+     "name": "Dot · The menu",
+     "type": "ELLIPSE",
+     "w": 10,
+     "x": 519,
+     "y": 325
+    },
+    {
+     "chars": "The menu",
+     "h": 24,
+     "id": "2819:14773",
+     "name": "Callout · The menu",
+     "type": "TEXT",
+     "w": 320,
+     "x": 120,
+     "y": 318
+    },
+    {
+     "chars": "Your coffees, your brews,\ncare and settings.",
+     "h": 56,
+     "id": "2819:14774",
+     "name": "Callout text · The menu",
+     "type": "TEXT",
+     "w": 320,
+     "x": 120,
+     "y": 344
+    },
+    {
+     "h": 1,
+     "id": "2819:14775",
+     "name": "Line · The machine",
+     "type": "RECTANGLE",
+     "w": 126,
+     "x": 456,
+     "y": 509.5
+    },
+    {
+     "h": 10,
+     "id": "2819:14776",
+     "name": "Dot · The machine",
+     "type": "ELLIPSE",
+     "w": 10,
+     "x": 583,
+     "y": 505
+    },
+    {
+     "chars": "The machine",
+     "h": 24,
+     "id": "2819:14777",
+     "name": "Callout · The machine",
+     "type": "TEXT",
+     "w": 320,
+     "x": 120,
+     "y": 498
+    },
+    {
+     "chars": "Its display shows what\nthe app is doing.",
+     "h": 56,
+     "id": "2819:14778",
+     "name": "Callout text · The machine",
+     "type": "TEXT",
+     "w": 320,
+     "x": 120,
+     "y": 524
+    },
+    {
+     "h": 1,
+     "id": "2819:14779",
+     "name": "Line · The sentence",
+     "type": "RECTANGLE",
+     "w": 49,
+     "x": 456,
+     "y": 985.5
+    },
+    {
+     "h": 10,
+     "id": "2819:14780",
+     "name": "Dot · The sentence",
+     "type": "ELLIPSE",
+     "w": 10,
+     "x": 506,
+     "y": 981
+    },
+    {
+     "chars": "The sentence",
+     "h": 24,
+     "id": "2819:14781",
+     "name": "Callout · The sentence",
+     "type": "TEXT",
+     "w": 320,
+     "x": 120,
+     "y": 974
+    },
+    {
+     "chars": "Your order in words.\nEvery white word is a customizable feature.",
+     "h": 56,
+     "id": "2819:14782",
+     "name": "Callout text · The sentence",
+     "type": "TEXT",
+     "w": 375.3,
+     "x": 64.7,
+     "y": 1000
+    },
+    {
+     "h": 1,
+     "id": "2819:14783",
+     "name": "Line · Water, Coffee, Milk",
+     "type": "RECTANGLE",
+     "w": 99,
+     "x": 855,
+     "y": 799.5
+    },
+    {
+     "h": 10,
+     "id": "2819:14784",
+     "name": "Dot · Water, Coffee, Milk",
+     "type": "ELLIPSE",
+     "w": 10,
+     "x": 844,
+     "y": 795
+    },
+    {
+     "chars": "Water, Coffee, Milk",
+     "h": 24,
+     "id": "2819:14785",
+     "name": "Callout · Water, Coffee, Milk",
+     "type": "TEXT",
+     "w": 320,
+     "x": 970,
+     "y": 788
+    },
+    {
+     "chars": "Each shows its amount.\nTap one to change it.",
+     "h": 56,
+     "id": "2819:14786",
+     "name": "Callout text · Water, Coffee, Milk",
+     "type": "TEXT",
+     "w": 320,
+     "x": 970,
+     "y": 814
+    },
+    {
+     "h": 1,
+     "id": "2819:14787",
+     "name": "Line · Brew",
+     "type": "RECTANGLE",
+     "w": 72,
+     "x": 882,
+     "y": 1072.5
+    },
+    {
+     "h": 10,
+     "id": "2819:14788",
+     "name": "Dot · Brew",
+     "type": "ELLIPSE",
+     "w": 10,
+     "x": 871,
+     "y": 1068
+    },
+    {
+     "chars": "Brew",
+     "h": 24,
+     "id": "2819:14789",
+     "name": "Callout · Brew",
+     "type": "TEXT",
+     "w": 320,
+     "x": 970,
+     "y": 1061
+    },
+    {
+     "chars": "One main action, at the\nfoot of every screen.",
+     "h": 56,
+     "id": "2819:14790",
+     "name": "Callout text · Brew",
+     "type": "TEXT",
+     "w": 320,
+     "x": 970,
+     "y": 1087
+    }
+   ],
+   "h": 1263,
+   "id": "2819:14710",
+   "name": "How Home works",
+   "type": "SECTION",
+   "w": 1410,
+   "x": 0,
+   "y": 2130
+  },
+  {
+   "children": [
+    {
+     "chars": "The app at a glance",
+     "h": 40,
+     "id": "2819:14792",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 296,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "One card for each page that follows, in the order you'd meet them. The arrows follow an everyday coffee, from Home to the taste check.",
+     "h": 56,
+     "id": "2819:14793",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 641,
+     "id": "2819:14794",
+     "name": "Card · First run",
+     "type": "FRAME",
+     "w": 265,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 641,
+     "id": "2819:14865",
+     "name": "Card · Home & the menu",
+     "type": "FRAME",
+     "w": 265,
+     "x": 505,
+     "y": 248
+    },
+    {
+     "h": 641,
+     "id": "2819:14928",
+     "name": "Card · Making a coffee",
+     "type": "FRAME",
+     "w": 265,
+     "x": 890,
+     "y": 248
+    },
+    {
+     "h": 641,
+     "id": "2819:14984",
+     "name": "Card · Brewing",
+     "type": "FRAME",
+     "w": 265,
+     "x": 1275,
+     "y": 248
+    },
+    {
+     "h": 641,
+     "id": "2819:15122",
+     "name": "Card · Taste check",
+     "type": "FRAME",
+     "w": 265,
+     "x": 1660,
+     "y": 248
+    },
+    {
+     "h": 641,
+     "id": "2819:15193",
+     "name": "Card · Schedule",
+     "type": "FRAME",
+     "w": 265,
+     "x": 120,
+     "y": 1009
+    },
+    {
+     "h": 641,
+     "id": "2819:15233",
+     "name": "Card · Coffees",
+     "type": "FRAME",
+     "w": 265,
+     "x": 505,
+     "y": 1009
+    },
+    {
+     "h": 641,
+     "id": "2819:15309",
+     "name": "Card · A new bag",
+     "type": "FRAME",
+     "w": 265,
+     "x": 890,
+     "y": 1009
+    },
+    {
+     "h": 641,
+     "id": "2819:15442",
+     "name": "Card · Settings & care",
+     "type": "FRAME",
+     "w": 265,
+     "x": 1275,
+     "y": 1009
+    },
+    {
+     "h": 641,
+     "id": "2819:15502",
+     "name": "Card · Lock screen",
+     "type": "FRAME",
+     "w": 265,
+     "x": 1660,
+     "y": 1009
+    },
+    {
+     "h": 0,
+     "id": "2819:15612",
+     "name": "Arrow · everyday coffee",
+     "type": "VECTOR",
+     "w": 88,
+     "x": 786,
+     "y": 498.5
+    },
+    {
+     "h": 0,
+     "id": "2819:15613",
+     "name": "Arrow · everyday coffee",
+     "type": "VECTOR",
+     "w": 88,
+     "x": 1171,
+     "y": 498.5
+    },
+    {
+     "h": 0,
+     "id": "2819:15614",
+     "name": "Arrow · everyday coffee",
+     "type": "VECTOR",
+     "w": 88,
+     "x": 1556,
+     "y": 498.5
+    }
+   ],
+   "h": 1770,
+   "id": "2819:14791",
+   "name": "The app at a glance",
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 4637
+  },
+  {
+   "children": [
+    {
+     "chars": "What I was going for",
+     "h": 40,
+     "id": "2819:15616",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 308,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Ask for coffee in a sentence.",
+     "h": 36,
+     "id": "2843:2966",
+     "name": "Statement · Ask for coffee in a sentence.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 120,
+     "y": 698
+    },
+    {
+     "chars": "Say how it tasted, not the numbers.",
+     "h": 36,
+     "id": "2843:2967",
+     "name": "Statement · Say how it tasted, not the numbers.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 748,
+     "y": 698
+    },
+    {
+     "chars": "One key action, one visual.",
+     "h": 36,
+     "id": "2843:2968",
+     "name": "Statement · One key action, one visual.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 120,
+     "y": 334
+    },
+    {
+     "chars": "I wanted ordering to read like saying it out loud, with every part of the order one tap away. This was intended to make the app feel more bespoke and built to the user.",
+     "h": 84,
+     "id": "2843:2969",
+     "name": "Line · Ask for coffee in a sentence.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 120,
+     "y": 750
+    },
+    {
+     "chars": "I wanted you to talk in taste, like a touch sour, and leave the temperature and grind to Ondo.",
+     "h": 56,
+     "id": "2843:2970",
+     "name": "Line · Say how it tasted, not the numbers.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 748,
+     "y": 750
+    },
+    {
+     "chars": "Each screen has one main button and one main visual, like the machine or a coffee. If something stops a brew, the button becomes the fix.",
+     "h": 84,
+     "id": "2843:2971",
+     "name": "Line · One key action, one visual.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 120,
+     "y": 386
+    },
+    {
+     "chars": "The app and the machine work as one.",
+     "h": 36,
+     "id": "2843:2972",
+     "name": "Statement · The app and the machine work as one.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 748,
+     "y": 334
+    },
+    {
+     "chars": "One picture for each coffee.",
+     "h": 36,
+     "id": "2843:2973",
+     "name": "Statement · One picture for each coffee.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 1376,
+     "y": 698
+    },
+    {
+     "chars": "Colour means coffee.",
+     "h": 36,
+     "id": "2843:2974",
+     "name": "Statement · Colour means coffee.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 1376,
+     "y": 334
+    },
+    {
+     "chars": "I kept the machine at the top of the main screens, and what you change in the app shows on its display too.",
+     "h": 56,
+     "id": "2843:2975",
+     "name": "Line · The app and the machine work as one.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 748,
+     "y": 386
+    },
+    {
+     "chars": "I built a visualization system for each coffee: its shape is its taste, its colours are its flavours, its depth is its roast.",
+     "h": 56,
+     "id": "2843:2976",
+     "name": "Line · One picture for each coffee.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 1376,
+     "y": 750
+    },
+    {
+     "chars": "I kept the app black, white and one pale grey, apart from warnings, so any colour you see is a coffee's taste.",
+     "h": 56,
+     "id": "2843:2977",
+     "name": "Line · Colour means coffee.",
+     "type": "TEXT",
+     "w": 548,
+     "x": 1376,
+     "y": 386
+    },
+    {
+     "chars": "Complementing the machine. I didn't want a dashboard, with every control, mode and setting you could tweak on one screen. I wanted a minimal app instead, so I explored how little each screen could show while still giving you what you need at that moment.",
+     "h": 102,
+     "id": "2849:2958",
+     "name": "Lead · Complementing the machine",
+     "type": "TEXT",
+     "w": 960,
+     "x": 120,
+     "y": 184
+    },
+    {
+     "chars": "Complementing the person. Ondo is for someone who cares deeply about specialty coffee and taste, and has an artist's eye for it, so I designed everything around both.",
+     "h": 68,
+     "id": "2849:2959",
+     "name": "Lead · Complementing the person",
+     "type": "TEXT",
+     "w": 960,
+     "x": 120,
+     "y": 582
+    }
+   ],
+   "h": 954,
+   "id": "2819:15615",
+   "name": "What I was going for",
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 1016
+  },
+  {
+   "children": [
+    {
+     "chars": "The project",
+     "h": 40,
+     "id": "2843:2957",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 172,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "The problem",
+     "h": 24,
+     "id": "2843:2958",
+     "name": "Heading · The problem",
+     "type": "TEXT",
+     "w": 391,
+     "x": 120,
+     "y": 208
+    },
+    {
+     "chars": "Every bag of specialty coffee needs its own recipe to taste like itself, and finding it costs cups you can't get back. The people who buy it are busy, so most settle for a machine that brews everything the same way.",
+     "h": 140,
+     "id": "2843:2959",
+     "name": "Text · The problem",
+     "type": "TEXT",
+     "w": 391,
+     "x": 120,
+     "y": 244
+    },
+    {
+     "chars": "Who it's for",
+     "h": 24,
+     "id": "2843:2960",
+     "name": "Heading · Who it's for",
+     "type": "TEXT",
+     "w": 391,
+     "x": 591,
+     "y": 208
+    },
+    {
+     "chars": "Someone who buys from small roasters and brews at home, mostly before work. They know what they like when they taste it, but not always why.",
+     "h": 112,
+     "id": "2843:2961",
+     "name": "Text · Who it's for",
+     "type": "TEXT",
+     "w": 391,
+     "x": 591,
+     "y": 244
+    },
+    {
+     "chars": "The machine",
+     "h": 24,
+     "id": "2843:2962",
+     "name": "Heading · The machine",
+     "type": "TEXT",
+     "w": 391,
+     "x": 1062,
+     "y": 208
+    },
+    {
+     "chars": "Ondo holds three coffees, grinds each one to order, and sets the water, grind and timing for each by itself. It has its own display, so it never needs the phone to brew.",
+     "h": 112,
+     "id": "2843:2963",
+     "name": "Text · The machine",
+     "type": "TEXT",
+     "w": 391,
+     "x": 1062,
+     "y": 244
+    },
+    {
+     "chars": "The app",
+     "h": 24,
+     "id": "2843:2964",
+     "name": "Heading · The app",
+     "type": "TEXT",
+     "w": 391,
+     "x": 1533,
+     "y": 208
+    },
+    {
+     "chars": "I designed the app to do what the machine can't: order from anywhere in one sentence, schedule a cup, add a new bag by scanning it, and say how each cup tasted, so the next one comes closer.",
+     "h": 140,
+     "id": "2843:2965",
+     "name": "Text · The app",
+     "type": "TEXT",
+     "w": 391,
+     "x": 1533,
+     "y": 244
+    }
+   ],
+   "h": 504,
+   "id": "2843:2956",
+   "name": "The project",
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 352
+  },
+  {
+   "children": [
+    {
+     "chars": "Finding your way",
+     "h": 40,
+     "id": "2843:2979",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 256,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "How the file is laid out, and how to read each page.",
+     "h": 28,
+     "id": "2843:2980",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "chars": "The pages",
+     "h": 24,
+     "id": "2843:2981",
+     "name": "Heading · The pages",
+     "type": "TEXT",
+     "w": 91,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "chars": "00",
+     "h": 24,
+     "id": "2843:2982",
+     "name": "Page · 00",
+     "type": "TEXT",
+     "w": 24,
+     "x": 120,
+     "y": 294
+    },
+    {
+     "chars": "Cover",
+     "h": 28,
+     "id": "2843:2983",
+     "name": "Page text · 00",
+     "type": "TEXT",
+     "w": 620,
+     "x": 260,
+     "y": 292
+    },
+    {
+     "chars": "01",
+     "h": 24,
+     "id": "2843:2984",
+     "name": "Page · 01",
+     "type": "TEXT",
+     "w": 21,
+     "x": 120,
+     "y": 334
+    },
+    {
+     "chars": "Start here, this page",
+     "h": 28,
+     "id": "2843:2985",
+     "name": "Page text · 01",
+     "type": "TEXT",
+     "w": 620,
+     "x": 260,
+     "y": 332
+    },
+    {
+     "chars": "02",
+     "h": 24,
+     "id": "2843:2986",
+     "name": "Page · 02",
+     "type": "TEXT",
+     "w": 23,
+     "x": 120,
+     "y": 374
+    },
+    {
+     "chars": "Design system: colour, type and the main parts",
+     "h": 28,
+     "id": "2843:2987",
+     "name": "Page text · 02",
+     "type": "TEXT",
+     "w": 620,
+     "x": 260,
+     "y": 372
+    },
+    {
+     "chars": "03–12",
+     "h": 24,
+     "id": "2843:2988",
+     "name": "Page · 03–12",
+     "type": "TEXT",
+     "w": 52,
+     "x": 120,
+     "y": 414
+    },
+    {
+     "chars": "One flow on each page, in the order you'd meet them, shown below",
+     "h": 28,
+     "id": "2843:2989",
+     "name": "Page text · 03–12",
+     "type": "TEXT",
+     "w": 620,
+     "x": 260,
+     "y": 412
+    },
+    {
+     "chars": "Components",
+     "h": 24,
+     "id": "2843:2990",
+     "name": "Page · Components",
+     "type": "TEXT",
+     "w": 111,
+     "x": 120,
+     "y": 454
+    },
+    {
+     "chars": "Every part the screens are built from, at the end",
+     "h": 28,
+     "id": "2843:2991",
+     "name": "Page text · Components",
+     "type": "TEXT",
+     "w": 620,
+     "x": 260,
+     "y": 452
+    },
+    {
+     "chars": "Short on time?",
+     "h": 24,
+     "id": "2843:2992",
+     "name": "Heading · Short on time",
+     "type": "TEXT",
+     "w": 126,
+     "x": 120,
+     "y": 528
+    },
+    {
+     "chars": "Follow one coffee through 04 Home & the menu, 05 Making a coffee, 06 Brewing and 07 Taste check. Everything else branches off that loop and comes back to it.",
+     "h": 56,
+     "id": "2843:2993",
+     "name": "Text · Short on time",
+     "type": "TEXT",
+     "w": 760,
+     "x": 120,
+     "y": 564
+    },
+    {
+     "chars": "Reading a page",
+     "h": 24,
+     "id": "2843:2994",
+     "name": "Heading · Reading a page",
+     "type": "TEXT",
+     "w": 133,
+     "x": 1000,
+     "y": 248
+    },
+    {
+     "chars": "Each flow page opens with a short intro. Below it, each white section is one part of the flow, read left to right, with each screen's name above it.",
+     "h": 56,
+     "id": "2843:2995",
+     "name": "Text · Reading a page",
+     "type": "TEXT",
+     "w": 925,
+     "x": 1000,
+     "y": 284
+    },
+    {
+     "h": 0,
+     "id": "2843:2996",
+     "name": "Sample · Tap arrow",
+     "type": "VECTOR",
+     "w": 240,
+     "x": 1000,
+     "y": 392
+    },
+    {
+     "h": 32,
+     "id": "2843:2997",
+     "name": "Sample · Arrow label",
+     "type": "INSTANCE",
+     "w": 49,
+     "x": 1095.5,
+     "y": 376
+    },
+    {
+     "chars": "A tap or a swipe. The label says which, and the arrow ends at the screen it opens.",
+     "h": 56,
+     "id": "2843:2999",
+     "name": "Legend · Tap",
+     "type": "TEXT",
+     "w": 585,
+     "x": 1340,
+     "y": 378
+    },
+    {
+     "h": 0,
+     "id": "2843:3000",
+     "name": "Sample · By itself",
+     "type": "VECTOR",
+     "w": 240,
+     "x": 1000,
+     "y": 476
+    },
+    {
+     "chars": "It moves on by itself, like a brew going from one stage to the next.",
+     "h": 28,
+     "id": "2843:3001",
+     "name": "Legend · By itself",
+     "type": "TEXT",
+     "w": 585,
+     "x": 1340,
+     "y": 462
+    },
+    {
+     "h": 0,
+     "id": "2843:3002",
+     "name": "Sample · Exit arrow",
+     "type": "VECTOR",
+     "w": 64,
+     "x": 1000,
+     "y": 536
+    },
+    {
+     "chars": "Coffees · page 09",
+     "h": 24,
+     "id": "2843:3003",
+     "name": "Sample · Exit",
+     "type": "TEXT",
+     "w": 154,
+     "x": 1080,
+     "y": 524
+    },
+    {
+     "chars": "It continues on another page.",
+     "h": 28,
+     "id": "2843:3004",
+     "name": "Legend · Exit",
+     "type": "TEXT",
+     "w": 585,
+     "x": 1340,
+     "y": 522
+    },
+    {
+     "h": 84,
+     "id": "2843:3005",
+     "name": "Sample · Note",
+     "type": "INSTANCE",
+     "w": 300,
+     "x": 1000,
+     "y": 580
+    },
+    {
+     "chars": "Yellow notes are my thinking behind a screen.",
+     "h": 28,
+     "id": "2843:3007",
+     "name": "Legend · Note",
+     "type": "TEXT",
+     "w": 585,
+     "x": 1340,
+     "y": 582
+    },
+    {
+     "chars": "Clicking through",
+     "h": 24,
+     "id": "2843:3008",
+     "name": "Heading · Clicking through",
+     "type": "TEXT",
+     "w": 142,
+     "x": 1000,
+     "y": 712
+    },
+    {
+     "chars": "The screens are linked, so every flow page is also a prototype. Open it in Present (▶, top right) and pick a flow from the list.",
+     "h": 56,
+     "id": "2843:3009",
+     "name": "Text · Clicking through",
+     "type": "TEXT",
+     "w": 925,
+     "x": 1000,
+     "y": 748
+    }
+   ],
+   "h": 924,
+   "id": "2843:2978",
+   "name": "Finding your way",
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 3553
+  },
+  {
+   "children": [
+    {
+     "chars": "The app map",
+     "h": 40,
+     "id": "2852:2959",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 197,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "How the pages connect. Everything starts at Home and comes back to it.",
+     "h": 28,
+     "id": "2852:2960",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 168,
+     "id": "2852:2961",
+     "name": "Map · First run",
+     "type": "FRAME",
+     "w": 280,
+     "x": 120,
+     "y": 440
+    },
+    {
+     "h": 168,
+     "id": "2852:2965",
+     "name": "Map · Home",
+     "type": "FRAME",
+     "w": 280,
+     "x": 520,
+     "y": 440
+    },
+    {
+     "h": 168,
+     "id": "2852:2969",
+     "name": "Map · Making a coffee",
+     "type": "FRAME",
+     "w": 280,
+     "x": 920,
+     "y": 440
+    },
+    {
+     "h": 168,
+     "id": "2852:2973",
+     "name": "Map · Brewing",
+     "type": "FRAME",
+     "w": 280,
+     "x": 1320,
+     "y": 440
+    },
+    {
+     "h": 168,
+     "id": "2852:2977",
+     "name": "Map · Taste check",
+     "type": "FRAME",
+     "w": 280,
+     "x": 1720,
+     "y": 440
+    },
+    {
+     "h": 168,
+     "id": "2852:2981",
+     "name": "Map · Schedule",
+     "type": "FRAME",
+     "w": 280,
+     "x": 920,
+     "y": 768
+    },
+    {
+     "h": 168,
+     "id": "2852:2985",
+     "name": "Map · Lock screen",
+     "type": "FRAME",
+     "w": 280,
+     "x": 1720,
+     "y": 768
+    },
+    {
+     "h": 168,
+     "id": "2852:2989",
+     "name": "Map · The menu",
+     "type": "FRAME",
+     "w": 280,
+     "x": 520,
+     "y": 1096
+    },
+    {
+     "h": 168,
+     "id": "2852:2993",
+     "name": "Map · Coffees",
+     "type": "FRAME",
+     "w": 280,
+     "x": 920,
+     "y": 1096
+    },
+    {
+     "h": 168,
+     "id": "2852:2997",
+     "name": "Map · A new bag",
+     "type": "FRAME",
+     "w": 280,
+     "x": 1320,
+     "y": 1096
+    },
+    {
+     "h": 168,
+     "id": "2852:3001",
+     "name": "Map · Your brews",
+     "type": "FRAME",
+     "w": 280,
+     "x": 920,
+     "y": 1328
+    },
+    {
+     "h": 168,
+     "id": "2852:3005",
+     "name": "Map · Settings & care",
+     "type": "FRAME",
+     "w": 280,
+     "x": 920,
+     "y": 1560
+    },
+    {
+     "h": 0,
+     "id": "2852:3009",
+     "name": "Arrow · First run → Home",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 408,
+     "y": 524
+    },
+    {
+     "h": 0,
+     "id": "2852:3010",
+     "name": "Arrow · Home → Making a coffee",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 808,
+     "y": 524
+    },
+    {
+     "h": 0,
+     "id": "2852:3011",
+     "name": "Arrow · Making a coffee → Brewing",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 1208,
+     "y": 524
+    },
+    {
+     "h": 0,
+     "id": "2852:3012",
+     "name": "Arrow · Brewing → Taste check",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 1608,
+     "y": 524
+    },
+    {
+     "h": 72,
+     "id": "2852:3013",
+     "name": "Arrow · Taste check → Home",
+     "type": "VECTOR",
+     "w": 1200,
+     "x": 660,
+     "y": 360
+    },
+    {
+     "chars": "Next time, the cup comes closer",
+     "h": 28,
+     "id": "2852:3014",
+     "name": "Caption · loop",
+     "type": "TEXT",
+     "w": 275,
+     "x": 1122.5,
+     "y": 322
+    },
+    {
+     "h": 236,
+     "id": "2852:3015",
+     "name": "Arrow · Home → Schedule",
+     "type": "VECTOR",
+     "w": 192,
+     "x": 720,
+     "y": 616
+    },
+    {
+     "h": 236,
+     "id": "2852:3016",
+     "name": "Arrow · Schedule → Brewing (by itself)",
+     "type": "VECTOR",
+     "w": 182,
+     "x": 1208,
+     "y": 616
+    },
+    {
+     "chars": "starts by itself",
+     "h": 28,
+     "id": "2852:3017",
+     "name": "Caption · by itself",
+     "type": "TEXT",
+     "w": 122,
+     "x": 1216,
+     "y": 862
+    },
+    {
+     "h": 236,
+     "id": "2852:3018",
+     "name": "Arrow · Brewing → Lock screen (by itself)",
+     "type": "VECTOR",
+     "w": 182,
+     "x": 1530,
+     "y": 616
+    },
+    {
+     "chars": "outside the app",
+     "h": 28,
+     "id": "2852:3019",
+     "name": "Caption · outside the app",
+     "type": "TEXT",
+     "w": 133,
+     "x": 1546,
+     "y": 862
+    },
+    {
+     "h": 472,
+     "id": "2852:3020",
+     "name": "Arrow · Home → The menu",
+     "type": "VECTOR",
+     "w": 0,
+     "x": 600,
+     "y": 616
+    },
+    {
+     "h": 0,
+     "id": "2852:3021",
+     "name": "Arrow · The menu → Coffees",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 808,
+     "y": 1180
+    },
+    {
+     "h": 0,
+     "id": "2852:3022",
+     "name": "Arrow · Coffees → A new bag",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 1208,
+     "y": 1180
+    },
+    {
+     "h": 232,
+     "id": "2852:3023",
+     "name": "Arrow · The menu → Your brews",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 808,
+     "y": 1180
+    },
+    {
+     "h": 464,
+     "id": "2852:3024",
+     "name": "Arrow · The menu → Settings & care",
+     "type": "VECTOR",
+     "w": 104,
+     "x": 808,
+     "y": 1180
+    }
+   ],
+   "h": 1848,
+   "id": "2852:2958",
+   "name": "The app map",
+   "type": "SECTION",
+   "w": 2120,
+   "x": 2205,
+   "y": 4637
+  }
+ ],
+ "screens": [
+  {
+   "h": 874,
+   "id": "2819:14713",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2819:14713",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      627
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2819:14714",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -23,
+      72,
+      449,
+      449
+     ],
+     "id": "2819:14715",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2819:14716",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      512,
+      402,
+      80
+     ],
+     "id": "2819:14717",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      664,
+      353,
+      98
+     ],
+     "id": "2819:14718",
+     "p": "Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      664,
+      165,
+      49
+     ],
+     "chars": "Make me",
+     "id": "2819:14719",
+     "p": "Sentence / Make me",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap11 pad0,0,0,0",
+     "b": [
+      16,
+      713,
+      353,
+      49
+     ],
+     "id": "2819:14720",
+     "p": "Sentence / Line · 2 cups of Geisha",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      713,
+      298,
+      49
+     ],
+     "chars": "2 cups of Geisha",
+     "id": "2819:14721",
+     "p": "Sentence / Line · 2 cups of Geisha / 2 cups of Geisha",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      325,
+      715.5,
+      44,
+      44
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2819:14722",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Sentence / Line · 2 cups of Geisha / Key · Schedule it",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2819:14723",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2819:14724",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "home · Ready",
+   "section": "How Home works",
+   "type": "FRAME",
+   "w": 402,
+   "x": 504,
+   "y": 248
+  },
+  {
+   "h": 1263,
+   "id": "2819:14710",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      1410,
+      1263
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2819:14710",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      265,
+      40
+     ],
+     "chars": "How Home works",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14711",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      28
+     ],
+     "chars": "Everything starts here: the machine at the top, your order in words under it, an…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14712",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "id": "2819:14713",
+     "p": "home · Ready",
+     "screenRef": true,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      456,
+      329.5,
+      62,
+      1
+     ],
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14771",
+     "p": "Line · The menu",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      519,
+      325,
+      10,
+      10
+     ],
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14772",
+     "p": "Dot · The menu",
+     "stroke": [
+      "#FFFFFFFF"
+     ],
+     "sw": 2,
+     "t": "ELLIPSE"
+    },
+    {
+     "b": [
+      120,
+      318,
+      320,
+      24
+     ],
+     "chars": "The menu",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14773",
+     "p": "Callout · The menu",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      120,
+      344,
+      320,
+      56
+     ],
+     "chars": "Your coffees, your brews,\ncare and settings.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14774",
+     "p": "Callout text · The menu",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      456,
+      509.5,
+      126,
+      1
+     ],
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14775",
+     "p": "Line · The machine",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      583,
+      505,
+      10,
+      10
+     ],
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14776",
+     "p": "Dot · The machine",
+     "stroke": [
+      "#FFFFFFFF"
+     ],
+     "sw": 2,
+     "t": "ELLIPSE"
+    },
+    {
+     "b": [
+      120,
+      498,
+      320,
+      24
+     ],
+     "chars": "The machine",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14777",
+     "p": "Callout · The machine",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      120,
+      524,
+      320,
+      56
+     ],
+     "chars": "Its display shows what\nthe app is doing.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14778",
+     "p": "Callout text · The machine",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      456,
+      985.5,
+      49,
+      1
+     ],
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14779",
+     "p": "Line · The sentence",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      506,
+      981,
+      10,
+      10
+     ],
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14780",
+     "p": "Dot · The sentence",
+     "stroke": [
+      "#FFFFFFFF"
+     ],
+     "sw": 2,
+     "t": "ELLIPSE"
+    },
+    {
+     "b": [
+      120,
+      974,
+      320,
+      24
+     ],
+     "chars": "The sentence",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14781",
+     "p": "Callout · The sentence",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      64.7,
+      1000,
+      375.3,
+      56
+     ],
+     "chars": "Your order in words.\nEvery white word is a customizable feature.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14782",
+     "p": "Callout text · The sentence",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      855,
+      799.5,
+      99,
+      1
+     ],
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14783",
+     "p": "Line · Water, Coffee, Milk",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      844,
+      795,
+      10,
+      10
+     ],
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14784",
+     "p": "Dot · Water, Coffee, Milk",
+     "stroke": [
+      "#FFFFFFFF"
+     ],
+     "sw": 2,
+     "t": "ELLIPSE"
+    },
+    {
+     "b": [
+      970,
+      788,
+      320,
+      24
+     ],
+     "chars": "Water, Coffee, Milk",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14785",
+     "p": "Callout · Water, Coffee, Milk",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      970,
+      814,
+      320,
+      56
+     ],
+     "chars": "Each shows its amount.\nTap one to change it.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14786",
+     "p": "Callout text · Water, Coffee, Milk",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      882,
+      1072.5,
+      72,
+      1
+     ],
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14787",
+     "p": "Line · Brew",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      871,
+      1068,
+      10,
+      10
+     ],
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14788",
+     "p": "Dot · Brew",
+     "stroke": [
+      "#FFFFFFFF"
+     ],
+     "sw": 2,
+     "t": "ELLIPSE"
+    },
+    {
+     "b": [
+      970,
+      1061,
+      320,
+      24
+     ],
+     "chars": "Brew",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14789",
+     "p": "Callout · Brew",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      970,
+      1087,
+      320,
+      56
+     ],
+     "chars": "One main action, at the\nfoot of every screen.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14790",
+     "p": "Callout text · Brew",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    }
+   ],
+   "name": "How Home works",
+   "section": null,
+   "type": "SECTION",
+   "w": 1410,
+   "x": 0,
+   "y": 2130
+  },
+  {
+   "h": 1770,
+   "id": "2819:14791",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      2045,
+      1770
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2819:14791",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      296,
+      40
+     ],
+     "chars": "The app at a glance",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14792",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      56
+     ],
+     "chars": "One card for each page that follows, in the order you'd meet them. The arrows fo…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14793",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      120,
+      248,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:14794",
+     "p": "Card · First run",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      152,
+      280,
+      201,
+      437
+     ],
+     "id": "2819:14795",
+     "p": "Card · First run / pair-found · Card up",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      152,
+      280,
+      201,
+      297.5
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.75 r0",
+      "INNER_SHADOW #0000000B 0,-1.25 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.25 r0"
+     ],
+     "id": "2819:14796",
+     "p": "Card · First run / pair-found · Card up / Top sheet",
+     "r": [
+      12,
+      12,
+      20,
+      20
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      135.25,
+      323,
+      235,
+      235
+     ],
+     "id": "2819:14797",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Card · First run / pair-found · Card up / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      160,
+      311,
+      20,
+      20
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.83 r0",
+      "DROP_SHADOW #B4B4B4FF -0.67,0 r0 s-0.41",
+      "DROP_SHADOW #B4B4B4FF 0.67,0 r0 s-0.41",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.25",
+      "DROP_SHADOW #00000012 0,0.5 r0.75",
+      "DROP_SHADOW #0000000F 0,3 r7 s-1"
+     ],
+     "id": "2819:14798",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · First run / pair-found · Card up / Top sheet / Key · Back",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      160,
+      597,
+      185,
+      65
+     ],
+     "id": "2819:14799",
+     "p": "Card · First run / pair-found · Card up / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      160,
+      597,
+      148,
+      49
+     ],
+     "chars": "Hold your phone\nnear Ondo",
+     "font": "Inter Medium",
+     "id": "2819:14800",
+     "p": "Card · First run / pair-found · Card up / Words / Sentence",
+     "segs": [
+      {
+       "fill": [
+        {
+         "var": "color/ink/dim-on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "Hold your phone\nnear "
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "Ondo"
+      }
+     ],
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      160,
+      650,
+      185,
+      12
+     ],
+     "chars": "Keep it close until it appears.",
+     "font": "Inter Regular",
+     "id": "2819:14801",
+     "p": "Card · First run / pair-found · Card up / Words / Detail",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      152,
+      679.5,
+      201,
+      26
+     ],
+     "id": "2819:14802",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Card · First run / pair-found · Card up / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "b": [
+      152,
+      280,
+      201,
+      437
+     ],
+     "fill": [
+      "#000000A3"
+     ],
+     "id": "2819:14803",
+     "p": "Card · First run / pair-found · Card up / Scrim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      156,
+      487,
+      193,
+      226
+     ],
+     "id": "2819:14804",
+     "inst": {
+      "key": "52a2976e48793a06e8a4b4d4a0295c4fe4be572f",
+      "main": "Pair card",
+      "props": {
+       "Detail": "Next to this iPhone, and not set up yet.",
+       "Name": "Ondo"
+      }
+     },
+     "p": "Card · First run / pair-found · Card up / Pair card",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/sheet-foot",
+      "topRightRadius": "radius/sheet-foot"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      152,
+      280,
+      201,
+      31
+     ],
+     "id": "2819:14805",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Card · First run / pair-found · Card up / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      152,
+      741,
+      201,
+      116
+     ],
+     "id": "2819:14861",
+     "p": "Card · First run / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      152,
+      741,
+      201,
+      24
+     ],
+     "chars": "First run",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14862",
+     "p": "Card · First run / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      152,
+      769,
+      201,
+      56
+     ],
+     "chars": "Pair the machine, then fill it up.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14863",
+     "p": "Card · First run / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      152,
+      829,
+      201,
+      28
+     ],
+     "chars": "page 03",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14864",
+     "p": "Card · First run / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      505,
+      248,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:14865",
+     "p": "Card · Home & the menu",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      537,
+      280,
+      201,
+      437
+     ],
+     "id": "2819:14866",
+     "p": "Card · Home & the menu / home · Ready",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      537,
+      280,
+      201,
+      313.5
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.75 r0",
+      "INNER_SHADOW #0000000B 0,-1.25 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.25 r0"
+     ],
+     "id": "2819:14867",
+     "p": "Card · Home & the menu / home · Ready / Top sheet",
+     "r": [
+      12,
+      12,
+      20,
+      20
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      525.5,
+      316,
+      224.5,
+      224.5
+     ],
+     "id": "2819:14868",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Card · Home & the menu / home · Ready / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      545,
+      311,
+      20,
+      20
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.83 r0",
+      "DROP_SHADOW #B4B4B4FF -0.67,0 r0 s-0.41",
+      "DROP_SHADOW #B4B4B4FF 0.67,0 r0 s-0.41",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.25",
+      "DROP_SHADOW #00000012 0,0.5 r0.75",
+      "DROP_SHADOW #0000000F 0,3 r7 s-1"
+     ],
+     "id": "2819:14869",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · Home & the menu / home · Ready / Top sheet / Menu button",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "H gap16 pad0,0,0,0",
+     "b": [
+      537,
+      536,
+      201,
+      40
+     ],
+     "id": "2819:14870",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Card · Home & the menu / home · Ready / Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      545,
+      612,
+      176.5,
+      50
+     ],
+     "id": "2819:14871",
+     "p": "Card · Home & the menu / home · Ready / Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      545,
+      612,
+      83,
+      25
+     ],
+     "chars": "Make me",
+     "font": "Inter Medium",
+     "id": "2819:14872",
+     "p": "Card · Home & the menu / home · Ready / Sentence / Make me",
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap5.5 pad0,0,0,0",
+     "b": [
+      545,
+      637,
+      176.5,
+      25
+     ],
+     "id": "2819:14873",
+     "p": "Card · Home & the menu / home · Ready / Sentence / Line · 2 cups of Geisha",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      545,
+      637,
+      149,
+      25
+     ],
+     "chars": "2 cups of Geisha",
+     "font": "Inter Medium",
+     "id": "2819:14874",
+     "p": "Card · Home & the menu / home · Ready / Sentence / Line · 2 cups of Geisha / 2 cups of Geisha",
+     "segs": [
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "2 cups"
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/dim-on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": " of "
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "Geisha"
+      }
+     ],
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      699.5,
+      638.5,
+      22,
+      22
+     ],
+     "fillStyle": "Ondo/Glass/Dark",
+     "fx": [
+      "INNER_SHADOW #5C5C5CFF 0,0.17 r0",
+      "INNER_SHADOW #464646FF 0,0.5 r0",
+      "INNER_SHADOW #5C5C5CFF 0,-0.17 r0",
+      "INNER_SHADOW #464646FF 0,-0.5 r0"
+     ],
+     "id": "2819:14875",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · Home & the menu / home · Ready / Sentence / Line · 2 cups of Geisha / Key · Schedule it",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      537,
+      679.5,
+      201,
+      26
+     ],
+     "id": "2819:14876",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Card · Home & the menu / home · Ready / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      537,
+      280,
+      201,
+      31
+     ],
+     "id": "2819:14877",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Card · Home & the menu / home · Ready / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      537,
+      741,
+      201,
+      116
+     ],
+     "id": "2819:14924",
+     "p": "Card · Home & the menu / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      537,
+      741,
+      201,
+      24
+     ],
+     "chars": "Home & the menu",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14925",
+     "p": "Card · Home & the menu / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      537,
+      769,
+      201,
+      56
+     ],
+     "chars": "Your order in words, under the machine.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14926",
+     "p": "Card · Home & the menu / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      537,
+      829,
+      201,
+      28
+     ],
+     "chars": "page 04",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14927",
+     "p": "Card · Home & the menu / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      890,
+      248,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:14928",
+     "p": "Card · Making a coffee",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      922,
+      280,
+      201,
+      437
+     ],
+     "id": "2819:14929",
+     "p": "Card · Making a coffee / drink · Latte",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      922,
+      280,
+      201,
+      290
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.75 r0",
+      "INNER_SHADOW #0000000B 0,-1.25 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.25 r0"
+     ],
+     "id": "2819:14930",
+     "p": "Card · Making a coffee / drink · Latte / Top sheet",
+     "r": [
+      12,
+      12,
+      20,
+      20
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      922.5,
+      316,
+      200,
+      200
+     ],
+     "id": "2819:14931",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Card · Making a coffee / drink · Latte / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      965.85,
+      346,
+      53.5,
+      65.22
+     ],
+     "id": "2819:14932",
+     "inst": {
+      "key": "30c8fd36765db1f3fb440e65c1007e81a0763d09",
+      "main": "Display/Drum",
+      "props": {
+       "Above 1": "Cappuccino",
+       "Above 2": "Americano",
+       "Below 1": "Drip coffee",
+       "Below 2": "Steamed milk",
+       "Picked": "Latte",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Card · Making a coffee / drink · Latte / Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap16 pad0,0,0,0",
+     "b": [
+      922,
+      512.5,
+      201,
+      40
+     ],
+     "id": "2819:14933",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Card · Making a coffee / drink · Latte / Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      922,
+      570,
+      201,
+      109.5
+     ],
+     "id": "2819:14934",
+     "inst": {
+      "key": "d5c4535bba2f0f35354f6b8e5cdb17640df4faf8",
+      "main": "Wheel/Drink",
+      "props": {
+       "Above 1": "Cappuccino",
+       "Above 2": "Americano",
+       "Below 1": "Drip coffee",
+       "Below 2": "Steamed milk",
+       "Picked": "Latte",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Card · Making a coffee / drink · Latte / Wheel · Drink",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      922,
+      679.5,
+      201,
+      26
+     ],
+     "id": "2819:14935",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Card · Making a coffee / drink · Latte / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      922,
+      280,
+      201,
+      31
+     ],
+     "id": "2819:14936",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Card · Making a coffee / drink · Latte / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      922,
+      741,
+      201,
+      116
+     ],
+     "id": "2819:14980",
+     "p": "Card · Making a coffee / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      922,
+      741,
+      201,
+      24
+     ],
+     "chars": "Making a coffee",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:14981",
+     "p": "Card · Making a coffee / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      922,
+      769,
+      201,
+      56
+     ],
+     "chars": "Tap a word, turn a wheel.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:14982",
+     "p": "Card · Making a coffee / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      922,
+      829,
+      201,
+      28
+     ],
+     "chars": "page 05",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:14983",
+     "p": "Card · Making a coffee / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      1275,
+      248,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:14984",
+     "p": "Card · Brewing",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1307,
+      280,
+      201,
+      437
+     ],
+     "id": "2819:14985",
+     "p": "Card · Brewing / brewing · Drip · Pouring",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1307,
+      280,
+      201,
+      284.5
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.75 r0",
+      "INNER_SHADOW #0000000B 0,-1.25 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.25 r0"
+     ],
+     "id": "2819:14986",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Top sheet",
+     "r": [
+      12,
+      12,
+      20,
+      20
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1230,
+      255,
+      506,
+      506
+     ],
+     "id": "2819:14987",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap0 pad15.60975456237793,14.691241264343262,12.099370002746582,14.691241264343262",
+     "b": [
+      1339.7,
+      330.6,
+      135.4,
+      165.05
+     ],
+     "id": "2819:14988",
+     "inst": {
+      "key": "4aa3a3fe1647efc35161e25fa7eb373eeb208661",
+      "main": "Display/Brewing",
+      "props": {
+       "Coffee": "Geisha",
+       "Drink": "Drip coffee",
+       "Stage": "Pouring",
+       "Time left": "0:52"
+      }
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      1315,
+      311,
+      20,
+      20
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.83 r0",
+      "DROP_SHADOW #B4B4B4FF -0.67,0 r0 s-0.41",
+      "DROP_SHADOW #B4B4B4FF 0.67,0 r0 s-0.41",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.25",
+      "DROP_SHADOW #00000012 0,0.5 r0.75",
+      "DROP_SHADOW #0000000F 0,3 r7 s-1"
+     ],
+     "id": "2819:14989",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Top sheet / Menu button",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap10 pad0,0,0,0",
+     "b": [
+      1315,
+      583,
+      185,
+      78
+     ],
+     "id": "2819:14990",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap2 pad0,0,0,0",
+     "b": [
+      1315,
+      583,
+      185,
+      38
+     ],
+     "id": "2819:14991",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Words",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      1315,
+      583,
+      185,
+      24
+     ],
+     "id": "2819:14992",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Words / Statement",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1315,
+      583,
+      70,
+      24
+     ],
+     "chars": "Pouring",
+     "font": "Inter Medium",
+     "id": "2819:14993",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Words / Statement / Stage",
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1458,
+      583,
+      42,
+      24
+     ],
+     "chars": "0:52",
+     "font": "Inter Medium",
+     "id": "2819:14994",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Words / Statement / Time left",
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1315,
+      609,
+      162,
+      12
+     ],
+     "chars": "500 ml over the grounds, in slow circles",
+     "font": "Inter Medium",
+     "id": "2819:14995",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Words / Detail",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,0,0,0",
+     "b": [
+      1315,
+      631,
+      185,
+      30
+     ],
+     "id": "2819:14996",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap3.6384999752044678 pad0,0,0,0",
+     "b": [
+      1315,
+      631,
+      30.87,
+      29.64
+     ],
+     "id": "2819:14997",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Heating",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.1699999570846558 pad0,0,0,0",
+     "b": [
+      1315,
+      631,
+      30.87,
+      18
+     ],
+     "id": "2819:14998",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Heating / Lines",
+     "t": "FRAME"
+    },
+    {
+     "each": {
+      "b": [
+       [
+        1315,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1317.67,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1320.34,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1323.01,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1325.68,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1328.35,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1331.02,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1333.69,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1336.36,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1339.03,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1341.7,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1344.37,
+        641.44,
+        1.5,
+        7.56
+       ]
+      ],
+      "fill": [
+       [
+        "#FCF5B2FF"
+       ],
+       [
+        "#FCF5B1FF"
+       ],
+       [
+        "#FCF4AEFF"
+       ],
+       [
+        "#FCF3A9FF"
+       ],
+       [
+        "#FCF2A3FF"
+       ],
+       [
+        "#FBF19DFF"
+       ],
+       [
+        "#FBF096FF"
+       ],
+       [
+        "#FBEE8EFF"
+       ],
+       [
+        "#FAED88FF"
+       ],
+       [
+        "#FAEC82FF"
+       ],
+       [
+        "#FAEB7DFF"
+       ],
+       [
+        "#FAEB7BFF"
+       ]
+      ],
+      "id": [
+       "2819:14999",
+       "2819:15000",
+       "2819:15001",
+       "2819:15002",
+       "2819:15003",
+       "2819:15004",
+       "2819:15005",
+       "2819:15006",
+       "2819:15007",
+       "2819:15008",
+       "2819:15009",
+       "2819:15010"
+      ]
+     },
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f"
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Heating / Lines / Line · lit",
+     "r": 0.5,
+     "run": 12,
+     "t": "INSTANCE",
+     "variant": {
+      "State": "Lit"
+     }
+    },
+    {
+     "b": [
+      1315,
+      652.64,
+      25,
+      8
+     ],
+     "chars": "Heating",
+     "font": "Inter Medium",
+     "id": "2819:15011",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Heating / Label",
+     "size": 6.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap3.6384999752044678 pad0,0,0,0",
+     "b": [
+      1349.87,
+      631,
+      34.45,
+      29.64
+     ],
+     "id": "2819:15012",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Grinding",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.034250020980835 pad0,0,0,0",
+     "b": [
+      1349.87,
+      631,
+      34.45,
+      18
+     ],
+     "id": "2819:15013",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Grinding / Lines",
+     "t": "FRAME"
+    },
+    {
+     "each": {
+      "b": [
+       [
+        1349.87,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1352.4,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1354.94,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1357.47,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1360.01,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1362.54,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1365.08,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1367.61,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1370.14,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1372.68,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1375.21,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1377.75,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1380.28,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1382.82,
+        641.44,
+        1.5,
+        7.56
+       ]
+      ],
+      "fill": [
+       [
+        "#FAEC82FF"
+       ],
+       [
+        "#FBEE8AFF"
+       ],
+       [
+        "#FBEF93FF"
+       ],
+       [
+        "#FBF19BFF"
+       ],
+       [
+        "#FBF2A1FF"
+       ],
+       [
+        "#FBF2A3FF"
+       ],
+       [
+        "#FBF3AEFF"
+       ],
+       [
+        "#FBF5C3FF"
+       ],
+       [
+        "#FAF7DAFF"
+       ],
+       [
+        "#FAF9EEFF"
+       ],
+       [
+        "#FAFAF9FF"
+       ],
+       [
+        "#FAF8FAFF"
+       ],
+       [
+        "#F8F1FBFF"
+       ],
+       [
+        "#F6E7FDFF"
+       ]
+      ],
+      "id": [
+       "2819:15014",
+       "2819:15015",
+       "2819:15016",
+       "2819:15017",
+       "2819:15018",
+       "2819:15019",
+       "2819:15020",
+       "2819:15021",
+       "2819:15022",
+       "2819:15023",
+       "2819:15024",
+       "2819:15025",
+       "2819:15026",
+       "2819:15027"
+      ]
+     },
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f"
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Grinding / Lines / Line · lit",
+     "r": 0.5,
+     "run": 14,
+     "t": "INSTANCE",
+     "variant": {
+      "State": "Lit"
+     }
+    },
+    {
+     "b": [
+      1349.87,
+      652.64,
+      27,
+      8
+     ],
+     "chars": "Grinding",
+     "font": "Inter Medium",
+     "id": "2819:15028",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Grinding / Label",
+     "size": 6.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap3.6384999752044678 pad0,0,0,0",
+     "b": [
+      1388.32,
+      631,
+      34.45,
+      29.64
+     ],
+     "id": "2819:15029",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Blooming",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.034250020980835 pad0,0,0,0",
+     "b": [
+      1388.32,
+      631,
+      34.45,
+      18
+     ],
+     "id": "2819:15030",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Blooming / Lines",
+     "t": "FRAME"
+    },
+    {
+     "each": {
+      "b": [
+       [
+        1388.32,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1390.85,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1393.38,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1395.92,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1398.45,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1400.99,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1403.52,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1406.05,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1408.59,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1411.12,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1413.66,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1416.19,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1418.73,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1421.26,
+        641.44,
+        1.5,
+        7.56
+       ]
+      ],
+      "fill": [
+       [
+        "#F1D3FFFF"
+       ],
+       [
+        "#F1D1FFFF"
+       ],
+       [
+        "#F0D0FFFF"
+       ],
+       [
+        "#EFCFFFFF"
+       ],
+       [
+        "#EECCFFFF"
+       ],
+       [
+        "#ECC9FEFF"
+       ],
+       [
+        "#EAC6FEFF"
+       ],
+       [
+        "#E8C3FEFF"
+       ],
+       [
+        "#E7C0FDFF"
+       ],
+       [
+        "#E5BEFDFF"
+       ],
+       [
+        "#E4BCFDFF"
+       ],
+       [
+        "#E3BBFDFF"
+       ],
+       [
+        "#E3BBFDFF"
+       ],
+       [
+        "#E3BAFCFF"
+       ]
+      ],
+      "id": [
+       "2819:15031",
+       "2819:15032",
+       "2819:15033",
+       "2819:15034",
+       "2819:15035",
+       "2819:15036",
+       "2819:15037",
+       "2819:15038",
+       "2819:15039",
+       "2819:15040",
+       "2819:15041",
+       "2819:15042",
+       "2819:15043",
+       "2819:15044"
+      ]
+     },
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f"
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Blooming / Lines / Line · lit",
+     "r": 0.5,
+     "run": 14,
+     "t": "INSTANCE",
+     "variant": {
+      "State": "Lit"
+     }
+    },
+    {
+     "b": [
+      1388.32,
+      652.64,
+      29,
+      8
+     ],
+     "chars": "Blooming",
+     "font": "Inter Medium",
+     "id": "2819:15045",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Blooming / Label",
+     "size": 6.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap3.6384999752044678 pad0,0,0,0",
+     "b": [
+      1426.76,
+      631,
+      34.79,
+      29.64
+     ],
+     "id": "2819:15046",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Pouring",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.0611499547958374 pad0,0,0,0",
+     "b": [
+      1426.76,
+      631,
+      34.79,
+      18
+     ],
+     "id": "2819:15047",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Pouring / Lines",
+     "t": "FRAME"
+    },
+    {
+     "each": {
+      "b": [
+       [
+        1426.76,
+        641.23,
+        1.5,
+        7.77
+       ],
+       [
+        1429.32,
+        640.79,
+        1.5,
+        8.21
+       ],
+       [
+        1431.88,
+        640.1,
+        1.5,
+        8.9
+       ],
+       [
+        1434.44,
+        639.17,
+        1.5,
+        9.82
+       ],
+       [
+        1437.01,
+        638,
+        1.5,
+        11
+       ],
+       [
+        1439.57,
+        636.58,
+        1.5,
+        12.41
+       ],
+       [
+        1442.13,
+        634.92,
+        1.5,
+        14.08
+       ]
+      ],
+      "fill": [
+       [
+        "#E5B8FAFF"
+       ],
+       [
+        "#E7B6F8FF"
+       ],
+       [
+        "#E9B4F5FF"
+       ],
+       [
+        "#EAB2F2FF"
+       ],
+       [
+        "#EDB0EEFF"
+       ],
+       [
+        "#EFADEAFF"
+       ],
+       [
+        "#F1AAE6FF"
+       ]
+      ],
+      "id": [
+       "2819:15048",
+       "2819:15049",
+       "2819:15050",
+       "2819:15051",
+       "2819:15052",
+       "2819:15053",
+       "2819:15054"
+      ]
+     },
+     "inst": {
+      "key": "9fffa8daf95fce5bfb378598e855315ba84e810b",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f"
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Pouring / Lines / Line · lit",
+     "r": 0.5,
+     "run": 7,
+     "t": "INSTANCE",
+     "variant": {
+      "State": "Lit"
+     }
+    },
+    {
+     "each": {
+      "b": [
+       [
+        1444.69,
+        634.92,
+        1.5,
+        14.08
+       ],
+       [
+        1447.25,
+        636.58,
+        1.5,
+        12.41
+       ],
+       [
+        1449.81,
+        638,
+        1.5,
+        11
+       ],
+       [
+        1452.37,
+        639.17,
+        1.5,
+        9.82
+       ],
+       [
+        1454.93,
+        640.1,
+        1.5,
+        8.9
+       ],
+       [
+        1457.49,
+        640.79,
+        1.5,
+        8.21
+       ],
+       [
+        1460.06,
+        641.23,
+        1.5,
+        7.77
+       ]
+      ],
+      "id": [
+       "2819:15055",
+       "2819:15056",
+       "2819:15057",
+       "2819:15058",
+       "2819:15059",
+       "2819:15060",
+       "2819:15061"
+      ]
+     },
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f"
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Pouring / Lines / Line",
+     "r": 0.5,
+     "run": 7,
+     "t": "INSTANCE",
+     "variant": {
+      "State": "Unlit"
+     }
+    },
+    {
+     "b": [
+      1426.76,
+      652.64,
+      24,
+      8
+     ],
+     "chars": "Pouring",
+     "font": "Inter Medium",
+     "id": "2819:15062",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Pouring / Label",
+     "size": 6.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap3.6384999752044678 pad0,0,0,0",
+     "b": [
+      1465.56,
+      631,
+      34.45,
+      29.64
+     ],
+     "id": "2819:15063",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Drawdown",
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap1.034250020980835 pad0,0,0,0",
+     "b": [
+      1465.56,
+      631,
+      34.45,
+      18
+     ],
+     "id": "2819:15064",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Drawdown / Lines",
+     "t": "FRAME"
+    },
+    {
+     "each": {
+      "b": [
+       [
+        1465.56,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1468.09,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1470.62,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1473.16,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1475.69,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1478.23,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1480.76,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1483.3,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1485.83,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1488.36,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1490.9,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1493.43,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1495.97,
+        641.44,
+        1.5,
+        7.56
+       ],
+       [
+        1498.5,
+        641.44,
+        1.5,
+        7.56
+       ]
+      ],
+      "id": [
+       "2819:15065",
+       "2819:15066",
+       "2819:15067",
+       "2819:15068",
+       "2819:15069",
+       "2819:15070",
+       "2819:15071",
+       "2819:15072",
+       "2819:15073",
+       "2819:15074",
+       "2819:15075",
+       "2819:15076",
+       "2819:15077",
+       "2819:15078"
+      ]
+     },
+     "fill": [
+      "#FFFFFF33"
+     ],
+     "inst": {
+      "key": "72053a84673acb713eef606aaa347d41ec78c00f",
+      "main": "Brew ruler/Line",
+      "setKey": "d67b5460fbb860746bb4929dc5c65d92668b417f"
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Drawdown / Lines / Line",
+     "r": 0.5,
+     "run": 14,
+     "t": "INSTANCE",
+     "variant": {
+      "State": "Unlit"
+     }
+    },
+    {
+     "b": [
+      1465.56,
+      652.64,
+      34,
+      8
+     ],
+     "chars": "Drawdown",
+     "font": "Inter Medium",
+     "id": "2819:15079",
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Stage · Drawdown / Label",
+     "size": 6.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1443.41,
+      631,
+      1.5,
+      18
+     ],
+     "id": "2819:15080",
+     "inst": {
+      "key": "ce2db4576295972b8ba18c965f9e6ee80498b61b",
+      "main": "Brew ruler/Pin"
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Brew status / Ruler / Pin",
+     "r": 0.75,
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      1307,
+      679.5,
+      201,
+      26
+     ],
+     "id": "2819:15081",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      1307,
+      280,
+      201,
+      31
+     ],
+     "id": "2819:15082",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Card · Brewing / brewing · Drip · Pouring / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      1307,
+      741,
+      201,
+      116
+     ],
+     "id": "2819:15118",
+     "p": "Card · Brewing / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1307,
+      741,
+      201,
+      24
+     ],
+     "chars": "Brewing",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15119",
+     "p": "Card · Brewing / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1307,
+      769,
+      201,
+      56
+     ],
+     "chars": "Watch it happen, stage by stage.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:15120",
+     "p": "Card · Brewing / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1307,
+      829,
+      201,
+      28
+     ],
+     "chars": "page 06",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:15121",
+     "p": "Card · Brewing / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      1660,
+      248,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:15122",
+     "p": "Card · Taste check",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1692,
+      280,
+      201,
+      437
+     ],
+     "id": "2819:15123",
+     "p": "Card · Taste check / rate · At rest",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      1700,
+      339,
+      185,
+      16
+     ],
+     "id": "2819:15124",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "How was it?"
+      }
+     },
+     "p": "Card · Taste check / rate · At rest / Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1700,
+      357,
+      88,
+      12
+     ],
+     "chars": "Your 2 cups of Geisha",
+     "font": "Inter Regular",
+     "id": "2819:15125",
+     "p": "Card · Taste check / rate · At rest / Detail",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1776,
+      350.5,
+      96,
+      319.5
+     ],
+     "id": "2819:15126",
+     "inst": {
+      "key": "74efae42ef3f30a06fe463cb8776573ee6981814",
+      "main": "Rating arc",
+      "setKey": "072a7edad3701f8d953850f261faa506a315ab79",
+      "variant": {
+       "State": "At rest"
+      }
+     },
+     "p": "Card · Taste check / rate · At rest / Rating arc",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      1692,
+      679.5,
+      201,
+      26
+     ],
+     "id": "2819:15127",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Card · Taste check / rate · At rest / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      1692,
+      280,
+      201,
+      31
+     ],
+     "id": "2819:15128",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Card · Taste check / rate · At rest / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      1692,
+      741,
+      201,
+      116
+     ],
+     "id": "2819:15189",
+     "p": "Card · Taste check / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1692,
+      741,
+      201,
+      24
+     ],
+     "chars": "Taste check",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15190",
+     "p": "Card · Taste check / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1692,
+      769,
+      201,
+      56
+     ],
+     "chars": "Say how it tasted. The next cup follows.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:15191",
+     "p": "Card · Taste check / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1692,
+      829,
+      201,
+      28
+     ],
+     "chars": "page 07",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:15192",
+     "p": "Card · Taste check / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      120,
+      1009,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:15193",
+     "p": "Card · Schedule",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      152,
+      1041,
+      201,
+      437
+     ],
+     "id": "2819:15194",
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      152,
+      1041,
+      201,
+      297.5
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.75 r0",
+      "INNER_SHADOW #0000000B 0,-1.25 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.25 r0"
+     ],
+     "id": "2819:15195",
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Top sheet",
+     "r": [
+      12,
+      12,
+      20,
+      20
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      75,
+      1016,
+      506,
+      506
+     ],
+     "id": "2819:15196",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      184.7,
+      1091.6,
+      135.4,
+      165.05
+     ],
+     "id": "2819:15197",
+     "inst": {
+      "key": "64a0cd78e5f7158c2a594a0769950f84b90de27c",
+      "main": "Schedule/Display · Scheduled",
+      "props": {
+       "Coffee": "Geisha",
+       "Drink": "Drip coffee",
+       "Starts": "Starts in 2 h 20 min",
+       "Time": "6:00pm"
+      }
+     },
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Top sheet / Display",
+     "r": 1,
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      160,
+      1072,
+      20,
+      20
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.83 r0",
+      "DROP_SHADOW #B4B4B4FF -0.67,0 r0 s-0.41",
+      "DROP_SHADOW #B4B4B4FF 0.67,0 r0 s-0.41",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.25",
+      "DROP_SHADOW #00000012 0,0.5 r0.75",
+      "DROP_SHADOW #0000000F 0,3 r7 s-1"
+     ],
+     "id": "2819:15198",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Top sheet / Menu button",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      160,
+      1357,
+      185,
+      49
+     ],
+     "chars": "2 cups of Geisha\nat 6:00pm",
+     "font": "Inter Medium",
+     "id": "2819:15199",
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Sentence",
+     "segs": [
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "2 cups"
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/dim-on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": " of "
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "Geisha\nat 6:00pm"
+      }
+     ],
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      160,
+      1410,
+      185,
+      12
+     ],
+     "chars": "Today, in 2 h 20 min",
+     "font": "Inter Medium",
+     "id": "2819:15200",
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Detail",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      152,
+      1440.5,
+      201,
+      26
+     ],
+     "id": "2819:15202",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      152,
+      1041,
+      201,
+      31
+     ],
+     "id": "2819:15203",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Card · Schedule / scheduled · 2 cups of Geisha / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      152,
+      1502,
+      201,
+      116
+     ],
+     "id": "2819:15229",
+     "p": "Card · Schedule / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      152,
+      1502,
+      201,
+      24
+     ],
+     "chars": "Schedule",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15230",
+     "p": "Card · Schedule / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      152,
+      1530,
+      201,
+      56
+     ],
+     "chars": "Brew it later, or brew it again.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:15231",
+     "p": "Card · Schedule / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      152,
+      1590,
+      201,
+      28
+     ],
+     "chars": "page 08",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:15232",
+     "p": "Card · Schedule / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      505,
+      1009,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:15233",
+     "p": "Card · Coffees",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      537,
+      1041,
+      201,
+      437
+     ],
+     "id": "2819:15234",
+     "p": "Card · Coffees / coffee-info · Geisha",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      545,
+      1072,
+      20,
+      20
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.83 r0",
+      "DROP_SHADOW #B4B4B4FF -0.67,0 r0 s-0.41",
+      "DROP_SHADOW #B4B4B4FF 0.67,0 r0 s-0.41",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.25",
+      "DROP_SHADOW #00000012 0,0.5 r0.75",
+      "DROP_SHADOW #0000000F 0,3 r7 s-1"
+     ],
+     "id": "2819:15235",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · Coffees / coffee-info · Geisha / Back",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      545,
+      1100,
+      185,
+      16
+     ],
+     "id": "2819:15236",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Geisha"
+      }
+     },
+     "p": "Card · Coffees / coffee-info · Geisha / Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      545,
+      1116,
+      138,
+      12
+     ],
+     "chars": "Kite Hill Coffee · Boquete, Panama",
+     "font": "Inter Regular",
+     "id": "2819:15237",
+     "p": "Card · Coffees / coffee-info · Geisha / Roaster and origin",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      537,
+      1159.25,
+      201,
+      142
+     ],
+     "id": "2819:15238",
+     "inst": {
+      "key": "0c8f09cb8f9885b8d19b91f2a6bfaa4fdf3346b9",
+      "main": "Coffee mark hero/Geisha"
+     },
+     "p": "Card · Coffees / coffee-info · Geisha / Drawing",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap2 pad0,0,0,0",
+     "b": [
+      545,
+      1307.25,
+      185,
+      34
+     ],
+     "id": "2819:15239",
+     "inst": {
+      "key": "bdef3c1039662f7d0ae6627fbaa8d58eec835a35",
+      "main": "Coffee key",
+      "setKey": "d876f469b525dbdaaeb2b529dce4b08fb0ee05f2",
+      "variant": {
+       "Coffee": "Geisha"
+      }
+     },
+     "p": "Card · Coffees / coffee-info · Geisha / Key",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap6 pad0,0,0,0",
+     "b": [
+      545,
+      1372.5,
+      185,
+      54
+     ],
+     "id": "2819:15240",
+     "p": "Card · Coffees / coffee-info · Geisha / Words",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      545,
+      1372.5,
+      185,
+      24
+     ],
+     "id": "2819:15241",
+     "p": "Card · Coffees / coffee-info · Geisha / Words / From",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      545,
+      1372.5,
+      78,
+      12
+     ],
+     "chars": "Washed, light roast",
+     "font": "Inter Regular",
+     "id": "2819:15242",
+     "p": "Card · Coffees / coffee-info · Geisha / Words / From / Process and roast",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      545,
+      1384.5,
+      135,
+      12
+     ],
+     "chars": "Brews at 94° · 45 s · Medium-fine",
+     "font": "Inter Regular",
+     "id": "2819:15243",
+     "p": "Card · Coffees / coffee-info · Geisha / Words / From / Settings line",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      545,
+      1402.5,
+      185,
+      24
+     ],
+     "chars": "Fragrant, bright and sweet; mild and light‑bodied.",
+     "font": "Inter Regular",
+     "id": "2819:15244",
+     "p": "Card · Coffees / coffee-info · Geisha / Words / Taste",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      537,
+      1440.5,
+      201,
+      26
+     ],
+     "id": "2819:15245",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Card · Coffees / coffee-info · Geisha / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      537,
+      1041,
+      201,
+      31
+     ],
+     "id": "2819:15246",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Card · Coffees / coffee-info · Geisha / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      537,
+      1502,
+      201,
+      116
+     ],
+     "id": "2819:15305",
+     "p": "Card · Coffees / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      537,
+      1502,
+      201,
+      24
+     ],
+     "chars": "Coffees",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15306",
+     "p": "Card · Coffees / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      537,
+      1530,
+      201,
+      56
+     ],
+     "chars": "Each coffee drawn as one picture.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:15307",
+     "p": "Card · Coffees / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      537,
+      1590,
+      201,
+      28
+     ],
+     "chars": "page 09",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:15308",
+     "p": "Card · Coffees / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      890,
+      1009,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:15309",
+     "p": "Card · A new bag",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      922,
+      1041,
+      201,
+      437
+     ],
+     "id": "2819:15310",
+     "p": "Card · A new bag / scan-found · Kiambu AA",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      929.03,
+      1069,
+      186.93,
+      406.41
+     ],
+     "id": "2819:15311",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees",
+     "r": 13.949999809265137,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      936.47,
+      1097.83,
+      18.6,
+      18.6
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,0.93 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.77 r0",
+      "DROP_SHADOW #B4B4B4FF -0.62,0 r0 s-0.39",
+      "DROP_SHADOW #B4B4B4FF 0.62,0 r0 s-0.39",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.23",
+      "DROP_SHADOW #00000012 0,0.47 r0.7",
+      "DROP_SHADOW #0000000F 0,2.79 r6.51 s-0.93"
+     ],
+     "id": "2819:15312",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Back",
+     "r": 18.600000381469727,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      936.47,
+      1123.87,
+      172.05,
+      15
+     ],
+     "id": "2819:15313",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Your coffees"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      936.47,
+      1330.33,
+      42,
+      12
+     ],
+     "chars": "Had before",
+     "font": "Inter Regular",
+     "id": "2819:15314",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Had before",
+     "size": 7.90500020980835,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap3.7200000286102295 pad0,7.440000057220459,0,7.440000057220459",
+     "b": [
+      929.03,
+      1440.54,
+      186.93,
+      24.18
+     ],
+     "id": "2819:15315",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "V gap0 pad3.7200000286102295,5.579999923706055,5.579999923706055,5.579999923706055",
+     "b": [
+      936.47,
+      1148.05,
+      82.31,
+      79.98
+     ],
+     "id": "2819:15316",
+     "inst": {
+      "key": "254e7c98c46221fbcdc433960d2fce0299ef8255",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Picked"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Card · Geisha",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad3.7200000286102295,5.579999923706055,5.579999923706055,5.579999923706055",
+     "b": [
+      1026.22,
+      1148.05,
+      82.31,
+      79.98
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2819:15317",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Hambela Natural",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Card · Hambela Natural",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad3.7200000286102295,5.579999923706055,5.579999923706055,5.579999923706055",
+     "b": [
+      936.47,
+      1235.47,
+      82.31,
+      79.98
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2819:15318",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Pink Bourbon",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Card · Pink Bourbon",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad3.7200000286102295,5.579999923706055,5.579999923706055,5.579999923706055",
+     "b": [
+      936.47,
+      1347.07,
+      82.31,
+      79.98
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2819:15319",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Kiambu AA",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Card · Kiambu AA",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad3.7200000286102295,5.579999923706055,5.579999923706055,5.579999923706055",
+     "b": [
+      1026.22,
+      1347.07,
+      82.31,
+      79.98
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2819:15320",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Nyamasheke",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Card · Nyamasheke",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "b": [
+      929.03,
+      1069,
+      186.93,
+      406.41
+     ],
+     "fill": [
+      "#00000073"
+     ],
+     "id": "2819:15321",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Behind · Your coffees / Dim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      922,
+      1075,
+      201,
+      403
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.25 r0",
+      "DROP_SHADOW #00000080 0,-0.5 r1"
+     ],
+     "id": "2819:15322",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Camera sheet",
+     "r": [
+      20,
+      20,
+      0,
+      0
+     ],
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      922,
+      1075,
+      201,
+      253.5
+     ],
+     "fill": [
+      "#141414FF"
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.25 r0"
+     ],
+     "id": "2819:15323",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Camera sheet / Feed",
+     "r": 20,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      886.6,
+      1125.12,
+      255.5,
+      180.5
+     ],
+     "id": "2819:15324",
+     "inst": {
+      "key": "09041c4f176de516d428b748b0494e0c61611534",
+      "main": "Coffee mark hero/Kiambu AA"
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Camera sheet / Feed / Contour",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1013.5,
+      1078,
+      18,
+      2.5
+     ],
+     "fill": [
+      "#FFFFFF3D"
+     ],
+     "id": "2819:15325",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Camera sheet / Grabber",
+     "r": 1.5,
+     "t": "RECTANGLE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      930,
+      1082,
+      20,
+      20
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.83 r0",
+      "DROP_SHADOW #B4B4B4FF -0.67,0 r0 s-0.41",
+      "DROP_SHADOW #B4B4B4FF 0.67,0 r0 s-0.41",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.25",
+      "DROP_SHADOW #00000012 0,0.5 r0.75",
+      "DROP_SHADOW #0000000F 0,3 r7 s-1"
+     ],
+     "id": "2819:15326",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Camera sheet / Back to the camera",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      930,
+      1347,
+      185,
+      75
+     ],
+     "id": "2819:15327",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Found",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      930,
+      1347,
+      100,
+      24
+     ],
+     "chars": "Kiambu AA",
+     "font": "Inter Medium",
+     "id": "2819:15328",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Found / Name",
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap0 pad3,0,0,0",
+     "b": [
+      930,
+      1371,
+      142,
+      51
+     ],
+     "id": "2819:15329",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Found / What it read",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      930,
+      1374,
+      142,
+      12
+     ],
+     "chars": "Northline Roasters · Kiambu, Kenya",
+     "font": "Inter Regular",
+     "id": "2819:15330",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Found / What it read / Roaster and origin",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      930,
+      1386,
+      78,
+      12
+     ],
+     "chars": "Washed, light roast",
+     "font": "Inter Regular",
+     "id": "2819:15331",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Found / What it read / Process and roast",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      930,
+      1398,
+      124,
+      12
+     ],
+     "chars": "Set to 94° · 45 s · Medium-fine",
+     "font": "Inter Regular",
+     "id": "2819:15332",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Found / What it read / Recipe",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      930,
+      1410,
+      127,
+      12
+     ],
+     "chars": "Hotter and finer for a light roast",
+     "font": "Inter Regular",
+     "id": "2819:15333",
+     "p": "Card · A new bag / scan-found · Kiambu AA / Found / What it read / Why",
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      922,
+      1440.5,
+      201,
+      26
+     ],
+     "id": "2819:15334",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      922,
+      1041,
+      201,
+      31
+     ],
+     "id": "2819:15335",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Card · A new bag / scan-found · Kiambu AA / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      922,
+      1502,
+      201,
+      116
+     ],
+     "id": "2819:15438",
+     "p": "Card · A new bag / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      922,
+      1502,
+      201,
+      24
+     ],
+     "chars": "A new bag",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15439",
+     "p": "Card · A new bag / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      922,
+      1530,
+      201,
+      56
+     ],
+     "chars": "Scan the label to add a coffee.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:15440",
+     "p": "Card · A new bag / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      922,
+      1590,
+      201,
+      28
+     ],
+     "chars": "page 10",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:15441",
+     "p": "Card · A new bag / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      1275,
+      1009,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:15442",
+     "p": "Card · Settings & care",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1307,
+      1041,
+      201,
+      437
+     ],
+     "id": "2819:15443",
+     "p": "Card · Settings & care / care · All it needs",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1307,
+      1041,
+      201,
+      310.5
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-0.75 r0",
+      "INNER_SHADOW #0000000B 0,-1.25 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.25 r0"
+     ],
+     "id": "2819:15444",
+     "p": "Card · Settings & care / care · All it needs / Top sheet",
+     "r": [
+      12,
+      12,
+      20,
+      20
+     ],
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      1315,
+      1072,
+      20,
+      20
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-0.83 r0",
+      "DROP_SHADOW #B4B4B4FF -0.67,0 r0 s-0.41",
+      "DROP_SHADOW #B4B4B4FF 0.67,0 r0 s-0.41",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.25",
+      "DROP_SHADOW #00000012 0,0.5 r0.75",
+      "DROP_SHADOW #0000000F 0,3 r7 s-1"
+     ],
+     "id": "2819:15445",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Card · Settings & care / care · All it needs / Top sheet / Back",
+     "r": 20,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      1291,
+      1072.5,
+      233.5,
+      233.5
+     ],
+     "id": "2819:15446",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Card · Settings & care / care · All it needs / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap16 pad0,0,0,0",
+     "b": [
+      1307,
+      1294,
+      201,
+      40
+     ],
+     "id": "2819:15447",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Card · Settings & care / care · All it needs / Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap10 pad0,0,0,0",
+     "b": [
+      1315,
+      1370,
+      185,
+      52
+     ],
+     "id": "2819:15448",
+     "p": "Card · Settings & care / care · All it needs / Block",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      1315,
+      1370,
+      185,
+      52
+     ],
+     "id": "2819:15449",
+     "p": "Card · Settings & care / care · All it needs / Block / Lead",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1315,
+      1370,
+      185,
+      24
+     ],
+     "chars": "Ondo has all it needs",
+     "font": "Inter Medium",
+     "id": "2819:15450",
+     "p": "Card · Settings & care / care · All it needs / Block / Lead / Statement",
+     "segs": [
+      {
+       "fill": [
+        {
+         "var": "color/ink/dim-on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "Ondo has "
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Medium",
+       "size": 20,
+       "t": "all it needs"
+      }
+     ],
+     "size": 20,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1315,
+      1398,
+      161,
+      24
+     ],
+     "chars": "Water for 6 cups, beans for 14. The next\ndescale is in 12 brews.",
+     "font": "Inter Regular",
+     "id": "2819:15451",
+     "p": "Card · Settings & care / care · All it needs / Block / Lead / Detail",
+     "segs": [
+      {
+       "fill": [
+        {
+         "var": "color/ink/detail-on-black"
+        }
+       ],
+       "font": "Inter Regular",
+       "size": 8.5,
+       "t": "Water for "
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Regular",
+       "size": 8.5,
+       "t": "6 cups"
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/detail-on-black"
+        }
+       ],
+       "font": "Inter Regular",
+       "size": 8.5,
+       "t": ", beans for "
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Regular",
+       "size": 8.5,
+       "t": "14"
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/detail-on-black"
+        }
+       ],
+       "font": "Inter Regular",
+       "size": 8.5,
+       "t": ". The next\ndescale is in"
+      },
+      {
+       "fill": [
+        {
+         "var": "color/ink/on-black"
+        }
+       ],
+       "font": "Inter Regular",
+       "size": 8.5,
+       "t": "12 brews"
+      }
+     ],
+     "size": 8.5,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap4 pad0,8,0,8",
+     "b": [
+      1307,
+      1440.5,
+      201,
+      26
+     ],
+     "id": "2819:15452",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Card · Settings & care / care · All it needs / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad1,8,0,8",
+     "b": [
+      1307,
+      1041,
+      201,
+      31
+     ],
+     "id": "2819:15453",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Card · Settings & care / care · All it needs / Status bar",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      1307,
+      1502,
+      201,
+      116
+     ],
+     "id": "2819:15498",
+     "p": "Card · Settings & care / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1307,
+      1502,
+      201,
+      24
+     ],
+     "chars": "Settings & care",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15499",
+     "p": "Card · Settings & care / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1307,
+      1530,
+      201,
+      56
+     ],
+     "chars": "Water, beans, descaling, settings.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:15500",
+     "p": "Card · Settings & care / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1307,
+      1590,
+      201,
+      28
+     ],
+     "chars": "page 11",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:15501",
+     "p": "Card · Settings & care / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap24 pad32,32,32,32",
+     "b": [
+      1660,
+      1009,
+      265,
+      641
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2819:15502",
+     "p": "Card · Lock screen",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1692,
+      1041,
+      201,
+      437
+     ],
+     "id": "2819:15503",
+     "p": "Card · Lock screen / lock-brewing · Pouring",
+     "r": 12,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1692,
+      1041,
+      201,
+      437
+     ],
+     "id": "2819:15504",
+     "inst": {
+      "key": "5f2f0055833161202fdc38f5dd6b5377be4375e1",
+      "main": "Lock/Lock screen",
+      "props": {
+       "Date": "Thursday, December 17",
+       "Time": "3:40"
+      }
+     },
+     "p": "Card · Lock screen / lock-brewing · Pouring / Lock screen",
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ground/menu"
+      ]
+     }
+    },
+    {
+     "al": "V gap8 pad9,10,10,10",
+     "b": [
+      1700,
+      1352,
+      185,
+      66
+     ],
+     "id": "2819:15505",
+     "inst": {
+      "key": "c4caccde42e498868f4e816538033760263e4a48",
+      "main": "Lock/Live Activity",
+      "props": {
+       "Order": "2 cups of Geisha",
+       "Unit": "pm"
+      },
+      "setKey": "a2926b6b485a7e4f225ce9ba166c4d58f230d342",
+      "variant": {
+       "State": "Brewing"
+      }
+     },
+     "p": "Card · Lock screen / lock-brewing · Pouring / Live Activity",
+     "r": 12,
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      1692,
+      1502,
+      201,
+      116
+     ],
+     "id": "2819:15608",
+     "p": "Card · Lock screen / Words",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1692,
+      1502,
+      201,
+      24
+     ],
+     "chars": "Lock screen",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15609",
+     "p": "Card · Lock screen / Words / Name",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1692,
+      1530,
+      201,
+      56
+     ],
+     "chars": "The brew, live on your lock screen.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2819:15610",
+     "p": "Card · Lock screen / Words / Line",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1692,
+      1590,
+      201,
+      28
+     ],
+     "chars": "page 12",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2819:15611",
+     "p": "Card · Lock screen / Words / Page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      786,
+      498.5,
+      88,
+      0
+     ],
+     "id": "2819:15612",
+     "p": "Arrow · everyday coffee",
+     "stroke": [
+      "#9A9A9AFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1171,
+      498.5,
+      88,
+      0
+     ],
+     "id": "2819:15613",
+     "p": "Arrow · everyday coffee",
+     "stroke": [
+      "#9A9A9AFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1556,
+      498.5,
+      88,
+      0
+     ],
+     "id": "2819:15614",
+     "p": "Arrow · everyday coffee",
+     "stroke": [
+      "#9A9A9AFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    }
+   ],
+   "name": "The app at a glance",
+   "section": null,
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 4637
+  },
+  {
+   "h": 954,
+   "id": "2819:15615",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      2045,
+      954
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2819:15615",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      308,
+      40
+     ],
+     "chars": "What I was going for",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2819:15616",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      698,
+      548,
+      36
+     ],
+     "chars": "Ask for coffee in a sentence.",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2843:2966",
+     "p": "Statement · Ask for coffee in a sentence.",
+     "size": 28,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      748,
+      698,
+      548,
+      36
+     ],
+     "chars": "Say how it tasted, not the numbers.",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2843:2967",
+     "p": "Statement · Say how it tasted, not the numbers.",
+     "size": 28,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      120,
+      334,
+      548,
+      36
+     ],
+     "chars": "One key action, one visual.",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2843:2968",
+     "p": "Statement · One key action, one visual.",
+     "size": 28,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      120,
+      750,
+      548,
+      84
+     ],
+     "chars": "I wanted ordering to read like saying it out loud, with every part of the order …",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2969",
+     "p": "Line · Ask for coffee in a sentence.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      748,
+      750,
+      548,
+      56
+     ],
+     "chars": "I wanted you to talk in taste, like a touch sour, and leave the temperature and …",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2970",
+     "p": "Line · Say how it tasted, not the numbers.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      386,
+      548,
+      84
+     ],
+     "chars": "Each screen has one main button and one main visual, like the machine or a coffe…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2971",
+     "p": "Line · One key action, one visual.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      748,
+      334,
+      548,
+      36
+     ],
+     "chars": "The app and the machine work as one.",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2843:2972",
+     "p": "Statement · The app and the machine work as one.",
+     "size": 28,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      1376,
+      698,
+      548,
+      36
+     ],
+     "chars": "One picture for each coffee.",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2843:2973",
+     "p": "Statement · One picture for each coffee.",
+     "size": 28,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      1376,
+      334,
+      548,
+      36
+     ],
+     "chars": "Colour means coffee.",
+     "fill": [
+      "#111111FF"
+     ],
+     "font": "Inter Medium",
+     "id": "2843:2974",
+     "p": "Statement · Colour means coffee.",
+     "size": 28,
+     "t": "TEXT"
+    },
+    {
+     "b": [
+      748,
+      386,
+      548,
+      56
+     ],
+     "chars": "I kept the machine at the top of the main screens, and what you change in the ap…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2975",
+     "p": "Line · The app and the machine work as one.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1376,
+      750,
+      548,
+      56
+     ],
+     "chars": "I built a visualization system for each coffee: its shape is its taste, its colo…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2976",
+     "p": "Line · One picture for each coffee.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1376,
+      386,
+      548,
+      56
+     ],
+     "chars": "I kept the app black, white and one pale grey, apart from warnings, so any colou…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2977",
+     "p": "Line · Colour means coffee.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      184,
+      960,
+      102
+     ],
+     "chars": "Complementing the machine. I didn't want a dashboard, with every control, mode a…",
+     "font": "mixed",
+     "id": "2849:2958",
+     "p": "Lead · Complementing the machine",
+     "segs": [
+      {
+       "fill": [
+        "#111111FF"
+       ],
+       "font": "Inter Medium",
+       "size": 22,
+       "t": "Complementing the machin"
+      },
+      {
+       "fill": [
+        "#4A4A4AFF"
+       ],
+       "font": "Inter Regular",
+       "size": 22,
+       "style": "Handoff/Intro",
+       "t": " I didn't want a dashboa"
+      }
+     ],
+     "size": 22,
+     "t": "TEXT",
+     "textStyle": "mixed"
+    },
+    {
+     "b": [
+      120,
+      582,
+      960,
+      68
+     ],
+     "chars": "Complementing the person. Ondo is for someone who cares deeply about specialty c…",
+     "font": "mixed",
+     "id": "2849:2959",
+     "p": "Lead · Complementing the person",
+     "segs": [
+      {
+       "fill": [
+        "#111111FF"
+       ],
+       "font": "Inter Medium",
+       "size": 22,
+       "t": "Complementing the person"
+      },
+      {
+       "fill": [
+        "#4A4A4AFF"
+       ],
+       "font": "Inter Regular",
+       "size": 22,
+       "t": " Ondo is for someone who"
+      }
+     ],
+     "size": 22,
+     "t": "TEXT"
+    }
+   ],
+   "name": "What I was going for",
+   "section": null,
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 1016
+  },
+  {
+   "h": 504,
+   "id": "2843:2956",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      2045,
+      504
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2843:2956",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      172,
+      40
+     ],
+     "chars": "The project",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2957",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      208,
+      391,
+      24
+     ],
+     "chars": "The problem",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2958",
+     "p": "Heading · The problem",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      120,
+      244,
+      391,
+      140
+     ],
+     "chars": "Every bag of specialty coffee needs its own recipe to taste like itself, and fin…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2959",
+     "p": "Text · The problem",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      591,
+      208,
+      391,
+      24
+     ],
+     "chars": "Who it's for",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2960",
+     "p": "Heading · Who it's for",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      591,
+      244,
+      391,
+      112
+     ],
+     "chars": "Someone who buys from small roasters and brews at home, mostly before work. They…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2961",
+     "p": "Text · Who it's for",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1062,
+      208,
+      391,
+      24
+     ],
+     "chars": "The machine",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2962",
+     "p": "Heading · The machine",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1062,
+      244,
+      391,
+      112
+     ],
+     "chars": "Ondo holds three coffees, grinds each one to order, and sets the water, grind an…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2963",
+     "p": "Text · The machine",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1533,
+      208,
+      391,
+      24
+     ],
+     "chars": "The app",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2964",
+     "p": "Heading · The app",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1533,
+      244,
+      391,
+      140
+     ],
+     "chars": "I designed the app to do what the machine can't: order from anywhere in one sent…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2965",
+     "p": "Text · The app",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    }
+   ],
+   "name": "The project",
+   "section": null,
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 352
+  },
+  {
+   "h": 924,
+   "id": "2843:2978",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      2045,
+      924
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2843:2978",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      256,
+      40
+     ],
+     "chars": "Finding your way",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2979",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      28
+     ],
+     "chars": "How the file is laid out, and how to read each page.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2980",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      248,
+      91,
+      24
+     ],
+     "chars": "The pages",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2981",
+     "p": "Heading · The pages",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      120,
+      294,
+      24,
+      24
+     ],
+     "chars": "00",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2982",
+     "p": "Page · 00",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      260,
+      292,
+      620,
+      28
+     ],
+     "chars": "Cover",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2983",
+     "p": "Page text · 00",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      334,
+      21,
+      24
+     ],
+     "chars": "01",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2984",
+     "p": "Page · 01",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      260,
+      332,
+      620,
+      28
+     ],
+     "chars": "Start here, this page",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2985",
+     "p": "Page text · 01",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      374,
+      23,
+      24
+     ],
+     "chars": "02",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2986",
+     "p": "Page · 02",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      260,
+      372,
+      620,
+      28
+     ],
+     "chars": "Design system: colour, type and the main parts",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2987",
+     "p": "Page text · 02",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      414,
+      52,
+      24
+     ],
+     "chars": "03–12",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2988",
+     "p": "Page · 03–12",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      260,
+      412,
+      620,
+      28
+     ],
+     "chars": "One flow on each page, in the order you'd meet them, shown below",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2989",
+     "p": "Page text · 03–12",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      454,
+      111,
+      24
+     ],
+     "chars": "Components",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2990",
+     "p": "Page · Components",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      260,
+      452,
+      620,
+      28
+     ],
+     "chars": "Every part the screens are built from, at the end",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2991",
+     "p": "Page text · Components",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      528,
+      126,
+      24
+     ],
+     "chars": "Short on time?",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2992",
+     "p": "Heading · Short on time",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      120,
+      564,
+      760,
+      56
+     ],
+     "chars": "Follow one coffee through 04 Home & the menu, 05 Making a coffee, 06 Brewing and…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2993",
+     "p": "Text · Short on time",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1000,
+      248,
+      133,
+      24
+     ],
+     "chars": "Reading a page",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:2994",
+     "p": "Heading · Reading a page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1000,
+      284,
+      925,
+      56
+     ],
+     "chars": "Each flow page opens with a short intro. Below it, each white section is one par…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2995",
+     "p": "Text · Reading a page",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1000,
+      392,
+      240,
+      0
+     ],
+     "id": "2843:2996",
+     "p": "Sample · Tap arrow",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "al": "H gap0 pad6,12,6,12",
+     "b": [
+      1095.5,
+      376,
+      49,
+      32
+     ],
+     "fill": [
+      "#0D99FFFF"
+     ],
+     "id": "2843:2997",
+     "inst": {
+      "key": "2009fdcfe879c81a39e23469ae124419ef768d24",
+      "main": "Arrow label",
+      "props": {
+       "Label": "Tap"
+      }
+     },
+     "p": "Sample · Arrow label",
+     "r": 999,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1340,
+      378,
+      585,
+      56
+     ],
+     "chars": "A tap or a swipe. The label says which, and the arrow ends at the screen it open…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:2999",
+     "p": "Legend · Tap",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1000,
+      476,
+      240,
+      0
+     ],
+     "id": "2843:3000",
+     "p": "Sample · By itself",
+     "stroke": [
+      "#9A9A9AFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1340,
+      462,
+      585,
+      28
+     ],
+     "chars": "It moves on by itself, like a brew going from one stage to the next.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:3001",
+     "p": "Legend · By itself",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1000,
+      536,
+      64,
+      0
+     ],
+     "id": "2843:3002",
+     "p": "Sample · Exit arrow",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1080,
+      524,
+      154,
+      24
+     ],
+     "chars": "Coffees · page 09",
+     "fill": [
+      "#0D99FFFF"
+     ],
+     "id": "2843:3003",
+     "p": "Sample · Exit",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1340,
+      522,
+      585,
+      28
+     ],
+     "chars": "It continues on another page.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:3004",
+     "p": "Legend · Exit",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap0 pad18,20,18,20",
+     "b": [
+      1000,
+      580,
+      300,
+      84
+     ],
+     "fill": [
+      "#FFF1B8FF"
+     ],
+     "fx": [
+      "DROP_SHADOW #0000000F 0,1 r2",
+      "DROP_SHADOW #0000000F 0,6 r16"
+     ],
+     "id": "2843:3005",
+     "inst": {
+      "key": "e3dba26bf52017b8fad5b918fe1bbd097c59ad8b",
+      "main": "Note",
+      "props": {
+       "Text": "I didn't want a button that's off with no reason."
+      }
+     },
+     "p": "Sample · Note",
+     "r": 4,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      1340,
+      582,
+      585,
+      28
+     ],
+     "chars": "Yellow notes are my thinking behind a screen.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:3007",
+     "p": "Legend · Note",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1000,
+      712,
+      142,
+      24
+     ],
+     "chars": "Clicking through",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2843:3008",
+     "p": "Heading · Clicking through",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1000,
+      748,
+      925,
+      56
+     ],
+     "chars": "The screens are linked, so every flow page is also a prototype. Open it in Prese…",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2843:3009",
+     "p": "Text · Clicking through",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    }
+   ],
+   "name": "Finding your way",
+   "section": null,
+   "type": "SECTION",
+   "w": 2045,
+   "x": 0,
+   "y": 3553
+  },
+  {
+   "h": 1848,
+   "id": "2852:2958",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      2120,
+      1848
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2852:2958",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      197,
+      40
+     ],
+     "chars": "The app map",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2959",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      28
+     ],
+     "chars": "How the pages connect. Everything starts at Home and comes back to it.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2960",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      120,
+      440,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2961",
+     "p": "Map · First run",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      144,
+      464,
+      232,
+      24
+     ],
+     "chars": "First run",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2962",
+     "p": "Map · First run / First run",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      144,
+      494,
+      232,
+      56
+     ],
+     "chars": "Pair the machine, then fill it up.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2963",
+     "p": "Map · First run / Pair the machine, then fill it up.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      144,
+      556,
+      232,
+      28
+     ],
+     "chars": "page 03",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2964",
+     "p": "Map · First run / page 03",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      520,
+      440,
+      280,
+      168
+     ],
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2965",
+     "p": "Map · Home",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      544,
+      464,
+      232,
+      24
+     ],
+     "chars": "Home",
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2852:2966",
+     "p": "Map · Home / Home",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      544,
+      494,
+      232,
+      56
+     ],
+     "chars": "Your order in words, under the machine.",
+     "fill": [
+      "#B5B5B5FF"
+     ],
+     "id": "2852:2967",
+     "p": "Map · Home / Your order in words, under the machine.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      544,
+      556,
+      232,
+      28
+     ],
+     "chars": "page 04",
+     "fill": [
+      "#8A8A8AFF"
+     ],
+     "id": "2852:2968",
+     "p": "Map · Home / page 04",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      920,
+      440,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2969",
+     "p": "Map · Making a coffee",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      944,
+      464,
+      232,
+      24
+     ],
+     "chars": "Making a coffee",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2970",
+     "p": "Map · Making a coffee / Making a coffee",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      944,
+      494,
+      232,
+      28
+     ],
+     "chars": "Tap a word, turn a wheel.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2971",
+     "p": "Map · Making a coffee / Tap a word, turn a wheel.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      944,
+      528,
+      232,
+      28
+     ],
+     "chars": "page 05",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2972",
+     "p": "Map · Making a coffee / page 05",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      1320,
+      440,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2973",
+     "p": "Map · Brewing",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1344,
+      464,
+      232,
+      24
+     ],
+     "chars": "Brewing",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2974",
+     "p": "Map · Brewing / Brewing",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1344,
+      494,
+      232,
+      56
+     ],
+     "chars": "Watch it happen, stage by stage.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2975",
+     "p": "Map · Brewing / Watch it happen, stage by stage.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1344,
+      556,
+      232,
+      28
+     ],
+     "chars": "page 06",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2976",
+     "p": "Map · Brewing / page 06",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      1720,
+      440,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2977",
+     "p": "Map · Taste check",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1744,
+      464,
+      232,
+      24
+     ],
+     "chars": "Taste check",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2978",
+     "p": "Map · Taste check / Taste check",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1744,
+      494,
+      232,
+      56
+     ],
+     "chars": "Say how it tasted. The next cup follows.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2979",
+     "p": "Map · Taste check / Say how it tasted. The next cup follows.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1744,
+      556,
+      232,
+      28
+     ],
+     "chars": "page 07",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2980",
+     "p": "Map · Taste check / page 07",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      920,
+      768,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2981",
+     "p": "Map · Schedule",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      944,
+      792,
+      232,
+      24
+     ],
+     "chars": "Schedule",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2982",
+     "p": "Map · Schedule / Schedule",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      944,
+      822,
+      232,
+      56
+     ],
+     "chars": "Brew it later, or brew it again.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2983",
+     "p": "Map · Schedule / Brew it later, or brew it again.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      944,
+      884,
+      232,
+      28
+     ],
+     "chars": "page 08",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2984",
+     "p": "Map · Schedule / page 08",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      1720,
+      768,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2985",
+     "p": "Map · Lock screen",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1744,
+      792,
+      232,
+      24
+     ],
+     "chars": "Lock screen",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2986",
+     "p": "Map · Lock screen / Lock screen",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1744,
+      822,
+      232,
+      56
+     ],
+     "chars": "The brew, live on your lock screen.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2987",
+     "p": "Map · Lock screen / The brew, live on your lock screen.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1744,
+      884,
+      232,
+      28
+     ],
+     "chars": "page 12",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2988",
+     "p": "Map · Lock screen / page 12",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      520,
+      1096,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2989",
+     "p": "Map · The menu",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      544,
+      1120,
+      232,
+      24
+     ],
+     "chars": "The menu",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2990",
+     "p": "Map · The menu / The menu",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      544,
+      1150,
+      232,
+      56
+     ],
+     "chars": "Every page, one tap from Home.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2991",
+     "p": "Map · The menu / Every page, one tap from Home.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      544,
+      1212,
+      232,
+      28
+     ],
+     "chars": "page 04",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2992",
+     "p": "Map · The menu / page 04",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      920,
+      1096,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2993",
+     "p": "Map · Coffees",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      944,
+      1120,
+      232,
+      24
+     ],
+     "chars": "Coffees",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2994",
+     "p": "Map · Coffees / Coffees",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      944,
+      1150,
+      232,
+      56
+     ],
+     "chars": "Each coffee drawn as one picture.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2995",
+     "p": "Map · Coffees / Each coffee drawn as one picture.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      944,
+      1212,
+      232,
+      28
+     ],
+     "chars": "page 09",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:2996",
+     "p": "Map · Coffees / page 09",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      1320,
+      1096,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:2997",
+     "p": "Map · A new bag",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1344,
+      1120,
+      232,
+      24
+     ],
+     "chars": "A new bag",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:2998",
+     "p": "Map · A new bag / A new bag",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1344,
+      1150,
+      232,
+      56
+     ],
+     "chars": "Scan the label to add a coffee.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:2999",
+     "p": "Map · A new bag / Scan the label to add a coffee.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1344,
+      1212,
+      232,
+      28
+     ],
+     "chars": "page 10",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:3000",
+     "p": "Map · A new bag / page 10",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      920,
+      1328,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:3001",
+     "p": "Map · Your brews",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      944,
+      1352,
+      232,
+      24
+     ],
+     "chars": "Your brews",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:3002",
+     "p": "Map · Your brews / Your brews",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      944,
+      1382,
+      232,
+      56
+     ],
+     "chars": "Routines and recent brews.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:3003",
+     "p": "Map · Your brews / Routines and recent brews.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      944,
+      1444,
+      232,
+      28
+     ],
+     "chars": "page 08",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:3004",
+     "p": "Map · Your brews / page 08",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "al": "V gap6 pad24,24,24,24",
+     "b": [
+      920,
+      1560,
+      280,
+      168
+     ],
+     "fill": [
+      "#F2F2F2FF"
+     ],
+     "id": "2852:3005",
+     "p": "Map · Settings & care",
+     "r": 16,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      944,
+      1584,
+      232,
+      24
+     ],
+     "chars": "Settings & care",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2852:3006",
+     "p": "Map · Settings & care / Settings & care",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      944,
+      1614,
+      232,
+      56
+     ],
+     "chars": "Water, beans, descaling, settings.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:3007",
+     "p": "Map · Settings & care / Water, beans, descaling, settings.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      944,
+      1676,
+      232,
+      28
+     ],
+     "chars": "page 11",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:3008",
+     "p": "Map · Settings & care / page 11",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      408,
+      524,
+      104,
+      0
+     ],
+     "id": "2852:3009",
+     "p": "Arrow · First run → Home",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      808,
+      524,
+      104,
+      0
+     ],
+     "id": "2852:3010",
+     "p": "Arrow · Home → Making a coffee",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1208,
+      524,
+      104,
+      0
+     ],
+     "id": "2852:3011",
+     "p": "Arrow · Making a coffee → Brewing",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1608,
+      524,
+      104,
+      0
+     ],
+     "id": "2852:3012",
+     "p": "Arrow · Brewing → Taste check",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      660,
+      360,
+      1200,
+      72
+     ],
+     "id": "2852:3013",
+     "p": "Arrow · Taste check → Home",
+     "r": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1122.5,
+      322,
+      275,
+      28
+     ],
+     "chars": "Next time, the cup comes closer",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2852:3014",
+     "p": "Caption · loop",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      720,
+      616,
+      192,
+      236
+     ],
+     "id": "2852:3015",
+     "p": "Arrow · Home → Schedule",
+     "r": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1208,
+      616,
+      182,
+      236
+     ],
+     "id": "2852:3016",
+     "p": "Arrow · Schedule → Brewing (by itself)",
+     "r": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "stroke": [
+      "#9A9A9AFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1216,
+      862,
+      122,
+      28
+     ],
+     "chars": "starts by itself",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:3017",
+     "p": "Caption · by itself",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1530,
+      616,
+      182,
+      236
+     ],
+     "id": "2852:3018",
+     "p": "Arrow · Brewing → Lock screen (by itself)",
+     "r": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "stroke": [
+      "#9A9A9AFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1546,
+      862,
+      133,
+      28
+     ],
+     "chars": "outside the app",
+     "fill": [
+      "#9A9A9AFF"
+     ],
+     "id": "2852:3019",
+     "p": "Caption · outside the app",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      600,
+      616,
+      0,
+      472
+     ],
+     "id": "2852:3020",
+     "p": "Arrow · Home → The menu",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      808,
+      1180,
+      104,
+      0
+     ],
+     "id": "2852:3021",
+     "p": "Arrow · The menu → Coffees",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      1208,
+      1180,
+      104,
+      0
+     ],
+     "id": "2852:3022",
+     "p": "Arrow · Coffees → A new bag",
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      808,
+      1180,
+      104,
+      232
+     ],
+     "id": "2852:3023",
+     "p": "Arrow · The menu → Your brews",
+     "r": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    },
+    {
+     "b": [
+      808,
+      1180,
+      104,
+      464
+     ],
+     "id": "2852:3024",
+     "p": "Arrow · The menu → Settings & care",
+     "r": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "stroke": [
+      "#0D99FFFF"
+     ],
+     "sw": 2,
+     "t": "VECTOR"
+    }
+   ],
+   "name": "The app map",
+   "section": null,
+   "type": "SECTION",
+   "w": 2120,
+   "x": 2205,
+   "y": 4637
+  }
+ ],
+ "nonOndoBindings": []
+}

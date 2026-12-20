@@ -1,0 +1,50 @@
+# words--info-kiambu  "Kiambu AA, the brightest"  section: A coffee  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=coffee-page].page_3 {look=key} @0,0 402x874  bg:rgb(0, 0, 0) | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=black} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(479 chars, in json)
+      h1[part=page-title].title_349 @16,118 370x32  pos:absolute
+        TEXT "Kiambu AA" @16,118 131.4x31  font:500 26px/32px Inter color:rgb(255, 255, 255) ls:-0.13px
+      p.sub_10 @16,150 370x24  pos:absolute
+        TEXT "Northline Roasters" @16,152 146.4x20 + "·" @162.4,152 14.1x20 + "Kiambu" @176.5,152 60x20 + "," @236.5,152 9.4x20 + "Kenya" @245.9,152 48.8x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+      div.column_23 @0,174 402x597  pos:absolute | flex:column gap normal jc normal ai normal
+        div[part=coffee-mark].drawing_32 @0,248.5 402x364
+          svg aria="Kiambu AA: Acidity bright, Aroma fragrant, Sweetness sweet, Body full, Bitterness mild" @0,248.5 402x284  SVG(11523 chars, in json)
+          div[part=coffee-key].key_37 @16,544.5 370x68  grid:12px 103.922px 234.078px gap 4px 10px
+            div.keyRow_47 @-5342,-292 0x0
+              i.swatch_53 @16,548.5 12x12  bg:rgb(250, 235, 122) | radius:2px
+              span.family_50 @38,544.5 103.9x20  pad:0px 14px 0px 0px
+                TEXT "Citrus" @38,544.5 41.8x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+              span.notes_64 @151.9,544.5 234.1x20  overflow:hidden
+                TEXT "Grapefruit" @151.9,544.5 71.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+            div.keyRow_47 @-5342,-292 0x0
+              i.swatch_53 @16,572.5 12x12  bg:rgb(127, 228, 205) | radius:2px
+              span.family_50 @38,568.5 103.9x20  pad:0px 14px 0px 0px
+                TEXT "Tea & herbal" @38,568.5 88.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+              span.notes_64 @151.9,568.5 234.1x20  overflow:hidden
+                TEXT "Black tea" @151.9,568.5 64.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+            div.keyRow_47 @-5342,-292 0x0
+              i.swatch_53 @16,596.5 12x12  bg:rgb(157, 162, 255) | radius:2px
+              span.family_50 @38,592.5 103.9x20  pad:0px 14px 0px 0px
+                TEXT "Berry & wine" @38,592.5 89.9x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+              span.notes_64 @151.9,592.5 234.1x20  overflow:hidden
+                TEXT "Blackcurrant" @151.9,592.5 89.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+        div.words_72 @0,687 402x84  flex:column gap normal jc normal ai normal | pad:0px 16px 0px 16px
+          p.from_78 @16,687 370x24
+            TEXT "Washed" @16,689 64x20 + "," @80,689 9.4x20 + "light" @89.4,689 33.8x20 + "roast" @123.2,689 44.7x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+          p.from_78 @16,711 370x24
+            TEXT "Brews at" @16,713 73.4x20 + "94° · 45 s · Medium-fine" @89.4,713 192.8x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+          p.taste_79 @16,747 370x24
+            TEXT "Bright and fragrant; mild." @16,749 196.7x20  font:400 17px/24px Inter color:rgb(255, 255, 255)
+      div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+        button[part=key].key_277 aria="Tune the taste of Kiambu AA" {ground=black} @16,799 148x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+          TEXT "Tune the taste" @36,815 108x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+        button[part=primary].primary_178 {ground=black action=brew this} @172,799 214x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+          span @243.9,817 70.2x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+            TEXT "Brew this" @243.9,815 70.2x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=light} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(255, 255, 255)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(255, 255, 255) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

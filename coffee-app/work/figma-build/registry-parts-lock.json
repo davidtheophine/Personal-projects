@@ -1,0 +1,58 @@
+{
+ "_status": "done",
+ "_page": "↳ Ondo · 12 Lock screen (2779:2148), section Parts · lock (2792:5422)",
+ "_note": "Lock-screen parts. The coffee marks here are the dump's SVGs per moment (Contour with ringsAt(progress)); if DS-B's coffee mark lands with ring counts, it can be swapped into the Live Activity's nested Mark.",
+ "Lock/Live Activity": {
+  "id": "2792:9064",
+  "type": "COMPONENT_SET",
+  "variants": { "State": ["Brewing", "Scheduled", "Ready"] },
+  "props": { "Order": "TEXT", "Unit": "TEXT (Scheduled, Ready)" },
+  "size": "370x132 (Scheduled 370x90; a two-line order 370x144)",
+  "use": "button[part=live-activity] @x,y 370xh: i = set.children.find(c => c.name === 'State=Brewing').createInstance(); phone.appendChild(i); i.x = 16; i.y = <stack y>. Stage and Time are per-variant texts: override i.findOne(n => n.name === 'Stage').characters and the TEXT named 'Time'. Swap the nested 'Mark' (Lock/Coffee mark · …) and 'Ruler' (Lock/Stage ruler · …) with swapComponent. Order breaks are explicit ('2 lattes with\\nGayo Wet-Hulled')."
+ },
+ "Lock/Dynamic Island": {
+  "id": "2792:10750",
+  "type": "COMPONENT_SET",
+  "variants": { "View": ["Compact", "Minimal", "Expanded", "Compact · Word"] },
+  "props": {},
+  "size": "Compact 250x37, Minimal 37x37, Expanded 370x132, Compact · Word 250x37",
+  "use": "div.diCompact / diMin / diExpanded: pick the View; override the 'Time' (and 'Stage' in Compact · Word) texts; swap the nested Mark / Ruler if the moment differs."
+ },
+ "Lock/Notification": {
+  "id": "2792:10751",
+  "type": "COMPONENT",
+  "props": { "Head": "TEXT", "Time": "TEXT", "Body": "TEXT" },
+  "size": "370x88 (hugs: a two-line head makes it 108)",
+  "use": "button[part=notification] @16,666: n = createInstance(); props(n, { Head: '2 cups of Geisha ready to pour' })."
+ },
+ "Lock/Lock screen": {
+  "id": "2792:10761",
+  "type": "COMPONENT",
+  "props": { "Time": "TEXT", "Date": "TEXT" },
+  "size": "402x874",
+  "use": "div[part=lock-screen] @0,0: l = createInstance(); phone.appendChild(l); props(l, { Time: '3:43' }). Holds the island, date, clock, corner keys, home indicator and a Status bar (Ink=Light, its Time at opacity 0). Put the Live Activity or Notification instance over it in the phone."
+ },
+ "Lock/App icon": { "id": "2792:5517", "type": "COMPONENT", "props": {}, "size": "38x38", "use": "Inside Lock/Notification." },
+ "Lock/Ring · Minimal": { "id": "2792:5504", "type": "COMPONENT", "props": {}, "size": "37x37", "use": "Inside Dynamic Island View=Minimal." },
+ "Lock/icon/flashlight": { "id": "2792:5508", "type": "COMPONENT", "props": {}, "size": "22x22", "use": "Lock screen corner key." },
+ "Lock/icon/camera": { "id": "2792:5512", "type": "COMPONENT", "props": {}, "size": "22x22", "use": "Lock screen corner key." },
+ "Lock/Coffee mark · …": {
+  "ids": {
+   "Geisha · Outline": "2792:5445", "Geisha · 2 rings": "2792:5450", "Geisha · 4 rings": "2792:5457", "Geisha · 5 rings": "2792:5433",
+   "Geisha · 6 rings": "2792:5491", "Geisha · 7 rings": "2792:5467", "Geisha · 12 rings": "2792:5482",
+   "Gayo Wet-Hulled · 5 rings": "2792:5441", "Geisha · 6 rings · 24": "2792:5500"
+  },
+  "type": "COMPONENT",
+  "size": "52x52 (the · 24 one 24x24)",
+  "use": "The Live Activity's / island's nested 'Mark': swapComponent(markComponent)."
+ },
+ "Lock/Stage ruler · …": {
+  "ids": {
+   "Drip · Grinding": "2792:6379", "Drip · Blooming": "2792:6446", "Drip · Pouring, 1:16 left": "2792:6245", "Drip · Pouring, 0:50 left": "2792:6513",
+   "Drip · Ready": "2792:6580", "Latte · Extracting": "2792:6312", "Drip · Island 322": "2792:6646"
+  },
+  "type": "COMPONENT",
+  "size": "330x26 (Island 322x26)",
+  "use": "The Live Activity's / island's nested 'Ruler': swapComponent(rulerComponent). Ticks grouped 'Stage · <name>', the white 'Now' tick on top."
+ }
+}

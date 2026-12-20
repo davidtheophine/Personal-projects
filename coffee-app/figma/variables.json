@@ -1,0 +1,1757 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "collections": [
+  {
+   "defaultModeId": "2779:0",
+   "id": "VariableCollectionId:2779:2150",
+   "key": "173196f376eee03d615908fc35faf2a185500a2e",
+   "modes": [
+    {
+     "modeId": "2779:0",
+     "name": "App"
+    }
+   ],
+   "name": "Ondo",
+   "variables": [
+    {
+     "codeSyntax": {},
+     "description": "The phone's ground. Every screen is black under the pale sheet.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2151",
+     "key": "409914d882a32156ed6460f7e4f80e9ac4627223",
+     "name": "color/ground/black",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#000000FF",
+       "rgba": {
+        "a": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The side menu's lifted dark grey: separation by colour, never by shrinking Home.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2152",
+     "key": "fb0751a864eda76a008c789425618c7d65c4afae",
+     "name": "color/ground/menu",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#161616FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.0863,
+        "g": 0.0863,
+        "r": 0.0863
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The pale top sheet that holds the machine and the three circles.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2153",
+     "key": "d8a201e28c7e917aeb4cd764a2279c8ea4fd1333",
+     "name": "color/sheet/ground",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#F2F2F2FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "A pressed-in well on the sheet (segmented track, ruler).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2154",
+     "key": "df3dbb7cf55fa09ac8b17c4dba75781eb0538fa3",
+     "name": "color/sheet/well",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#DFDFDFFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.8745,
+        "g": 0.8745,
+        "r": 0.8745
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "A chip on the sheet.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2155",
+     "key": "9b75be7a688855a2126b4236bc9d789390c58f52",
+     "name": "color/sheet/chip",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#E5E5E5FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.898,
+        "g": 0.898,
+        "r": 0.898
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "A dark key on black.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2156",
+     "key": "e0f77b7edb3a5928f6a31864a97cc7837876022c",
+     "name": "color/key/ground",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#242424FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.1412,
+        "g": 0.1412,
+        "r": 0.1412
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "A coffee card on black: flat white at 14 %, no glass (glass is for buttons).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2157",
+     "key": "257e0007542f881bd19db782efc3a35d14c3297b",
+     "name": "color/card/ground",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFF24",
+       "rgba": {
+        "a": 0.14,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Words you can change, and primary text, on black.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2158",
+     "key": "1944045c86c8180132a2afd63fae1ec89be5f002",
+     "name": "color/ink/on-black",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR",
+      "EFFECT_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFFFF",
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The sentence's fixed words and quiet detail on black (white at 38 %).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2159",
+     "key": "a2c5f84f350e621ec8ead038960ac467b37786f7",
+     "name": "color/ink/dim-on-black",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR",
+      "EFFECT_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFF61",
+       "rgba": {
+        "a": 0.38,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Detail text on black: white 56 %, as every round-5 detail line draws it (settings, coffees, menu, taste, words).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2160",
+     "key": "bb32233bff84ff4f85822a5d12498fda2c11eec8",
+     "name": "color/ink/detail-on-black",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR",
+      "EFFECT_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFF8F",
+       "rgba": {
+        "a": 0.56,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Text on the pale sheet.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2161",
+     "key": "826fb20170eebcfb380191a038c65e73ef174383",
+     "name": "color/ink/on-sheet",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR",
+      "EFFECT_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#000000FF",
+       "rgba": {
+        "a": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Units and names on the sheet's circles (black at 50 %).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2162",
+     "key": "ef52530620d0e82587d81cd1e986f0cdae5f9f68",
+     "name": "color/ink/dim-on-sheet",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR",
+      "EFFECT_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#00000080",
+       "rgba": {
+        "a": 0.5,
+        "b": 0,
+        "g": 0,
+        "r": 0
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Soft warning yellow, oklch(0.87 0.10 89). Only on black, never on the pale sheet. David rejected iOS #FFD60A as too saturated.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2163",
+     "key": "32913d32a3c54c6849bd5e6171d86585ef1f574d",
+     "name": "color/warn",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR",
+      "EFFECT_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#EFD186FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.5255,
+        "g": 0.8196,
+        "r": 0.9373
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Destructive (Forget this machine), soft on black: oklch(0.72 0.15 25).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2164",
+     "key": "b1285fa449b9c511ee2de480d6c93ebf7281096e",
+     "name": "color/danger",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR",
+      "EFFECT_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#F47B74FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.4549,
+        "g": 0.4824,
+        "r": 0.9569
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Hairlines and dividers on black.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2165",
+     "key": "63d690e7c80d672c17ff2073cf7c5447c44903e7",
+     "name": "color/hairline/on-black",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFF1F",
+       "rgba": {
+        "a": 0.12,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Side margin on every screen.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2166",
+     "key": "90fe78bff02e728f5721f82b4fb314abe3b836fb",
+     "name": "space/margin",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "valuesByMode": {
+      "App": 16
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2167",
+     "key": "0ffbf2ccf84ee59a1538a705d0b56c2e82668bac",
+     "name": "space/gap-xs",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "valuesByMode": {
+      "App": 4
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2168",
+     "key": "261aead3c0d8169522056b6eb7df8b50e6291d7a",
+     "name": "space/gap-s",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "valuesByMode": {
+      "App": 8
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2169",
+     "key": "00d0e4eae2d35373e58df47bf52d71a9aeaf7b64",
+     "name": "space/gap-m",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "valuesByMode": {
+      "App": 16
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2170",
+     "key": "8729a74ea0fefd8ed97ea364a92f0f3bc147f8f7",
+     "name": "space/gap-l",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "valuesByMode": {
+      "App": 24
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2171",
+     "key": "fbe15ef76f8572fbe269a4664fdffa05848b8dc2",
+     "name": "space/gap-xl",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "valuesByMode": {
+      "App": 32
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The gap above and below the sentence block: sheet → sentence → bar.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2172",
+     "key": "df1376921267b23f4ecb264ed27b751241f5872c",
+     "name": "space/sheet-gap",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "valuesByMode": {
+      "App": 37
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Status bar height; the top row of buttons sits right under it (y 62).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2173",
+     "key": "df69315063bc4c9a5e097c8b5ca7b106ae226230",
+     "name": "layout/status-bar",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT"
+     ],
+     "valuesByMode": {
+      "App": 62
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "A page title's top (pages with no sheet).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2174",
+     "key": "af9231699584ad38177731224a70f3ca381040ad",
+     "name": "layout/title-top",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT"
+     ],
+     "valuesByMode": {
+      "App": 118
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The bar's top: one main action, full width.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2175",
+     "key": "ad7f3db3be565b37e57304e017a818df994b7a8c",
+     "name": "layout/bar-top",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT"
+     ],
+     "valuesByMode": {
+      "App": 799
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2176",
+     "key": "aaa4c9ad5ec3ddf6b664f6646e74a03a6b1abe2e",
+     "name": "layout/screen-w",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT"
+     ],
+     "valuesByMode": {
+      "App": 402
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2177",
+     "key": "940af10efa9343788fcb190214e4f74536557db6",
+     "name": "layout/screen-h",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT"
+     ],
+     "valuesByMode": {
+      "App": 874
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Every screen's corners.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2178",
+     "key": "7a3ae9b5bee6c45d2f46c260432b29e3dfa118bc",
+     "name": "radius/screen",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "valuesByMode": {
+      "App": 24
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The top sheet's bottom corners.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2179",
+     "key": "8251b961d6a6246ffb0ea19dbc3bcba4eeeb4636",
+     "name": "radius/sheet-foot",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "valuesByMode": {
+      "App": 40
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Buttons and bars: fully round.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2180",
+     "key": "b092ba0d1b99b33834bb54f45efe3e949210b641",
+     "name": "radius/pill",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "valuesByMode": {
+      "App": 56
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2181",
+     "key": "1faa9df20891ea47602241cd9c62b4035b8fb12c",
+     "name": "radius/card",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "valuesByMode": {
+      "App": 16
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The machine's own display.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2779:2182",
+     "key": "8dc484dbd21109685bd8a9e576fd1654b2ffc355",
+     "name": "radius/display",
+     "resolvedType": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "valuesByMode": {
+      "App": 2
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Citrus (lemon), the family colour on light grounds. Hue 101 on the tasting wheel (OKLCH). Ramp: pale > colour > deep.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4471",
+     "key": "cc4226daaa755f85ebf57b74f5b01556df6dee06",
+     "name": "color/family/citrus",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#F9E44DFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.302,
+        "g": 0.8941,
+        "r": 0.9765
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Citrus on black: its lighter step so it keeps 3:1 against #000. Same as the light colour (alias).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4472",
+     "key": "aa2ed022ea2e04f431d988f0148a3a8b3c373f01",
+     "name": "color/family-on-black/citrus",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "alias": "color/family/citrus"
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Citrus, pale end of its ramp (same on both grounds). Rims of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4473",
+     "key": "ba46697b46c28fd1e119be3ecdd0a8b0c9ea9872",
+     "name": "color/family-pale/citrus",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FDF8C1FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.7569,
+        "g": 0.9725,
+        "r": 0.9922
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Citrus, deep end of its ramp on light grounds. Cores of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4474",
+     "key": "c2196ac05a98ce0ef9e98bdce9073634d4314f49",
+     "name": "color/family-deep/citrus",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#F1C623FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.1373,
+        "g": 0.7765,
+        "r": 0.9451
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Citrus, deep end on black. Same as the light deep (alias).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4475",
+     "key": "c55cd63c3ca9a7ff8fad54ee05feeeac8d538789",
+     "name": "color/family-deep-on-black/citrus",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "alias": "color/family-deep/citrus"
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Tea & herbal (aqua), the family colour on light grounds. Hue 180 on the tasting wheel (OKLCH). Ramp: pale > colour > deep.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4476",
+     "key": "83bba9add419505b8aedb2b5ddf55d711fcafe61",
+     "name": "color/family/herbal",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#4AD8C1FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.7569,
+        "g": 0.8471,
+        "r": 0.2902
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Tea & herbal on black: its lighter step so it keeps 3:1 against #000. Same as the light colour (alias).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4477",
+     "key": "059f9fab1d76455f945f3fa97b5caeae0969f252",
+     "name": "color/family-on-black/herbal",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "alias": "color/family/herbal"
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Tea & herbal, pale end of its ramp (same on both grounds). Rims of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4478",
+     "key": "55f4fe6a12d5a349ed92d2e723013a27159e8ebf",
+     "name": "color/family-pale/herbal",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#D1FDEEFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.9333,
+        "g": 0.9922,
+        "r": 0.8196
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Tea & herbal, deep end of its ramp on light grounds. Cores of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4479",
+     "key": "9c7266d3df04605637766b54d5b76ae2037f1506",
+     "name": "color/family-deep/herbal",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#00818CFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.549,
+        "g": 0.5059,
+        "r": 0
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Tea & herbal, deep end on black. Same as the light deep (alias).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4480",
+     "key": "497c73890819a065e8ab810e31459c1686116d3d",
+     "name": "color/family-deep-on-black/herbal",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "alias": "color/family-deep/herbal"
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Roast & spice (navy, denim on black), the family colour on light grounds. Hue 266 on the tasting wheel (OKLCH). Ramp: pale > colour > deep.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4481",
+     "key": "680cf828a6acbc2b739da03d97ed033d392febcf",
+     "name": "color/family/roast",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#112359FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.349,
+        "g": 0.1373,
+        "r": 0.0667
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Roast & spice on black: its lighter step so it keeps 3:1 against #000.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4482",
+     "key": "fa29fe95ef1e15db40b17e9fa605e6b532a874a8",
+     "name": "color/family-on-black/roast",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#2F72B1FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.6941,
+        "g": 0.4471,
+        "r": 0.1843
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Roast & spice, pale end of its ramp (same on both grounds). Rims of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4483",
+     "key": "5e389f2a792ead0d1701a6074b7c026c55d3adc9",
+     "name": "color/family-pale/roast",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#DDE9F9FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.9765,
+        "g": 0.9137,
+        "r": 0.8667
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Roast & spice, deep end of its ramp on light grounds. Cores of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4484",
+     "key": "5e4554ab7b67ee80d72ea708e973a4d3dc07bc91",
+     "name": "color/family-deep/roast",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#10163AFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.2275,
+        "g": 0.0863,
+        "r": 0.0627
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Roast & spice, deep end on black.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4485",
+     "key": "f6582b05990e270295e53ce572a0ab64f873c8d4",
+     "name": "color/family-deep-on-black/roast",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#4158A1FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.6314,
+        "g": 0.3451,
+        "r": 0.2549
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Berry & wine (indigo), the family colour on light grounds. Hue 281 on the tasting wheel (OKLCH). Ramp: pale > colour > deep.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4486",
+     "key": "18a66d2f3d68c96857b117fd8d5224dc578644e7",
+     "name": "color/family/berry",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#5E52DAFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.8549,
+        "g": 0.3216,
+        "r": 0.3686
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Berry & wine on black: its lighter step so it keeps 3:1 against #000.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4487",
+     "key": "2d2b78a5f7d9f0cc27d7958966342322d58709af",
+     "name": "color/family-on-black/berry",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#817FFFFF",
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.498,
+        "r": 0.5059
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Berry & wine, pale end of its ramp (same on both grounds). Rims of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4488",
+     "key": "66f0a2b6dddf2e3b313d80009610a674301c3f5f",
+     "name": "color/family-pale/berry",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#E2E6FFFF",
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.902,
+        "r": 0.8863
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Berry & wine, deep end of its ramp on light grounds. Cores of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4489",
+     "key": "4068505f0de64ce7eb5940e7a59b4af77c7d0317",
+     "name": "color/family-deep/berry",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#412189FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.5373,
+        "g": 0.1294,
+        "r": 0.2549
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Berry & wine, deep end on black.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4490",
+     "key": "5f1640dc27c4e73dd630be8d1676ea9db271f926",
+     "name": "color/family-deep-on-black/berry",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#7151D3FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.8275,
+        "g": 0.3176,
+        "r": 0.4431
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Floral (lilac), the family colour on light grounds. Hue 309 on the tasting wheel (OKLCH). Ramp: pale > colour > deep.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4491",
+     "key": "b50239d37d939281659f771017b3db44ce045d6f",
+     "name": "color/family/floral",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#CB9EF1FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.9451,
+        "g": 0.6196,
+        "r": 0.7961
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Floral on black: its lighter step so it keeps 3:1 against #000.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4492",
+     "key": "aec4451caf15b33449499e9a547f01284136b8c3",
+     "name": "color/family-on-black/floral",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#D5A7FBFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.9843,
+        "g": 0.6549,
+        "r": 0.8353
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Floral, pale end of its ramp (same on both grounds). Rims of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4493",
+     "key": "bd6ea974344acfe84ce9130328c16cc5e6b0af13",
+     "name": "color/family-pale/floral",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#F9E7FFFF",
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.9059,
+        "r": 0.9765
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Floral, deep end of its ramp on light grounds. Cores of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4494",
+     "key": "c28f92ce990dc629599469506f586734f4c4bcb2",
+     "name": "color/family-deep/floral",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#7A4ABAFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.7294,
+        "g": 0.2902,
+        "r": 0.4784
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Floral, deep end on black. Same as the light deep (alias).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4495",
+     "key": "6c009811bc9675cff922240d0c39ffdfa87d9513",
+     "name": "color/family-deep-on-black/floral",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "alias": "color/family-deep/floral"
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Caramel & cocoa (wine), the family colour on light grounds. Hue 343 on the tasting wheel (OKLCH). Ramp: pale > colour > deep.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4496",
+     "key": "c693e001ee515da8c8a6a2ded2282d2320c61e07",
+     "name": "color/family/cocoa",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#932070FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.1255,
+        "r": 0.5765
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Caramel & cocoa on black: its lighter step so it keeps 3:1 against #000.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4497",
+     "key": "01de1683723304d7e2f6a486cf323a976f6ab5da",
+     "name": "color/family-on-black/cocoa",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#AF3679FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.2118,
+        "r": 0.6863
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Caramel & cocoa, pale end of its ramp (same on both grounds). Rims of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4498",
+     "key": "fabb1dde03dadc1b23fac8b06bd34d14ea26b971",
+     "name": "color/family-pale/cocoa",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFDDEBFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.9216,
+        "g": 0.8667,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Caramel & cocoa, deep end of its ramp on light grounds. Cores of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4499",
+     "key": "ad94205a281cca75cd36d8954c869662b6b01883",
+     "name": "color/family-deep/cocoa",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#681053FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.3255,
+        "g": 0.0627,
+        "r": 0.4078
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Caramel & cocoa, deep end on black.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4500",
+     "key": "7796dff63213d6e07b676ffd6b0fd9c77314350d",
+     "name": "color/family-deep-on-black/cocoa",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#97317CFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.1922,
+        "r": 0.5922
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Fruit (raspberry), the family colour on light grounds. Hue 12 on the tasting wheel (OKLCH). Ramp: pale > colour > deep.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4501",
+     "key": "ff51da644f97b2ead324ed3bdb5b55b5a72ce8d6",
+     "name": "color/family/fruit",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#F25776FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.4627,
+        "g": 0.3412,
+        "r": 0.949
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Fruit on black: its lighter step so it keeps 3:1 against #000.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4502",
+     "key": "cc320f99c739b166c1fc9002452af5a972301674",
+     "name": "color/family-on-black/fruit",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#F86680FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.502,
+        "g": 0.4,
+        "r": 0.9725
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Fruit, pale end of its ramp (same on both grounds). Rims of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4503",
+     "key": "fc6a457fdd687c85773d09a400c1246065b329bf",
+     "name": "color/family-pale/fruit",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFE8EBFF",
+       "rgba": {
+        "a": 1,
+        "b": 0.9216,
+        "g": 0.9098,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Fruit, deep end of its ramp on light grounds. Cores of marks.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4504",
+     "key": "ec8ba96b50d1f5c31e9490de2ae4dbadccce1b49",
+     "name": "color/family-deep/fruit",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#A52051FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.3176,
+        "g": 0.1255,
+        "r": 0.6471
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Fruit, deep end on black.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4505",
+     "key": "212d37ecce35029e5b7da94956f975bc29c25d51",
+     "name": "color/family-deep-on-black/fruit",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#B02053FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.3255,
+        "g": 0.1255,
+        "r": 0.6902
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Light roast, a tone on the navy ramp (pale ice blue to #112359). The roast sets how deep a mark's core goes.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4506",
+     "key": "a941c3c9a4e971563fb8f307ecd36d6b17729824",
+     "name": "color/roast/light",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#CCDDF3FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.9529,
+        "g": 0.8667,
+        "r": 0.8
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Light-medium roast, a tone on the navy ramp (pale ice blue to #112359). The roast sets how deep a mark's core goes.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4507",
+     "key": "7c0afc8c0a8161d27946732392c785ad126124bd",
+     "name": "color/roast/light-medium",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#93AFD9FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.851,
+        "g": 0.6863,
+        "r": 0.5765
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Medium roast, a tone on the navy ramp (pale ice blue to #112359). The roast sets how deep a mark's core goes.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4508",
+     "key": "23558bd710c1edb18568a94dea3d7951ff51e61b",
+     "name": "color/roast/medium",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#597AB2FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.698,
+        "g": 0.4784,
+        "r": 0.349
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Medium-dark roast, a tone on the navy ramp (pale ice blue to #112359). The roast sets how deep a mark's core goes.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4509",
+     "key": "0255fb746ee12b5320d3d38d4d02431c156dab77",
+     "name": "color/roast/medium-dark",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#2D4882FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.5098,
+        "g": 0.2824,
+        "r": 0.1765
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "Dark roast, a tone on the navy ramp (pale ice blue to #112359). The roast sets how deep a mark's core goes.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2791:4510",
+     "key": "2f9cdc06c3a1316eef9bd8c4f989552ccd6d5711",
+     "name": "color/roast/dark",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "alias": "color/family/roast"
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "White 60 %: the machine's spoken 'left' lines and the small text keys. Detail text is 56 % (color/ink/detail-on-black).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2792:6822",
+     "key": "7569906caff34a47f04eeddb2b7d1f3142f33f8f",
+     "name": "color/ink/soft-on-black",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "TEXT_FILL"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFF99",
+       "rgba": {
+        "a": 0.6,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "White 34 %: the coffee drawing's axes and ticks (0.75 px).",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2792:6823",
+     "key": "312cf03b92d221bebf03cd5085c537039c14dd7f",
+     "name": "color/axis/on-black",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFF57",
+       "rgba": {
+        "a": 0.34,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    },
+    {
+     "codeSyntax": {},
+     "description": "The hairline on Home's edge while the menu is open (white 20 %): separation by colour, never by shrinking Home.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2792:10331",
+     "key": "c6f2fab2ede1ee2de6562c1228dd9c3637962c21",
+     "name": "color/hairline/menu-edge",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "App": {
+       "hex": "#FFFFFF33",
+       "rgba": {
+        "a": 0.2,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "defaultModeId": "2794:0",
+   "id": "VariableCollectionId:2794:9493",
+   "key": "673d1e2b4cdf9fae33730ccaff426628668687ae",
+   "modes": [
+    {
+     "modeId": "2794:0",
+     "name": "White"
+    },
+    {
+     "modeId": "2794:1",
+     "name": "Black"
+    },
+    {
+     "modeId": "2794:2",
+     "name": "Ink"
+    }
+   ],
+   "name": "Ondo · Icon ink",
+   "variables": [
+    {
+     "codeSyntax": {},
+     "description": "An icon's ink. Each control sets the mode for its ground (White on dark glass, Black on light keys, Ink on the menu/back buttons), so a swapped icon is always the right colour.",
+     "hiddenFromPublishing": false,
+     "id": "VariableID:2794:9494",
+     "key": "a2356117edb37ea3126b199b3621d0aab61a8c85",
+     "name": "icon/ink",
+     "resolvedType": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "valuesByMode": {
+      "Black": {
+       "hex": "#000000FF",
+       "rgba": {
+        "a": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+       }
+      },
+      "Ink": {
+       "hex": "#121212FF",
+       "rgba": {
+        "a": 1,
+        "b": 0.0706,
+        "g": 0.0706,
+        "r": 0.0706
+       }
+      },
+      "White": {
+       "hex": "#FFFFFFFF",
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

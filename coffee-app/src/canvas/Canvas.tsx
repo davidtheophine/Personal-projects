@@ -71,7 +71,7 @@ const TOOLBAR_ROOM = 80
 /* ---------- what's on the canvas ---------- */
 
 type Item = { key: string; d: CanvasDirection; f: FrameSpec; group: FrameGroup; label: string; name: string }
-type SectionSpec = { key: string; title?: string; vote?: VoteItem; items: Item[] }
+type SectionSpec = { key: string; title?: string; vote?: VoteItem; items: Item[]; variant?: boolean }
 type RowSpec = { key: string; title: string; vote?: VoteItem; sections: SectionSpec[] }
 
 const itemOf = (d: CanvasDirection, f: FrameSpec, label = f.name): Item => ({ key: frameKey(d.id, f.id), d, f, group: f.group, label, name: `${d.name} · ${f.name}` })
@@ -96,6 +96,7 @@ function buildRows(view: "all" | "by-element", round: Round): RowSpec[] {
       title: g,
       vote: { key: sectionKey(d.id, g), scope: "section" as const, direction: d.id, group: g, name: `${d.name} · ${g} (the whole section)` },
       items: d.frames.filter((f) => f.group === g).map((f) => itemOf(d, f)),
+      variant: d.frames.some((f) => f.group === g && f.variant),
     })).filter((s) => s.items.length),
   }))
 }
@@ -103,6 +104,13 @@ function buildRows(view: "all" | "by-element", round: Round): RowSpec[] {
 const passes = (filter: Filter, v: VoteValue | undefined) => filter === "all" || (filter === "unmarked" ? !v : v === filter)
 
 /* ---------- small parts ---------- */
+
+/** the tag on an idea that isn't the main flow: on its section's name and on each of its frames' names */
+const Variant = () => (
+  <span className="cv-variant" title="A variant: not in the main flow (the app shows the first idea)">
+    Variant
+  </span>
+)
 
 /** One frame's drawing fails alone: the rest of the canvas keeps drawing */
 class Guard extends Component<{ name: string; children: ReactNode }, { error: string | null }> {
@@ -748,6 +756,7 @@ function Board({ round, view, focus }: { round: Round; view: "all" | "by-element
               {s.title && (
                 <div className="cv-ov-chip cv-ui">
                   <button type="button" className="cv-chip-name" title="Click to select the whole section · double-click to fit it" onClick={(e) => select(s.items.map((i) => i.key), e.shiftKey)} onDoubleClick={() => fitRect(rects.current.sections.get(s.key))}>
+                    {s.variant && <Variant />}
                     {s.title}
                   </button>
                   {s.vote && <VoteButtons item={s.vote} what="this whole section" />}
@@ -762,6 +771,7 @@ function Board({ round, view, focus }: { round: Round; view: "all" | "by-element
           return (
             <div key={it.key} className="cv-ov-frame" ref={reg(ovFrames, "f", it.key)} data-key={it.key} data-radius={it.f.radius} data-vote={own ?? "none"} data-inherited={!own && eff.vote ? eff.vote : undefined}>
               <div className="cv-ov-label cv-ui">
+                {it.f.variant && <Variant />}
                 <button type="button" className="cv-ov-name" title={`${it.name}: click to select, double-click to fit`} onClick={(e) => select([it.key], e.shiftKey)} onDoubleClick={() => fitKeys([it.key])}>
                   {it.label}
                 </button>
@@ -904,11 +914,14 @@ function SoloRow({ d, groups }: { d: CanvasDirection; groups: FrameGroup[] }) {
             if (!frames.length) return null
             return (
               <div className="cv-page-section" key={g} data-group={g}>
-                <span className="cv-section-title">{g}</span>
+                <span className="cv-section-title">
+                  {frames.some((f) => f.variant) && <Variant />}
+                  {g}
+                </span>
                 <div className="cv-section-body">
                   {frames.map((f) => (
                     <div className="cv-frame" key={f.id} data-frame={`${d.id}/${f.id}`} style={{ width: f.w }}>
-                      <div className="cv-label"><span className="cv-name">{f.name}</span></div>
+                      <div className="cv-label">{f.variant && <Variant />}<span className="cv-name">{f.name}</span></div>
                       <div className="cv-box" style={{ width: f.w, height: f.h, background: f.fill, borderRadius: f.radius }}>
                         <Guard name={f.name}>{f.render()}</Guard>
                       </div>

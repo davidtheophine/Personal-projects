@@ -1,0 +1,100 @@
+# settings--settings  "Settings"  section: Settings  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x580  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=sheet} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(479 chars, in json)
+      div.machineCut_147 @0,0 402x580  clip:inset(0px) | pos:absolute
+        div[part=machine].machine_37 @1,72 400x402  pos:absolute
+          img @1,72 400x402  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div[part=circles].circles_137.circles_127 @0,465 402x80  pos:absolute | flex:row gap 32px jc center ai center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Water, 250 ml per cup" @49,465 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @60.9,483 56.1x29  flex:row gap 2px jc normal ai baseline
+            TEXT "250" @60.9,483 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @102.5,486 14.5x26  opacity:0.5
+              TEXT "ml" @102.5,491 14.5x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+          span.name_19 @72.4,513 33.3x14  opacity:0.5
+            TEXT "Water" @72.4,512 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Coffee, 15 g per cup" @161,465 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @185.3,483 31.3x29  flex:row gap 2px jc normal ai baseline
+            TEXT "15" @185.3,483 21.4x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+            span.unit_13 @208.7,486 8x26  opacity:0.5
+              TEXT "g" @208.7,491 8x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+          span.name_19 @182,513 38x14  opacity:0.5
+            TEXT "Coffee" @182,512 38x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+        button[part=circle].circle_137.circle_3.circle_2 aria="Milk, off per cup" @273,465 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.value_5 @297.6,484.5 30.9x26  flex:row gap 2px jc normal ai baseline
+            TEXT "Off" @297.6,484.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+          span.name_19 @301.4,511.5 23.3x14  opacity:0.5
+            TEXT "Milk" @301.4,510.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+    div[part=settings-page].over_242 {look=over-app} @0,0 402x874  pos:absolute
+      button.scrim_243 aria="Close" @0,0 402x874  bg:rgba(0, 0, 0, 0.55) | pos:absolute
+      div[part=over-sheet].overSheet_251 @0,68 402x806  bg:rgb(18, 18, 18) | radius:40px 40px 0px 0px | shadow:rgba(255, 255, 255, 0.14) 0px 0.5px 0px 0px inset, rgba(0, 0, 0, 0.4) 0px -1px 2px 0px | pos:absolute
+        span.grabber_261 @183,76 36x5  bg:rgba(255, 255, 255, 0.22) | radius:3px | pos:absolute
+        div.overBody_272 @0,68 402x526  pad:56px 16px 0px 16px
+          h1.overTitle_273 @16,124 370x32
+            TEXT "Settings" @16,124 96x31  font:500 26px/32px Inter color:rgb(255, 255, 255) ls:-0.13px
+          div.group_281 @16,180 370x346
+            div[part=settings-row].toggle_359 @16,180 370x69  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+              span.tText_367 @16,203 288.8x24  flex:column gap normal jc normal ai normal
+                span.tMain_368 @16,203 288.8x24
+                  TEXT "Name" @16,205 47.2x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+              button.nameValue_370 aria="Name: Ondo. Rename it" @318.8,193 67.2x44  flex:row gap 8px jc normal ai center
+                TEXT "Ondo" @318.8,205 43.2x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56) align:center
+                svg @370,207 16x16  overflow:hidden  SVG(406 chars, in json)
+            div[part=settings-toggle].toggle_359 @16,249 370x69  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+              span.tText_367 @16,262 238x44  flex:column gap normal jc normal ai normal
+                span.tMain_368 @16,262 238x24
+                  TEXT "Tell me when it's ready" @16,264 184.4x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+                span.tSub_369 @16,286 238x20
+                  TEXT "As your brew finishes" @16,286 152.2x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              div[part=segmented].segmented_305.switch_112 aria="Tell me when it's ready" {ground=black} @268,264 118x40  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset | flex:row gap 2px jc normal ai normal | pad:3px 3px 3px 3px
+                button[part=segment].segment_305 @271,267 55x34  radius:40px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "Off" @288.1,275 20.8x17  font:500 14px/16px Inter color:rgba(255, 255, 255, 0.6) align:center
+                button[part=segment].segment_305 {on=true} @328,267 55x34  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "On" @345.9,275 19.2x17  font:500 14px/16px Inter color:rgb(0, 0, 0) align:center
+            div[part=settings-toggle].toggle_359 @16,318 370x69  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+              span.tText_367 @16,331 238x44  flex:column gap normal jc normal ai normal
+                span.tMain_368 @16,331 238x24
+                  TEXT "Tell me when it needs care" @16,333 213.5x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+                span.tSub_369 @16,355 238x20
+                  TEXT "Water, beans or a descale" @16,355 182.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              div[part=segmented].segmented_305.switch_112 aria="Tell me when it needs care" {ground=black} @268,333 118x40  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset | flex:row gap 2px jc normal ai normal | pad:3px 3px 3px 3px
+                button[part=segment].segment_305 @271,336 55x34  radius:40px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "Off" @288.1,344 20.8x17  font:500 14px/16px Inter color:rgba(255, 255, 255, 0.6) align:center
+                button[part=segment].segment_305 {on=true} @328,336 55x34  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "On" @345.9,344 19.2x17  font:500 14px/16px Inter color:rgb(0, 0, 0) align:center
+            div[part=settings-toggle].toggle_359 @16,387 370x69  bT:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+              span.tText_367 @16,400 238x44  flex:column gap normal jc normal ai normal
+                span.tMain_368 @16,400 238x24
+                  TEXT "Keep it warm" @16,402 105x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+                span.tSub_369 @16,424 238x20
+                  TEXT "So a brew starts in seconds" @16,424 195.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              div[part=segmented].segmented_305.switch_112 aria="Keep it warm" {ground=black} @268,402 118x40  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset | flex:row gap 2px jc normal ai normal | pad:3px 3px 3px 3px
+                button[part=segment].segment_305 {on=true} @271,405 55x34  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "Off" @288.1,413 20.8x17  font:500 14px/16px Inter color:rgb(0, 0, 0) align:center
+                button[part=segment].segment_305 @328,405 55x34  radius:40px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "On" @345.9,413 19.2x17  font:500 14px/16px Inter color:rgba(255, 255, 255, 0.6) align:center
+            div[part=settings-toggle].toggle_359 @16,456 370x70  bT:1px solid rgba(255, 255, 255, 0.1) | bB:1px solid rgba(255, 255, 255, 0.1) | flex:row gap 14px jc normal ai center
+              span.tText_367 @16,469 238x44  flex:column gap normal jc normal ai normal
+                span.tMain_368 @16,469 238x24
+                  TEXT "Sounds" @16,471 60.7x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+                span.tSub_369 @16,493 238x20
+                  TEXT "A chime as it starts and finishes" @16,493 223.9x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.38)
+              div[part=segmented].segmented_305.switch_112 aria="Sounds" {ground=black} @268,471 118x40  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset | flex:row gap 2px jc normal ai normal | pad:3px 3px 3px 3px
+                button[part=segment].segment_305 @271,474 55x34  radius:40px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "Off" @288.1,482 20.8x17  font:500 14px/16px Inter color:rgba(255, 255, 255, 0.6) align:center
+                button[part=segment].segment_305 {on=true} @328,474 55x34  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:column gap normal jc center ai center | pad:0px 10px 0px 10px
+                  TEXT "On" @345.9,482 19.2x17  font:500 14px/16px Inter color:rgb(0, 0, 0) align:center
+          div.group_281 @16,538 370x56
+            button.forget_94.forgetRow_399 @16,538 370x56
+              TEXT "Forget this machine" @16,556 156.1x20  font:400 17px/24px Inter color:rgb(244, 123, 116)
+      div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+        button[part=primary].primary_178 {ground=black action=done} @16,799 370x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+          span @181,817 40x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+            TEXT "Done" @181,815 40x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

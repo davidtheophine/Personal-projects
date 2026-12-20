@@ -1,0 +1,154 @@
+# taste--guide-gayo  "Gayo, a dark roast"  section: What it means  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=taste-guide].page_3 @0,0 402x874  bg:rgb(0, 0, 0) | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=black} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(479 chars, in json)
+      h1[part=page-title].title_349 @16,118 370x32  pos:absolute
+        TEXT "What the taste means" @16,118 256.6x31  font:500 26px/32px Inter color:rgb(255, 255, 255) ls:-0.13px
+      div.guide_126 @16,166 370x708  overflow:auto | pos:absolute | pad:0px 0px 24px 0px
+        section @16,166 370x296
+          h2 @16,166 370x24
+            TEXT "The shape is its taste" @16,168 169.7x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+          p.detail_41 @16,194 370x24
+            TEXT "The further out a point, the more of it" @16,196 293.1x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+          ul.gRows_140 @16,230 370x232  flex:column gap 8px jc normal ai normal
+            li.gRow_140 @16,230 370x40  grid:24px 334px gap normal 12px
+              svg @16,230 24x24  overflow:hidden  SVG(1760 chars, in json)
+              div @52,230 334x40
+                div.gName_143 @52,230 334x20
+                  TEXT "Acidity" @52,230 49.8x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.gEnds_144 @52,250 334x20
+                  TEXT "," @80.4,250 8.5x19 + "round and calm" @88.9,250 109.6x19 + "·" @198.5,250 12.7x19 + "," @253.2,250 8.5x19 + "lively, like citrus" @261.7,250 111.2x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+                  b @52,250 28.4x19
+                    TEXT "Soft" @52,250 28.4x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+                  b @211.2,250 42x19
+                    TEXT "Bright" @211.2,250 42x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+            li.gRow_140 @16,278 370x40  grid:24px 334px gap normal 12px
+              svg @16,278 24x24  overflow:hidden  SVG(1760 chars, in json)
+              div @52,278 334x40
+                div.gName_143 @52,278 334x20
+                  TEXT "Sweetness" @52,278 78.3x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.gEnds_144 @52,298 334x20
+                  TEXT "," @76.3,298 8.5x19 + "clean" @84.8,298 38.2x19 + "·" @123,298 12.7x19 + "," @179.5,298 8.5x19 + "like ripe fruit" @188,298 87.8x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+                  b @52,298 24.3x19
+                    TEXT "Dry" @52,298 24.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+                  b @135.7,298 43.9x19
+                    TEXT "Sweet" @135.7,298 43.9x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+            li.gRow_140 @16,326 370x40  grid:24px 334px gap normal 12px
+              svg @16,326 24x24  overflow:hidden  SVG(1760 chars, in json)
+              div @52,326 334x40
+                div.gName_143 @52,326 334x20
+                  TEXT "Body" @52,326 36.8x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.gEnds_144 @52,346 334x20
+                  TEXT "," @87,346 8.5x19 + "thin, like tea" @95.4,346 84.6x19 + "·" @180,346 12.7x19 + "," @217,346 8.5x19 + "heavy, like whole milk" @225.5,346 153.4x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+                  b @52,346 35x19
+                    TEXT "Light" @52,346 35x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+                  b @192.6,346 24.4x19
+                    TEXT "Full" @192.6,346 24.4x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+            li.gRow_140 @16,374 370x40  grid:24px 334px gap normal 12px
+              svg @16,374 24x24  overflow:hidden  SVG(1760 chars, in json)
+              div @52,374 334x40
+                div.gName_143 @52,374 334x20
+                  TEXT "Bitterness" @52,374 72.1x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.gEnds_144 @52,394 334x20
+                  TEXT "," @81.9,394 8.5x19 + "hardly there" @90.3,394 84.5x19 + "·" @174.8,394 12.7x19 + "," @223.9,394 8.5x19 + "like dark chocolate" @232.4,394 133x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+                  b @52,394 29.9x19
+                    TEXT "Mild" @52,394 29.9x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+                  b @187.5,394 36.4x19
+                    TEXT "Bitter" @187.5,394 36.4x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+            li.gRow_140 @16,422 370x40  grid:24px 334px gap normal 12px
+              svg @16,422 24x24  overflow:hidden  SVG(1760 chars, in json)
+              div @52,422 334x40
+                div.gName_143 @52,422 334x20
+                  TEXT "Aroma" @52,422 46.9x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.gEnds_144 @52,442 334x20
+                  TEXT "," @89.5,442 8.5x19 + "little to smell" @98,442 88.3x19 + "·" @186.2,442 12.7x19 + "," @258.1,442 8.5x19 + "fills the room" @266.6,442 91.4x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+                  b @52,442 37.5x19
+                    TEXT "Quiet" @52,442 37.5x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+                  b @198.9,442 59.2x19
+                    TEXT "Fragrant" @198.9,442 59.2x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        section @16,482 370x212
+          h2 @16,482 370x24
+            TEXT "The colours are what it tastes of" @16,484 257.7x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+          ul.swatches_146 @16,518 370x176  grid:177px 177px gap 8px 16px
+            li.swatch_146 @16,518 177x38  grid:16px 151px gap normal 10px
+              i @16,520 16x16  bg:rgb(249, 228, 77) | radius:3px
+              div @42,518 151x38
+                div.gName_143 @42,518 151x20
+                  TEXT "Citrus" @42,518 42.6x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.small_50 @42,538 151x18
+                  TEXT "Lemon" @42,539 41.8x16  font:400 13px/18px Inter color:rgba(255, 255, 255, 0.56)
+            li.swatch_146 @209,518 177x38  grid:16px 151px gap normal 10px
+              i @209,520 16x16  bg:rgb(74, 216, 193) | radius:3px
+              div @235,518 151x38
+                div.gName_143 @235,518 151x20
+                  TEXT "Tea & herbal" @235,518 89x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.small_50 @235,538 151x18
+                  TEXT "Black tea" @235,539 56.3x16  font:400 13px/18px Inter color:rgba(255, 255, 255, 0.56)
+            li.swatch_146 @16,564 177x38  grid:16px 151px gap normal 10px
+              i @16,566 16x16  bg:rgb(47, 114, 177) | radius:3px
+              div @42,564 151x38
+                div.gName_143 @42,564 151x20
+                  TEXT "Roast & spice" @42,564 96.4x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.small_50 @42,584 151x18
+                  TEXT "Cedar" @42,585 37.2x16  font:400 13px/18px Inter color:rgba(255, 255, 255, 0.56)
+            li.swatch_146 @209,564 177x38  grid:16px 151px gap normal 10px
+              i @209,566 16x16  bg:rgb(129, 127, 255) | radius:3px
+              div @235,564 151x38
+                div.gName_143 @235,564 151x20
+                  TEXT "Berry & wine" @235,564 90.8x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.small_50 @235,584 151x18
+                  TEXT "Blueberry" @235,585 60x16  font:400 13px/18px Inter color:rgba(255, 255, 255, 0.56)
+            li.swatch_146 @16,610 177x38  grid:16px 151px gap normal 10px
+              i @16,612 16x16  bg:rgb(213, 167, 251) | radius:3px
+              div @42,610 151x38
+                div.gName_143 @42,610 151x20
+                  TEXT "Floral" @42,610 39.5x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.small_50 @42,630 151x18
+                  TEXT "Jasmine" @42,631 51.4x16  font:400 13px/18px Inter color:rgba(255, 255, 255, 0.56)
+            li.swatch_146 @209,610 177x38  grid:16px 151px gap normal 10px
+              i @209,612 16x16  bg:rgb(175, 54, 121) | radius:3px
+              div @235,610 151x38
+                div.gName_143 @235,610 151x20
+                  TEXT "Caramel & cocoa" @235,610 121.1x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.small_50 @235,630 151x18
+                  TEXT "Cane sugar" @235,631 70.4x16  font:400 13px/18px Inter color:rgba(255, 255, 255, 0.56)
+            li.swatch_146 @16,656 177x38  grid:16px 151px gap normal 10px
+              i @16,658 16x16  bg:rgb(248, 102, 128) | radius:3px
+              div @42,656 151x38
+                div.gName_143 @42,656 151x20
+                  TEXT "Fruit" @42,656 32x19  font:500 15px/20px Inter color:rgb(255, 255, 255)
+                div.small_50 @42,676 151x18
+                  TEXT "White peach" @42,677 77.1x16  font:400 13px/18px Inter color:rgba(255, 255, 255, 0.56)
+        section @16,714 370x150
+          h2 @16,714 370x24
+            TEXT "The depth is its roast" @16,716 168.1x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+          p.detail_41 @16,742 370x24
+            TEXT "Gayo Wet-Hulled" @16,744 134.6x20 + "at every roast, light to dark" @150.6,744 216.5x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+          ul.roasts_149 @16,778 370x86  grid:69.1875px 69.2031px 69.2031px 69.2031px 69.1875px gap 6px
+            li.roast_149 @16,778 69.2x86  flex:column gap 6px jc normal ai center
+              svg aria="Gayo Wet-Hulled" @26.6,778 48x48  overflow:hidden  SVG(2681 chars, in json)
+              span @35.1,832 30.9x16
+                TEXT "Light" @35.1,832 30.9x16  font:500 13px/16px Inter color:rgba(255, 255, 255, 0.56) align:center
+            li.roast_149 @91.2,778 69.2x86  flex:column gap 6px jc normal ai center
+              svg aria="Gayo Wet-Hulled" @101.8,778 48x48  overflow:hidden  SVG(2678 chars, in json)
+              span @91.2,832 69.2x32
+                TEXT "Light-medium" @100.8,832 49.9x32 (2 lines)  font:500 13px/16px Inter color:rgba(255, 255, 255, 0.56) align:center
+            li.roast_149 @166.4,778 69.2x86  flex:column gap 6px jc normal ai center
+              svg aria="Gayo Wet-Hulled" @177,778 48x48  overflow:hidden  SVG(2678 chars, in json)
+              span @175.9,832 50.2x16
+                TEXT "Medium" @175.9,832 50.2x16  font:500 13px/16px Inter color:rgba(255, 255, 255, 0.56) align:center
+            li.roast_149 @241.6,778 69.2x86  flex:column gap 6px jc normal ai center
+              svg aria="Gayo Wet-Hulled" @252.2,778 48x48  overflow:hidden  SVG(2676 chars, in json)
+              span @241.6,832 69.2x32
+                TEXT "Medium-dark" @248.1,832 56.2x32 (2 lines)  font:500 13px/16px Inter color:rgba(255, 255, 255, 0.56) align:center
+            li.roast_149 {on=true} @316.8,778 69.2x86  flex:column gap 6px jc normal ai center
+              svg aria="Gayo Wet-Hulled" @327.4,778 48x48  overflow:hidden  SVG(2674 chars, in json)
+              span @316.8,832 69.2x32
+                TEXT "Dark, as roasted" @325.9,832 50.9x32 (2 lines)  font:500 13px/16px Inter color:rgb(255, 255, 255) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=light} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(255, 255, 255)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(255, 255, 255) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

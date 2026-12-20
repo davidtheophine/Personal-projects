@@ -1,0 +1,566 @@
+/* Ondo case study, light: 16:9 pages on the app's pale sheet (#F2F2F2), printed to PDF by build.mjs.
+   Ink in three strengths of black, Inter in two weights; the screens sit in a device frame so they read as product. */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  src: url(fonts/inter.woff2) format("woff2");
+}
+
+:root {
+  --ground: #f2f2f2;
+  --card: #fff;
+  --ink: #0a0a0a;
+  --ink-2: rgba(0, 0, 0, 0.62);
+  --ink-3: rgba(0, 0, 0, 0.44);
+  --ink-4: rgba(0, 0, 0, 0.28);
+  --line: rgba(0, 0, 0, 0.1);
+  --night: #000;
+  --warn: #efd186;
+  --pad-x: 112px;
+  --pad-top: 96px;
+  --pad-bottom: 92px;
+}
+
+@page {
+  size: 1920px 1080px;
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  background: var(--ground);
+}
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  font-optical-sizing: auto;
+  font-feature-settings: "cv11", "ss03";
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ---------- the page ---------- */
+.page {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--ground);
+  padding: var(--pad-top) var(--pad-x) var(--pad-bottom);
+  page-break-after: always;
+  break-after: page;
+  display: flex;
+  flex-direction: column;
+}
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+.foot {
+  position: absolute;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  bottom: 40px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--ink-4);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- type ---------- */
+/* headlines speak like the app's sentence: the quiet words dim, the words that matter in full ink */
+.display,
+.h1,
+.h2 {
+  margin: 0;
+  font-weight: 500;
+  color: var(--ink-3);
+  text-wrap: balance;
+}
+.display b,
+.h1 b,
+.h2 b,
+.statement b {
+  font-weight: 500;
+  color: var(--ink);
+}
+.display {
+  font-size: 124px;
+  line-height: 116px;
+  letter-spacing: -0.044em;
+}
+.h1 {
+  font-size: 60px;
+  line-height: 66px;
+  letter-spacing: -0.032em;
+  max-width: 1500px;
+}
+.h2 {
+  font-size: 40px;
+  line-height: 46px;
+  letter-spacing: -0.024em;
+}
+.h3 {
+  margin: 0;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: -0.014em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.statement {
+  margin: 0;
+  font-size: 34px;
+  line-height: 44px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink-3);
+  text-wrap: pretty;
+}
+.body {
+  margin: 0;
+  font-size: 22px;
+  line-height: 34px;
+  color: var(--ink-2);
+  letter-spacing: -0.006em;
+  text-wrap: pretty;
+  max-width: 780px;
+}
+.body + .body {
+  margin-top: 16px;
+}
+.body b,
+.small b,
+.cap b {
+  font-weight: 500;
+  color: var(--ink);
+}
+.small {
+  margin: 0;
+  font-size: 19px;
+  line-height: 28px;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+.small + .small {
+  margin-top: 10px;
+}
+.cap {
+  margin: 0;
+  font-size: 17px;
+  line-height: 25px;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+.cap b {
+  display: block;
+  margin-bottom: 2px;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+.label {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.label span {
+  font-weight: 400;
+  color: var(--ink-3);
+}
+
+/* ---------- layout ---------- */
+.head {
+  flex: none;
+}
+.head .h1 + .body {
+  margin-top: 24px;
+  max-width: 1300px;
+}
+.fill {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  margin-top: 56px;
+}
+.row {
+  display: flex;
+  gap: 40px;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+}
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+.end {
+  justify-content: flex-end;
+}
+.center {
+  align-items: center;
+}
+.between {
+  justify-content: space-between;
+}
+.rule {
+  height: 1px;
+  background: var(--line);
+  border: 0;
+  margin: 0;
+}
+.card {
+  background: var(--card);
+  border-radius: 32px;
+  padding: 44px 48px;
+}
+.night {
+  background: var(--night);
+  color: #fff;
+  border-radius: 32px;
+}
+
+/* ---------- the device ----------
+   iPhone proportions from Mockup Studio's frame (body 1072 × 2242: a 14 rail, a 22 bezel, 216 / 176 corners).
+   --w is the body's width; the 402 × 874 screens fill the glass. */
+.phone {
+  --w: 300px;
+  position: relative;
+  isolation: isolate;
+  width: var(--w);
+  flex: none;
+  margin: 0;
+}
+.phone .scr {
+  position: relative;
+  display: block;
+  width: var(--w);
+  height: calc(var(--w) * 2242 / 1072);
+  border-radius: calc(var(--w) * 216 / 1072);
+  border: calc(var(--w) * 14 / 1072) solid transparent;
+  padding: calc(var(--w) * 22 / 1072);
+  background:
+    linear-gradient(#050505, #050505) padding-box,
+    linear-gradient(135deg, #8e8e93 0%, #3d3d41 18%, #6b6b70 50%, #2f2f33 82%, #1c1c1f 100%) border-box;
+  box-shadow:
+    0 calc(var(--w) * 0.012) calc(var(--w) * 0.024) rgba(0, 0, 0, 0.1),
+    0 calc(var(--w) * 0.07) calc(var(--w) * 0.14) calc(var(--w) * -0.03) rgba(0, 0, 0, 0.26);
+}
+.phone .scr img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: calc(var(--w) * 176 / 1072);
+}
+/* the Dynamic Island */
+.phone .scr::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: calc(var(--w) * (22 / 1072 + 0.024));
+  width: calc(var(--w) * 0.292);
+  height: calc(var(--w) * 0.086);
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #000;
+}
+/* the side button */
+.phone .scr::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: calc(var(--w) * -0.024);
+  top: 22%;
+  width: calc(var(--w) * 0.012);
+  height: 13.5%;
+  border-radius: 4px;
+  background: #2c2c30;
+}
+/* the action and volume buttons */
+.phone::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: calc(var(--w) * -0.008);
+  top: calc(var(--w) * 0.303);
+  width: calc(var(--w) * 0.012);
+  height: calc(var(--w) * 0.607);
+  border-radius: 4px;
+  background: linear-gradient(#2c2c30 0 15.5%, transparent 15.5% 36.2%, #2c2c30 36.2% 65.5%, transparent 65.5% 70.7%, #2c2c30 70.7% 100%);
+}
+.phone figcaption {
+  margin-top: 24px;
+}
+.mid .scr img,
+.phone.mid .scr img {
+  filter: grayscale(1) contrast(0.92);
+}
+.tag {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  vertical-align: 2px;
+  margin-left: 8px;
+}
+.img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- on black (the app's own ground) ---------- */
+.night .label,
+.night .h3 {
+  color: #fff;
+}
+.night .label span,
+.night .cap {
+  color: rgba(255, 255, 255, 0.5);
+}
+.night .small,
+.night .body {
+  color: rgba(255, 255, 255, 0.62);
+}
+.night .small b,
+.night .body b,
+.night .cap b {
+  color: #fff;
+}
+.night .h2,
+.night .statement {
+  color: rgba(255, 255, 255, 0.4);
+}
+.night .h2 b,
+.night .statement b {
+  color: #fff;
+}
+
+/* ---------- numbered lists ---------- */
+.points {
+  display: grid;
+  gap: 40px;
+}
+.point .n {
+  display: block;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--ink-3);
+  margin-bottom: 14px;
+}
+.point .h3 + .small {
+  margin-top: 10px;
+}
+.col-list {
+  display: grid;
+}
+.col-list .it {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.col-list .it .h3 {
+  font-size: 22px;
+  line-height: 28px;
+}
+.col-list .it .small {
+  margin-top: 4px;
+  font-size: 18px;
+  line-height: 26px;
+}
+
+/* ---------- tables ---------- */
+table.audit {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+  line-height: 25px;
+}
+.audit th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--ink-3);
+  font-size: 16px;
+  padding: 0 28px 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.audit td {
+  vertical-align: top;
+  padding: 13px 28px 13px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+.audit td:first-child {
+  color: var(--ink);
+  font-weight: 500;
+  width: 250px;
+}
+.audit td:first-child span {
+  display: block;
+  font-weight: 400;
+  color: var(--ink-3);
+  font-size: 16px;
+}
+
+/* ---------- facts ---------- */
+.fact .big {
+  display: block;
+  font-size: 72px;
+  line-height: 72px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.fact .small {
+  margin-top: 12px;
+  max-width: 440px;
+}
+.src {
+  color: var(--ink-4);
+}
+
+/* ---------- diagrams ---------- */
+.node {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 19px;
+  line-height: 24px;
+  font-weight: 500;
+  border-radius: 999px;
+  padding: 0 22px;
+  height: 52px;
+  white-space: nowrap;
+}
+.node.main {
+  background: var(--ink);
+  color: #fff;
+}
+.node.alt {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+.node.warn {
+  background: var(--warn);
+  color: var(--ink);
+}
+.node.ghost {
+  background: none;
+  color: var(--ink-2);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.node small {
+  display: block;
+  font-size: 15px;
+  line-height: 19px;
+  font-weight: 400;
+  opacity: 0.62;
+}
+.node.tall {
+  height: auto;
+  padding: 12px 22px;
+  border-radius: 26px;
+  flex-direction: column;
+  white-space: normal;
+}
+.node.left {
+  align-items: flex-start;
+  text-align: left;
+}
+.wires {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.wires path,
+.wires line {
+  fill: none;
+  stroke: rgba(0, 0, 0, 0.3);
+  stroke-width: 2;
+}
+.wires .warn {
+  stroke: #c9a443;
+}
+.wires .dash {
+  stroke-dasharray: 2 8;
+  stroke-linecap: round;
+}
+.flowlabel {
+  position: absolute;
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+/* swatches */
+.sw {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.sw i {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  flex: none;
+}
+.sw .t {
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 500;
+}
+.sw .t span {
+  display: block;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* annotations: a dot, a hairline, the words */
+.ann {
+  position: absolute;
+  display: flex;
+  align-items: center;
+}
+.ann .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 3px var(--ink);
+  flex: none;
+}
+.ann .ln {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.3);
+  flex: none;
+}
+.ann .tx {
+  padding-left: 18px;
+  width: 460px;
+}

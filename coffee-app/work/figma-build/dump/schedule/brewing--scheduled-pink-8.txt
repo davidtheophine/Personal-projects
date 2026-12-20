@@ -1,0 +1,35 @@
+# brewing--scheduled-pink-8  "8 cups of Pink Bourbon"  section: Scheduled  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x546  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Menu" {ground=sheet} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(461 chars, in json)
+      div[part=machine].machine_37 @-154,-50 1012x1012  pos:absolute
+        img @-154,-50 1012x1012  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+        div.display_50 @65.4,101.2 270.8x330.1  bg:rgb(0, 0, 0) | radius:2px | overflow:hidden | pos:absolute
+          svg aria="The machine: 6:00pm" @65.4,101.2 270.8x330.1  overflow:hidden  SVG(2113 chars, in json)
+    div[part=fit].fit_243 @16,583 370x179  pos:absolute
+      p[part=sentence].sentence_249 @16,583 370x147
+        span.block_11 @16,583 370x147
+          span.line_14 @16,583 370x98
+            TEXT "of" @135.6,583 45x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+            span.on_4.keep_8 @16,583 119.6x49
+              TEXT "8 cups" @16,583 119.6x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+            span.on_4.keep_8 @16,632 237.8x49
+              TEXT "Pink Bourbon" @16,632 237.8x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+          span.line_14 @16,681 370x49
+            button[part=word].word_259 aria="When" @16,681 184.1x49
+              TEXT "at" @16,681 43.9x49 + "6:00pm" @59.9,681 140.2x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+      p.detail_34.afterWords_59 @16,738 370x24
+        TEXT "Today, in 2 h 20 min" @16,740 160.6x20  font:500 17px/24px Inter color:rgba(255, 255, 255, 0.38)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=key].key_277.cancelKey_63 {ground=black} @16,799 100.7x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:0px 24px 0px 24px
+        TEXT "Cancel" @40,815 52.7x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+      button[part=primary].primary_178 {ground=black action=brew} @124.7,799 261.3x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @236.1,817 38.5x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+          TEXT "Brew" @236.1,815 38.5x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

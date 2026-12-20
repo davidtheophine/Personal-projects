@@ -1,4 +1,6 @@
 import { useCallback, useSyncExternalStore } from "react"
+import { APPEARANCE_KEY, chromeAppearance } from "./preferences"
+import type { Appearance } from "./preferences"
 import type { Picks } from "./types"
 
 /**
@@ -11,9 +13,13 @@ import type { Picks } from "./types"
  * - The app can make a pick itself (`setFramePick`), when its own control changes something a pill shows (the app's
  *   own light / dark switch and the Theme pill), so the two never disagree.
  *
- * The app's half is the hooks below: `useFrameRoute()` for the hash route, `useFramePicks()` for the pills. Its root
- * element carries `data-proto-screen`, the box comments pin to. Opened on its own (no frame around it), the app still
- * works: it reads its picks from `?picks=` and moves by its own hash.
+ * - The app's <html> carries the chrome's light or dark as `data-frame-appearance`, for a page that's part of the
+ *   frame's look rather than the product's (a round's canvas). The product's own light / dark is a choice, never this.
+ *
+ * The app's half is the hooks below: `useFrameRoute()` for the hash route, `useFramePicks()` for the pills,
+ * `useFrameAppearance()` for the chrome's light or dark. Its root element carries `data-proto-screen`, the box comments
+ * pin to. Opened on its own (no frame around it), the app still works: it reads its picks from `?picks=`, moves by its
+ * own hash, and follows the appearance last picked in a frame, else the system's.
  */
 export type ToApp = { proto: "go"; route: string } | { proto: "picks"; picks: Picks }
 export type ToFrame = { proto: "route"; route: string } | { proto: "ready" } | { proto: "pick"; choice: string; option: string }
@@ -94,6 +100,72 @@ const currentPicks = () => picks
 /** The pills' picks, by choice id, kept up to date as they change */
 export function useFramePicks(): Picks {
   return useSyncExternalStore(subscribePicks, currentPicks, currentPicks)
+}
+
+/*
+ * The chrome's light or dark, read straight off the frame's <html> (the page shares its origin, so it can), set on the
+ * page's own <html> before anything renders, so its CSS never opens in the wrong one, and watched as it changes.
+ */
+/** The frame's <html>: the window's around this page, or this one's (the frame itself, or a page on its own) */
+const frameRoot = (): HTMLElement | null => {
+  try {
+    return window.parent.document.documentElement
+  } catch {
+    return null
+  }
+}
+function readAppearance(): Appearance {
+  const theirs = frameRoot()?.dataset.appearance
+  return theirs === "light" || theirs === "dark" ? theirs : chromeAppearance()
+}
+let appearance: Appearance = typeof window === "undefined" ? "light" : readAppearance()
+const appearanceListeners = new Set<() => void>()
+function syncAppearance() {
+  const next = readAppearance()
+  document.documentElement.dataset.frameAppearance = next
+  if (next === appearance) return
+  appearance = next
+  appearanceListeners.forEach((l) => l())
+}
+
+if (typeof window !== "undefined") {
+  document.documentElement.dataset.frameAppearance = appearance
+  let unwatch: (() => void) | null = null
+  const watch = () => {
+    unwatch?.()
+    const root = frameRoot()
+    if (!root) return
+    const observer = new MutationObserver(syncAppearance)
+    observer.observe(root, { attributes: true, attributeFilter: ["data-appearance"] })
+    unwatch = () => observer.disconnect()
+  }
+  watch()
+  // a page that goes leaves the frame's <html> alone; one that comes back from the back / forward cache looks again
+  window.addEventListener("pagehide", () => unwatch?.())
+  window.addEventListener("pageshow", (e) => {
+    if (!e.persisted) return
+    watch()
+    syncAppearance()
+  })
+  // on its own: a frame in another tab, or the system, changing it
+  window.addEventListener("storage", (e) => {
+    if (e.key === APPEARANCE_KEY || e.key === null) syncAppearance()
+  })
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncAppearance)
+}
+
+const subscribeAppearance = (onChange: () => void) => {
+  appearanceListeners.add(onChange)
+  return () => appearanceListeners.delete(onChange)
+}
+const currentAppearance = () => appearance
+
+/**
+ * The chrome's light or dark (the sidebar's sun / moon, ⌘⇧L), for a page that's part of the frame's look: a round's
+ * canvas. CSS needn't ask: the page's <html> carries it, `:root[data-frame-appearance="dark"] { … }`
+ */
+export function useFrameAppearance(): Appearance {
+  return useSyncExternalStore(subscribeAppearance, currentAppearance, currentAppearance)
 }
 
 /* ---------- The frame's half ---------- */

@@ -130,6 +130,9 @@ not its comments, and can't leave any: comment from the Mac, at localhost.
 
 A comment that can't be saved says so in a toast at the panel's corner, with Try again ("is the dev server running?").
 
+There's no sign-in: the first comment asks for a name, and the browser keeps it for the next ones. A prototype only
+you comment on can name you instead, `commenter: "…"` in `src/prototype.tsx`, and the comment box never asks.
+
 ## Versions
 
 To keep a round as it was while you build the next one:
@@ -156,6 +159,9 @@ tab:
   one shows its prototype). Off again, the round is on the screen you left, and the canvas keeps its place too.
 - **The canvas has its own id**, in the address (`?tab=r2-canvas`) and on its comments, which the Comments tab lists
   under its label ("Round 2 canvas"). A link to it opens it with Canvas on. A bare address opens the latest round.
+- **It's in the frame's light or dark**, not the product's: style its dark under
+  `:root[data-frame-appearance="dark"]` (see Desktop versions), and it turns with the chrome (⌘⇧L). The frames on it
+  keep their own colours.
 - `checks/smoke.mjs` checks it on the latest round that has one, and `checks/desktop.mjs` checks the first one when no
   tab is a desktop version.
 
@@ -196,9 +202,12 @@ that app, each with a `route` (the app's hash route), rather than components.
   - picking a screen in the sidebar (or ← / →) sends the app to its route;
   - moving around inside the app marks the screen whose route matches best (same path, then the most query pairs in
     common, then the same first path step);
-  - the pills' picks reach the app as they change.
-- **In the app:** `useFrameRoute()` gives the route and a `navigate`; `useFramePicks()` gives the picks. Its root
-  element carries `data-proto-screen`, the box comments pin to.
+  - the pills' picks reach the app as they change;
+  - the chrome's light or dark (⌘⇧L) is on the app's `<html>` as `data-frame-appearance`, for a page that's part of
+    the frame's look, like a round's canvas. The product's own light / dark stays a choice.
+- **In the app:** `useFrameRoute()` gives the route and a `navigate`; `useFramePicks()` gives the picks;
+  `useFrameAppearance()` gives the chrome's light or dark. Its root element carries `data-proto-screen`, the box
+  comments pin to.
 - **The views:** In a window or Screen only (no window bar). Full screen takes the page to the window's edges.
 - `address` on the version is what the address bar shows before the route (`example.com/app`).
 

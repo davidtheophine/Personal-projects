@@ -69,7 +69,7 @@ Round 5 lives in **`src/round5/`**, a copy of round 4. Round 4 stays exactly as 
 - **Key screens** (`src/round5/keys.tsx`): only three now, each with three ideas. The canvas shows a section per
   idea, and Round 5 shows a pill per key screen.
   - **The menu**: Just the pages (the pick), Pages that say how it is, The machine at the head.
-  - **Home**: The sentence (the pick), Your usuals side by side, Your usuals as cards.
+  - **Home**: The sentence only (the usuals ideas were dropped on 18 Dec: "I don't want to pursue that anymore").
   - **Recalibrated**: Before and after, In the next sentence, On the circles.
 
   Every other screen is drawn once, in its part's first look. Where his votes picked a look that isn't first, make

@@ -1,0 +1,2705 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2144",
+  "name": "↳ Ondo · 08 Schedule & your brews"
+ },
+ "top": [
+  {
+   "chars": "Schedule & your brews",
+   "h": 72,
+   "id": "2819:15866",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 677,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "I wanted brewing later to stay inside the sentence. The clock at its end opens a day and a time, and the order reads “today at 6:00pm” until the machine starts by itself. Your brews, in the menu, keeps your routines and recent cups to make again.",
+   "h": 102,
+   "id": "2819:15867",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "Scheduling a brew",
+     "h": 40,
+     "id": "2819:15869",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 278,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Tap the clock or the time words to open the wheels. Done puts the time in, and Brew becomes Schedule.",
+     "h": 28,
+     "id": "2819:15870",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:4075",
+     "name": "when · Today at 6:00pm",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Day and time",
+     "h": 24,
+     "id": "2819:15871",
+     "name": "Name · Day and time",
+     "type": "TEXT",
+     "w": 113,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:4100",
+     "name": "sentence · 2 cups of Geisha today at 6:00pm",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "The order, with a time",
+     "h": 24,
+     "id": "2819:15872",
+     "name": "Name · The order, with a time",
+     "type": "TEXT",
+     "w": 188,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:4130",
+     "name": "scheduled · 2 cups of Geisha",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "Waiting to brew",
+     "h": 24,
+     "id": "2819:15873",
+     "name": "Name · Waiting to brew",
+     "type": "TEXT",
+     "w": 135,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:15874",
+     "name": "Arrow · Done",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15875",
+     "name": "Arrow label · Done",
+     "type": "INSTANCE",
+     "w": 60,
+     "x": 592,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:15877",
+     "name": "Arrow · Schedule",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15878",
+     "name": "Arrow label · Schedule",
+     "type": "INSTANCE",
+     "w": 87,
+     "x": 1180.5,
+     "y": 1093
+    },
+    {
+     "chars": "Brewing · page 06",
+     "h": 24,
+     "id": "2819:15880",
+     "name": "Exit · Brewing · page 06",
+     "type": "TEXT",
+     "w": 156,
+     "x": 2006,
+     "y": 1033
+    },
+    {
+     "h": 64,
+     "id": "2819:15881",
+     "name": "Arrow · Brew",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 1742,
+     "y": 1045
+    },
+    {
+     "h": 32,
+     "id": "2819:15882",
+     "name": "Arrow label · Brew",
+     "type": "INSTANCE",
+     "w": 59,
+     "x": 1852.5,
+     "y": 1029
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:15884",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 2006,
+     "y": 1161
+    },
+    {
+     "h": 64,
+     "id": "2819:15885",
+     "name": "Arrow · Cancel",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 1742,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15886",
+     "name": "Arrow label · Cancel",
+     "type": "INSTANCE",
+     "w": 71,
+     "x": 1846.5,
+     "y": 1157
+    },
+    {
+     "h": 108,
+     "id": "2819:15890",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 1324,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:15868",
+   "name": "Scheduling a brew",
+   "type": "SECTION",
+   "w": 2282,
+   "x": 0,
+   "y": 318
+  },
+  {
+   "children": [
+    {
+     "chars": "Other days and orders",
+     "h": 40,
+     "id": "2819:15893",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 336,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "The same steps for another day, from the clock button, and for other orders.",
+     "h": 28,
+     "id": "2819:15894",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:4202",
+     "name": "when · Tomorrow at 7:30am",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Tomorrow at 7:30am",
+     "h": 24,
+     "id": "2819:15895",
+     "name": "Name · Tomorrow at 7:30am",
+     "type": "TEXT",
+     "w": 178,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:4213",
+     "name": "when · From the clock key",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 284
+    },
+    {
+     "chars": "From the clock button",
+     "h": 24,
+     "id": "2819:15896",
+     "name": "Name · From the clock button",
+     "type": "TEXT",
+     "w": 189,
+     "x": 642,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:4228",
+     "name": "sentence · 8 cups of Pink Bourbon tomorrow at 10:30pm",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1164,
+     "y": 284
+    },
+    {
+     "chars": "The longest order",
+     "h": 24,
+     "id": "2819:15897",
+     "name": "Name · The longest order",
+     "type": "TEXT",
+     "w": 153,
+     "x": 1164,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:4243",
+     "name": "scheduled · A latte tomorrow at 7:00am",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1686,
+     "y": 284
+    },
+    {
+     "chars": "A latte, tomorrow morning",
+     "h": 24,
+     "id": "2819:15898",
+     "name": "Name · A latte, tomorrow morning",
+     "type": "TEXT",
+     "w": 225,
+     "x": 1686,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:4259",
+     "name": "scheduled · 8 cups of Pink Bourbon",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 2208,
+     "y": 284
+    },
+    {
+     "chars": "8 cups, waiting",
+     "h": 24,
+     "id": "2819:15899",
+     "name": "Name · 8 cups, waiting",
+     "type": "TEXT",
+     "w": 131,
+     "x": 2208,
+     "y": 248
+    }
+   ],
+   "h": 1278,
+   "id": "2819:15892",
+   "name": "Other days and orders",
+   "type": "SECTION",
+   "w": 2730,
+   "x": 0,
+   "y": 1928
+  },
+  {
+   "children": [
+    {
+     "chars": "Your brews",
+     "h": 40,
+     "id": "2819:15901",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 170,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "From the menu: the routines the machine keeps, and your recent cups with how they tasted.",
+     "h": 28,
+     "id": "2819:15902",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:4171",
+     "name": "brews · Your brews",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Your brews",
+     "h": 24,
+     "id": "2819:15903",
+     "name": "Name · Your brews",
+     "type": "TEXT",
+     "w": 97,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:4274",
+     "name": "brews · After a taste check",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 284
+    },
+    {
+     "chars": "After a taste check",
+     "h": 24,
+     "id": "2819:15904",
+     "name": "Name · After a taste check",
+     "type": "TEXT",
+     "w": 164,
+     "x": 642,
+     "y": 248
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:15905",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 1324,
+     "y": 706
+    },
+    {
+     "h": 0,
+     "id": "2819:15906",
+     "name": "Arrow · Tap a cup",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 1060,
+     "y": 718
+    },
+    {
+     "h": 32,
+     "id": "2819:15907",
+     "name": "Arrow label · Tap a cup",
+     "type": "INSTANCE",
+     "w": 89,
+     "x": 1139.5,
+     "y": 702
+    },
+    {
+     "h": 108,
+     "id": "2819:15909",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 120,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:15900",
+   "name": "Your brews",
+   "type": "SECTION",
+   "w": 1581,
+   "x": 0,
+   "y": 3366
+  }
+ ],
+ "screens": [
+  {
+   "h": 874,
+   "id": "2788:4075",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4075",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2794:11155",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2794:11156",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2794:11174",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      580,
+      191.1,
+      219
+     ],
+     "id": "2797:4983",
+     "inst": {
+      "key": "c6812f4ac36f6b70dfed93d339217210fa2e0449",
+      "main": "Wheel/Day",
+      "props": {
+       "Above 1": "now",
+       "Above 2": "now",
+       "Below 1": "tomorrow",
+       "Below 2": "tomorrow",
+       "Picked": "today",
+       "Show above 1": true,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": false
+      }
+     },
+     "p": "Wheel · Day",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      191.1,
+      580,
+      210.9,
+      219
+     ],
+     "id": "2797:4990",
+     "inst": {
+      "key": "233179f5e515fd2a2fefea878324e72a4a3938f2",
+      "main": "Wheel/Time",
+      "props": {
+       "Above 1": "5:30pm",
+       "Above 2": "5:00pm",
+       "Below 1": "6:30pm",
+       "Below 2": "7:00pm",
+       "Picked": "6:00pm",
+       "Show above 1": true,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Time",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2794:11190",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2794:11198",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "when · Today at 6:00pm",
+   "section": "Scheduling a brew",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4100",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4100",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      578
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2794:10872",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      2,
+      72,
+      398,
+      398
+     ],
+     "id": "2794:10873",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      463,
+      402,
+      80
+     ],
+     "id": "2794:10891",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2794:10907",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      615,
+      370,
+      147
+     ],
+     "chars": "Make me\n2 cups of Geisha\ntoday at 6:00pm",
+     "id": "2794:10910",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2794:10911",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2794:10914",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · 2 cups of Geisha today at 6:00pm",
+   "section": "Scheduling a brew",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4130",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4130",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      595
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2794:10923",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      -154,
+      -50,
+      1012,
+      1012
+     ],
+     "id": "2794:10924",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      65.4,
+      101.2,
+      270.8,
+      330.1
+     ],
+     "id": "2794:10942",
+     "inst": {
+      "key": "64a0cd78e5f7158c2a594a0769950f84b90de27c",
+      "main": "Schedule/Display · Scheduled",
+      "props": {
+       "Coffee": "Geisha",
+       "Drink": "Drip coffee",
+       "Starts": "Starts in 2 h 20 min",
+       "Time": "6:00pm"
+      }
+     },
+     "p": "Top sheet / Display",
+     "r": 2,
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2794:10951",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      632,
+      370,
+      98
+     ],
+     "chars": "2 cups of Geisha\nat 6:00pm",
+     "id": "2794:10954",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      370,
+      24
+     ],
+     "chars": "Today, in 2 h 20 min",
+     "id": "2794:10955",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17 Medium",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2794:10956",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2794:10961",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "scheduled · 2 cups of Geisha",
+   "section": "Scheduling a brew",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4202",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4202",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2797:4997",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2797:4998",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2797:5016",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      580,
+      191.1,
+      219
+     ],
+     "id": "2797:5032",
+     "inst": {
+      "key": "c6812f4ac36f6b70dfed93d339217210fa2e0449",
+      "main": "Wheel/Day",
+      "props": {
+       "Above 1": "today",
+       "Above 2": "now",
+       "Below 1": "tomorrow",
+       "Below 2": "tomorrow",
+       "Picked": "tomorrow",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": false,
+       "Show below 2": false
+      }
+     },
+     "p": "Wheel · Day",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      191.1,
+      580,
+      210.9,
+      219
+     ],
+     "id": "2797:5039",
+     "inst": {
+      "key": "233179f5e515fd2a2fefea878324e72a4a3938f2",
+      "main": "Wheel/Time",
+      "props": {
+       "Above 1": "7:00am",
+       "Above 2": "6:30am",
+       "Below 1": "8:00am",
+       "Below 2": "8:30am",
+       "Picked": "7:30am",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Time",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2797:5046",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2797:5054",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "when · Tomorrow at 7:30am",
+   "section": "Other days and orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4213",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4213",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2797:5063",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2797:5064",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2797:5082",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      580,
+      191.1,
+      219
+     ],
+     "id": "2797:5098",
+     "inst": {
+      "key": "c6812f4ac36f6b70dfed93d339217210fa2e0449",
+      "main": "Wheel/Day",
+      "props": {
+       "Above 1": "now",
+       "Above 2": "now",
+       "Below 1": "tomorrow",
+       "Below 2": "tomorrow",
+       "Picked": "today",
+       "Show above 1": true,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": false
+      }
+     },
+     "p": "Wheel · Day",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      191.1,
+      580,
+      210.9,
+      219
+     ],
+     "id": "2797:5105",
+     "inst": {
+      "key": "233179f5e515fd2a2fefea878324e72a4a3938f2",
+      "main": "Wheel/Time",
+      "props": {
+       "Above 1": "5:30pm",
+       "Above 2": "5:00pm",
+       "Below 1": "6:30pm",
+       "Below 2": "7:00pm",
+       "Picked": "6:00pm",
+       "Show above 1": true,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Time",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2797:5112",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2797:5120",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "when · From the clock key",
+   "section": "Other days and orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4228",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4228",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      549
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2797:5129",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      17,
+      72,
+      368,
+      368
+     ],
+     "id": "2797:5130",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      434,
+      402,
+      80
+     ],
+     "id": "2797:5148",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2797:5164",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      586,
+      370,
+      176
+     ],
+     "chars": "Make me\n8 cups of\nPink Bourbon\ntomorrow at 10:30pm",
+     "id": "2797:5167",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Statement 36",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2797:5168",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2797:5171",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · 8 cups of Pink Bourbon tomorrow at 10:30pm",
+   "section": "Other days and orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1164,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4243",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4243",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      546
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2797:5180",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      -154,
+      -50,
+      1012,
+      1012
+     ],
+     "id": "2797:5181",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      65.4,
+      101.2,
+      270.8,
+      330.1
+     ],
+     "id": "2797:5199",
+     "inst": {
+      "key": "64a0cd78e5f7158c2a594a0769950f84b90de27c",
+      "main": "Schedule/Display · Scheduled",
+      "props": {
+       "Coffee": "Hambela Natural",
+       "Drink": "Latte",
+       "Starts": "Starts in 15 h 20 min",
+       "Time": "7:00am"
+      }
+     },
+     "p": "Top sheet / Display",
+     "r": 2,
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2797:5210",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      583,
+      370,
+      147
+     ],
+     "chars": "1 latte with\nHambela Natural\nat 7:00am",
+     "id": "2797:5213",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      370,
+      24
+     ],
+     "chars": "Tomorrow, in 15 h 20 min",
+     "id": "2797:5214",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17 Medium",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2797:5215",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2797:5220",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "scheduled · A latte tomorrow at 7:00am",
+   "section": "Other days and orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1686,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4259",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4259",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      546
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2797:5229",
+     "p": "Top sheet",
+     "r": [
+      24,
+      24,
+      40,
+      40
+     ],
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      -154,
+      -50,
+      1012,
+      1012
+     ],
+     "id": "2797:5230",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      65.4,
+      101.2,
+      270.8,
+      330.1
+     ],
+     "id": "2797:5248",
+     "inst": {
+      "key": "64a0cd78e5f7158c2a594a0769950f84b90de27c",
+      "main": "Schedule/Display · Scheduled",
+      "props": {
+       "Coffee": "Pink Bourbon",
+       "Drink": "Drip coffee",
+       "Starts": "Starts in 2 h 20 min",
+       "Time": "6:00pm"
+      }
+     },
+     "p": "Top sheet / Display",
+     "r": 2,
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2797:5259",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      583,
+      370,
+      147
+     ],
+     "chars": "8 cups of\nPink Bourbon\nat 6:00pm",
+     "id": "2797:5262",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      370,
+      24
+     ],
+     "chars": "Today, in 2 h 20 min",
+     "id": "2797:5263",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17 Medium",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2797:5264",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2797:5269",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "scheduled · 8 cups of Pink Bourbon",
+   "section": "Other days and orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 2208,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4171",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4171",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2794:10970",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Back button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      118,
+      370,
+      32
+     ],
+     "id": "2794:10973",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Your brews"
+      }
+     },
+     "p": "Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      174,
+      370,
+      24
+     ],
+     "chars": "Routines",
+     "id": "2794:10975",
+     "p": "Head · Routines",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17 Medium",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      202,
+      370,
+      69
+     ],
+     "id": "2794:10976",
+     "inst": {
+      "key": "9598e062ffe2c578eabde9026cdbc4e06e08377f",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "2 cups of Geisha",
+       "Rated": "Just right",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Today, 7:00am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Routine · On"
+      }
+     },
+     "p": "Routine · Weekdays at 7:00am",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      271,
+      370,
+      69
+     ],
+     "id": "2794:10985",
+     "inst": {
+      "key": "2848fa187cecd5f2490010e3049abfc243f125ff",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "1 latte with Hambela Natural",
+       "Rated": "Just right",
+       "Routine": "Saturdays at 9:30am",
+       "When": "Today, 7:00am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Routine · Off"
+      }
+     },
+     "p": "Routine · Saturdays at 9:30am",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      372,
+      370,
+      24
+     ],
+     "chars": "Recent",
+     "id": "2794:10994",
+     "p": "Head · Recent",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17 Medium",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      400,
+      370,
+      68
+     ],
+     "id": "2794:10995",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "2 cups of Geisha",
+       "Rated": "Just right",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Today, 7:00am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 2 cups of Geisha",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      468,
+      370,
+      68
+     ],
+     "id": "2794:11032",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "1 espresso of Pink Bourbon",
+       "Rated": "Sour",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Yesterday, 2:15pm"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 1 espresso of Pink Bourbon",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      536,
+      370,
+      68
+     ],
+     "id": "2794:11069",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "1 latte with Hambela Natural",
+       "Rated": "A touch bitter",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Yesterday, 7:00am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 1 latte with Hambela Natural",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      604,
+      370,
+      68
+     ],
+     "id": "2794:11106",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "4 cups of Gayo Wet-Hulled",
+       "Rated": "Not rated",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Sunday, 10:30am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 4 cups of Gayo Wet-Hulled",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2794:11143",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2794:11146",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "brews · Your brews",
+   "section": "Your brews",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:4274",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:4274",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2797:5278",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Back button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      118,
+      370,
+      32
+     ],
+     "id": "2797:5281",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Your brews"
+      }
+     },
+     "p": "Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      174,
+      370,
+      24
+     ],
+     "chars": "Routines",
+     "id": "2797:5283",
+     "p": "Head · Routines",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17 Medium",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      202,
+      370,
+      69
+     ],
+     "id": "2797:5284",
+     "inst": {
+      "key": "9598e062ffe2c578eabde9026cdbc4e06e08377f",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "2 cups of Geisha",
+       "Rated": "Just right",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Today, 7:00am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Routine · On"
+      }
+     },
+     "p": "Routine · Weekdays at 7:00am",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      271,
+      370,
+      69
+     ],
+     "id": "2797:5293",
+     "inst": {
+      "key": "2848fa187cecd5f2490010e3049abfc243f125ff",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "1 latte with Hambela Natural",
+       "Rated": "Just right",
+       "Routine": "Saturdays at 9:30am",
+       "When": "Today, 7:00am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Routine · Off"
+      }
+     },
+     "p": "Routine · Saturdays at 9:30am",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      372,
+      370,
+      24
+     ],
+     "chars": "Recent",
+     "id": "2797:5302",
+     "p": "Head · Recent",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17 Medium",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      400,
+      370,
+      68
+     ],
+     "id": "2797:5303",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "1 latte with Hambela Natural",
+       "Rated": "A touch bitter",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Today, 3:42pm"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 1 latte with Hambela Natural",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      468,
+      370,
+      68
+     ],
+     "id": "2797:5340",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "2 cups of Geisha",
+       "Rated": "Just right",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Today, 7:00am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 2 cups of Geisha",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      536,
+      370,
+      68
+     ],
+     "id": "2797:5377",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "1 espresso of Pink Bourbon",
+       "Rated": "Sour",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Yesterday, 2:15pm"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 1 espresso of Pink Bourbon",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap14 pad1,0,0,0",
+     "b": [
+      16,
+      604,
+      370,
+      68
+     ],
+     "id": "2797:5414",
+     "inst": {
+      "key": "3584dba068ce93d52f86786dbdc86ffbd8552417",
+      "main": "Schedule/Brews row",
+      "props": {
+       "Order": "4 cups of Gayo Wet-Hulled",
+       "Rated": "Not rated",
+       "Routine": "Weekdays at 7:00am",
+       "When": "Sunday, 10:30am"
+      },
+      "setKey": "4480a0831386770ed4466f2de59c825d5486b70c",
+      "variant": {
+       "Kind": "Recent"
+      }
+     },
+     "p": "Recent · 4 cups of Gayo Wet-Hulled",
+     "stroke": [
+      "#FFFFFF1A"
+     ],
+     "sw": "mixed",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2797:5451",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2797:5454",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "brews · After a taste check",
+   "section": "Your brews",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 284
+  }
+ ],
+ "nonOndoBindings": []
+}

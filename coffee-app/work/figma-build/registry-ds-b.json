@@ -1,0 +1,593 @@
+{
+ "_status": "done",
+ "_notes": "Design system B (machine display, coffee system, content components). Page 2779:2138, region x >= 6800, y >= 1800. Figma's Inter runs about 6-9 % wider than the app's at 40 px (the browser uses Inter's optical sizes), so big words can be wider than the dump's box: keep the dump's positions and line breaks, let text hug.",
+ "Machine": {
+  "id": "2780:2185",
+  "type": "COMPONENT",
+  "props": {
+   "Show drinks": "BOOLEAN (default true)"
+  },
+  "size": "450x450",
+  "use": "From div[part=machine] @x,y w x h: m = Machine.createInstance(); parent.appendChild(m); m.rescale(w / 450); m.x = x; m.y = y. Home (and any frame whose dump shows no display content over the machine): leave Show drinks on, the display shows the drinks list (layer Display · Drinks, live text). When the dump has div.display_50 with content (drink-screen drum, machine-says, brewing rings): props(m, {'Show drinks': false}) and place the display component as a sibling named 'Display' exactly on the display box (x + 0.2168*w, y + 0.1494*w, 0.2676*w x 0.3262*w; the dump's display_50 box)."
+ },
+ "Display/Drum": {
+  "id": "2788:3918",
+  "type": "COMPONENT",
+  "props": {
+   "Above 2": "TEXT",
+   "Show above 2": "BOOLEAN",
+   "Above 1": "TEXT",
+   "Show above 1": "BOOLEAN",
+   "Picked": "TEXT",
+   "Below 1": "TEXT",
+   "Show below 1": "BOOLEAN",
+   "Below 2": "TEXT",
+   "Show below 2": "BOOLEAN"
+  },
+  "size": "120.42x146.79 (the display of a 450 machine)",
+  "use": "From div[part=drink-screen] inside div.display_50 @x,y w x h (drink--drink-*): d = createInstance(); parent.appendChild(d); d.rescale(w / 120.42); d.x = x; d.y = y; d.name = 'Display'. Set the rows from the dump's screenRow texts in order: the opacity-1 row is Picked, the 0.38 rows Above 1 / Below 1, the 0.16 rows Above 2 / Below 2. Hide the ones the dump lacks (Espresso: Show above 1 and Show above 2 false; Drip coffee: Show below 2 false; Steamed milk: Show below 1 and 2 false). The Machine under it has Show drinks off. For screen-close (the display alone at 2x, 223x273): rescale(223.2 / 120.42) at 0,0."
+ },
+ "Display/Says": {
+  "id": "2788:3925",
+  "type": "COMPONENT",
+  "props": {
+   "Part": "TEXT",
+   "Word": "TEXT",
+   "Left": "TEXT"
+  },
+  "size": "264.7x323.9 (resizable, auto-layout)",
+  "use": "From div[part=machine-says] @x,y w x h (home-water, sentence-water, sentence-pink8, menu-water): s = createInstance(); parent.appendChild(s); s.resize(w, h); s.x = x; s.y = y; s.name = 'Display'. Do NOT rescale (its type sizes are fixed). Part = span.part text ('Water tank'), Word = span.word text ('Needs water'), Left = span.left text ('Enough for 1 cup'). The Word hugs one line; where the dump says '(2 lines)' (the 224.5 x 275 display) set Word to 'Needs\\nwater'. The Machine under it (rescaled to the dump's big machine box) has Show drinks off."
+ },
+ "styles": {
+  "_use": "Paint styles: Ondo/Coffee/<Name> (light ground) and Ondo/Coffee on black/<Name>: each coffee's one gradient, rim (left) to core (right), 25 stops. Apply with node.setFillStyleIdAsync(id) for a bar or swatch. The marks do not use them directly (their rings are sampled from the light stops, the same on both grounds).",
+  "Ondo/Coffee/Gayo Wet-Hulled": "S:334eff2f8783e630662e8776ff3d2cb3d80f5b98,",
+  "Ondo/Coffee/Geisha": "S:e4a677231cc04a47ed2ab00a5061a7ad21506970,",
+  "Ondo/Coffee/Hambela Natural": "S:f55fe9997cb32b7e093c75cc05a64c0d2d81a7aa,",
+  "Ondo/Coffee/Huehuetenango": "S:ad961872cf7b679c7a54f2f13abd6c12b1e6beac,",
+  "Ondo/Coffee/Kiambu AA": "S:59602c447bb26a1bdce27f227d399bc160a4369f,",
+  "Ondo/Coffee/Mogiana Natural": "S:707b3deb10659674622e191efcce9e7163dc43a8,",
+  "Ondo/Coffee/Nyamasheke": "S:bb2ada03d824698907313468213fa270b9683537,",
+  "Ondo/Coffee/Pink Bourbon": "S:ee56adfa9bf0f2d48ce35479cbd7adcf8eec3f6b,",
+  "Ondo/Coffee/Tarrazú Honey": "S:9cf727af4314a37aed717ab9fb0014917c8f6cdb,",
+  "Ondo/Coffee on black/Gayo Wet-Hulled": "S:88f4e327adbe9d891603d717ba8bbacc407160c5,",
+  "Ondo/Coffee on black/Geisha": "S:1b6924c4c4b1484cf50170ba4c10d2d80e1442ce,",
+  "Ondo/Coffee on black/Hambela Natural": "S:145052976af51b09ab3eae7a6800e9a7503a8c73,",
+  "Ondo/Coffee on black/Huehuetenango": "S:3889d19258129a7988be124b827c0685cb88b1fb,",
+  "Ondo/Coffee on black/Kiambu AA": "S:10974de5067dd2c1daf6ccfb03b2f6d20e2c0424,",
+  "Ondo/Coffee on black/Mogiana Natural": "S:22cfa0a68808ce7923ee1cb3d4156fdbac22f9fe,",
+  "Ondo/Coffee on black/Nyamasheke": "S:23c36f72d2e0fc1eb5c645ac2e29a42eac5908c3,",
+  "Ondo/Coffee on black/Pink Bourbon": "S:40005d27fde5768f743b65ff4cfda2c9595da46c,",
+  "Ondo/Coffee on black/Tarrazú Honey": "S:483f73dba9bba37bc4581d156bf4d2bccb83ec89,",
+  "Ondo/Glass/Dark · Card": "S:fb516b2dcb6213c9630a042b06ec876ad89b4e2c,"
+ },
+ "variables": {
+  "_use": "In the Ondo collection (VariableCollectionId:2779:2150, mode 2779:0), scopes frame fill, shape fill, stroke. Family ids: citrus, herbal, roast, berry, floral, cocoa, fruit (tasting order). color/family/<id> = the colour on light grounds; color/family-on-black/<id> = its lighter step for black (alias where the same); -pale / -deep / -deep-on-black = ramp ends. color/roast/<light|light-medium|medium|medium-dark|dark>. Bind with figma.variables.setBoundVariableForPaint(paint, 'color', await figma.variables.getVariableByIdAsync(id)).",
+  "color/family/citrus": "VariableID:2791:4471",
+  "color/family/herbal": "VariableID:2791:4476",
+  "color/family/roast": "VariableID:2791:4481",
+  "color/family/berry": "VariableID:2791:4486",
+  "color/family/floral": "VariableID:2791:4491",
+  "color/family/cocoa": "VariableID:2791:4496",
+  "color/family/fruit": "VariableID:2791:4501",
+  "color/family-on-black/citrus": "VariableID:2791:4472",
+  "color/family-on-black/herbal": "VariableID:2791:4477",
+  "color/family-on-black/roast": "VariableID:2791:4482",
+  "color/family-on-black/berry": "VariableID:2791:4487",
+  "color/family-on-black/floral": "VariableID:2791:4492",
+  "color/family-on-black/cocoa": "VariableID:2791:4497",
+  "color/family-on-black/fruit": "VariableID:2791:4502",
+  "color/family-pale/citrus": "VariableID:2791:4473",
+  "color/family-pale/herbal": "VariableID:2791:4478",
+  "color/family-pale/roast": "VariableID:2791:4483",
+  "color/family-pale/berry": "VariableID:2791:4488",
+  "color/family-pale/floral": "VariableID:2791:4493",
+  "color/family-pale/cocoa": "VariableID:2791:4498",
+  "color/family-pale/fruit": "VariableID:2791:4503",
+  "color/family-deep/citrus": "VariableID:2791:4474",
+  "color/family-deep/herbal": "VariableID:2791:4479",
+  "color/family-deep/roast": "VariableID:2791:4484",
+  "color/family-deep/berry": "VariableID:2791:4489",
+  "color/family-deep/floral": "VariableID:2791:4494",
+  "color/family-deep/cocoa": "VariableID:2791:4499",
+  "color/family-deep/fruit": "VariableID:2791:4504",
+  "color/family-deep-on-black/citrus": "VariableID:2791:4475",
+  "color/family-deep-on-black/herbal": "VariableID:2791:4480",
+  "color/family-deep-on-black/roast": "VariableID:2791:4485",
+  "color/family-deep-on-black/berry": "VariableID:2791:4490",
+  "color/family-deep-on-black/floral": "VariableID:2791:4495",
+  "color/family-deep-on-black/cocoa": "VariableID:2791:4500",
+  "color/family-deep-on-black/fruit": "VariableID:2791:4505",
+  "color/roast/light": "VariableID:2791:4506",
+  "color/roast/light-medium": "VariableID:2791:4507",
+  "color/roast/medium": "VariableID:2791:4508",
+  "color/roast/medium-dark": "VariableID:2791:4509",
+  "color/roast/dark": "VariableID:2791:4510",
+  "color/ink/soft-on-black": "VariableID:2792:6822",
+  "color/axis/on-black": "VariableID:2792:6823"
+ },
+ "Coffee system (section)": {
+  "id": "2791:4529",
+  "type": "SECTION",
+  "use": "Specimens of families, roasts and gradients; the marks, axes and key components; the nine-key layout."
+ },
+ "Coffee mark/<Name>": {
+  "type": "COMPONENT (one per coffee)",
+  "ids": {
+   "Geisha": "2792:3730",
+   "Hambela Natural": "2792:3742",
+   "Pink Bourbon": "2792:3754",
+   "Kiambu AA": "2792:3766",
+   "Nyamasheke": "2792:3778",
+   "Tarrazú Honey": "2792:3790",
+   "Huehuetenango": "2792:3802",
+   "Mogiana Natural": "2792:3814",
+   "Gayo Wet-Hulled": "2792:3826",
+   "All coffees": "2792:3911"
+  },
+  "props": {},
+  "size": "153x91 (9 vector rings, Ring 01 · rim … Ring 09 · core; All coffees = the 94x86 grid of small marks centred in the same box)",
+  "use": "Usually via Coffee card's Mark (INSTANCE_SWAP): props(card, {Mark: id}). On its own (an svg[aria=<Name>] 153x91 in a dump): (await figma.getNodeByIdAsync(id)).createInstance() at the svg's x,y. An svg of 136x90 (the 160x171 carousel card): instance.rescale(90/91); instance.resize(136, 90) at the svg's x,y (rings are centre-constrained, so the shape stays centred and exact). Same colours on light and dark cards."
+ },
+ "Coffee mark · small/<Name>": {
+  "type": "COMPONENT (one per coffee)",
+  "ids": {
+   "Geisha": "2792:3839",
+   "Hambela Natural": "2792:3847",
+   "Pink Bourbon": "2792:3855",
+   "Kiambu AA": "2792:3863",
+   "Nyamasheke": "2792:3871",
+   "Tarrazú Honey": "2792:3879",
+   "Huehuetenango": "2792:3887",
+   "Mogiana Natural": "2792:3895",
+   "Gayo Wet-Hulled": "2792:3903"
+  },
+  "props": {},
+  "size": "26x26 (5 rings)",
+  "use": "An svg[aria=<Name>] 26x26 (the All coffees grid, already inside Coffee mark/All coffees). At 21.8 (a 0.84-scaled neighbour card) use the whole card rescaled instead."
+ },
+ "Coffee axes": {
+  "id": "2792:6824",
+  "type": "COMPONENT",
+  "props": {},
+  "size": "402x284",
+  "use": "The five axes with ticks and labels (centre 201,154). Already inside every Coffee mark hero; use alone only for a drawing built another way (e.g. the taste screens' own svg)."
+ },
+ "Coffee mark hero/<Name>": {
+  "type": "COMPONENT (one per coffee)",
+  "ids": {
+   "Geisha": "2792:6841",
+   "Hambela Natural": "2792:6872",
+   "Pink Bourbon": "2792:6903",
+   "Kiambu AA": "2792:6934",
+   "Nyamasheke": "2792:6965",
+   "Tarrazú Honey": "2792:6996",
+   "Huehuetenango": "2792:7027",
+   "Mogiana Natural": "2792:7058",
+   "Gayo Wet-Hulled": "2792:7089"
+  },
+  "props": {},
+  "size": "402x284 (Axes instance + 12 vector rings)",
+  "use": "An svg[aria='<Name>: Acidity …'] 402x284 (words--info-* coffee page, nine-key): createInstance() at the svg's x,y, name it 'Drawing'. Then the Coffee key (Coffee=<Name>) at the dump's div[part=coffee-key] x,y (page: svg.x+16, svg.y+296)."
+ },
+ "Coffee key": {
+  "id": "2792:7796",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Coffee": [
+    "Geisha",
+    "Hambela Natural",
+    "Pink Bourbon",
+    "Kiambu AA",
+    "Nyamasheke",
+    "Tarrazú Honey",
+    "Huehuetenango",
+    "Mogiana Natural",
+    "Gayo Wet-Hulled"
+   ]
+  },
+  "variant_ids": {
+   "Geisha": "2792:7695",
+   "Hambela Natural": "2792:7708",
+   "Pink Bourbon": "2792:7721",
+   "Kiambu AA": "2792:7734",
+   "Nyamasheke": "2792:7747",
+   "Tarrazú Honey": "2792:7760",
+   "Huehuetenango": "2792:7769",
+   "Mogiana Natural": "2792:7778",
+   "Gayo Wet-Hulled": "2792:7787"
+  },
+  "props": {},
+  "size": "370x68 (3 rows) or 370x44 (2 rows)",
+  "use": "div[part=coffee-key] / div.key_37 @x,y 370 wide: (await variant('2792:7796', 'Coffee=<Name>')).createInstance() at x,y, name 'Key'. Rows, swatches and the family column are already right for each coffee."
+ },
+ "Coffee key/Row": {
+  "id": "2792:7691",
+  "type": "COMPONENT",
+  "props": {
+   "Family": "TEXT",
+   "Notes": "TEXT"
+  },
+  "size": "370x20",
+  "use": "Only for a key that is not one of the nine: stack rows (gap 4) in a 370-wide vertical frame; per row set Family / Notes, the Swatch fill, and Family column paddingRight = (widest family's width + 14) - this Family's width."
+ },
+ "The nine coffees, drawn (nine-key board)": {
+  "id": "2792:7797",
+  "type": "FRAME",
+  "size": "1270x1252",
+  "use": "Reference build of nine-key (shots/board-r5-coffees/frame-nine-key.png): cells of Coffee mark hero + Name (Body 17 Medium at 16,288) + Coffee key (16,316). The coffees flow agent can duplicate it: (await figma.getNodeByIdAsync('2792:7797')).clone()."
+ },
+ "Components · Cards (section)": {
+  "id": "2793:4048",
+  "type": "SECTION"
+ },
+ "Coffee card": {
+  "id": "2793:4107",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "State": [
+    "Rest",
+    "Picked",
+    "Scan",
+    "Scan picked"
+   ]
+  },
+  "variant_ids": {
+   "Rest": "2793:4061",
+   "Picked": "2793:4076",
+   "Scan": "2793:4091",
+   "Scan picked": "2793:4099"
+  },
+  "props": {
+   "Name": "TEXT (Rest, Picked)",
+   "Roaster": "TEXT (Rest, Picked)",
+   "Mark": "INSTANCE_SWAP (Rest, Picked; preferred: the Coffee mark/* components)",
+   "Shade": "BOOLEAN (all)"
+  },
+  "size": "160x171 (carousel); resize(177, 172) for the library grid",
+  "use": "button[part=card] @x,y: State from its {…}: {on=true light=true} → Picked; {coffee=<id>} alone → Rest; {glass=true coffee=scan} → Scan; with on=true → Scan picked. inst = (await variant('2793:4107','State=Picked')).createInstance(); props(inst, {Name: 'Geisha', Roaster: 'Kite Hill Coffee', Mark: '<Coffee mark/<Name> id>'}) (All coffees card: Mark = 2792:3911, Name 'All coffees', Roaster 'Yours and past ones'). Scan variants have fixed words ('Scan a bag' / 'Add a new coffee'). A neighbour (134.4x143.6, transform matrix 0.84): create at 160x171, inst.rescale(0.84), then x,y = the dump's box; props(inst, {Shade: true}) and set inst.findOne(n => n.name === 'Shade').opacity to the span.shade opacity (0.45 or 0.7). Grid (177x172): inst.resize(177, 172) before placing. Examples: 2793:4131 (coffee-geisha carousel), 2793:4204 (coffee-library), 2793:4307 (coffee-scan), 2793:4410 (library grid)."
+ },
+ "icon/scan-bag/On dark": {
+  "id": "2793:4056",
+  "type": "COMPONENT",
+  "size": "62x80",
+  "use": "Inside Coffee card State=Scan already."
+ },
+ "icon/scan-bag/On light": {
+  "id": "2793:4060",
+  "type": "COMPONENT",
+  "size": "62x80",
+  "use": "Inside Coffee card State=Scan picked already."
+ },
+ "Components · Wheels (section)": {
+  "id": "2793:13166",
+  "type": "SECTION"
+ },
+ "Wheel/Drink": {
+  "id": "2793:13171",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Above 2": "TEXT",
+   "Above 1": "TEXT",
+   "Picked": "TEXT",
+   "Below 1": "TEXT",
+   "Below 2": "TEXT",
+   "Show above 2": "BOOLEAN",
+   "Show above 1": "BOOLEAN",
+   "Show below 1": "BOOLEAN",
+   "Show below 2": "BOOLEAN"
+  },
+  "size": "402x219",
+  "use": "div[part=drink-wheel] @0,580: inst = (await node('2793:13171')).createInstance(); phone.appendChild(inst); inst.x = 0; inst.y = 580; props(inst, {'Above 2': 'Americano', 'Above 1': 'Cappuccino', Picked: 'Latte', 'Below 1': 'Drip coffee', 'Below 2': 'Steamed milk'}). Rows are the dump's div.row_15 TEXTs top to bottom (opacity 0.16 → Above 2, 0.38 above the 1.0 row → Above 1, 1.0 → Picked, …). A row the dump lacks (wheel at an end): props(inst, {'Show above 2': false}) etc. Tilt, size and fade are built in; never restyle the rows. Example: 2794:9226."
+ },
+ "Wheel/Cups": {
+  "id": "2793:13179",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Above 2": "TEXT",
+   "Above 1": "TEXT",
+   "Picked": "TEXT",
+   "Below 1": "TEXT",
+   "Below 2": "TEXT",
+   "Show above 2": "BOOLEAN (default false)",
+   "Show above 1": "BOOLEAN",
+   "Show below 1": "BOOLEAN",
+   "Show below 2": "BOOLEAN",
+   "Noun": "TEXT"
+  },
+  "size": "402x219",
+  "use": "div[part=cups-wheel] @0,580: create, place at 0,580, props(inst, {Above 1: '1', Picked: '2', Below 1: '3', Below 2: '4', Noun: 'cups'}) with the dump's digits (hide the missing ends: at 1, 'Show above 2' and 'Show above 1' false; at 8, the Show below ones false; 'Show above 2' defaults to false, so set it true when the dump has a 0.16 row above). Noun = the nounAt TEXT ('cup', 'cups', 'steamed milks'). THEN set inst.paddingLeft = the dump's FIRST cupsGrid column (grid: '139.328px …' → 139.328 for cups/cup; '53.5625px …' → 53.5625 for steamed milks); that puts the digits and the noun at the dump's x. Example: 2794:9234 (cups-milk)."
+ },
+ "Wheel/Day": {
+  "id": "2793:13189",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Above 2": "TEXT",
+   "Above 1": "TEXT",
+   "Picked": "TEXT",
+   "Below 1": "TEXT",
+   "Below 2": "TEXT",
+   "Show above 2": "BOOLEAN (default false)",
+   "Show above 1": "BOOLEAN",
+   "Show below 1": "BOOLEAN",
+   "Show below 2": "BOOLEAN (default false)"
+  },
+  "size": "191.1x219",
+  "use": "div[part=day-wheel] @0,580 (rows right-aligned): place at 0,580; props(inst, {'Above 1': 'now', Picked: 'today', 'Below 1': 'tomorrow'}) for sentence--when; for tomorrow picked: {'Show above 2': true, 'Above 2': 'now', 'Above 1': 'today', Picked: 'tomorrow', 'Show below 1': false}. Pair with Wheel/Time at 191.1,580. Example: 2794:9244 (sentence--when)."
+ },
+ "Wheel/Time": {
+  "id": "2793:13197",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Above 2": "TEXT",
+   "Above 1": "TEXT",
+   "Picked": "TEXT",
+   "Below 1": "TEXT",
+   "Below 2": "TEXT",
+   "Show above 2": "BOOLEAN (default false)",
+   "Show above 1": "BOOLEAN",
+   "Show below 1": "BOOLEAN",
+   "Show below 2": "BOOLEAN"
+  },
+  "size": "210.9x219",
+  "use": "div[part=time-wheel] @191.1,580 (rows left-aligned 20 in, at x 211.1 in the phone): place at 191.1,580; props(inst, {'Above 1': '5:30pm', Picked: '6:00pm', 'Below 1': '6:30pm', 'Below 2': '7:00pm'}) from the dump; hide the ends it lacks. Example: 2794:9244."
+ },
+ "Components · Level ruler (section)": {
+  "id": "2797:3602",
+  "type": "SECTION"
+ },
+ "Level ruler": {
+  "id": "2797:3774",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Level": [
+    "Water 250",
+    "Water 400",
+    "Coffee 15",
+    "Milk off",
+    "Milk 200"
+   ]
+  },
+  "variant_ids": {
+   "Water 250": "2797:3606",
+   "Water 400": "2797:3651",
+   "Coffee 15": "2797:3678",
+   "Milk off": "2797:3714",
+   "Milk 200": "2797:3738"
+  },
+  "props": {},
+  "size": "402x150",
+  "use": "div[part=level-ruler] @0,630 on the light top sheet (Home's level sheets): inst = (await variant('2797:3774', 'Level=Water 250')).createInstance(); sheet.appendChild(inst); inst.x = 0; inst.y = 630. Level by dump: sheet--level-water → Water 250, sheet--level-water-max → Water 400, sheet--level-coffee → Coffee 15, sheet--level-milk → Milk off, sheet--level-milk-latte → Milk 200. Ticks, pin and arc labels are built in (the dump's SVG); never redraw. Put a Level readout (Size=Sheet) above it at 0,532. Examples: 2797:8254 (water), 2797:8305, 2797:8338, 2797:8380, 2797:8410."
+ },
+ "Level readout": {
+  "id": "2797:8253",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Size": [
+    "Sheet",
+    "Gauge"
+   ]
+  },
+  "variant_ids": {
+   "Sheet": "2797:8243",
+   "Gauge": "2797:8248"
+  },
+  "props": {
+   "Name": "TEXT",
+   "Value": "TEXT",
+   "Unit": "TEXT",
+   "Show unit": "BOOLEAN"
+  },
+  "size": "402x88 (Sheet) / 402x80 (Gauge)",
+  "use": "div.readout (readName + readValue + readUnit): Size=Sheet for Home's level sheets at 0,532 (value 64/64, unit 24); Size=Gauge for First run's Fill it and Care's levels at the dump's readout box, e.g. 0,363 (value 56/56, unit 21). props(inst, {Name: 'Water per cup', Value: '250', Unit: 'ml'}); for 'Off' (milk): {Value: 'Off', 'Show unit': false}. Name is the readName TEXT with its parts joined by a space ('Water' + 'per cup' → 'Water per cup'; 'Water in the tank'; 'Beans in the hopper'). Centred in 402; place at x 0."
+ },
+ "Fill gauge": {
+  "id": "2801:3999",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Gauge": [
+    "Water 0",
+    "Water 1",
+    "Water 5",
+    "Water 8",
+    "Beans 1",
+    "Beans 12",
+    "Beans 20"
+   ]
+  },
+  "variant_ids": {
+   "Water 0": "2801:3782",
+   "Water 1": "2801:3813",
+   "Water 5": "2801:3844",
+   "Water 8": "2801:3875",
+   "Beans 1": "2801:3906",
+   "Beans 12": "2801:3937",
+   "Beans 20": "2801:3968"
+  },
+  "props": {},
+  "size": "402x92",
+  "use": "The 402x92 gauge svg (First run › Fill it; Care › water and beans levels): place at the dump's svg box (x 0; y 449 in First run, 455 or 503 in Care). Gauge by dump: pairing--setup-fill-empty → Water 0; settings--care-water-1 → Water 1; pairing--setup-fill-water, settings--care-water-5 → Water 5; settings--care-water-8 → Water 8; settings--care-beans-1 → Beans 1; pairing--setup-fill-beans, settings--care-beans-12 → Beans 12; pairing--setup-fill, settings--care-beans-20 → Beans 20. Readout above it: Level readout Size=Gauge at the dump's readout box. Examples: 2801:4000 (setup-fill-water), 2801:4036 (care-beans-1)."
+ },
+ "Components · Menu (section)": {
+  "id": "2803:10897",
+  "type": "SECTION"
+ },
+ "icon/coffee-bean": {
+  "id": "2803:10901",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {},
+  "size": "24x24",
+  "use": "The menu's Coffees row (a bean, 1.75 stroke). One filled 'Glyph' on icon/ink: colour comes from the holder's Ondo · Icon ink mode (White on black)."
+ },
+ "icon/calendar-clock": {
+  "id": "2803:10911",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {},
+  "size": "24x24",
+  "use": "The menu's Your brews row (Lucide calendar-clock). Glyph on icon/ink."
+ },
+ "icon/drop": {
+  "id": "2803:10928",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {},
+  "size": "24x24",
+  "use": "The menu's Care row (a drop). Glyph on icon/ink."
+ },
+ "icon/book": {
+  "id": "2803:10935",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {},
+  "size": "20x20",
+  "use": "The menu foot's What the taste means row (Lucide book-open at 20). Glyph on icon/ink. The Settings row uses registry A's icon/settings 2788:2390."
+ },
+ "Menu head": {
+  "id": "2803:10956",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "State": [
+    "Ready",
+    "Warn"
+   ]
+  },
+  "variant_ids": {
+   "Ready": "2803:10944",
+   "Warn": "2803:10950"
+  },
+  "props": {
+   "Name": "TEXT",
+   "State": "TEXT"
+  },
+  "size": "296x48",
+  "use": "div.header in the side sheet @24,85: the machine photo in a 48 circle, Name 20/24, State 15/20. State=Ready for span.state (56 %: 'Ready'); State=Warn for span.state {warn} (Medium, yellow): props(inst, {State: 'Needs water'}). Already inside Menu sheet."
+ },
+ "Menu row": {
+  "id": "2803:10957",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Icon": "INSTANCE_SWAP (icon/coffee-bean 2803:10901, icon/calendar-clock 2803:10911, icon/drop 2803:10928)",
+   "Label": "TEXT"
+  },
+  "size": "344x57",
+  "use": "button[part=menu-row] in nav.pages (from y 150, 57 apart): props(inst, {Label: 'Your brews', Icon: '2803:10911'}). Icon ink mode is White on the component, so swapped icons are white with no override."
+ },
+ "Menu foot row": {
+  "id": "2803:10962",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Icon": "INSTANCE_SWAP (icon/book 2803:10935, icon/settings 2788:2390)",
+   "Label": "TEXT"
+  },
+  "size": "344x45",
+  "use": "button[part=menu-row] in nav.foot (from y 739.5, 45 apart): props(inst, {Label: 'Settings', Icon: '2788:2390'}). Icon and label at 86 % white (built in)."
+ },
+ "Menu sheet": {
+  "id": "2803:10967",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {},
+  "size": "344x874",
+  "use": "div[part=side-sheet] (open: @0,0 344x874, #161616): the whole menu of k-menu-pages--menu (head + Coffees / Your brews / Care + What the taste means / Settings). Place one instance at 0,0 in a menu phone (the app pushed 344 to its right). For k-menu-pages--menu-water: const h = inst.findOne(n => n.name === 'Menu head'); h.swapComponent(await figma.getNodeByIdAsync('2803:10950')); props(h, {State: 'Needs water'}). Example: 2803:12120. Never detach."
+ },
+ "_pages": {
+  "Make me…": "ready (Wheel/Drink, Wheel/Cups)",
+  "Schedule": "ready (Wheel/Day, Wheel/Time)",
+  "Home & the menu": "ready (Level ruler + Level readout, Menu head, Menu row, Menu foot row, Menu sheet)",
+  "Start here": "ready (Menu sheet)",
+  "First run": "ready (Fill gauge + Level readout Size=Gauge)",
+  "Settings & care": "ready (Over sheet, Settings row, Settings toggle, Settings forget row, Statement, Settings line)"
+ },
+ "Components · Settings (section)": {
+  "id": "2804:3966",
+  "type": "SECTION",
+  "examples": {
+   "settings--settings": "2804:4005",
+   "care statement": "2804:4067",
+   "taste-1 line": "2804:4071"
+  }
+ },
+ "icon/chevron-right · 16": {
+  "id": "2804:3970",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {},
+  "size": "16x16",
+  "use": "The disclosure chevron at the end of a Settings row (Lucide chevron-right at 16). One filled 'Glyph' on icon/ink; already inside Settings row at 38 % (layer opacity)."
+ },
+ "Settings row": {
+  "id": "2804:3976",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Label": "TEXT",
+   "Value": "TEXT",
+   "Show bottom rule": "BOOLEAN"
+  },
+  "size": "370x69",
+  "use": "div[part=settings-row] in Settings (@16,180 in the phone, 69 tall): Label Body 17 Medium white, Value Body 17 at detail-on-black (56 %) + chevron at 38 %; 1 px rule at white 10 % on top. Rows and toggles stack with no gap in the 370 column; turn on Show bottom rule on the last one (the dump's last toggle is 70 tall with both rules). props(inst, {Label: 'Name', Value: 'Ondo'}). Icon ink mode White."
+ },
+ "Settings toggle": {
+  "id": "2804:3984",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Label": "TEXT",
+   "Detail": "TEXT",
+   "Show detail": "BOOLEAN",
+   "Show bottom rule": "BOOLEAN",
+   "Switch (nested)": "registry A Switch 2792:5619, exposed: inst.findOne(n => n.name === 'Switch').setProperties({Value: 'Off'})"
+  },
+  "size": "370x69 (grows with Detail)",
+  "use": "div[part=settings-toggle] (Tell me when it's ready / Tell me when it needs care / Keep it warm / Sounds): Label Body 17 Medium, Detail Detail 15 at dim-on-black (38 %) under it, registry A's Switch on the right (ON by default; Keep it warm is Off). props(inst, {Label: 'Keep it warm', Detail: 'So a brew starts in seconds'}); inst.findOne(n => n.name === 'Switch').setProperties({Value: 'Off'})."
+ },
+ "Settings forget row": {
+  "id": "2804:3995",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Label": "TEXT"
+  },
+  "size": "370x56",
+  "use": "'Forget this machine' under the last toggle (text @16,556 in the phone): Body 17 in color/danger, no value, no chevron. Last item on Settings."
+ },
+ "Over sheet": {
+  "id": "2804:3997",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Title": "TEXT"
+  },
+  "size": "402x806",
+  "use": "div[part=over-sheet] for Settings: put it at 0,68 in the phone over the app with a scrim (black 55 %) behind it; #121212, top corners radius/sheet-foot (40), grabber 36x5 at white 22 %, Title 26 at 16,56 (phone y 124). Rows start at sheet y 112 (phone y 180). The Done button (registry A primary, @16,799 in the phone) sits on the phone, not in the sheet. props(inst, {Title: 'Settings'})."
+ },
+ "Statement": {
+  "id": "2804:4000",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Statement": "TEXT",
+   "Detail": "TEXT",
+   "Show detail": "BOOLEAN"
+  },
+  "size": "370 wide, hugs height",
+  "use": "p.statement + p.detail on Care (block @16,658 in settings--care; y varies by state): Statement Wheel 40 at dim-on-black with the on-words white ('Ondo has' dim, 'all it needs' white) via setRangeFills on color/ink/on-black; Detail Body 17 at detail-on-black with its numbers white ('Water for 6 cups, beans for 14. The next descale is in 12 brews.'), gap 8."
+ },
+ "Settings line": {
+  "id": "2804:4003",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Text": "TEXT"
+  },
+  "size": "370 wide, hugs height",
+  "use": "p[part=settings-line] under Tune the taste (@16,714 in taste--taste-1): Body 17 at detail-on-black; each change reads 'was → now' with was and arrow dim-on-black (38 %) and now white ('Brews at 94° → 95° · 45 s → 50 s · Medium-fine'), via setRangeFills. Figma's Inter is a little wider than the app's, so it may wrap earlier than the shot."
+ }
+}

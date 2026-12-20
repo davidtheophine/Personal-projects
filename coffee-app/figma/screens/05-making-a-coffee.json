@@ -1,0 +1,3572 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2141",
+  "name": "↳ Ondo · 05 Making a coffee"
+ },
+ "top": [
+  {
+   "chars": "Making a coffee",
+   "h": 72,
+   "id": "2819:14588",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 472,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "I wanted ordering a coffee to read like asking for one: “Make me 2 cups of Geisha.” Every white word is a button: the count and the drink each open a wheel, the coffee opens your coffees, and the clock at the end picks a time. Brew makes it.",
+   "h": 102,
+   "id": "2819:14589",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "Changing the order",
+     "h": 40,
+     "id": "2819:14591",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 291,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Tap a white word to open its wheel: first how many, then the drink. In the sentence, a drip coffee reads as cups.",
+     "h": 28,
+     "id": "2819:14592",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:2208",
+     "name": "sentence · 2 cups of Geisha",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "The order",
+     "h": 24,
+     "id": "2819:14593",
+     "name": "Name · The order",
+     "type": "TEXT",
+     "w": 85,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2226",
+     "name": "cups · 2 cups",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "How many",
+     "h": 24,
+     "id": "2819:14594",
+     "name": "Name · How many",
+     "type": "TEXT",
+     "w": 91,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2240",
+     "name": "cups · 1 cup",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "Turned to 1",
+     "h": 24,
+     "id": "2819:14595",
+     "name": "Name · Turned to 1",
+     "type": "TEXT",
+     "w": 97,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2253",
+     "name": "drink · Drip coffee",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1926,
+     "y": 284
+    },
+    {
+     "chars": "The drink wheel",
+     "h": 24,
+     "id": "2819:14596",
+     "name": "Name · The drink wheel",
+     "type": "TEXT",
+     "w": 138,
+     "x": 1926,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2267",
+     "name": "drink · Latte",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 2528,
+     "y": 284
+    },
+    {
+     "chars": "Turned to Latte",
+     "h": 24,
+     "id": "2819:14597",
+     "name": "Name · Turned to Latte",
+     "type": "TEXT",
+     "w": 132,
+     "x": 2528,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2280",
+     "name": "sentence · 1 latte with Geisha",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 3130,
+     "y": 284
+    },
+    {
+     "chars": "1 latte with Geisha",
+     "h": 24,
+     "id": "2819:14598",
+     "name": "Name · 1 latte with Geisha",
+     "type": "TEXT",
+     "w": 158,
+     "x": 3130,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:14599",
+     "name": "Arrow · Tap 2",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 1021.5
+    },
+    {
+     "h": 32,
+     "id": "2819:14600",
+     "name": "Arrow label · Tap 2",
+     "type": "INSTANCE",
+     "w": 61,
+     "x": 591.5,
+     "y": 1005.5
+    },
+    {
+     "h": 0,
+     "id": "2819:14602",
+     "name": "Arrow · Turn",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 973.5
+    },
+    {
+     "h": 32,
+     "id": "2819:14603",
+     "name": "Arrow label · Turn",
+     "type": "INSTANCE",
+     "w": 55,
+     "x": 1196.5,
+     "y": 957.5
+    },
+    {
+     "h": 0,
+     "id": "2819:14605",
+     "name": "Arrow · Tap the drink",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1742,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14606",
+     "name": "Arrow label · Tap the drink",
+     "type": "INSTANCE",
+     "w": 112,
+     "x": 1770,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:14608",
+     "name": "Arrow · Turn",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 2344,
+     "y": 973.5
+    },
+    {
+     "h": 32,
+     "id": "2819:14609",
+     "name": "Arrow label · Turn",
+     "type": "INSTANCE",
+     "w": 55,
+     "x": 2400.5,
+     "y": 957.5
+    },
+    {
+     "h": 0,
+     "id": "2819:14611",
+     "name": "Arrow · Done",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 2946,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14612",
+     "name": "Arrow label · Done",
+     "type": "INSTANCE",
+     "w": 60,
+     "x": 3000,
+     "y": 1093
+    },
+    {
+     "chars": "Coffees · page 09",
+     "h": 24,
+     "id": "2819:14614",
+     "name": "Exit · Coffees · page 09",
+     "type": "TEXT",
+     "w": 154,
+     "x": 3812,
+     "y": 947.5
+    },
+    {
+     "h": 64,
+     "id": "2819:14615",
+     "name": "Arrow · Tap Geisha",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 3548,
+     "y": 959.5
+    },
+    {
+     "h": 32,
+     "id": "2819:14616",
+     "name": "Arrow label · Tap Geisha",
+     "type": "INSTANCE",
+     "w": 99,
+     "x": 3638.5,
+     "y": 943.5
+    },
+    {
+     "chars": "Schedule · page 08",
+     "h": 24,
+     "id": "2819:14618",
+     "name": "Exit · Schedule · page 08",
+     "type": "TEXT",
+     "w": 166,
+     "x": 3812,
+     "y": 1011.5
+    },
+    {
+     "h": 0,
+     "id": "2819:14619",
+     "name": "Arrow · Tap the clock",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 3548,
+     "y": 1023.5
+    },
+    {
+     "h": 32,
+     "id": "2819:14620",
+     "name": "Arrow label · Tap the clock",
+     "type": "INSTANCE",
+     "w": 114,
+     "x": 3615,
+     "y": 1007.5
+    },
+    {
+     "chars": "Brewing · page 06",
+     "h": 24,
+     "id": "2819:14622",
+     "name": "Exit · Brewing · page 06",
+     "type": "TEXT",
+     "w": 156,
+     "x": 3812,
+     "y": 1097
+    },
+    {
+     "h": 0,
+     "id": "2819:14623",
+     "name": "Arrow · Brew",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 3548,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14624",
+     "name": "Arrow label · Brew",
+     "type": "INSTANCE",
+     "w": 59,
+     "x": 3642.5,
+     "y": 1093
+    },
+    {
+     "h": 108,
+     "id": "2819:14628",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 2528,
+     "y": 1222
+    }
+   ],
+   "h": 1474,
+   "id": "2819:14590",
+   "name": "Changing the order",
+   "type": "SECTION",
+   "w": 4098,
+   "x": 0,
+   "y": 318
+  },
+  {
+   "children": [
+    {
+     "chars": "Other orders",
+     "h": 40,
+     "id": "2819:14631",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 192,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "A drink with no coffee, and two orders the tank can't make yet.",
+     "h": 28,
+     "id": "2819:14632",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:2497",
+     "name": "sentence · 3 steamed milks",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "3 steamed milks",
+     "h": 24,
+     "id": "2819:14633",
+     "name": "Name · 3 steamed milks",
+     "type": "TEXT",
+     "w": 141,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2508",
+     "name": "sentence · Needs water",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 284
+    },
+    {
+     "chars": "Needs water",
+     "h": 24,
+     "id": "2819:14634",
+     "name": "Name · Needs water",
+     "type": "TEXT",
+     "w": 110,
+     "x": 642,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2524",
+     "name": "sentence · 8 cups, not enough water",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1164,
+     "y": 284
+    },
+    {
+     "chars": "8 cups, not enough water",
+     "h": 24,
+     "id": "2819:14635",
+     "name": "Name · 8 cups, not enough water",
+     "type": "TEXT",
+     "w": 220,
+     "x": 1164,
+     "y": 248
+    },
+    {
+     "chars": "Care · page 11",
+     "h": 24,
+     "id": "2819:14636",
+     "name": "Exit · Care · page 11",
+     "type": "TEXT",
+     "w": 121,
+     "x": 1846,
+     "y": 1097
+    },
+    {
+     "h": 0,
+     "id": "2819:14637",
+     "name": "Arrow · Fill the tank",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 1582,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14638",
+     "name": "Arrow label · Fill the tank",
+     "type": "INSTANCE",
+     "w": 102,
+     "x": 1655,
+     "y": 1093
+    },
+    {
+     "h": 108,
+     "id": "2819:14640",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 642,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:14630",
+   "name": "Other orders",
+   "type": "SECTION",
+   "w": 2087,
+   "x": 0,
+   "y": 1952
+  },
+  {
+   "children": [
+    {
+     "chars": "The wheels at their ends",
+     "h": 40,
+     "id": "2819:14643",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 370,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Cups runs from 1 to 8, as many as the carafe holds, and milk drinks count in milks. The drinks run from espresso to steamed milk.",
+     "h": 56,
+     "id": "2819:14644",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:2544",
+     "name": "cups · 8 cups",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "8 cups, the most",
+     "h": 24,
+     "id": "2819:14645",
+     "name": "Name · 8 cups, the most",
+     "type": "TEXT",
+     "w": 144,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2555",
+     "name": "cups · 4 steamed milks",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 284
+    },
+    {
+     "chars": "Counting milks",
+     "h": 24,
+     "id": "2819:14646",
+     "name": "Name · Counting milks",
+     "type": "TEXT",
+     "w": 128,
+     "x": 642,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2570",
+     "name": "drink · Steamed milk",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1164,
+     "y": 284
+    },
+    {
+     "chars": "Steamed milk, the last drink",
+     "h": 24,
+     "id": "2819:14647",
+     "name": "Name · Steamed milk, the last drink",
+     "type": "TEXT",
+     "w": 239,
+     "x": 1164,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:2581",
+     "name": "drink · Espresso",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1686,
+     "y": 284
+    },
+    {
+     "chars": "Espresso, the first drink",
+     "h": 24,
+     "id": "2819:14648",
+     "name": "Name · Espresso, the first drink",
+     "type": "TEXT",
+     "w": 205,
+     "x": 1686,
+     "y": 248
+    }
+   ],
+   "h": 1278,
+   "id": "2819:14642",
+   "name": "The wheels at their ends",
+   "type": "SECTION",
+   "w": 2208,
+   "x": 0,
+   "y": 3562
+  }
+ ],
+ "screens": [
+  {
+   "h": 874,
+   "id": "2788:2208",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2208",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      627
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3162",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -23,
+      72,
+      449,
+      449
+     ],
+     "id": "2791:3163",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      512,
+      402,
+      80
+     ],
+     "id": "2793:11603",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:3181",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap12 pad0,0,0,0",
+     "b": [
+      16,
+      664,
+      353,
+      99
+     ],
+     "id": "2791:3184",
+     "p": "Fit",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap1 pad0,0,0,0",
+     "b": [
+      16,
+      664,
+      353,
+      99
+     ],
+     "id": "2791:3185",
+     "p": "Fit / Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      664,
+      165,
+      49
+     ],
+     "chars": "Make me",
+     "id": "2791:3186",
+     "p": "Fit / Sentence / Make me",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap11 pad0,0,0,0",
+     "b": [
+      16,
+      714,
+      353,
+      49
+     ],
+     "id": "2791:3188",
+     "p": "Fit / Sentence / Line · last word + key",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      714,
+      298,
+      49
+     ],
+     "chars": "2 cups of Geisha",
+     "id": "2791:3187",
+     "p": "Fit / Sentence / Line · last word + key / 2 cups of Geisha",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      325,
+      716.5,
+      44,
+      44
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2793:11622",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Fit / Sentence / Line · last word + key / Key · Schedule it",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11619",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3189",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · 2 cups of Geisha",
+   "section": "Changing the order",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2226",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2226",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3952",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:3953",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11625",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap11.1875 pad0,0,0,139.3280029296875",
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8272",
+     "inst": {
+      "key": "6bd21a8dfeb110b8eb81dcf1b03b667724b90dbf",
+      "main": "Wheel/Cups",
+      "props": {
+       "Above 1": "1",
+       "Above 2": "0",
+       "Below 1": "3",
+       "Below 2": "4",
+       "Noun": "cups",
+       "Picked": "2",
+       "Show above 1": true,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Cups",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11641",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3971",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "cups · 2 cups",
+   "section": "Changing the order",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2240",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2240",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3980",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:3981",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11649",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap11.1875 pad0,0,0,139.3280029296875",
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8281",
+     "inst": {
+      "key": "6bd21a8dfeb110b8eb81dcf1b03b667724b90dbf",
+      "main": "Wheel/Cups",
+      "props": {
+       "Above 1": "1",
+       "Above 2": "0",
+       "Below 1": "2",
+       "Below 2": "3",
+       "Noun": "cup",
+       "Picked": "1",
+       "Show above 1": false,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Cups",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11665",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3999",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "cups · 1 cup",
+   "section": "Changing the order",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2253",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2253",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4064",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:4065",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      87.7,
+      132,
+      107,
+      130.43
+     ],
+     "id": "2791:4083",
+     "inst": {
+      "key": "30c8fd36765db1f3fb440e65c1007e81a0763d09",
+      "main": "Display/Drum",
+      "props": {
+       "Above 1": "Latte",
+       "Above 2": "Cappuccino",
+       "Below 1": "Steamed milk",
+       "Below 2": "",
+       "Picked": "Drip coffee",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": false
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11721",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8308",
+     "inst": {
+      "key": "d5c4535bba2f0f35354f6b8e5cdb17640df4faf8",
+      "main": "Wheel/Drink",
+      "props": {
+       "Above 1": "Latte",
+       "Above 2": "Cappuccino",
+       "Below 1": "Steamed milk",
+       "Below 2": "Steamed milk",
+       "Picked": "Drip coffee",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": false
+      }
+     },
+     "p": "Wheel · Drink",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11737",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4090",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "drink · Drip coffee",
+   "section": "Changing the order",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1926,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2267",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2267",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4099",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:4100",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      87.7,
+      132,
+      107,
+      130.43
+     ],
+     "id": "2791:4118",
+     "inst": {
+      "key": "30c8fd36765db1f3fb440e65c1007e81a0763d09",
+      "main": "Display/Drum",
+      "props": {
+       "Above 1": "Cappuccino",
+       "Above 2": "Americano",
+       "Below 1": "Drip coffee",
+       "Below 2": "Steamed milk",
+       "Picked": "Latte",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11745",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8315",
+     "inst": {
+      "key": "d5c4535bba2f0f35354f6b8e5cdb17640df4faf8",
+      "main": "Wheel/Drink",
+      "props": {
+       "Above 1": "Cappuccino",
+       "Above 2": "Americano",
+       "Below 1": "Drip coffee",
+       "Below 2": "Steamed milk",
+       "Picked": "Latte",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Drink",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11761",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4125",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "drink · Latte",
+   "section": "Changing the order",
+   "type": "FRAME",
+   "w": 402,
+   "x": 2528,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2280",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2280",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      578
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4204",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      2,
+      72,
+      398,
+      398
+     ],
+     "id": "2791:4205",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      463,
+      402,
+      80
+     ],
+     "id": "2793:11817",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:4223",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap12 pad0,0,0,0",
+     "b": [
+      16,
+      615,
+      192,
+      149
+     ],
+     "id": "2791:4226",
+     "p": "Fit",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap1 pad0,0,0,0",
+     "b": [
+      16,
+      615,
+      192,
+      149
+     ],
+     "id": "2791:4227",
+     "p": "Fit / Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      615,
+      165,
+      49
+     ],
+     "chars": "Make me",
+     "id": "2791:4228",
+     "p": "Fit / Sentence / Make me",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      665,
+      192,
+      49
+     ],
+     "chars": "1 latte with",
+     "id": "2791:4229",
+     "p": "Fit / Sentence / 1 latte with",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap11 pad0,0,0,0",
+     "b": [
+      16,
+      715,
+      180,
+      49
+     ],
+     "id": "2791:4231",
+     "p": "Fit / Sentence / Line · last word + key",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      715,
+      125,
+      49
+     ],
+     "chars": "Geisha",
+     "id": "2791:4230",
+     "p": "Fit / Sentence / Line · last word + key / Geisha",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      152,
+      717.5,
+      44,
+      44
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2793:11836",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Fit / Sentence / Line · last word + key / Key · Schedule it",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11833",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4232",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · 1 latte with Geisha",
+   "section": "Changing the order",
+   "type": "FRAME",
+   "w": 402,
+   "x": 3130,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2497",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2497",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      627
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4241",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -23,
+      72,
+      449,
+      449
+     ],
+     "id": "2791:4242",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      512,
+      402,
+      80
+     ],
+     "id": "2793:11839",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:4260",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap12 pad0,0,0,0",
+     "b": [
+      16,
+      664,
+      347,
+      99
+     ],
+     "id": "2791:4263",
+     "p": "Fit",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap1 pad0,0,0,0",
+     "b": [
+      16,
+      664,
+      347,
+      99
+     ],
+     "id": "2791:4264",
+     "p": "Fit / Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      664,
+      165,
+      49
+     ],
+     "chars": "Make me",
+     "id": "2791:4265",
+     "p": "Fit / Sentence / Make me",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap11 pad0,0,0,0",
+     "b": [
+      16,
+      714,
+      347,
+      49
+     ],
+     "id": "2791:4267",
+     "p": "Fit / Sentence / Line · last word + key",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      714,
+      292,
+      49
+     ],
+     "chars": "3 steamed milks",
+     "id": "2791:4266",
+     "p": "Fit / Sentence / Line · last word + key / 3 steamed milks",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      319,
+      716.5,
+      44,
+      44
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2793:11858",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Fit / Sentence / Line · last word + key / Key · Schedule it",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11855",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4268",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · 3 steamed milks",
+   "section": "Other orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2508",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2508",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      591
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4277",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -146,
+      -28,
+      989,
+      989
+     ],
+     "id": "2791:4279",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine cut / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap0 pad0,24,18,24",
+     "b": [
+      68.4,
+      120.3,
+      264.7,
+      323.9
+     ],
+     "id": "2791:4297",
+     "inst": {
+      "key": "39fd34bdb31f2c1fb90e02b80a975676a035bd07",
+      "main": "Display/Says",
+      "props": {
+       "Left": "Enough for 1 cup",
+       "Part": "Water tank",
+       "Word": "Needs water"
+      }
+     },
+     "p": "Top sheet / Machine cut / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      476,
+      402,
+      80
+     ],
+     "id": "2793:11861",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:4302",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "H gap4 pad0,12,0,16",
+     "b": [
+      248,
+      62,
+      138,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:4305",
+     "inst": {
+      "key": "5da581f02a162b40ba237dd5f1f5e0c54200bdd0",
+      "main": "Lead pill",
+      "props": {
+       "Label": "Needs water"
+      },
+      "setKey": "2a05949c363ab9eebda47ed781fa419b23b77a00",
+      "variant": {
+       "Kind": "Status ›",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Lead pill · Needs water",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Black"
+     }
+    },
+    {
+     "al": "V gap12 pad0,0,0,0",
+     "b": [
+      16,
+      628,
+      370,
+      135
+     ],
+     "id": "2791:4309",
+     "p": "Fit",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      628,
+      370,
+      24
+     ],
+     "id": "2791:4310",
+     "inst": {
+      "key": "cc57d1d759921c6de6bdf92146dd9ec8add36b80",
+      "main": "Warning",
+      "props": {
+       "Text": "Not enough water for 2 cups"
+      }
+     },
+     "p": "Fit / Warning",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap1 pad0,0,0,0",
+     "b": [
+      16,
+      664,
+      353,
+      99
+     ],
+     "id": "2791:4312",
+     "p": "Fit / Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      664,
+      165,
+      49
+     ],
+     "chars": "Make me",
+     "id": "2791:4313",
+     "p": "Fit / Sentence / Make me",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap11 pad0,0,0,0",
+     "b": [
+      16,
+      714,
+      353,
+      49
+     ],
+     "id": "2791:4315",
+     "p": "Fit / Sentence / Line · last word + key",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      714,
+      298,
+      49
+     ],
+     "chars": "2 cups of Geisha",
+     "id": "2791:4314",
+     "p": "Fit / Sentence / Line · last word + key / 2 cups of Geisha",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      325,
+      716.5,
+      44,
+      44
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2793:11880",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Fit / Sentence / Line · last word + key / Key · Schedule it",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11877",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4316",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · Needs water",
+   "section": "Other orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2524",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2524",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      542
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4325",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -93,
+      -6,
+      839,
+      839
+     ],
+     "id": "2791:4327",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine cut / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap0 pad0,24,18,24",
+     "b": [
+      88.9,
+      119.9,
+      224.5,
+      275
+     ],
+     "id": "2791:4345",
+     "inst": {
+      "key": "39fd34bdb31f2c1fb90e02b80a975676a035bd07",
+      "main": "Display/Says",
+      "props": {
+       "Left": "Enough for 6 cups",
+       "Part": "Water tank",
+       "Word": "Needs\nwater"
+      }
+     },
+     "p": "Top sheet / Machine cut / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      427,
+      402,
+      80
+     ],
+     "id": "2793:11883",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:4350",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu button",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "H gap4 pad0,12,0,16",
+     "b": [
+      248,
+      62,
+      138,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:4353",
+     "inst": {
+      "key": "5da581f02a162b40ba237dd5f1f5e0c54200bdd0",
+      "main": "Lead pill",
+      "props": {
+       "Label": "Needs water"
+      },
+      "setKey": "2a05949c363ab9eebda47ed781fa419b23b77a00",
+      "variant": {
+       "Kind": "Status ›",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Lead pill · Needs water",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Black"
+     }
+    },
+    {
+     "al": "V gap12 pad0,0,0,0",
+     "b": [
+      16,
+      579,
+      370,
+      185
+     ],
+     "id": "2791:4357",
+     "p": "Fit",
+     "t": "FRAME"
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      579,
+      370,
+      24
+     ],
+     "id": "2791:4358",
+     "inst": {
+      "key": "cc57d1d759921c6de6bdf92146dd9ec8add36b80",
+      "main": "Warning",
+      "props": {
+       "Text": "Not enough water for 8 cups"
+      }
+     },
+     "p": "Fit / Warning",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap1 pad0,0,0,0",
+     "b": [
+      16,
+      615,
+      294,
+      149
+     ],
+     "id": "2791:4360",
+     "p": "Fit / Sentence",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      615,
+      165,
+      49
+     ],
+     "chars": "Make me",
+     "id": "2791:4361",
+     "p": "Fit / Sentence / Make me",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      665,
+      167,
+      49
+     ],
+     "chars": "8 cups of",
+     "id": "2791:4362",
+     "p": "Fit / Sentence / 8 cups of",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap11 pad0,0,0,0",
+     "b": [
+      16,
+      715,
+      294,
+      49
+     ],
+     "id": "2791:4364",
+     "p": "Fit / Sentence / Line · last word + key",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      715,
+      239,
+      49
+     ],
+     "chars": "Pink Bourbon",
+     "id": "2791:4363",
+     "p": "Fit / Sentence / Line · last word + key / Pink Bourbon",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      266,
+      717.5,
+      44,
+      44
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2793:11902",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Fit / Sentence / Line · last word + key / Key · Schedule it",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11899",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4365",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · 8 cups, not enough water",
+   "section": "Other orders",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1164,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2544",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2544",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4008",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:4009",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11673",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap11.1875 pad0,0,0,139.3280029296875",
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8290",
+     "inst": {
+      "key": "6bd21a8dfeb110b8eb81dcf1b03b667724b90dbf",
+      "main": "Wheel/Cups",
+      "props": {
+       "Above 1": "7",
+       "Above 2": "6",
+       "Below 1": "3",
+       "Below 2": "4",
+       "Noun": "cups",
+       "Picked": "8",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": false,
+       "Show below 2": false
+      }
+     },
+     "p": "Wheel · Cups",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11689",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4027",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "cups · 8 cups",
+   "section": "The wheels at their ends",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2555",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2555",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4036",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:4037",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11697",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap11.1875 pad0,0,0,53.5625",
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8299",
+     "inst": {
+      "key": "6bd21a8dfeb110b8eb81dcf1b03b667724b90dbf",
+      "main": "Wheel/Cups",
+      "props": {
+       "Above 1": "3",
+       "Above 2": "2",
+       "Below 1": "5",
+       "Below 2": "6",
+       "Noun": "steamed milks",
+       "Picked": "4",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Cups",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11713",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4055",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "cups · 4 steamed milks",
+   "section": "The wheels at their ends",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2570",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2570",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4134",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:4135",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      87.7,
+      132,
+      107,
+      130.43
+     ],
+     "id": "2791:4153",
+     "inst": {
+      "key": "30c8fd36765db1f3fb440e65c1007e81a0763d09",
+      "main": "Display/Drum",
+      "props": {
+       "Above 1": "Drip coffee",
+       "Above 2": "Latte",
+       "Below 1": "",
+       "Below 2": "",
+       "Picked": "Steamed milk",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": false,
+       "Show below 2": false
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11769",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8322",
+     "inst": {
+      "key": "d5c4535bba2f0f35354f6b8e5cdb17640df4faf8",
+      "main": "Wheel/Drink",
+      "props": {
+       "Above 1": "Drip coffee",
+       "Above 2": "Latte",
+       "Below 1": "Drip coffee",
+       "Below 2": "Steamed milk",
+       "Picked": "Steamed milk",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": false,
+       "Show below 2": false
+      }
+     },
+     "p": "Wheel · Drink",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11785",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4160",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "drink · Steamed milk",
+   "section": "The wheels at their ends",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1164,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:2581",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:2581",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      580
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:4169",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      1,
+      72,
+      400,
+      400
+     ],
+     "id": "2791:4170",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": false
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      87.7,
+      132,
+      107,
+      130.43
+     ],
+     "id": "2791:4188",
+     "inst": {
+      "key": "30c8fd36765db1f3fb440e65c1007e81a0763d09",
+      "main": "Display/Drum",
+      "props": {
+       "Above 1": "",
+       "Above 2": "",
+       "Below 1": "Americano",
+       "Below 2": "Cappuccino",
+       "Picked": "Espresso",
+       "Show above 1": false,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Top sheet / Display",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/display",
+      "bottomRightRadius": "radius/display",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/display",
+      "topRightRadius": "radius/display"
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      465,
+      402,
+      80
+     ],
+     "id": "2793:11793",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      0,
+      580,
+      402,
+      219
+     ],
+     "id": "2796:8329",
+     "inst": {
+      "key": "d5c4535bba2f0f35354f6b8e5cdb17640df4faf8",
+      "main": "Wheel/Drink",
+      "props": {
+       "Above 1": "Cappuccino",
+       "Above 2": "Americano",
+       "Below 1": "Americano",
+       "Below 2": "Cappuccino",
+       "Picked": "Espresso",
+       "Show above 1": false,
+       "Show above 2": false,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Wheel · Drink",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:11809",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4195",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "drink · Espresso",
+   "section": "The wheels at their ends",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1686,
+   "y": 284
+  }
+ ],
+ "nonOndoBindings": []
+}

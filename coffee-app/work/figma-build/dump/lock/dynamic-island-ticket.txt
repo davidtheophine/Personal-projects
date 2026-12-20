@@ -1,0 +1,47 @@
+# dynamic-island-ticket  "Dynamic Island, ticket"  section: Dynamic Island  1083x290  box bg rgb(22, 22, 22)
+div.strip_241 @0,0 1083x290  bg:rgb(22, 22, 22) | flex:row gap 32px jc normal ai flow-start | pad:40px 40px 40px 40px
+  div.cell_256 @40,40 250x67  flex:column gap 14px jc normal ai normal
+    div.diCompact_165 @40,40 250x37  bg:rgb(0, 0, 0) | radius:20px | flex:row gap normal jc space-between ai center | pad:0px 14px 0px 8px
+      svg @48,46.5 24x24  overflow:hidden  SVG(3080 chars, in json)
+      span.diSensor_177 @94.4,58.5 126x0
+      span.diFig_184 @242.8,49.5 33.2x18
+        TEXT "1:11" @242.8,48.5 33.2x19  font:500 15px/18px Inter color:rgb(255, 255, 255) num:tabular-nums
+    span.cap_261 @40,91 250x16
+      TEXT "in another app" @96.4,91 92.2x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @40,91 56.4x16
+        TEXT "Compact" @40,91 56.4x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @322,40 48.4x67  flex:column gap 14px jc normal ai normal
+    div.diMin_154 @322,40 37x37  bg:rgb(0, 0, 0) | radius:37px | grid:37px gap normal
+      svg @322,40 37x37  overflow:hidden  SVG(767 chars, in json)
+    span.cap_261 @322,91 48.4x16
+      b @322,91 48.4x16
+        TEXT "Minimal" @322,91 48.4x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @402.4,40 370x162  flex:column gap 14px jc normal ai normal
+    div.diExpanded_189 @402.4,40 370x132  bg:rgb(0, 0, 0) | radius:44px | flex:column gap 16px jc normal ai normal | pad:18px 24px 20px 24px
+      span.diTop_200 @426.4,58 322x52  flex:row gap 14px jc normal ai center
+        svg @426.4,58 52x52  overflow:hidden  SVG(3158 chars, in json)
+        span.diText_205 @492.4,62 169.8x44  flex:column gap normal jc normal ai normal
+          span.diHead_211 @492.4,62 169.8x24
+            TEXT "Pouring" @492.4,62 72.2x24  font:500 20px/24px Inter color:rgb(255, 255, 255)
+          span.diSub_225 @492.4,86 169.8x20
+            TEXT "2 cups of" @492.4,86 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.keep_216 @563,86 48.6x19
+              TEXT "Geisha" @563,86 48.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.diBig_231 @676.3,64 72.2x40
+          TEXT "1:11" @676.3,63 72.2x41  font:500 34px/40px Inter color:rgb(255, 255, 255) ls:-0.68px num:tabular-nums
+      svg aria="Pouring" @426.4,126 322x26  SVG(20886 chars, in json)
+    span.cap_261 @402.4,186 370x16
+      TEXT "on a long press" @464.6,186 98x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @402.4,186 62.2x16
+        TEXT "Expanded" @402.4,186 62.2x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @804.4,40 250x67  flex:column gap 14px jc normal ai normal
+    div.diCompact_165 @804.4,40 250x37  bg:rgb(0, 0, 0) | radius:20px | flex:row gap normal jc space-between ai center | pad:0px 14px 0px 8px
+      span.diWord_181 @812.4,50.5 52.1x16
+        TEXT "Heating" @812.4,49.5 52.1x17  font:500 14px/16px Inter color:rgb(255, 255, 255)
+      span.diSensor_177 @872.9,58.5 126x0
+      span.diFig_184 @1007.3,49.5 33.2x18
+        TEXT "0:49" @1007.3,48.5 33.2x19  font:500 15px/18px Inter color:rgb(255, 255, 255) num:tabular-nums
+    span.cap_261 @804.4,91 250x16
+      TEXT "no coffee, so its stage" @888.3,91 139.5x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @804.4,91 83.9x16
+        TEXT "Steamed milk" @804.4,91 83.9x16  font:500 13px/16px Inter color:rgb(255, 255, 255)

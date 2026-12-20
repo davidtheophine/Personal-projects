@@ -1,0 +1,281 @@
+# lit-glass--components  "Components"  section: Lit glass  1200x940  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 1200x940  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div.stage_4 @0,0 1200x940  pos:absolute
+    div.black_10 @0,0 600x940  pos:absolute | flex:column gap 26px jc normal ai normal | pad:40px 32px 40px 32px
+      div.el_40 @32,40 536x136  flex:column gap 12px jc normal ai normal
+        div.head_45 @32,40 536x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @32,40 536x18
+            TEXT "Brew, the main action" @32,40 143.2x17  font:500 14px/18px Inter color:rgb(255, 255, 255)
+          span.recipe_55 @32,60 520x30  opacity:0.5
+            TEXT "Light glass: a 14-stop grey body (#fdfdfd → #f2f2f2 → #fefefe), inner rim #fff 2 top, 1.66 bottom; side hairlines #a0a0a0; outline 0.5 #d7d7d7. Press: black 7 % wash, 97 %" @32,60 498.6x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255)
+        div.row_62 @32,102 536x74  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @32,102 172x74  flex:column gap 8px jc normal ai center
+            div.fixed_83 @32,102 172x52  flex:row gap normal jc normal ai normal
+              button[part=primary].primary_178 @32,102 172x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+                span @98.7,120 38.5x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+                  TEXT "Brew" @98.7,118 38.5x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+            span.cap_76 @106.6,162 22.8x14  opacity:0.5
+              TEXT "Rest" @106.6,162 22.8x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @220,102 172x74  flex:column gap 8px jc normal ai center
+            div.fixed_83 @220,102 172x52  flex:row gap normal jc normal ai normal
+              button[part=primary].primary_178 {gx-press} @222.6,102.8 166.8x50.4  bgi:linear-gradient(rgba(0, 0, 0, 0.07), rgba(0, 0, 0, 0.07)), linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | transform:matrix(0.97, 0, 0, 0.97, 0, 0) | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+                span @287.3,120.2 37.4x15.5  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+                  TEXT "Brew" @287.3,118.3 37.4x19.4  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+            span.cap_76 @284.9,162 42.2x14  opacity:0.5
+              TEXT "Pressed" @284.9,162 42.2x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @408,102 172x74  flex:column gap 8px jc normal ai center
+            div.fixed_83 @408,102 172x52  flex:row gap normal jc normal ai normal
+              button[part=primary].primary_178 @408,102 172x52  bg:rgba(255, 255, 255, 0.08) | radius:56px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+                span @474.7,120 38.5x16
+                  TEXT "Brew" @474.7,118 38.5x20  font:500 16px/16px Inter color:rgba(255, 255, 255, 0.56) align:center
+            span.cap_76 @471.4,162 45.1x14  opacity:0.5
+              TEXT "Disabled" @471.4,162 45.1x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+      div.el_40 @32,202 536x136  flex:column gap 12px jc normal ai normal
+        div.head_45 @32,202 536x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @32,202 536x18
+            TEXT "The alarm" @32,202 67x17  font:500 14px/18px Inter color:rgb(255, 255, 255)
+          span.recipe_55 @32,222 520x30  opacity:0.5
+            TEXT "Dark glass: body #2d2d2d → #202020 → #2b2b2b; inner rims #5c5c5c 0.34 + #464646 1 top and bottom. Lit: the light glass, the clock black" @32,222 510.7x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255)
+        div.row_62 @32,264 536x74  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @32,264 80x74  flex:column gap 8px jc normal ai center
+            button[part=alarm].alarm_218 aria="Schedule" @32,264 80x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:16px 24px 16px 24px
+              img @60,278 24x24  overflow:clip  src:/r3/clock.svg fit:fill
+            span.cap_76 @63.9,324 16.1x14  opacity:0.5
+              TEXT "Off" @63.9,324 16.1x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @128,264 80x74  flex:column gap 8px jc normal ai center
+            button[part=alarm].alarm_218 aria="Schedule" {gx-press} @129.2,264.8 77.6x50.4  bgi:linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.32)), linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | transform:matrix(0.97, 0, 0, 0.97, 0, 0) | flex:row gap normal jc center ai center | pad:16px 24px 16px 24px
+              img @156.4,278.4 23.3x23.3  overflow:clip  src:/r3/clock.svg fit:fill
+            span.cap_76 @146.9,324 42.2x14  opacity:0.5
+              TEXT "Pressed" @146.9,324 42.2x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @224,264 80x74  flex:column gap 8px jc normal ai center
+            button[part=alarm].alarm_218 aria="Schedule" {on=true} @224,264 80x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:row gap normal jc center ai center | pad:16px 24px 16px 24px
+              img @252,278 24x24  filter:invert(1) | overflow:clip  src:/r3/clock.svg fit:fill
+            span.cap_76 @229.4,324 69.3x14  opacity:0.5
+              TEXT "Lit, a time set" @229.4,324 69.3x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+      div.el_40 @32,364 536x136  flex:column gap 12px jc normal ai normal
+        div.head_45 @32,364 536x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @32,364 536x18
+            TEXT "Keys on black" @32,364 93x17  font:500 14px/18px Inter color:rgb(255, 255, 255)
+          span.recipe_55 @32,384 520x30  opacity:0.5
+            TEXT "Dark glass as the alarm. Press: black 32 % wash. Picked: inverts to the light glass. Disabled: flat white 5 %, ink 25 %" @32,384 497x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255)
+        div.row_62 @32,426 536x74  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @32,426 52x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=black} @32,426 52x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center
+              span.minus_109 @50.2,444 15.6x16
+                TEXT "−" @50.2,437 15.6x29  font:500 24px/16px Inter color:rgb(255, 255, 255) align:center
+            span.cap_76 @46.6,486 22.8x14  opacity:0.5
+              TEXT "Rest" @46.6,486 22.8x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @100,426 52x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=black gx-press} @100.8,426.8 50.4x50.4  bgi:linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.32)), linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | transform:matrix(0.97, 0, 0, 0.97, 0, 0) | flex:row gap normal jc center ai center
+              span.minus_109 @118.4,444.2 15.2x15.5
+                TEXT "+" @118.4,437.5 15.2x28.1  font:500 24px/16px Inter color:rgb(255, 255, 255) align:center
+            span.cap_76 @104.9,486 42.2x14  opacity:0.5
+              TEXT "Pressed" @104.9,486 42.2x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @168,426 52x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=black} @168,426 52x52  bg:rgba(255, 255, 255, 0.05) | radius:40px | flex:row gap normal jc center ai center
+              span.minus_109 @186.2,444 15.6x16
+                TEXT "−" @186.2,437 15.6x29  font:500 24px/16px Inter color:rgba(255, 255, 255, 0.25) align:center
+            span.cap_76 @171.4,486 45.1x14  opacity:0.5
+              TEXT "Disabled" @171.4,486 45.1x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @236,426 74.5x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=black} @236,426 74.5x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+              TEXT "Now" @256,442 34.5x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+            span.cap_76 @261.9,486 22.8x14  opacity:0.5
+              TEXT "Rest" @261.9,486 22.8x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @326.5,426 74.5x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=black on=true} @326.5,426 74.5x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+              TEXT "Now" @346.5,442 34.5x20  font:500 16px/16px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @346.3,486 34.9x14  opacity:0.5
+              TEXT "Picked" @346.3,486 34.9x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @417,426 80x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=black} @417,426 80x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center
+              span.minus_109 @449.2,444 15.6x16
+                TEXT "+" @449.2,437 15.6x29  font:500 24px/16px Inter color:rgb(255, 255, 255) align:center
+            span.cap_76 @435.5,486 43.1x14  opacity:0.5
+              TEXT "Bar step" @435.5,486 43.1x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+      div.el_40 @32,526 536x136  flex:column gap 12px jc normal ai normal
+        div.head_45 @32,526 536x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @32,526 536x18
+            TEXT "Segmented, on black" @32,526 141x17  font:500 14px/18px Inter color:rgb(255, 255, 255)
+          span.recipe_55 @32,546 520x30  opacity:0.5
+            TEXT "Track a well: #161616, inner shadow black 70 % (0, 1, 1.5) top, white 10 % 0.5 bottom. Thumb: the light glass" @32,546 502x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255)
+        div.row_62 @32,588 536x74  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @32,588 308x74  flex:column gap 8px jc normal ai center
+            div[part=segmented].segmented_305 aria="Example" {ground=black} @32,588 308x52  bg:rgb(22, 22, 22) | radius:40px | shadow:rgba(0, 0, 0, 0.7) 0px 1px 1.5px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.5px 0px 0px inset | flex:row gap 4px jc normal ai normal | pad:4px 4px 4px 4px
+              button[part=segment].segment_305 {on=true} @36,592 148x44  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+                TEXT "Today" @88.2,604 43.7x19  font:500 15px/16px Inter color:rgb(0, 0, 0) align:center
+              button[part=segment].segment_305 @188,592 148x44  radius:40px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+                TEXT "Tomorrow" @225.8,604 72.5x19  font:500 15px/16px Inter color:rgba(255, 255, 255, 0.6) align:center
+            span.cap_76 @151.3,648 69.5x14  opacity:0.5
+              TEXT "Today picked" @151.3,648 69.5x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+      div.el_40 @32,688 536x244  flex:column gap 12px jc normal ai normal
+        div.head_45 @32,688 536x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @32,688 536x18
+            TEXT "Coffee cards" @32,688 86.1x17  font:500 14px/18px Inter color:rgb(255, 255, 255)
+          span.recipe_55 @32,708 520x30  opacity:0.5
+            TEXT "Dark glass card. Picked turns light-mode: the light glass, its words black. The name stays on one line" @32,708 501.6x29 (2 lines)  font:400 11px/15px Inter color:rgb(255, 255, 255)
+        div.row_62 @32,750 536x182  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @32,750 160x182  flex:column gap 8px jc normal ai center
+            button[part=card].card_3 aria="Pink Bourbon" @32,750 160x160  bg:rgba(255, 255, 255, 0.14) | radius:16px | flex:column gap normal jc normal ai flow-start | pad:8px 12px 12px 12px
+              span.mark_6 @44,760 136x96  pos:absolute | flex:row gap normal jc center ai normal
+                svg aria="Pink Bourbon" @44,760 136x96  overflow:hidden  SVG(4589 chars, in json)
+              span.name_7 @44,862 101.7x20  overflow:hidden
+                TEXT "Pink Bourbon" @44,862 101.7x20  font:500 16px/20px Inter color:rgb(255, 255, 255)
+              span.roaster_5 @44,882 101.1x16
+                TEXT "Low Tide Coffee" @44,882 101.1x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.38)
+            span.cap_76 @100.6,918 22.8x14  opacity:0.5
+              TEXT "Rest" @100.6,918 22.8x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+          div.state_67 @208,750 160x182  flex:column gap 8px jc normal ai center
+            button[part=card].card_3 aria="Geisha" {on=true light=true} @208,750 160x160  bg:rgb(242, 242, 242) | radius:16px | flex:column gap normal jc normal ai flow-start | pad:8px 12px 12px 12px
+              span.mark_6 @220,760 136x96  pos:absolute | flex:row gap normal jc center ai normal
+                svg aria="Geisha" @220,760 136x96  overflow:hidden  SVG(4637 chars, in json)
+              span.name_7 @220,862 52.3x20  overflow:hidden
+                TEXT "Geisha" @220,862 52.3x20  font:500 16px/20px Inter color:rgb(0, 0, 0)
+              span.roaster_5 @220,882 91.4x16
+                TEXT "Kite Hill Coffee" @220,882 91.4x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+            span.cap_76 @270.5,918 34.9x14  opacity:0.5
+              TEXT "Picked" @270.5,918 34.9x14  font:400 11px/14px Inter color:rgb(255, 255, 255)
+    div[part=top-sheet].sheet_22 @616,16 568x908  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute | flex:column gap 32px jc normal ai normal | pad:24px 32px 32px 32px
+      div.el_40 @648,40 504x124  flex:column gap 12px jc normal ai normal
+        div.head_45 @648,40 504x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @648,40 504x18
+            TEXT "Settings and Home's pill" @648,40 161.5x17  font:500 14px/18px Inter color:rgb(0, 0, 0)
+          span.recipe_55 @648,60 504x30  opacity:0.5
+            TEXT "Raised glass: #ffffff → #f7f7f7 → #ffffff, rims as Brew's, outline 0.5 #d2d2d2; drops 0 1 1.5 black 7 % + 0 6 14 −2 black 6 %. The gear: Lucide settings, 20 on a 1.75 stroke, #111" @648,60 504x29 (2 lines)  font:400 11px/15px Inter color:rgb(0, 0, 0)
+        div.row_62 @648,102 504x62  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @648,102 76.8x62  flex:column gap 8px jc normal ai center
+            button[part=lead].lead_125 @648,102 76.8x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px
+              span @648,111.5 76.8x19  pad:0px 16px 0px 16px
+                TEXT "Ready" @664,111.5 44.8x19  font:500 15px/16px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @678.9,150 15x14  opacity:0.5
+              TEXT "Pill" @678.9,150 15x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @740.8,102 42.4x62  flex:column gap 8px jc normal ai center
+            button[part=avatar].avatar_99 aria="Settings" @742,102 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | grid:40px gap normal
+              svg @752,112 20x20  overflow:hidden  SVG(1327 chars, in json)
+            span.cap_76 @740.8,150 42.4x14  opacity:0.5
+              TEXT "Settings" @740.8,150 42.4x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @799.2,102 42.2x62  flex:column gap 8px jc normal ai center
+            button[part=avatar].avatar_99 aria="Settings" {gx-press} @800.9,102.6 38.8x38.8  bgi:linear-gradient(rgba(0, 0, 0, 0.07), rgba(0, 0, 0, 0.07)), linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | transform:matrix(0.97, 0, 0, 0.97, 0, 0) | grid:40px gap normal
+              svg @810.6,112.3 19.4x19.4  overflow:hidden  SVG(1331 chars, in json)
+            span.cap_76 @799.2,150 42.2x14  opacity:0.5
+              TEXT "Pressed" @799.2,150 42.2x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+      div.el_40 @648,196 504x164  flex:column gap 12px jc normal ai normal
+        div.head_45 @648,196 504x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @648,196 504x18
+            TEXT "The circles" @648,196 73.6x17  font:500 14px/18px Inter color:rgb(0, 0, 0)
+          span.recipe_55 @648,216 504x30  opacity:0.5
+            TEXT "Raised glass at rest. Pressed: the wash and a flatter drop. Open: dark glass. Locked: a well (#ededed, dark line top, white line bottom)" @648,216 469.7x29 (2 lines)  font:400 11px/15px Inter color:rgb(0, 0, 0)
+        div.row_62 @648,258 504x102  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @648,258 80x102  flex:column gap 8px jc normal ai center
+            button[part=circle].circle_137.circle_9 aria="Water" @648,258 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+              span.value_12 @660.2,276 55.7x29  flex:row gap 2px jc normal ai baseline
+                TEXT "250" @660.2,276 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+                span.unit_13 @701.7,279 14.1x26  opacity:0.5
+                  TEXT "ml" @701.7,284 14.1x16  font:400 13px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+              span.cname_14 @671.4,306 33.3x14  opacity:0.5
+                TEXT "Water" @671.4,305 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @676.6,346 22.8x14  opacity:0.5
+              TEXT "Rest" @676.6,346 22.8x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @744,258 80x102  flex:column gap 8px jc normal ai center
+            button[part=circle].circle_137.circle_9 aria="Water" {gx-press} @744,258 80x80  bgi:linear-gradient(rgba(0, 0, 0, 0.07), rgba(0, 0, 0, 0.07)), linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 1px 0px 0px inset, rgb(200, 200, 200) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.08) 0px 0.5px 1px 0px | flex:column gap 1px jc center ai center
+              span.value_12 @756.2,276 55.7x29  flex:row gap 2px jc normal ai baseline
+                TEXT "250" @756.2,276 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+                span.unit_13 @797.7,279 14.1x26  opacity:0.5
+                  TEXT "ml" @797.7,284 14.1x16  font:400 13px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+              span.cname_14 @767.4,306 33.3x14  opacity:0.5
+                TEXT "Water" @767.4,305 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @762.9,346 42.2x14  opacity:0.5
+              TEXT "Pressed" @762.9,346 42.2x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @840,258 80x102  flex:column gap 8px jc normal ai center
+            button[part=circle].circle_137.circle_9.open_10 aria="Water" {open=true} @840,258 80x80  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:80px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset, rgb(0, 0, 0) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.14) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.1) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+              span.value_12 @852.2,276 55.7x29  flex:row gap 2px jc normal ai baseline
+                TEXT "250" @852.2,276 39.6x26  font:500 22px/26px Inter color:rgb(255, 255, 255) ls:-0.22px align:center
+                span.unit_13 @893.7,279 14.1x26  opacity:0.5
+                  TEXT "ml" @893.7,284 14.1x16  font:400 13px/26px Inter color:rgb(255, 255, 255) ls:-0.22px align:center
+              span.cname_14 @863.4,306 33.3x14  opacity:0.5
+                TEXT "Water" @863.4,305 33.3x15  font:400 12px/14px Inter color:rgb(255, 255, 255) align:center
+            span.cap_76 @866,346 28.1x14  opacity:0.5
+              TEXT "Open" @866,346 28.1x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @936,258 86.1x102  flex:column gap 8px jc normal ai center
+            button[part=circle].circle_137.circle_9.locked_11 aria="Water" {locked=true} @939.1,258 80x80  bg:rgb(237, 237, 237) | radius:80px | shadow:rgba(0, 0, 0, 0.09) 0px 1px 1.5px 0px inset, rgb(255, 255, 255) 0px -1px 0px 0px inset | flex:column gap 1px jc center ai center
+              span.value_12 @951.2,276 55.7x29  flex:row gap 2px jc normal ai baseline
+                TEXT "250" @951.2,276 39.6x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+                span.unit_13 @992.8,279 14.1x26  opacity:0.5
+                  TEXT "ml" @992.8,284 14.1x16  font:400 13px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+              span.cname_14 @962.4,306 33.3x14  opacity:0.5
+                TEXT "Water" @962.4,305 33.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @936,346 86.1x14  opacity:0.5
+              TEXT "Locked, brewing" @936,346 86.1x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @1038.1,258 80x102  flex:column gap 8px jc normal ai center
+            button[part=circle].circle_137.circle_9 aria="Milk" @1038.1,258 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+              span.value_12 @1062.7,277.5 30.9x26  flex:row gap 2px jc normal ai baseline
+                TEXT "Off" @1062.7,277.5 30.9x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+              span.cname_14 @1066.5,304.5 23.3x14  opacity:0.5
+                TEXT "Milk" @1066.5,303.5 23.3x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @1070.1,346 16.1x14  opacity:0.5
+              TEXT "Off" @1070.1,346 16.1x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+      div.el_40 @648,392 504x121  flex:column gap 12px jc normal ai normal
+        div.head_45 @648,392 504x35  flex:column gap 2px jc normal ai normal
+          span.name_50 @648,392 504x18
+            TEXT "Keys on the sheet" @648,392 119.3x17  font:500 14px/18px Inter color:rgb(0, 0, 0)
+          span.recipe_55 @648,412 504x15  opacity:0.5
+            TEXT "Raised glass. Picked inverts to dark glass. Disabled: flat black 3.5 %, ink 22 %" @648,412 404.3x14  font:400 11px/15px Inter color:rgb(0, 0, 0)
+        div.row_62 @648,439 504x74  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @648,439 52x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=sheet} @648,439 52x52  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:row gap normal jc center ai center
+              span.minus_109 @666.2,457 15.6x16
+                TEXT "−" @666.2,450 15.6x29  font:500 24px/16px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @662.6,499 22.8x14  opacity:0.5
+              TEXT "Rest" @662.6,499 22.8x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @716,439 52x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=sheet gx-press} @716.8,439.8 50.4x50.4  bgi:linear-gradient(rgba(0, 0, 0, 0.07), rgba(0, 0, 0, 0.07)), linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 1px 0px 0px inset, rgb(200, 200, 200) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.08) 0px 0.5px 1px 0px | transform:matrix(0.97, 0, 0, 0.97, 0, 0) | flex:row gap normal jc center ai center
+              span.minus_109 @734.4,457.2 15.2x15.5
+                TEXT "+" @734.4,450.5 15.2x28.1  font:500 24px/16px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @720.9,499 42.2x14  opacity:0.5
+              TEXT "Pressed" @720.9,499 42.2x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @784,439 52x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=sheet} @784,439 52x52  bg:rgba(0, 0, 0, 0.035) | radius:40px | flex:row gap normal jc center ai center
+              span.minus_109 @802.2,457 15.6x16
+                TEXT "−" @802.2,450 15.6x29  font:500 24px/16px Inter color:rgba(0, 0, 0, 0.22) align:center
+            span.cap_76 @787.4,499 45.1x14  opacity:0.5
+              TEXT "Disabled" @787.4,499 45.1x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @852,439 74.5x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=sheet} @852,439 74.5x52  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+              TEXT "Now" @872,455 34.5x20  font:500 16px/16px Inter color:rgb(0, 0, 0) align:center
+            span.cap_76 @877.9,499 22.8x14  opacity:0.5
+              TEXT "Rest" @877.9,499 22.8x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+          div.state_67 @942.5,439 74.5x74  flex:column gap 8px jc normal ai center
+            button[part=key].key_277 {ground=sheet on=true} @942.5,439 74.5x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset, rgb(0, 0, 0) 0px 0px 0px 0.5px | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+              TEXT "Now" @962.5,455 34.5x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+            span.cap_76 @962.3,499 34.9x14  opacity:0.5
+              TEXT "Picked" @962.3,499 34.9x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+      div.el_40 @648,545 504x137  flex:column gap 12px jc normal ai normal
+        div.head_45 @648,545 504x50  flex:column gap 2px jc normal ai normal
+          span.name_50 @648,545 504x18
+            TEXT "Segmented, on the sheet" @648,545 167.3x17  font:500 14px/18px Inter color:rgb(0, 0, 0)
+          span.recipe_55 @648,565 504x30  opacity:0.5
+            TEXT "Track a well: #e7e7e7, inner shadow black 9 % (0, 1, 1.5) top, #fff 1 bottom. Thumb: the raised glass" @648,565 482.8x29 (2 lines)  font:400 11px/15px Inter color:rgb(0, 0, 0)
+        div.row_62 @648,607 504x75  flex:row gap 16px jc normal ai flow-start
+          div.state_67 @648,607 428x75  flex:column gap 8px jc normal ai center
+            div[part=segmented].segmented_305 aria="Example" {ground=sheet} @648,607 428x53  bg:rgb(231, 231, 231) | radius:40px | shadow:rgba(0, 0, 0, 0.09) 0px 1px 1.5px 0px inset, rgb(255, 255, 255) 0px -1px 0px 0px inset | flex:row gap 4px jc normal ai normal | pad:4px 4px 4px 4px
+              button[part=segment].segment_305 @652,611 137.3x45  radius:40px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+                span._seg2_dj6l4_112 @701.3,617 38.8x33  flex:column gap 1px jc normal ai center
+                  TEXT "Short" @701.3,616 38.8x19  font:500 15px/18px Inter color:rgba(0, 0, 0, 0.5) align:center
+                  span.segNum_119 @702.3,636 36.7x14  opacity:0.55
+                    TEXT "190 ml" @702.3,635 36.7x15  font:400 12px/14px Inter color:rgba(0, 0, 0, 0.5) align:center
+              button[part=segment].segment_305 {on=true} @793.3,611 137.3x45  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+                span._seg2_dj6l4_112 @834.7,617 54.5x33  flex:column gap 1px jc normal ai center
+                  TEXT "Regular" @834.7,616 54.5x19  font:500 15px/18px Inter color:rgb(0, 0, 0) align:center
+                  span.segNum_119 @842.6,636 38.8x14  opacity:0.55
+                    TEXT "250 ml" @842.6,635 38.8x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+              button[part=segment].segment_305 @934.7,611 137.3x45  radius:40px | flex:column gap normal jc center ai center | pad:6px 10px 6px 10px
+                span._seg2_dj6l4_112 @983.7,617 39.2x33  flex:column gap 1px jc normal ai center
+                  TEXT "Long" @985.5,616 35.7x19  font:500 15px/18px Inter color:rgba(0, 0, 0, 0.5) align:center
+                  span.segNum_119 @983.7,636 39.2x14  opacity:0.55
+                    TEXT "330 ml" @983.7,635 39.2x15  font:400 12px/14px Inter color:rgba(0, 0, 0, 0.5) align:center
+            span.cap_76 @823.4,668 77.3x14  opacity:0.5
+              TEXT "Regular picked" @823.4,668 77.3x14  font:400 11px/14px Inter color:rgb(0, 0, 0)
+  div[part=status-bar].status_63 {ink=dark} @0,0 1200x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @1106,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

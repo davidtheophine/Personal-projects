@@ -1,0 +1,51 @@
+# display-rings  "On the machine, step by step"  section: On the machine  1792x382  box bg rgba(0, 0, 0, 0)
+div.strip_116 @0,0 1792x382  bg:rgb(242, 242, 242) | flex:row gap 24px jc normal ai normal | pad:40px 40px 40px 40px
+  div.tile_126 @40,40 224x302  flex:column gap 12px jc normal ai normal
+    div.tileScreen_131 @40,40 224x274  bg:rgb(0, 0, 0) | radius:4px | overflow:hidden
+      svg aria="The machine: 6:00pm" @40,40 224x274  overflow:hidden  SVG(2111 chars, in json)
+    span.tileCap_138 @40,326 224x16
+      TEXT "today at 6:00pm" @109.7,326 101x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+      b @40,326 66.2x16
+        TEXT "Scheduled" @40,326 66.2x16  font:500 13px/16px Inter color:rgb(0, 0, 0) num:tabular-nums
+  div.tile_126 @288,40 224x302  flex:column gap 12px jc normal ai normal
+    div.tileScreen_131 @288,40 224x274  bg:rgb(0, 0, 0) | radius:4px | overflow:hidden
+      svg aria="The machine: 2:08" @288,40 224x274  overflow:hidden  SVG(2077 chars, in json)
+    span.tileCap_138 @288,326 224x16
+      TEXT "just pressed" @339.9,326 74.9x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+      b @288,326 48.4x16
+        TEXT "Heating" @288,326 48.4x16  font:500 13px/16px Inter color:rgb(0, 0, 0) num:tabular-nums
+  div.tile_126 @536,40 224x302  flex:column gap 12px jc normal ai normal
+    div.tileScreen_131 @536,40 224x274  bg:rgb(0, 0, 0) | radius:4px | overflow:hidden
+      svg aria="The machine: 1:35" @536,40 224x274  overflow:hidden  SVG(3009 chars, in json)
+    span.tileCap_138 @536,326 224x16
+      TEXT "a quarter in" @597.7,326 69.8x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+      b @536,326 58.2x16
+        TEXT "Blooming" @536,326 58.2x16  font:500 13px/16px Inter color:rgb(0, 0, 0) num:tabular-nums
+  div.tile_126 @784,40 224x302  flex:column gap 12px jc normal ai normal
+    div.tileScreen_131 @784,40 224x274  bg:rgb(0, 0, 0) | radius:4px | overflow:hidden
+      svg aria="The machine: 1:05" @784,40 224x274  overflow:hidden  SVG(4394 chars, in json)
+    span.tileCap_138 @784,326 224x16
+      TEXT "half way" @835.7,326 51.5x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+      b @784,326 48.2x16
+        TEXT "Pouring" @784,326 48.2x16  font:500 13px/16px Inter color:rgb(0, 0, 0) num:tabular-nums
+  div.tile_126 @1032,40 224x302  flex:column gap 12px jc normal ai normal
+    div.tileScreen_131 @1032,40 224x274  bg:rgb(0, 0, 0) | radius:4px | overflow:hidden
+      svg aria="The machine: 0:33" @1032,40 224x274  overflow:hidden  SVG(5773 chars, in json)
+    span.tileCap_138 @1032,326 224x16
+      TEXT "three quarters" @1083.7,326 86.8x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+      b @1032,326 48.2x16
+        TEXT "Pouring" @1032,326 48.2x16  font:500 13px/16px Inter color:rgb(0, 0, 0) num:tabular-nums
+  div.tile_126 @1280,40 224x302  flex:column gap 12px jc normal ai normal
+    div.tileScreen_131 @1280,40 224x274  bg:rgb(0, 0, 0) | radius:4px | overflow:hidden
+      svg aria="The machine: 0:07" @1280,40 224x274  overflow:hidden  SVG(6710 chars, in json)
+    span.tileCap_138 @1280,326 224x16
+      TEXT "nearly there" @1350.1,326 73.6x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+      b @1280,326 66.6x16
+        TEXT "Drawdown" @1280,326 66.6x16  font:500 13px/16px Inter color:rgb(0, 0, 0) num:tabular-nums
+  div.tile_126 @1528,40 224x302  flex:column gap 12px jc normal ai normal
+    div.tileScreen_131 @1528,40 224x274  bg:rgb(0, 0, 0) | radius:4px | overflow:hidden
+      svg aria="The machine: Ready" @1528,40 224x274  overflow:hidden  SVG(7185 chars, in json)
+    span.tileCap_138 @1528,326 224x16
+      TEXT "to pour" @1570.5,326 43.8x16  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+      b @1528,326 39x16
+        TEXT "Ready" @1528,326 39x16  font:500 13px/16px Inter color:rgb(0, 0, 0) num:tabular-nums

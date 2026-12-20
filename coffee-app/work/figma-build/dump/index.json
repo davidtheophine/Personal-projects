@@ -1,0 +1,1199 @@
+[
+ {
+  "flow": "first-run",
+  "id": "pairing--pair-hello",
+  "name": "Let's set up your Ondo",
+  "section": "Hello",
+  "w": 402,
+  "h": 874,
+  "nodes": 18
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--pair-near",
+  "name": "Hold your phone near, searching",
+  "section": "Bring it close",
+  "w": 402,
+  "h": 874,
+  "nodes": 19
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--pair-found",
+  "name": "A card rises: Ondo, Connect",
+  "section": "Bring it close",
+  "w": 402,
+  "h": 874,
+  "nodes": 32
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--pair-connecting",
+  "name": "Connecting",
+  "section": "Connected",
+  "w": 402,
+  "h": 874,
+  "nodes": 17
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--pair-connected",
+  "name": "Ondo is connected",
+  "section": "Connected",
+  "w": 402,
+  "h": 874,
+  "nodes": 17
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--setup-fill-empty",
+  "name": "Water: empty, add water and beans",
+  "section": "Fill it",
+  "w": 402,
+  "h": 874,
+  "nodes": 26
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--setup-fill-water",
+  "name": "Water coming up: 5 cups",
+  "section": "Fill it",
+  "w": 402,
+  "h": 874,
+  "nodes": 26
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--setup-fill-beans",
+  "name": "Beans coming up: 12 cups",
+  "section": "Fill it",
+  "w": 402,
+  "h": 874,
+  "nodes": 28
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--setup-fill",
+  "name": "Full: ready for its first coffee",
+  "section": "Fill it",
+  "w": 402,
+  "h": 874,
+  "nodes": 27
+ },
+ {
+  "flow": "first-run",
+  "id": "pairing--setup-coffee",
+  "name": "Your first coffee: scan, pick or later",
+  "section": "First coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 20
+ },
+ {
+  "flow": "home",
+  "id": "k-home-ruler--home-ready",
+  "name": "Ready",
+  "section": "Home · The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 39
+ },
+ {
+  "flow": "home",
+  "id": "k-home-ruler--home-water",
+  "name": "Needs water: can't make 2 cups",
+  "section": "Home · The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 48
+ },
+ {
+  "flow": "home",
+  "id": "k-home-ruler--home-descale",
+  "name": "Descale due (Brew still runs)",
+  "section": "Home · The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 42
+ },
+ {
+  "flow": "home",
+  "id": "sheet--level-water",
+  "name": "Water, 250 ml",
+  "section": "The circles, open",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "home",
+  "id": "sheet--level-coffee",
+  "name": "Coffee, 15 g",
+  "section": "The circles, open",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "home",
+  "id": "sheet--level-milk",
+  "name": "Milk off (drip coffee)",
+  "section": "The circles, open",
+  "w": 402,
+  "h": 874,
+  "nodes": 21
+ },
+ {
+  "flow": "home",
+  "id": "sheet--level-milk-latte",
+  "name": "Milk, a latte's 200 ml",
+  "section": "The circles, open",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "home",
+  "id": "sheet--level-water-max",
+  "name": "Water at its most, 400 ml",
+  "section": "The circles, open",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "home",
+  "id": "ruler--rest-rows",
+  "name": "The circles, drink by drink",
+  "section": "The circles at rest",
+  "w": 402,
+  "h": 736,
+  "nodes": 86
+ },
+ {
+  "flow": "menu",
+  "id": "k-menu-pages--menu",
+  "name": "Ready",
+  "section": "The menu · Just the pages",
+  "w": 402,
+  "h": 874,
+  "nodes": 71
+ },
+ {
+  "flow": "menu",
+  "id": "k-menu-pages--menu-water",
+  "name": "Needs water",
+  "section": "The menu · Just the pages",
+  "w": 402,
+  "h": 874,
+  "nodes": 80
+ },
+ {
+  "flow": "make",
+  "id": "sentence--sentence-now",
+  "name": "2 cups of Geisha, now",
+  "section": "The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 39
+ },
+ {
+  "flow": "make",
+  "id": "sentence--sentence-latte",
+  "name": "1 latte with Geisha",
+  "section": "The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 40
+ },
+ {
+  "flow": "make",
+  "id": "sentence--sentence-pink8",
+  "name": "8 cups of Pink Bourbon",
+  "section": "The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 48
+ },
+ {
+  "flow": "make",
+  "id": "sentence--sentence-milk",
+  "name": "3 steamed milks (no coffee)",
+  "section": "The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 36
+ },
+ {
+  "flow": "make",
+  "id": "sentence--sentence-water",
+  "name": "Needs water: Brew says why",
+  "section": "The sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 48
+ },
+ {
+  "flow": "make",
+  "id": "sentence--cups",
+  "name": "2 cups",
+  "section": "Cups",
+  "w": 402,
+  "h": 874,
+  "nodes": 40
+ },
+ {
+  "flow": "make",
+  "id": "sentence--cups-1",
+  "name": "1 cup",
+  "section": "Cups",
+  "w": 402,
+  "h": 874,
+  "nodes": 39
+ },
+ {
+  "flow": "make",
+  "id": "sentence--cups-8",
+  "name": "8 cups of Pink Bourbon",
+  "section": "Cups",
+  "w": 402,
+  "h": 874,
+  "nodes": 39
+ },
+ {
+  "flow": "make",
+  "id": "sentence--cups-milk",
+  "name": "4 steamed milks",
+  "section": "Cups",
+  "w": 402,
+  "h": 874,
+  "nodes": 40
+ },
+ {
+  "flow": "make",
+  "id": "drink--drink-drip",
+  "name": "Drip coffee",
+  "section": "Drink",
+  "w": 402,
+  "h": 874,
+  "nodes": 41
+ },
+ {
+  "flow": "make",
+  "id": "drink--drink-latte",
+  "name": "1 latte",
+  "section": "Drink",
+  "w": 402,
+  "h": 874,
+  "nodes": 44
+ },
+ {
+  "flow": "make",
+  "id": "drink--drink-milk",
+  "name": "Steamed milk (no coffee)",
+  "section": "Drink",
+  "w": 402,
+  "h": 874,
+  "nodes": 38
+ },
+ {
+  "flow": "make",
+  "id": "drink--drink-espresso",
+  "name": "8 espressos of Pink Bourbon",
+  "section": "Drink",
+  "w": 402,
+  "h": 874,
+  "nodes": 39
+ },
+ {
+  "flow": "make",
+  "id": "screen-close",
+  "name": "The machine's display, at 2× (latte)",
+  "section": "Drink, on the machine",
+  "w": 223,
+  "h": 273,
+  "nodes": 10
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--drip-heating",
+  "name": "Heating",
+  "section": "Drip coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--drip-grinding",
+  "name": "Grinding",
+  "section": "Drip coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--drip-blooming",
+  "name": "Blooming",
+  "section": "Drip coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--drip-pouring",
+  "name": "Pouring",
+  "section": "Drip coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--drip-drawdown",
+  "name": "Drawdown",
+  "section": "Drip coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--latte-extracting",
+  "name": "A latte, extracting",
+  "section": "Espresso drinks",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--latte-steaming",
+  "name": "A latte, steaming the milk",
+  "section": "Espresso drinks",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--espresso-pre",
+  "name": "An espresso, pre-infusing",
+  "section": "Espresso drinks",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--milk-heating",
+  "name": "Steamed milk, heating",
+  "section": "Steamed milk",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--milk-steaming",
+  "name": "Steamed milk, steaming",
+  "section": "Steamed milk",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--pink-8",
+  "name": "8 cups of Pink Bourbon",
+  "section": "Extremes",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--gayo",
+  "name": "Gayo, a dark roast",
+  "section": "Extremes",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--gayo-latte",
+  "name": "2 lattes with Gayo",
+  "section": "Extremes",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--done",
+  "name": "2 cups of Geisha ready",
+  "section": "Ready to pour",
+  "w": 402,
+  "h": 874,
+  "nodes": 28
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--done-milk",
+  "name": "Steamed milk ready",
+  "section": "Ready to pour",
+  "w": 402,
+  "h": 874,
+  "nodes": 27
+ },
+ {
+  "flow": "brew",
+  "id": "brewing--done-pink-8",
+  "name": "8 cups of Pink Bourbon ready",
+  "section": "Ready to pour",
+  "w": 402,
+  "h": 874,
+  "nodes": 28
+ },
+ {
+  "flow": "brew",
+  "id": "display-rings",
+  "name": "On the machine, step by step",
+  "section": "On the machine",
+  "w": 1792,
+  "h": 382,
+  "nodes": 36
+ },
+ {
+  "flow": "taste",
+  "id": "taste--rate",
+  "name": "At rest",
+  "section": "How was it?",
+  "w": 402,
+  "h": 874,
+  "nodes": 15
+ },
+ {
+  "flow": "taste",
+  "id": "taste--rate-pink",
+  "name": "8 cups of Pink Bourbon",
+  "section": "How was it?",
+  "w": 402,
+  "h": 874,
+  "nodes": 15
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-before-after--rated--0.55",
+  "name": "A touch sour",
+  "section": "Recalibrated · Before and after",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-before-after--rated-0",
+  "name": "Perfect",
+  "section": "Recalibrated · Before and after",
+  "w": 402,
+  "h": 874,
+  "nodes": 20
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-before-after--rated-0.8",
+  "name": "Bitter",
+  "section": "Recalibrated · Before and after",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-before-after--rated-gayo",
+  "name": "Gayo, bitter",
+  "section": "Recalibrated · Before and after",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-in-sentence--rated--0.55",
+  "name": "A touch sour",
+  "section": "Recalibrated · In the next sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 30
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-in-sentence--rated-0",
+  "name": "Perfect",
+  "section": "Recalibrated · In the next sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 27
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-in-sentence--rated-0.8",
+  "name": "Bitter",
+  "section": "Recalibrated · In the next sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 30
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-in-sentence--rated-gayo",
+  "name": "Gayo, bitter",
+  "section": "Recalibrated · In the next sentence",
+  "w": 402,
+  "h": 874,
+  "nodes": 30
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-on-circles--rated--0.55",
+  "name": "A touch sour",
+  "section": "Recalibrated · On the circles",
+  "w": 402,
+  "h": 874,
+  "nodes": 27
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-on-circles--rated-0",
+  "name": "Perfect",
+  "section": "Recalibrated · On the circles",
+  "w": 402,
+  "h": 874,
+  "nodes": 28
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-on-circles--rated-0.8",
+  "name": "Bitter",
+  "section": "Recalibrated · On the circles",
+  "w": 402,
+  "h": 874,
+  "nodes": 27
+ },
+ {
+  "flow": "taste",
+  "id": "k-rated-on-circles--rated-gayo",
+  "name": "Gayo, bitter",
+  "section": "Recalibrated · On the circles",
+  "w": 402,
+  "h": 874,
+  "nodes": 27
+ },
+ {
+  "flow": "taste",
+  "id": "taste-shape-held--0.8",
+  "name": "Held near sour",
+  "section": "How was it? · Pull the shape",
+  "w": 402,
+  "h": 874,
+  "nodes": 13
+ },
+ {
+  "flow": "taste",
+  "id": "taste-shape-held-0.05",
+  "name": "Held near perfect",
+  "section": "How was it? · Pull the shape",
+  "w": 402,
+  "h": 874,
+  "nodes": 13
+ },
+ {
+  "flow": "taste",
+  "id": "taste-shape-held-0.85",
+  "name": "Held near bitter",
+  "section": "How was it? · Pull the shape",
+  "w": 402,
+  "h": 874,
+  "nodes": 13
+ },
+ {
+  "flow": "schedule",
+  "id": "sentence--when",
+  "name": "Today at 6:00pm",
+  "section": "When",
+  "w": 402,
+  "h": 874,
+  "nodes": 40
+ },
+ {
+  "flow": "schedule",
+  "id": "sentence--when-tomorrow",
+  "name": "Tomorrow at 7:30am",
+  "section": "When",
+  "w": 402,
+  "h": 874,
+  "nodes": 41
+ },
+ {
+  "flow": "schedule",
+  "id": "sentence--when-from-key",
+  "name": "From the clock key (proposes 6:00pm)",
+  "section": "When",
+  "w": 402,
+  "h": 874,
+  "nodes": 41
+ },
+ {
+  "flow": "schedule",
+  "id": "sentence--sentence-scheduled",
+  "name": "2 cups of Geisha today at 6:00pm",
+  "section": "With a time",
+  "w": 402,
+  "h": 874,
+  "nodes": 41
+ },
+ {
+  "flow": "schedule",
+  "id": "sentence--sentence-scheduled-long",
+  "name": "8 cups of Pink Bourbon tomorrow at 10:30pm",
+  "section": "With a time",
+  "w": 402,
+  "h": 874,
+  "nodes": 41
+ },
+ {
+  "flow": "schedule",
+  "id": "brewing--scheduled",
+  "name": "2 cups of Geisha at 6:00pm",
+  "section": "Scheduled",
+  "w": 402,
+  "h": 874,
+  "nodes": 26
+ },
+ {
+  "flow": "schedule",
+  "id": "brewing--scheduled-morning",
+  "name": "A latte tomorrow at 7:00am",
+  "section": "Scheduled",
+  "w": 402,
+  "h": 874,
+  "nodes": 26
+ },
+ {
+  "flow": "schedule",
+  "id": "brewing--scheduled-pink-8",
+  "name": "8 cups of Pink Bourbon",
+  "section": "Scheduled",
+  "w": 402,
+  "h": 874,
+  "nodes": 26
+ },
+ {
+  "flow": "schedule",
+  "id": "brewing--brews",
+  "name": "Your brews",
+  "section": "Your brews",
+  "w": 402,
+  "h": 874,
+  "nodes": 63
+ },
+ {
+  "flow": "schedule",
+  "id": "brewing--brews-rated",
+  "name": "After a taste check",
+  "section": "Your brews",
+  "w": 402,
+  "h": 874,
+  "nodes": 63
+ },
+ {
+  "flow": "coffees",
+  "id": "coffees--coffee-geisha",
+  "name": "Geisha in focus",
+  "section": "The coffees",
+  "w": 402,
+  "h": 874,
+  "nodes": 69
+ },
+ {
+  "flow": "coffees",
+  "id": "coffees--coffee-pink",
+  "name": "Pink Bourbon in focus",
+  "section": "The coffees",
+  "w": 402,
+  "h": 874,
+  "nodes": 69
+ },
+ {
+  "flow": "coffees",
+  "id": "coffees--coffee-gayo",
+  "name": "Gayo in focus, a dark roast on black",
+  "section": "The coffees",
+  "w": 402,
+  "h": 874,
+  "nodes": 75
+ },
+ {
+  "flow": "coffees",
+  "id": "coffees--coffee-scan",
+  "name": "At the end: scan a bag, the one card with glass",
+  "section": "The coffees",
+  "w": 402,
+  "h": 874,
+  "nodes": 68
+ },
+ {
+  "flow": "coffees",
+  "id": "coffees--coffee-library",
+  "name": "At the end: all coffees",
+  "section": "The coffees",
+  "w": 402,
+  "h": 874,
+  "nodes": 68
+ },
+ {
+  "flow": "coffees",
+  "id": "coffees--library",
+  "name": "Three yours, six had before",
+  "section": "Library",
+  "w": 402,
+  "h": 874,
+  "nodes": 62
+ },
+ {
+  "flow": "coffees",
+  "id": "coffees--library-long",
+  "name": "All nine yours, Gayo in the order",
+  "section": "Library",
+  "w": 402,
+  "h": 874,
+  "nodes": 60
+ },
+ {
+  "flow": "coffees",
+  "id": "words--info-geisha",
+  "name": "Geisha, light and floral",
+  "section": "A coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 35
+ },
+ {
+  "flow": "coffees",
+  "id": "words--info-pink",
+  "name": "Pink Bourbon",
+  "section": "A coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 35
+ },
+ {
+  "flow": "coffees",
+  "id": "words--info-gayo",
+  "name": "Gayo, a dark roast on black",
+  "section": "A coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 31
+ },
+ {
+  "flow": "coffees",
+  "id": "words--info-huehue",
+  "name": "Huehuetenango, two notes in one colour",
+  "section": "A coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 31
+ },
+ {
+  "flow": "coffees",
+  "id": "words--info-kiambu",
+  "name": "Kiambu AA, the brightest",
+  "section": "A coffee",
+  "w": 402,
+  "h": 874,
+  "nodes": 35
+ },
+ {
+  "flow": "coffees",
+  "id": "taste--taste-0",
+  "name": "Geisha, as roasted",
+  "section": "Tune the taste",
+  "w": 402,
+  "h": 874,
+  "nodes": 35
+ },
+ {
+  "flow": "coffees",
+  "id": "taste--taste-1",
+  "name": "Geisha, a touch brighter and more fragrant",
+  "section": "Tune the taste",
+  "w": 402,
+  "h": 874,
+  "nodes": 44
+ },
+ {
+  "flow": "coffees",
+  "id": "taste--taste-2",
+  "name": "Gayo, softer and fuller (dark, on black)",
+  "section": "Tune the taste",
+  "w": 402,
+  "h": 874,
+  "nodes": 46
+ },
+ {
+  "flow": "coffees",
+  "id": "taste--taste-3",
+  "name": "Pink Bourbon, every measure nudged",
+  "section": "Tune the taste",
+  "w": 402,
+  "h": 874,
+  "nodes": 46
+ },
+ {
+  "flow": "coffees",
+  "id": "taste--taste-guide",
+  "name": "Geisha",
+  "section": "What it means",
+  "w": 402,
+  "h": 874,
+  "nodes": 107
+ },
+ {
+  "flow": "coffees",
+  "id": "taste--guide-gayo",
+  "name": "Gayo, a dark roast",
+  "section": "What it means",
+  "w": 402,
+  "h": 874,
+  "nodes": 107
+ },
+ {
+  "flow": "coffees",
+  "id": "nine-key",
+  "name": "The nine coffees, drawn",
+  "section": "The nine coffees",
+  "w": 1270,
+  "h": 1252,
+  "nodes": 129
+ },
+ {
+  "flow": "coffees",
+  "id": "taste-shape-pulling",
+  "name": "Pulling acidity out",
+  "section": "Tune the taste · Pull the shape",
+  "w": 402,
+  "h": 874,
+  "nodes": 40
+ },
+ {
+  "flow": "scan",
+  "id": "coffees--scan",
+  "name": "The camera, over the library",
+  "section": "Camera",
+  "w": 402,
+  "h": 874,
+  "nodes": 83
+ },
+ {
+  "flow": "scan",
+  "id": "coffees--scan-over-carousel",
+  "name": "The camera, over the carousel",
+  "section": "Camera",
+  "w": 402,
+  "h": 874,
+  "nodes": 89
+ },
+ {
+  "flow": "scan",
+  "id": "coffees--scan-reading",
+  "name": "Reading the label",
+  "section": "Reading",
+  "w": 402,
+  "h": 874,
+  "nodes": 82
+ },
+ {
+  "flow": "scan",
+  "id": "coffees--scan-found",
+  "name": "Kiambu AA, its recipe set",
+  "section": "Found",
+  "w": 402,
+  "h": 874,
+  "nodes": 85
+ },
+ {
+  "flow": "scan",
+  "id": "coffees--added-library",
+  "name": "Added: Kiambu AA among your coffees",
+  "section": "Used",
+  "w": 402,
+  "h": 874,
+  "nodes": 62
+ },
+ {
+  "flow": "scan",
+  "id": "coffees--used-sentence",
+  "name": "Brew it: Kiambu AA in the sentence, now",
+  "section": "Used",
+  "w": 402,
+  "h": 874,
+  "nodes": 39
+ },
+ {
+  "flow": "scan",
+  "id": "coffees--used-carousel",
+  "name": "Kiambu AA joins your coffees",
+  "section": "Used",
+  "w": 402,
+  "h": 874,
+  "nodes": 75
+ },
+ {
+  "flow": "settings",
+  "id": "settings--settings",
+  "name": "Settings",
+  "section": "Settings",
+  "w": 402,
+  "h": 874,
+  "nodes": 69
+ },
+ {
+  "flow": "care",
+  "id": "settings--care",
+  "name": "All it needs",
+  "section": "Care",
+  "w": 402,
+  "h": 874,
+  "nodes": 54
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-water-low",
+  "name": "Low on water: can't brew",
+  "section": "Care",
+  "w": 402,
+  "h": 874,
+  "nodes": 52
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-due",
+  "name": "Descale due",
+  "section": "Care",
+  "w": 402,
+  "h": 874,
+  "nodes": 50
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-both",
+  "name": "Low on water, descale due",
+  "section": "Care",
+  "w": 402,
+  "h": 874,
+  "nodes": 54
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-water-1",
+  "name": "Water for 1 cup",
+  "section": "Add water",
+  "w": 402,
+  "h": 874,
+  "nodes": 45
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-water-5",
+  "name": "Coming up: 5 cups",
+  "section": "Add water",
+  "w": 402,
+  "h": 874,
+  "nodes": 45
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-water-8",
+  "name": "Full",
+  "section": "Add water",
+  "w": 402,
+  "h": 874,
+  "nodes": 45
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-beans-1",
+  "name": "Beans for 1 cup",
+  "section": "Add beans",
+  "w": 402,
+  "h": 874,
+  "nodes": 45
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-beans-12",
+  "name": "Coming up: 12 cups",
+  "section": "Add beans",
+  "w": 402,
+  "h": 874,
+  "nodes": 45
+ },
+ {
+  "flow": "care",
+  "id": "settings--care-beans-20",
+  "name": "Full",
+  "section": "Add beans",
+  "w": 402,
+  "h": 874,
+  "nodes": 45
+ },
+ {
+  "flow": "care",
+  "id": "settings--descale",
+  "name": "Due now",
+  "section": "Descale",
+  "w": 402,
+  "h": 874,
+  "nodes": 46
+ },
+ {
+  "flow": "care",
+  "id": "settings--descale-low",
+  "name": "Due, the tank low: fill it first",
+  "section": "Descale",
+  "w": 402,
+  "h": 874,
+  "nodes": 47
+ },
+ {
+  "flow": "care",
+  "id": "settings--descale-soon",
+  "name": "Not due yet: in 12 brews",
+  "section": "Descale",
+  "w": 402,
+  "h": 874,
+  "nodes": 46
+ },
+ {
+  "flow": "care",
+  "id": "settings--descale-run",
+  "name": "Rinsing, just started",
+  "section": "Descaling",
+  "w": 402,
+  "h": 874,
+  "nodes": 53
+ },
+ {
+  "flow": "care",
+  "id": "settings--descale-run-45",
+  "name": "Descaling, halfway",
+  "section": "Descaling",
+  "w": 402,
+  "h": 874,
+  "nodes": 53
+ },
+ {
+  "flow": "care",
+  "id": "settings--descale-run-90",
+  "name": "Rinsing again, two minutes left",
+  "section": "Descaling",
+  "w": 402,
+  "h": 874,
+  "nodes": 53
+ },
+ {
+  "flow": "care",
+  "id": "settings--descale-done",
+  "name": "Descaled",
+  "section": "Descaled",
+  "w": 402,
+  "h": 874,
+  "nodes": 41
+ },
+ {
+  "flow": "lock",
+  "id": "brewing--lock-brewing",
+  "name": "Brewing, on the lock screen",
+  "section": "Lock screen",
+  "w": 402,
+  "h": 874,
+  "nodes": 24
+ },
+ {
+  "flow": "lock",
+  "id": "brewing--lock-brewing-gayo",
+  "name": "2 lattes with Gayo",
+  "section": "Lock screen",
+  "w": 402,
+  "h": 874,
+  "nodes": 24
+ },
+ {
+  "flow": "lock",
+  "id": "brewing--lock-ready",
+  "name": "Ready: the notification",
+  "section": "Lock screen",
+  "w": 402,
+  "h": 874,
+  "nodes": 22
+ },
+ {
+  "flow": "lock",
+  "id": "live-activity-island",
+  "name": "Live Activity, the island's ticket",
+  "section": "Live Activity",
+  "w": 2058,
+  "h": 270,
+  "nodes": 62
+ },
+ {
+  "flow": "lock",
+  "id": "dynamic-island-ticket",
+  "name": "Dynamic Island, ticket",
+  "section": "Dynamic Island",
+  "w": 1083,
+  "h": 290,
+  "nodes": 32
+ },
+ {
+  "flow": "lock",
+  "id": "notification",
+  "name": "Ready: the notification",
+  "section": "Notification",
+  "w": 852,
+  "h": 206,
+  "nodes": 21
+ },
+ {
+  "flow": "system",
+  "id": "lit-glass--components",
+  "name": "Components",
+  "section": "Lit glass",
+  "w": 1200,
+  "h": 940,
+  "nodes": 191
+ },
+ {
+  "flow": "system",
+  "id": "lit-glass--depth",
+  "name": "Depth",
+  "section": "Lit glass",
+  "w": 1200,
+  "h": 760,
+  "nodes": 64
+ },
+ {
+  "flow": "system",
+  "id": "lit-glass--colour",
+  "name": "Colour, three coffees",
+  "section": "Lit glass",
+  "w": 1200,
+  "h": 760,
+  "nodes": 146
+ }
+]

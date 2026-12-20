@@ -161,3 +161,48 @@ html.cv-cam, html.cv-cam body { overflow: hidden; overscroll-behavior: none; hei
 .cv-broken { display: grid; place-items: center; height: 100%; padding: 16px; text-align: center; color: var(--cv-no); font: 500 12px/16px "Inter", system-ui, sans-serif; }
 
 @media (prefers-reduced-motion: reduce) { .cv-vote, .cv-act, .cv-world .cv-box, .cv-ov-frame .cv-votes { transition: none; } }
+
+/* ---------- dark: the frame's chrome in dark (its sun / moon, ⌘⇧L) puts the canvas in Figma's dark, as the bridge
+   tells the page (data-frame-appearance). The frames on it keep their own colours. The marks soften on the dark:
+   their lightness kept, their colour about half (the red turned a little toward red, so it doesn't go brown) ---------- */
+:root[data-frame-appearance="dark"] {
+  --cv-canvas: #1e1e1e; --cv-ink: #f2f2f2; --cv-ink-2: #a3a3a3; --cv-ink-3: #7a7a7a; --cv-line: rgb(255 255 255 / 10%);
+  --cv-yes: oklch(.66 .092 152); --cv-no: oklch(.68 .13 28); --cv-blue: oklch(.67 .10 249);
+  --cv-surface: #2c2c2c; --cv-on-mark: #1e1e1e;
+  --cv-float: 0 0 0 1px rgb(255 255 255 / 8%), 0 2px 4px rgb(0 0 0 / 30%), 0 8px 24px rgb(0 0 0 / 45%);
+  color-scheme: dark;
+}
+:root[data-frame-appearance="dark"] .cv-world .cv-section,
+:root[data-frame-appearance="dark"] .cv-page-section { background: rgb(255 255 255 / 3.5%); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 6%); }
+:root[data-frame-appearance="dark"] .cv-box { box-shadow: 0 0 0 1px rgb(255 255 255 / 8%); }
+:root[data-frame-appearance="dark"] .cv-solo .cv-box { box-shadow: none; }
+:root[data-frame-appearance="dark"] .cv-ov-frame[data-noted],
+:root[data-frame-appearance="dark"] .cv-marquee { background: color-mix(in srgb, var(--cv-blue) 12%, transparent); }
+:root[data-frame-appearance="dark"] .cv-ov-section[data-vote="no"] { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--cv-no) 60%, transparent); background: color-mix(in srgb, var(--cv-no) 3%, transparent); }
+:root[data-frame-appearance="dark"] .cv-ov-chip,
+:root[data-frame-appearance="dark"] .cv-section-title { background: var(--cv-surface); box-shadow: 0 0 0 1px rgb(255 255 255 / 8%), 0 1px 2px rgb(0 0 0 / 30%); }
+/* ✓ and ✗ */
+:root[data-frame-appearance="dark"] .cv-vote { background: var(--cv-surface); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 18%); }
+:root[data-frame-appearance="dark"] .cv-vote:hover { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 38%); }
+:root[data-frame-appearance="dark"] .cv-vote.is-yes[aria-pressed="true"] { background: var(--cv-yes); color: var(--cv-on-mark); box-shadow: none; }
+:root[data-frame-appearance="dark"] .cv-vote.is-no[aria-pressed="true"] { background: var(--cv-no); color: var(--cv-on-mark); box-shadow: none; }
+/* the selection's bar, the note being written, the notes and the toolbar */
+:root[data-frame-appearance="dark"] .cv-actionbar,
+:root[data-frame-appearance="dark"] .cv-composer,
+:root[data-frame-appearance="dark"] .cv-toolbar,
+:root[data-frame-appearance="dark"] .cv-note { background: var(--cv-surface); box-shadow: var(--cv-float); }
+:root[data-frame-appearance="dark"] .cv-act:hover,
+:root[data-frame-appearance="dark"] .cv-seg button:hover,
+:root[data-frame-appearance="dark"] .cv-zoom button:hover { background: rgb(255 255 255 / 8%); }
+:root[data-frame-appearance="dark"] .cv-act.is-yes[aria-pressed="true"] { background: var(--cv-yes); color: var(--cv-on-mark); }
+:root[data-frame-appearance="dark"] .cv-act.is-no[aria-pressed="true"] { background: var(--cv-no); color: var(--cv-on-mark); }
+:root[data-frame-appearance="dark"] .cv-act[aria-pressed="true"] svg,
+:root[data-frame-appearance="dark"] .cv-act.is-primary { color: var(--cv-on-mark); }
+:root[data-frame-appearance="dark"] .cv-act.is-primary:hover { background: color-mix(in srgb, var(--cv-blue) 88%, #fff); }
+:root[data-frame-appearance="dark"] .cv-composer textarea { background: rgb(255 255 255 / 6%); }
+:root[data-frame-appearance="dark"] .cv-seg button[aria-checked="true"] { background: var(--cv-ink); color: var(--cv-canvas); }
+
+/* a variant (an idea that isn't the main flow): a small violet tag before its name, on the section and each frame */
+.cv-variant { flex: none; display: inline-flex; align-items: center; height: 18px; margin-right: 6px; padding: 0 6px; border-radius: 5px; background: rgb(124 92 255 / 12%); color: #6a4cf0; font: 600 11px/16px "Inter", system-ui, sans-serif; letter-spacing: 0.01em; vertical-align: 1px; pointer-events: none; }
+:root[data-frame-appearance="dark"] .cv-variant { background: rgb(160 140 255 / 18%); color: #b9a8ff; }
+.cv-ov-label .cv-variant { margin-right: 0; }

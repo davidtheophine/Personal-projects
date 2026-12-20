@@ -1,0 +1,8165 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "paint": [
+  {
+   "description": "Light glass on black: the 14-stop grey body (#fdfdfd → #f2f2f2 → #fefefe). Brew on black, a picked key or segment on black, a lit alarm. Pair with effect Ondo/Glass/Light (or Light · Primary on Brew).",
+   "id": "S:ac7a7ff40fd7b1205a9781cac0c252d9bfdb0393,",
+   "key": "ac7a7ff40fd7b1205a9781cac0c252d9bfdb0393",
+   "name": "Ondo/Glass/Light",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FDFDFDFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.9922,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FAFAFAFF",
+       "position": 0.02,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.9804,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F8F8F8FF",
+       "position": 0.045,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.9725,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#F6F6F6FF",
+       "position": 0.085,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.9647,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#F4F4F4FF",
+       "position": 0.13,
+       "rgba": {
+        "a": 1,
+        "b": 0.9569,
+        "g": 0.9569,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#F2F2F2FF",
+       "position": 0.18,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#F2F2F2FF",
+       "position": 0.35,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#F4F4F4FF",
+       "position": 0.43,
+       "rgba": {
+        "a": 1,
+        "b": 0.9569,
+        "g": 0.9569,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#F6F6F6FF",
+       "position": 0.55,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.9647,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#F6F6F6FF",
+       "position": 0.83,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.9647,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#F8F8F8FF",
+       "position": 0.92,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.9725,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#FAFAFAFF",
+       "position": 0.96,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.9804,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FDFDFDFF",
+       "position": 0.99,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.9922,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FEFEFEFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.9961,
+        "g": 0.9961,
+        "r": 0.9961
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Light glass pressed: the body under a black 7 % wash (in the app the button also scales to 97 %).",
+   "id": "S:4bfa71bee2c933bbc71b6a3136285ec4c33581f1,",
+   "key": "4bfa71bee2c933bbc71b6a3136285ec4c33581f1",
+   "name": "Ondo/Glass/Light · Pressed",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FDFDFDFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.9922,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FAFAFAFF",
+       "position": 0.02,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.9804,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F8F8F8FF",
+       "position": 0.045,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.9725,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#F6F6F6FF",
+       "position": 0.085,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.9647,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#F4F4F4FF",
+       "position": 0.13,
+       "rgba": {
+        "a": 1,
+        "b": 0.9569,
+        "g": 0.9569,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#F2F2F2FF",
+       "position": 0.18,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#F2F2F2FF",
+       "position": 0.35,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#F4F4F4FF",
+       "position": 0.43,
+       "rgba": {
+        "a": 1,
+        "b": 0.9569,
+        "g": 0.9569,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#F6F6F6FF",
+       "position": 0.55,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.9647,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#F6F6F6FF",
+       "position": 0.83,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.9647,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#F8F8F8FF",
+       "position": 0.92,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.9725,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#FAFAFAFF",
+       "position": 0.96,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.9804,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FDFDFDFF",
+       "position": 0.99,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.9922,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FEFEFEFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.9961,
+        "g": 0.9961,
+        "r": 0.9961
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "hex": "#00000012",
+     "opacity": 0.07000000029802322,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Raised glass on the pale sheet: #ffffff → #f7f7f7 → #ffffff, a step brighter than the sheet so it rises. The circles, keys on the sheet, the menu / back button, Home's pill, a picked segment on the sheet.",
+   "id": "S:90d48ec0e1a8c0c685bf88af2c96a6e5ea00e522,",
+   "key": "90d48ec0e1a8c0c685bf88af2c96a6e5ea00e522",
+   "name": "Ondo/Glass/Raised",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FFFFFFFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FCFCFCFF",
+       "position": 0.08,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.9882,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#F9F9F9FF",
+       "position": 0.22,
+       "rgba": {
+        "a": 1,
+        "b": 0.9765,
+        "g": 0.9765,
+        "r": 0.9765
+       }
+      },
+      {
+       "hex": "#F7F7F7FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.9686,
+        "g": 0.9686,
+        "r": 0.9686
+       }
+      },
+      {
+       "hex": "#F7F7F7FF",
+       "position": 0.82,
+       "rgba": {
+        "a": 1,
+        "b": 0.9686,
+        "g": 0.9686,
+        "r": 0.9686
+       }
+      },
+      {
+       "hex": "#FBFBFBFF",
+       "position": 0.94,
+       "rgba": {
+        "a": 1,
+        "b": 0.9843,
+        "g": 0.9843,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FFFFFFFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Raised glass pressed: the body under a black 7 % wash. Pair with effect Ondo/Glass/Raised · Pressed (a flatter drop).",
+   "id": "S:7c685906f796079a64ce3d9878e436df69e50cdf,",
+   "key": "7c685906f796079a64ce3d9878e436df69e50cdf",
+   "name": "Ondo/Glass/Raised · Pressed",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FFFFFFFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FCFCFCFF",
+       "position": 0.08,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.9882,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#F9F9F9FF",
+       "position": 0.22,
+       "rgba": {
+        "a": 1,
+        "b": 0.9765,
+        "g": 0.9765,
+        "r": 0.9765
+       }
+      },
+      {
+       "hex": "#F7F7F7FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.9686,
+        "g": 0.9686,
+        "r": 0.9686
+       }
+      },
+      {
+       "hex": "#F7F7F7FF",
+       "position": 0.82,
+       "rgba": {
+        "a": 1,
+        "b": 0.9686,
+        "g": 0.9686,
+        "r": 0.9686
+       }
+      },
+      {
+       "hex": "#FBFBFBFF",
+       "position": 0.94,
+       "rgba": {
+        "a": 1,
+        "b": 0.9843,
+        "g": 0.9843,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FFFFFFFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 1,
+        "r": 1
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "hex": "#00000012",
+     "opacity": 0.07000000029802322,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Dark glass: body #2d2d2d → #202020 → #2b2b2b. Keys on black, the alarm, an open circle, a picked key on the sheet.",
+   "id": "S:3b49c2e1024f5934fb3d153a2b3b454960de2a7d,",
+   "key": "3b49c2e1024f5934fb3d153a2b3b454960de2a7d",
+   "name": "Ondo/Glass/Dark",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#2D2D2DFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.1765,
+        "g": 0.1765,
+        "r": 0.1765
+       }
+      },
+      {
+       "hex": "#232323FF",
+       "position": 0.1,
+       "rgba": {
+        "a": 1,
+        "b": 0.1373,
+        "g": 0.1373,
+        "r": 0.1373
+       }
+      },
+      {
+       "hex": "#212121FF",
+       "position": 0.2,
+       "rgba": {
+        "a": 1,
+        "b": 0.1294,
+        "g": 0.1294,
+        "r": 0.1294
+       }
+      },
+      {
+       "hex": "#212121FF",
+       "position": 0.35,
+       "rgba": {
+        "a": 1,
+        "b": 0.1294,
+        "g": 0.1294,
+        "r": 0.1294
+       }
+      },
+      {
+       "hex": "#202020FF",
+       "position": 0.6,
+       "rgba": {
+        "a": 1,
+        "b": 0.1255,
+        "g": 0.1255,
+        "r": 0.1255
+       }
+      },
+      {
+       "hex": "#202020FF",
+       "position": 0.85,
+       "rgba": {
+        "a": 1,
+        "b": 0.1255,
+        "g": 0.1255,
+        "r": 0.1255
+       }
+      },
+      {
+       "hex": "#272727FF",
+       "position": 0.98,
+       "rgba": {
+        "a": 1,
+        "b": 0.1529,
+        "g": 0.1529,
+        "r": 0.1529
+       }
+      },
+      {
+       "hex": "#2B2B2BFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.1686,
+        "g": 0.1686,
+        "r": 0.1686
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Dark glass pressed: the body under a black 32 % wash.",
+   "id": "S:fc83b868d235eec045762c519b385b8ee7c5e4fe,",
+   "key": "fc83b868d235eec045762c519b385b8ee7c5e4fe",
+   "name": "Ondo/Glass/Dark · Pressed",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#2D2D2DFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.1765,
+        "g": 0.1765,
+        "r": 0.1765
+       }
+      },
+      {
+       "hex": "#232323FF",
+       "position": 0.1,
+       "rgba": {
+        "a": 1,
+        "b": 0.1373,
+        "g": 0.1373,
+        "r": 0.1373
+       }
+      },
+      {
+       "hex": "#212121FF",
+       "position": 0.2,
+       "rgba": {
+        "a": 1,
+        "b": 0.1294,
+        "g": 0.1294,
+        "r": 0.1294
+       }
+      },
+      {
+       "hex": "#212121FF",
+       "position": 0.35,
+       "rgba": {
+        "a": 1,
+        "b": 0.1294,
+        "g": 0.1294,
+        "r": 0.1294
+       }
+      },
+      {
+       "hex": "#202020FF",
+       "position": 0.6,
+       "rgba": {
+        "a": 1,
+        "b": 0.1255,
+        "g": 0.1255,
+        "r": 0.1255
+       }
+      },
+      {
+       "hex": "#202020FF",
+       "position": 0.85,
+       "rgba": {
+        "a": 1,
+        "b": 0.1255,
+        "g": 0.1255,
+        "r": 0.1255
+       }
+      },
+      {
+       "hex": "#272727FF",
+       "position": 0.98,
+       "rgba": {
+        "a": 1,
+        "b": 0.1529,
+        "g": 0.1529,
+        "r": 0.1529
+       }
+      },
+      {
+       "hex": "#2B2B2BFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.1686,
+        "g": 0.1686,
+        "r": 0.1686
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "hex": "#00000052",
+     "opacity": 0.3199999928474426,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Black glass: the main action on a pale ground (the sheet, a card). David: 'These should be the primary black button and keep the gradient stroke.'",
+   "id": "S:9fac57476aa208a4838b4476bf6253388aeea263,",
+   "key": "9fac57476aa208a4838b4476bf6253388aeea263",
+   "name": "Ondo/Glass/Black",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#2C2C2CFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.1725,
+        "g": 0.1725,
+        "r": 0.1725
+       }
+      },
+      {
+       "hex": "#161616FF",
+       "position": 0.1,
+       "rgba": {
+        "a": 1,
+        "b": 0.0863,
+        "g": 0.0863,
+        "r": 0.0863
+       }
+      },
+      {
+       "hex": "#0E0E0EFF",
+       "position": 0.6,
+       "rgba": {
+        "a": 1,
+        "b": 0.0549,
+        "g": 0.0549,
+        "r": 0.0549
+       }
+      },
+      {
+       "hex": "#1C1C1CFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.1098,
+        "g": 0.1098,
+        "r": 0.1098
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Black glass pressed: under a black 32 % wash, as the dark keys. (The code defines no press for it; this follows the dark keys.)",
+   "id": "S:0a5e6a009f6a9ff5dca97699a1787c966b1ef6db,",
+   "key": "0a5e6a009f6a9ff5dca97699a1787c966b1ef6db",
+   "name": "Ondo/Glass/Black · Pressed",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#2C2C2CFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.1725,
+        "g": 0.1725,
+        "r": 0.1725
+       }
+      },
+      {
+       "hex": "#161616FF",
+       "position": 0.1,
+       "rgba": {
+        "a": 1,
+        "b": 0.0863,
+        "g": 0.0863,
+        "r": 0.0863
+       }
+      },
+      {
+       "hex": "#0E0E0EFF",
+       "position": 0.6,
+       "rgba": {
+        "a": 1,
+        "b": 0.0549,
+        "g": 0.0549,
+        "r": 0.0549
+       }
+      },
+      {
+       "hex": "#1C1C1CFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.1098,
+        "g": 0.1098,
+        "r": 0.1098
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "hex": "#00000052",
+     "opacity": 0.3199999928474426,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "A disabled main action on black: no glass at all, flat white 8 % (a disabled thing doesn't catch light). Label white 56 %.",
+   "id": "S:a8b6eb2838a38d35d845eda02e9448a166c33c03,",
+   "key": "a8b6eb2838a38d35d845eda02e9448a166c33c03",
+   "name": "Ondo/Glass/Disabled · Primary on black",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "hex": "#FFFFFF14",
+     "opacity": 0.07999999821186066,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "A disabled main action on the sheet: flat black 6 %, label black 42 %.",
+   "id": "S:59fd9ad078412104f83d63e5d2eb7084055a947e,",
+   "key": "59fd9ad078412104f83d63e5d2eb7084055a947e",
+   "name": "Ondo/Glass/Disabled · Primary on sheet",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "hex": "#0000000F",
+     "opacity": 0.05999999865889549,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "A disabled key on black: flat white 5 %, ink white 25 %.",
+   "id": "S:47d9d02cd6bad9b31ff9f2e43ff6c73bc3f7f50e,",
+   "key": "47d9d02cd6bad9b31ff9f2e43ff6c73bc3f7f50e",
+   "name": "Ondo/Glass/Disabled · Key on black",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "hex": "#FFFFFF0D",
+     "opacity": 0.05000000074505806,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "A disabled key on the sheet: flat black 3.5 %, ink black 22 %.",
+   "id": "S:17f435da3792f2b8ec4962287beace85410a6469,",
+   "key": "17f435da3792f2b8ec4962287beace85410a6469",
+   "name": "Ondo/Glass/Disabled · Key on sheet",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "hex": "#00000009",
+     "opacity": 0.03500000014901161,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "The main action's word on light glass: black 90 % → #666 90 %, top to bottom (a text fill).",
+   "id": "S:bbccff690ca409c15e1154f0148b4f639307a45c,",
+   "key": "bbccff690ca409c15e1154f0148b4f639307a45c",
+   "name": "Ondo/Glass/Label on light",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#000000E5",
+       "position": 0,
+       "rgba": {
+        "a": 0.9,
+        "b": 0,
+        "g": 0,
+        "r": 0
+       }
+      },
+      {
+       "hex": "#666666E5",
+       "position": 1,
+       "rgba": {
+        "a": 0.9,
+        "b": 0.4,
+        "g": 0.4,
+        "r": 0.4
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "The pale top sheet: #f2f2f2, its foot catching the light (#efefef 3 px above the bottom edge, from 24 px up). Stops computed for Home's 627 sheet.",
+   "id": "S:7c75839410318c4d6b298480e24af5c9403bec3c,",
+   "key": "7c75839410318c4d6b298480e24af5c9403bec3c",
+   "name": "Ondo/Sheet/Ground",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#F2F2F2FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#F2F2F2FF",
+       "position": 0.9617,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#EFEFEFFF",
+       "position": 0.9952,
+       "rgba": {
+        "a": 1,
+        "b": 0.9373,
+        "g": 0.9373,
+        "r": 0.9373
+       }
+      },
+      {
+       "hex": "#F2F2F2FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.949,
+        "r": 0.949
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "A well pressed into black: the segmented control's track on black. Pair with effect Ondo/Well/On black.",
+   "id": "S:cfea17c689276aa88736fc04aa0fb8d78aabc0a3,",
+   "key": "cfea17c689276aa88736fc04aa0fb8d78aabc0a3",
+   "name": "Ondo/Well/On black",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0.0863,
+      "g": 0.0863,
+      "r": 0.0863
+     },
+     "hex": "#161616FF",
+     "opacity": 1,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "A well pressed into the sheet: the segmented control's track on the sheet. Pair with effect Ondo/Well/On sheet.",
+   "id": "S:f850f82a8a0ae96b3e999b20480f7c6a5177de90,",
+   "key": "f850f82a8a0ae96b3e999b20480f7c6a5177de90",
+   "name": "Ondo/Well/On sheet",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0.9059,
+      "g": 0.9059,
+      "r": 0.9059
+     },
+     "hex": "#E7E7E7FF",
+     "opacity": 1,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "A circle locked while brewing: a well you can't press (#ededed). Pair with effect Ondo/Well/On sheet.",
+   "id": "S:e1ade63c143c8c49562d968bbfe399af1fca2e67,",
+   "key": "e1ade63c143c8c49562d968bbfe399af1fca2e67",
+   "name": "Ondo/Well/Locked circle",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "color": {
+      "b": 0.93,
+      "g": 0.93,
+      "r": 0.93
+     },
+     "hex": "#EDEDEDFF",
+     "opacity": 1,
+     "type": "SOLID",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Geisha: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). light roast; families floral 45%, citrus 33%, fruit 22%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:e4a677231cc04a47ed2ab00a5061a7ad21506970,",
+   "key": "e4a677231cc04a47ed2ab00a5061a7ad21506970",
+   "name": "Ondo/Coffee/Geisha",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FCF5B2FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.698,
+        "g": 0.9608,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FCF4AAFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6667,
+        "g": 0.9569,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FBF097FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.5922,
+        "g": 0.9412,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAEC83FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.5137,
+        "g": 0.9255,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FAEB7AFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.9216,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FBEE8EFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.5569,
+        "g": 0.9333,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FBF2A2FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.949,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FBF6D0FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.8157,
+        "g": 0.9647,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAFAFAFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.9804,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F2DEFCFF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.8706,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#EDCEFCFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.8078,
+        "r": 0.9294
+       }
+      },
+      {
+       "hex": "#E9C7FAFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.7804,
+        "r": 0.9137
+       }
+      },
+      {
+       "hex": "#E2BCF8FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.7373,
+        "r": 0.8863
+       }
+      },
+      {
+       "hex": "#DDB5F6FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.7098,
+        "r": 0.8667
+       }
+      },
+      {
+       "hex": "#DDB3F5FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.9608,
+        "g": 0.702,
+        "r": 0.8667
+       }
+      },
+      {
+       "hex": "#E1AFF0FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.9412,
+        "g": 0.6863,
+        "r": 0.8824
+       }
+      },
+      {
+       "hex": "#E7A7E6FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.902,
+        "g": 0.6549,
+        "r": 0.9059
+       }
+      },
+      {
+       "hex": "#EE9FD8FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.8471,
+        "g": 0.6235,
+        "r": 0.9333
+       }
+      },
+      {
+       "hex": "#F596C7FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.7804,
+        "g": 0.5882,
+        "r": 0.9608
+       }
+      },
+      {
+       "hex": "#FA8FB4FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.7059,
+        "g": 0.5608,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FC8AA4FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.6431,
+        "g": 0.5412,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FD889CFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.6118,
+        "g": 0.5333,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FA8095FF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.5843,
+        "g": 0.502,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#EF637FFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.3882,
+        "r": 0.9373
+       }
+      },
+      {
+       "hex": "#E85071FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4431,
+        "g": 0.3137,
+        "r": 0.9098
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Geisha on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:1b6924c4c4b1484cf50170ba4c10d2d80e1442ce,",
+   "key": "1b6924c4c4b1484cf50170ba4c10d2d80e1442ce",
+   "name": "Ondo/Coffee on black/Geisha",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FCF5B2FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.698,
+        "g": 0.9608,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FCF4AAFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6667,
+        "g": 0.9569,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FBF097FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.5922,
+        "g": 0.9412,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAEC83FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.5137,
+        "g": 0.9255,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FAEB7AFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.9216,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FBEE8EFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.5569,
+        "g": 0.9333,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FBF2A2FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.949,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FBF6D0FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.8157,
+        "g": 0.9647,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAFAFAFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.9804,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F4E0FEFF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.9961,
+        "g": 0.8784,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#F0D1FFFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.8196,
+        "r": 0.9412
+       }
+      },
+      {
+       "hex": "#EDCBFFFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.7961,
+        "r": 0.9294
+       }
+      },
+      {
+       "hex": "#E7C2FDFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.7608,
+        "r": 0.9059
+       }
+      },
+      {
+       "hex": "#E3BBFDFF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.7333,
+        "r": 0.8902
+       }
+      },
+      {
+       "hex": "#E4BAFCFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.7294,
+        "r": 0.8941
+       }
+      },
+      {
+       "hex": "#E8B5F6FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.7098,
+        "r": 0.9098
+       }
+      },
+      {
+       "hex": "#EEAEECFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.9255,
+        "g": 0.6824,
+        "r": 0.9333
+       }
+      },
+      {
+       "hex": "#F4A6DEFF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.8706,
+        "g": 0.651,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#FA9ECDFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.8039,
+        "g": 0.6196,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FE97BBFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.7333,
+        "g": 0.5922,
+        "r": 0.9961
+       }
+      },
+      {
+       "hex": "#FF94ACFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.6745,
+        "g": 0.5804,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF92A4FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.6431,
+        "g": 0.5725,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF899CFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.6118,
+        "g": 0.5373,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#F66F87FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.5294,
+        "g": 0.4353,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#F05E7BFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.3686,
+        "r": 0.9412
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Hambela Natural: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). light-medium roast; families berry 45%, cocoa 33%, floral 22%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:f55fe9997cb32b7e093c75cc05a64c0d2d81a7aa,",
+   "key": "f55fe9997cb32b7e093c75cc05a64c0d2d81a7aa",
+   "name": "Ondo/Coffee/Hambela Natural",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#ECCBFBFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.9843,
+        "g": 0.7961,
+        "r": 0.9255
+       }
+      },
+      {
+       "hex": "#E3BEF8FF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.7451,
+        "r": 0.8902
+       }
+      },
+      {
+       "hex": "#D4A9F3FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.9529,
+        "g": 0.6627,
+        "r": 0.8314
+       }
+      },
+      {
+       "hex": "#CFA3F2FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.6392,
+        "r": 0.8118
+       }
+      },
+      {
+       "hex": "#C99EF1FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.9451,
+        "g": 0.6196,
+        "r": 0.7882
+       }
+      },
+      {
+       "hex": "#BC94EEFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.9333,
+        "g": 0.5804,
+        "r": 0.7373
+       }
+      },
+      {
+       "hex": "#AB88ECFF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.9255,
+        "g": 0.5333,
+        "r": 0.6706
+       }
+      },
+      {
+       "hex": "#987CE8FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.9098,
+        "g": 0.4863,
+        "r": 0.5961
+       }
+      },
+      {
+       "hex": "#8470E5FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.898,
+        "g": 0.4392,
+        "r": 0.5176
+       }
+      },
+      {
+       "hex": "#7367E1FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.8824,
+        "g": 0.4039,
+        "r": 0.451
+       }
+      },
+      {
+       "hex": "#6861DFFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.8745,
+        "g": 0.3804,
+        "r": 0.4078
+       }
+      },
+      {
+       "hex": "#665FDEFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.8706,
+        "g": 0.3725,
+        "r": 0.4
+       }
+      },
+      {
+       "hex": "#6C5CDBFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.8588,
+        "g": 0.3608,
+        "r": 0.4235
+       }
+      },
+      {
+       "hex": "#7556D3FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.8275,
+        "g": 0.3373,
+        "r": 0.4588
+       }
+      },
+      {
+       "hex": "#804FC8FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.7843,
+        "g": 0.3098,
+        "r": 0.502
+       }
+      },
+      {
+       "hex": "#8A48B9FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.7255,
+        "g": 0.2824,
+        "r": 0.5412
+       }
+      },
+      {
+       "hex": "#9241A7FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.6549,
+        "g": 0.2549,
+        "r": 0.5725
+       }
+      },
+      {
+       "hex": "#973B96FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.5882,
+        "g": 0.2314,
+        "r": 0.5922
+       }
+      },
+      {
+       "hex": "#9B3688FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.5333,
+        "g": 0.2118,
+        "r": 0.6078
+       }
+      },
+      {
+       "hex": "#9C337DFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4902,
+        "g": 0.2,
+        "r": 0.6118
+       }
+      },
+      {
+       "hex": "#9D3279FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.1961,
+        "r": 0.6157
+       }
+      },
+      {
+       "hex": "#992F76FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.4627,
+        "g": 0.1843,
+        "r": 0.6
+       }
+      },
+      {
+       "hex": "#902770FF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.1529,
+        "r": 0.5647
+       }
+      },
+      {
+       "hex": "#871E69FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4118,
+        "g": 0.1176,
+        "r": 0.5294
+       }
+      },
+      {
+       "hex": "#831A66FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4,
+        "g": 0.102,
+        "r": 0.5137
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Hambela Natural on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:145052976af51b09ab3eae7a6800e9a7503a8c73,",
+   "key": "145052976af51b09ab3eae7a6800e9a7503a8c73",
+   "name": "Ondo/Coffee on black/Hambela Natural",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#EFCFFFFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.8118,
+        "r": 0.9373
+       }
+      },
+      {
+       "hex": "#E9C3FEFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9961,
+        "g": 0.7647,
+        "r": 0.9137
+       }
+      },
+      {
+       "hex": "#DCB1FCFF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.6941,
+        "r": 0.8627
+       }
+      },
+      {
+       "hex": "#D8ACFBFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.9843,
+        "g": 0.6745,
+        "r": 0.8471
+       }
+      },
+      {
+       "hex": "#D4A9FCFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.6627,
+        "r": 0.8314
+       }
+      },
+      {
+       "hex": "#CBA3FDFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.6392,
+        "r": 0.7961
+       }
+      },
+      {
+       "hex": "#BE9DFFFF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.6157,
+        "r": 0.7451
+       }
+      },
+      {
+       "hex": "#AF96FFFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.5882,
+        "r": 0.6863
+       }
+      },
+      {
+       "hex": "#A090FFFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.5647,
+        "r": 0.6275
+       }
+      },
+      {
+       "hex": "#938CFFFF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.549,
+        "r": 0.5765
+       }
+      },
+      {
+       "hex": "#8A89FFFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.5373,
+        "r": 0.5412
+       }
+      },
+      {
+       "hex": "#8888FFFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.5333,
+        "r": 0.5333
+       }
+      },
+      {
+       "hex": "#8D82FEFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.9961,
+        "g": 0.5098,
+        "r": 0.5529
+       }
+      },
+      {
+       "hex": "#977AF5FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9608,
+        "g": 0.4784,
+        "r": 0.5922
+       }
+      },
+      {
+       "hex": "#A170E6FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.902,
+        "g": 0.4392,
+        "r": 0.6314
+       }
+      },
+      {
+       "hex": "#AA65D3FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.8275,
+        "g": 0.3961,
+        "r": 0.6667
+       }
+      },
+      {
+       "hex": "#B15BBDFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.7412,
+        "g": 0.3569,
+        "r": 0.6941
+       }
+      },
+      {
+       "hex": "#B552A7FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.6549,
+        "g": 0.3216,
+        "r": 0.7098
+       }
+      },
+      {
+       "hex": "#B64B94FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.5804,
+        "g": 0.2941,
+        "r": 0.7137
+       }
+      },
+      {
+       "hex": "#B74687FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.5294,
+        "g": 0.2745,
+        "r": 0.7176
+       }
+      },
+      {
+       "hex": "#B74582FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.5098,
+        "g": 0.2706,
+        "r": 0.7176
+       }
+      },
+      {
+       "hex": "#B44281FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.5059,
+        "g": 0.2588,
+        "r": 0.7059
+       }
+      },
+      {
+       "hex": "#AF3D7EFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4941,
+        "g": 0.2392,
+        "r": 0.6863
+       }
+      },
+      {
+       "hex": "#A9377CFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.2157,
+        "r": 0.6627
+       }
+      },
+      {
+       "hex": "#A6347BFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.651
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Pink Bourbon: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). light roast; families fruit 45%, floral 33%, cocoa 22%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:ee56adfa9bf0f2d48ce35479cbd7adcf8eec3f6b,",
+   "key": "ee56adfa9bf0f2d48ce35479cbd7adcf8eec3f6b",
+   "name": "Ondo/Coffee/Pink Bourbon",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#F5DAFFFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.8549,
+        "r": 0.9608
+       }
+      },
+      {
+       "hex": "#F1D4FEFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9961,
+        "g": 0.8314,
+        "r": 0.9451
+       }
+      },
+      {
+       "hex": "#E9C7FAFF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.9804,
+        "g": 0.7804,
+        "r": 0.9137
+       }
+      },
+      {
+       "hex": "#E0BAF7FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.9686,
+        "g": 0.7294,
+        "r": 0.8784
+       }
+      },
+      {
+       "hex": "#DCB4F6FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.7059,
+        "r": 0.8627
+       }
+      },
+      {
+       "hex": "#DEB2F4FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.9569,
+        "g": 0.698,
+        "r": 0.8706
+       }
+      },
+      {
+       "hex": "#E2AEEFFF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.9373,
+        "g": 0.6824,
+        "r": 0.8863
+       }
+      },
+      {
+       "hex": "#E7A8E7FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.9059,
+        "g": 0.6588,
+        "r": 0.9059
+       }
+      },
+      {
+       "hex": "#EDA1DBFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.8588,
+        "g": 0.6314,
+        "r": 0.9294
+       }
+      },
+      {
+       "hex": "#F399CDFF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.8039,
+        "g": 0.6,
+        "r": 0.9529
+       }
+      },
+      {
+       "hex": "#F893BDFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.7412,
+        "g": 0.5765,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#FB8DAEFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.6824,
+        "g": 0.5529,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FD89A2FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.5373,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FD889BFF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6078,
+        "g": 0.5333,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FC879BFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.6078,
+        "g": 0.5294,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#F6839BFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.6078,
+        "g": 0.5137,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#EC7C9AFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.6039,
+        "g": 0.4863,
+        "r": 0.9255
+       }
+      },
+      {
+       "hex": "#E17599FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.6,
+        "g": 0.4588,
+        "r": 0.8824
+       }
+      },
+      {
+       "hex": "#D46D98FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.5961,
+        "g": 0.4275,
+        "r": 0.8314
+       }
+      },
+      {
+       "hex": "#C96797FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.5922,
+        "g": 0.4039,
+        "r": 0.7882
+       }
+      },
+      {
+       "hex": "#C06295FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.5843,
+        "g": 0.3843,
+        "r": 0.7529
+       }
+      },
+      {
+       "hex": "#BB5F94FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.5804,
+        "g": 0.3725,
+        "r": 0.7333
+       }
+      },
+      {
+       "hex": "#B4568EFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.5569,
+        "g": 0.3373,
+        "r": 0.7059
+       }
+      },
+      {
+       "hex": "#9C3579FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.2078,
+        "r": 0.6118
+       }
+      },
+      {
+       "hex": "#8D1E6DFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4275,
+        "g": 0.1176,
+        "r": 0.5529
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Pink Bourbon on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:40005d27fde5768f743b65ff4cfda2c9595da46c,",
+   "key": "40005d27fde5768f743b65ff4cfda2c9595da46c",
+   "name": "Ondo/Coffee on black/Pink Bourbon",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#F5DCFFFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.8627,
+        "r": 0.9608
+       }
+      },
+      {
+       "hex": "#F3D7FFFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.8431,
+        "r": 0.9529
+       }
+      },
+      {
+       "hex": "#EDCBFFFF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.7961,
+        "r": 0.9294
+       }
+      },
+      {
+       "hex": "#E6BFFDFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.749,
+        "r": 0.902
+       }
+      },
+      {
+       "hex": "#E3BBFDFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.7333,
+        "r": 0.8902
+       }
+      },
+      {
+       "hex": "#E4B9FBFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.9843,
+        "g": 0.7255,
+        "r": 0.8941
+       }
+      },
+      {
+       "hex": "#E8B5F6FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.9647,
+        "g": 0.7098,
+        "r": 0.9098
+       }
+      },
+      {
+       "hex": "#EDAFEDFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.9294,
+        "g": 0.6863,
+        "r": 0.9294
+       }
+      },
+      {
+       "hex": "#F3A8E2FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.8863,
+        "g": 0.6588,
+        "r": 0.9529
+       }
+      },
+      {
+       "hex": "#F8A1D3FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.8275,
+        "g": 0.6314,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#FD9BC3FF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.7647,
+        "g": 0.6078,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#FF96B5FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.7098,
+        "g": 0.5882,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF93A9FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.6627,
+        "g": 0.5765,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF92A3FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6392,
+        "g": 0.5725,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF91A2FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.5686,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FC8CA2FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.549,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#F487A1FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.6314,
+        "g": 0.5294,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#EB80A0FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.6275,
+        "g": 0.502,
+        "r": 0.9216
+       }
+      },
+      {
+       "hex": "#E17A9FFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.6235,
+        "g": 0.4784,
+        "r": 0.8824
+       }
+      },
+      {
+       "hex": "#D8749EFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.6196,
+        "g": 0.4549,
+        "r": 0.8471
+       }
+      },
+      {
+       "hex": "#D16F9DFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.6157,
+        "g": 0.4353,
+        "r": 0.8196
+       }
+      },
+      {
+       "hex": "#CE6D9CFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.6118,
+        "g": 0.4275,
+        "r": 0.8078
+       }
+      },
+      {
+       "hex": "#C86597FF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.5922,
+        "g": 0.3961,
+        "r": 0.7843
+       }
+      },
+      {
+       "hex": "#B74885FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.5216,
+        "g": 0.2824,
+        "r": 0.7176
+       }
+      },
+      {
+       "hex": "#AC357AFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2078,
+        "r": 0.6745
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Kiambu AA: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). light roast; families berry 45%, citrus 33%, herbal 22%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:59602c447bb26a1bdce27f227d399bc160a4369f,",
+   "key": "59602c447bb26a1bdce27f227d399bc160a4369f",
+   "name": "Ondo/Coffee/Kiambu AA",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FCF5B2FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.698,
+        "g": 0.9608,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FCF4AAFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6667,
+        "g": 0.9569,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FBF097FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.5922,
+        "g": 0.9412,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAEC83FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.5137,
+        "g": 0.9255,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FAEB7AFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.9216,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F0EC7EFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4941,
+        "g": 0.9255,
+        "r": 0.9412
+       }
+      },
+      {
+       "hex": "#D9EE8AFF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.5412,
+        "g": 0.9333,
+        "r": 0.851
+       }
+      },
+      {
+       "hex": "#BAEE9DFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.6157,
+        "g": 0.9333,
+        "r": 0.7294
+       }
+      },
+      {
+       "hex": "#9DECB2FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.698,
+        "g": 0.9255,
+        "r": 0.6157
+       }
+      },
+      {
+       "hex": "#89E8C3FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.7647,
+        "g": 0.9098,
+        "r": 0.5373
+       }
+      },
+      {
+       "hex": "#80E5CCFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.8,
+        "g": 0.898,
+        "r": 0.502
+       }
+      },
+      {
+       "hex": "#8AE7D1FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.8196,
+        "g": 0.9059,
+        "r": 0.5412
+       }
+      },
+      {
+       "hex": "#ADF2DEFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.8706,
+        "g": 0.949,
+        "r": 0.6784
+       }
+      },
+      {
+       "hex": "#F5F9F8FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.9765,
+        "r": 0.9608
+       }
+      },
+      {
+       "hex": "#C4CAFDFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.7922,
+        "r": 0.7686
+       }
+      },
+      {
+       "hex": "#AEB5FCFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.7098,
+        "r": 0.6824
+       }
+      },
+      {
+       "hex": "#A0A8F8FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.6588,
+        "r": 0.6275
+       }
+      },
+      {
+       "hex": "#9095F2FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.949,
+        "g": 0.5843,
+        "r": 0.5647
+       }
+      },
+      {
+       "hex": "#8387EDFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.9294,
+        "g": 0.5294,
+        "r": 0.5137
+       }
+      },
+      {
+       "hex": "#8083EBFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.9216,
+        "g": 0.5137,
+        "r": 0.502
+       }
+      },
+      {
+       "hex": "#7A7BE7FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.9059,
+        "g": 0.4824,
+        "r": 0.4784
+       }
+      },
+      {
+       "hex": "#706DE0FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.8784,
+        "g": 0.4275,
+        "r": 0.4392
+       }
+      },
+      {
+       "hex": "#665ED9FF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.851,
+        "g": 0.3686,
+        "r": 0.4
+       }
+      },
+      {
+       "hex": "#5E51D2FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.8235,
+        "g": 0.3176,
+        "r": 0.3686
+       }
+      },
+      {
+       "hex": "#5B4CD0FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.8157,
+        "g": 0.298,
+        "r": 0.3569
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Kiambu AA on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:10974de5067dd2c1daf6ccfb03b2f6d20e2c0424,",
+   "key": "10974de5067dd2c1daf6ccfb03b2f6d20e2c0424",
+   "name": "Ondo/Coffee on black/Kiambu AA",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FCF5B2FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.698,
+        "g": 0.9608,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FCF4AAFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6667,
+        "g": 0.9569,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FBF097FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.5922,
+        "g": 0.9412,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAEC83FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.5137,
+        "g": 0.9255,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#FAEB7AFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.9216,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F0EC7EFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4941,
+        "g": 0.9255,
+        "r": 0.9412
+       }
+      },
+      {
+       "hex": "#D9EE8AFF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.5412,
+        "g": 0.9333,
+        "r": 0.851
+       }
+      },
+      {
+       "hex": "#BAEE9DFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.6157,
+        "g": 0.9333,
+        "r": 0.7294
+       }
+      },
+      {
+       "hex": "#9DECB2FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.698,
+        "g": 0.9255,
+        "r": 0.6157
+       }
+      },
+      {
+       "hex": "#89E8C3FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.7647,
+        "g": 0.9098,
+        "r": 0.5373
+       }
+      },
+      {
+       "hex": "#80E5CCFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.8,
+        "g": 0.898,
+        "r": 0.502
+       }
+      },
+      {
+       "hex": "#8AE7D1FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.8196,
+        "g": 0.9059,
+        "r": 0.5412
+       }
+      },
+      {
+       "hex": "#ADF2DEFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.8706,
+        "g": 0.949,
+        "r": 0.6784
+       }
+      },
+      {
+       "hex": "#F5F9F8FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9725,
+        "g": 0.9765,
+        "r": 0.9608
+       }
+      },
+      {
+       "hex": "#CFD5FFFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.8353,
+        "r": 0.8118
+       }
+      },
+      {
+       "hex": "#BEC5FFFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.7725,
+        "r": 0.7451
+       }
+      },
+      {
+       "hex": "#B4BCFFFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.7373,
+        "r": 0.7059
+       }
+      },
+      {
+       "hex": "#A8AFFFFF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.6863,
+        "r": 0.6588
+       }
+      },
+      {
+       "hex": "#9FA4FFFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.6431,
+        "r": 0.6235
+       }
+      },
+      {
+       "hex": "#9CA2FFFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.6353,
+        "r": 0.6118
+       }
+      },
+      {
+       "hex": "#979CFFFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.6118,
+        "r": 0.5922
+       }
+      },
+      {
+       "hex": "#9091FFFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.5686,
+        "r": 0.5647
+       }
+      },
+      {
+       "hex": "#8885FFFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 1,
+        "g": 0.5216,
+        "r": 0.5333
+       }
+      },
+      {
+       "hex": "#827CFDFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.9922,
+        "g": 0.4863,
+        "r": 0.5098
+       }
+      },
+      {
+       "hex": "#7F78FCFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.9882,
+        "g": 0.4706,
+        "r": 0.498
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Nyamasheke: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). light-medium roast; families fruit 45%, herbal 33%, citrus 22%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:bb2ada03d824698907313468213fa270b9683537,",
+   "key": "bb2ada03d824698907313468213fa270b9683537",
+   "name": "Ondo/Coffee/Nyamasheke",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FBF19EFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.6196,
+        "g": 0.9451,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FBEE8BFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.5451,
+        "g": 0.9333,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAE766FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4,
+        "g": 0.9059,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F8E65BFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.3569,
+        "g": 0.902,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#E6E864FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.3922,
+        "g": 0.9098,
+        "r": 0.902
+       }
+      },
+      {
+       "hex": "#C5E978FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4706,
+        "g": 0.9137,
+        "r": 0.7725
+       }
+      },
+      {
+       "hex": "#9DE892FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.5725,
+        "g": 0.9098,
+        "r": 0.6157
+       }
+      },
+      {
+       "hex": "#79E4ABFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.6706,
+        "g": 0.8941,
+        "r": 0.4745
+       }
+      },
+      {
+       "hex": "#62DFBCFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.7373,
+        "g": 0.8745,
+        "r": 0.3843
+       }
+      },
+      {
+       "hex": "#5ADBC3FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.7647,
+        "g": 0.8588,
+        "r": 0.3529
+       }
+      },
+      {
+       "hex": "#76E2CBFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.7961,
+        "g": 0.8863,
+        "r": 0.4627
+       }
+      },
+      {
+       "hex": "#A7F0DBFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.8588,
+        "g": 0.9412,
+        "r": 0.6549
+       }
+      },
+      {
+       "hex": "#C3F4E5FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.898,
+        "g": 0.9569,
+        "r": 0.7647
+       }
+      },
+      {
+       "hex": "#F8FAF9FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9765,
+        "g": 0.9804,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#FFE1E4FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.8941,
+        "g": 0.8824,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FFBDC6FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.7765,
+        "g": 0.7412,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FFADB9FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.7255,
+        "g": 0.6784,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FE899CFF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.6118,
+        "g": 0.5373,
+        "r": 0.9961
+       }
+      },
+      {
+       "hex": "#F76B84FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.5176,
+        "g": 0.4196,
+        "r": 0.9686
+       }
+      },
+      {
+       "hex": "#F4647FFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.3922,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#F05F7BFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.3725,
+        "r": 0.9412
+       }
+      },
+      {
+       "hex": "#E85775FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.4588,
+        "g": 0.3412,
+        "r": 0.9098
+       }
+      },
+      {
+       "hex": "#DF4E6FFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4353,
+        "g": 0.3059,
+        "r": 0.8745
+       }
+      },
+      {
+       "hex": "#D8476AFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4157,
+        "g": 0.2784,
+        "r": 0.8471
+       }
+      },
+      {
+       "hex": "#D64468FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4078,
+        "g": 0.2667,
+        "r": 0.8392
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Nyamasheke on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:23c36f72d2e0fc1eb5c645ac2e29a42eac5908c3,",
+   "key": "23c36f72d2e0fc1eb5c645ac2e29a42eac5908c3",
+   "name": "Ondo/Coffee on black/Nyamasheke",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FBF19EFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.6196,
+        "g": 0.9451,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FBEE8BFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.5451,
+        "g": 0.9333,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FAE766FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4,
+        "g": 0.9059,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F8E65BFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.3569,
+        "g": 0.902,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#E6E864FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.3922,
+        "g": 0.9098,
+        "r": 0.902
+       }
+      },
+      {
+       "hex": "#C5E978FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4706,
+        "g": 0.9137,
+        "r": 0.7725
+       }
+      },
+      {
+       "hex": "#9DE892FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.5725,
+        "g": 0.9098,
+        "r": 0.6157
+       }
+      },
+      {
+       "hex": "#79E4ABFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.6706,
+        "g": 0.8941,
+        "r": 0.4745
+       }
+      },
+      {
+       "hex": "#62DFBCFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.7373,
+        "g": 0.8745,
+        "r": 0.3843
+       }
+      },
+      {
+       "hex": "#5ADBC3FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.7647,
+        "g": 0.8588,
+        "r": 0.3529
+       }
+      },
+      {
+       "hex": "#76E2CBFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.7961,
+        "g": 0.8863,
+        "r": 0.4627
+       }
+      },
+      {
+       "hex": "#A7F0DBFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.8588,
+        "g": 0.9412,
+        "r": 0.6549
+       }
+      },
+      {
+       "hex": "#C3F4E5FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.898,
+        "g": 0.9569,
+        "r": 0.7647
+       }
+      },
+      {
+       "hex": "#F8FAF9FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.9765,
+        "g": 0.9804,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#FFE2E6FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.902,
+        "g": 0.8863,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FFC1CAFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.7922,
+        "g": 0.7569,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FFB4BEFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.7451,
+        "g": 0.7059,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF94A4FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.6431,
+        "g": 0.5804,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FC778EFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.5569,
+        "g": 0.4667,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#FA7088FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.5333,
+        "g": 0.4392,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F66B85FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.5216,
+        "g": 0.4196,
+        "r": 0.9647
+       }
+      },
+      {
+       "hex": "#EF637EFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.4941,
+        "g": 0.3882,
+        "r": 0.9373
+       }
+      },
+      {
+       "hex": "#E75977FF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4667,
+        "g": 0.349,
+        "r": 0.9059
+       }
+      },
+      {
+       "hex": "#E15172FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4471,
+        "g": 0.3176,
+        "r": 0.8824
+       }
+      },
+      {
+       "hex": "#DE4E70FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.3059,
+        "r": 0.8706
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Tarrazú Honey: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). light-medium roast; families cocoa 55%, fruit 45%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:9cf727af4314a37aed717ab9fb0014917c8f6cdb,",
+   "key": "9cf727af4314a37aed717ab9fb0014917c8f6cdb",
+   "name": "Ondo/Coffee/Tarrazú Honey",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FFB7C1FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.7569,
+        "g": 0.7176,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FFB0BBFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.7333,
+        "g": 0.6902,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF9DACFF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.6745,
+        "g": 0.6157,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FD879AFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.6039,
+        "g": 0.5294,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#F8728AFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.5412,
+        "g": 0.4471,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#F56580FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.502,
+        "g": 0.3961,
+        "r": 0.9608
+       }
+      },
+      {
+       "hex": "#F4647FFF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.3922,
+        "r": 0.9569
+       }
+      },
+      {
+       "hex": "#F1617FFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.3804,
+        "r": 0.9451
+       }
+      },
+      {
+       "hex": "#EB5D7FFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.3647,
+        "r": 0.9216
+       }
+      },
+      {
+       "hex": "#E25880FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.502,
+        "g": 0.3451,
+        "r": 0.8863
+       }
+      },
+      {
+       "hex": "#D8527FFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.3216,
+        "r": 0.8471
+       }
+      },
+      {
+       "hex": "#CE4C7FFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.298,
+        "r": 0.8078
+       }
+      },
+      {
+       "hex": "#C3467EFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.4941,
+        "g": 0.2745,
+        "r": 0.7647
+       }
+      },
+      {
+       "hex": "#B8407DFF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4902,
+        "g": 0.251,
+        "r": 0.7216
+       }
+      },
+      {
+       "hex": "#AE3B7CFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.2314,
+        "r": 0.6824
+       }
+      },
+      {
+       "hex": "#A6377BFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2157,
+        "r": 0.651
+       }
+      },
+      {
+       "hex": "#A0347AFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2039,
+        "r": 0.6275
+       }
+      },
+      {
+       "hex": "#9D3279FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.1961,
+        "r": 0.6157
+       }
+      },
+      {
+       "hex": "#9C3279FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.1961,
+        "r": 0.6118
+       }
+      },
+      {
+       "hex": "#992F76FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4627,
+        "g": 0.1843,
+        "r": 0.6
+       }
+      },
+      {
+       "hex": "#942A72FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4471,
+        "g": 0.1647,
+        "r": 0.5804
+       }
+      },
+      {
+       "hex": "#8E256EFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.4314,
+        "g": 0.1451,
+        "r": 0.5569
+       }
+      },
+      {
+       "hex": "#89206AFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4157,
+        "g": 0.1255,
+        "r": 0.5373
+       }
+      },
+      {
+       "hex": "#851C67FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4039,
+        "g": 0.1098,
+        "r": 0.5216
+       }
+      },
+      {
+       "hex": "#831A66FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4,
+        "g": 0.102,
+        "r": 0.5137
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Tarrazú Honey on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:483f73dba9bba37bc4581d156bf4d2bccb83ec89,",
+   "key": "483f73dba9bba37bc4581d156bf4d2bccb83ec89",
+   "name": "Ondo/Coffee on black/Tarrazú Honey",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FFBCC6FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.7765,
+        "g": 0.7373,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FFB6C0FF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.7529,
+        "g": 0.7137,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FFA6B3FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.702,
+        "g": 0.651,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF91A2FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.5686,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FE7E93FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.5765,
+        "g": 0.4941,
+        "r": 0.9961
+       }
+      },
+      {
+       "hex": "#FB728AFF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.5412,
+        "g": 0.4471,
+        "r": 0.9843
+       }
+      },
+      {
+       "hex": "#FA7189FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.5373,
+        "g": 0.4431,
+        "r": 0.9804
+       }
+      },
+      {
+       "hex": "#F86F89FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.5373,
+        "g": 0.4353,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#F36B88FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.5333,
+        "g": 0.4196,
+        "r": 0.9529
+       }
+      },
+      {
+       "hex": "#EC6788FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.5333,
+        "g": 0.4039,
+        "r": 0.9255
+       }
+      },
+      {
+       "hex": "#E56188FF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.5333,
+        "g": 0.3804,
+        "r": 0.898
+       }
+      },
+      {
+       "hex": "#DD5C87FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.5294,
+        "g": 0.3608,
+        "r": 0.8667
+       }
+      },
+      {
+       "hex": "#D45686FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.5255,
+        "g": 0.3373,
+        "r": 0.8314
+       }
+      },
+      {
+       "hex": "#CC5185FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.5216,
+        "g": 0.3176,
+        "r": 0.8
+       }
+      },
+      {
+       "hex": "#C44D84FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.5176,
+        "g": 0.302,
+        "r": 0.7686
+       }
+      },
+      {
+       "hex": "#BE4983FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.5137,
+        "g": 0.2863,
+        "r": 0.7451
+       }
+      },
+      {
+       "hex": "#B94682FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.5098,
+        "g": 0.2745,
+        "r": 0.7255
+       }
+      },
+      {
+       "hex": "#B74582FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.5098,
+        "g": 0.2706,
+        "r": 0.7176
+       }
+      },
+      {
+       "hex": "#B64482FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.5098,
+        "g": 0.2667,
+        "r": 0.7137
+       }
+      },
+      {
+       "hex": "#B44281FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.5059,
+        "g": 0.2588,
+        "r": 0.7059
+       }
+      },
+      {
+       "hex": "#B13F7FFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.498,
+        "g": 0.2471,
+        "r": 0.6941
+       }
+      },
+      {
+       "hex": "#AD3B7EFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.4941,
+        "g": 0.2314,
+        "r": 0.6784
+       }
+      },
+      {
+       "hex": "#AA387CFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.2196,
+        "r": 0.6667
+       }
+      },
+      {
+       "hex": "#A7357BFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2078,
+        "r": 0.6549
+       }
+      },
+      {
+       "hex": "#A6347BFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.651
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Huehuetenango: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). medium roast; families cocoa 67%, fruit 33%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:ad961872cf7b679c7a54f2f13abd6c12b1e6beac,",
+   "key": "ad961872cf7b679c7a54f2f13abd6c12b1e6beac",
+   "name": "Ondo/Coffee/Huehuetenango",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FF93A4FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.6431,
+        "g": 0.5765,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FC889CFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6118,
+        "g": 0.5333,
+        "r": 0.9882
+       }
+      },
+      {
+       "hex": "#F37289FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.5373,
+        "g": 0.4471,
+        "r": 0.9529
+       }
+      },
+      {
+       "hex": "#E95977FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.4667,
+        "g": 0.349,
+        "r": 0.9137
+       }
+      },
+      {
+       "hex": "#E54E70FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.3059,
+        "r": 0.898
+       }
+      },
+      {
+       "hex": "#E34D70FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.302,
+        "r": 0.8902
+       }
+      },
+      {
+       "hex": "#DE4A70FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.2902,
+        "r": 0.8706
+       }
+      },
+      {
+       "hex": "#D74671FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4431,
+        "g": 0.2745,
+        "r": 0.8431
+       }
+      },
+      {
+       "hex": "#CE4071FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4431,
+        "g": 0.251,
+        "r": 0.8078
+       }
+      },
+      {
+       "hex": "#C33A71FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.4431,
+        "g": 0.2275,
+        "r": 0.7647
+       }
+      },
+      {
+       "hex": "#B83471FF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4431,
+        "g": 0.2039,
+        "r": 0.7216
+       }
+      },
+      {
+       "hex": "#AD2E70FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.1804,
+        "r": 0.6784
+       }
+      },
+      {
+       "hex": "#A2296FFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.4353,
+        "g": 0.1608,
+        "r": 0.6353
+       }
+      },
+      {
+       "hex": "#99246EFF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4314,
+        "g": 0.1412,
+        "r": 0.6
+       }
+      },
+      {
+       "hex": "#92216DFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4275,
+        "g": 0.1294,
+        "r": 0.5725
+       }
+      },
+      {
+       "hex": "#8D1E6CFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.4235,
+        "g": 0.1176,
+        "r": 0.5529
+       }
+      },
+      {
+       "hex": "#8C1D6CFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4235,
+        "g": 0.1137,
+        "r": 0.549
+       }
+      },
+      {
+       "hex": "#8B1D6BFF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4196,
+        "g": 0.1137,
+        "r": 0.5451
+       }
+      },
+      {
+       "hex": "#891C6AFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.4157,
+        "g": 0.1098,
+        "r": 0.5373
+       }
+      },
+      {
+       "hex": "#861B68FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4078,
+        "g": 0.1059,
+        "r": 0.5255
+       }
+      },
+      {
+       "hex": "#821A65FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.3961,
+        "g": 0.102,
+        "r": 0.5098
+       }
+      },
+      {
+       "hex": "#7F1963FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.3882,
+        "g": 0.098,
+        "r": 0.498
+       }
+      },
+      {
+       "hex": "#7C1861FF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.3804,
+        "g": 0.0941,
+        "r": 0.4863
+       }
+      },
+      {
+       "hex": "#7A1760FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.3765,
+        "g": 0.0902,
+        "r": 0.4784
+       }
+      },
+      {
+       "hex": "#79175FFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.3725,
+        "g": 0.0902,
+        "r": 0.4745
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Huehuetenango on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:3889d19258129a7988be124b827c0685cb88b1fb,",
+   "key": "3889d19258129a7988be124b827c0685cb88b1fb",
+   "name": "Ondo/Coffee on black/Huehuetenango",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FF9DACFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.6745,
+        "g": 0.6157,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#FF91A3FF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6392,
+        "g": 0.5686,
+        "r": 1
+       }
+      },
+      {
+       "hex": "#F87B91FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.5686,
+        "g": 0.4824,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#F06580FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.502,
+        "g": 0.3961,
+        "r": 0.9412
+       }
+      },
+      {
+       "hex": "#ED5B79FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.3569,
+        "r": 0.9294
+       }
+      },
+      {
+       "hex": "#EB5A79FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.3529,
+        "r": 0.9216
+       }
+      },
+      {
+       "hex": "#E85879FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.3451,
+        "r": 0.9098
+       }
+      },
+      {
+       "hex": "#E2557AFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.3333,
+        "r": 0.8863
+       }
+      },
+      {
+       "hex": "#DC507BFF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.3137,
+        "r": 0.8627
+       }
+      },
+      {
+       "hex": "#D44C7BFF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.298,
+        "r": 0.8314
+       }
+      },
+      {
+       "hex": "#CC477BFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2784,
+        "r": 0.8
+       }
+      },
+      {
+       "hex": "#C4427BFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2588,
+        "r": 0.7686
+       }
+      },
+      {
+       "hex": "#BC3E7BFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2431,
+        "r": 0.7373
+       }
+      },
+      {
+       "hex": "#B53A7BFF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2275,
+        "r": 0.7098
+       }
+      },
+      {
+       "hex": "#B0377AFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2157,
+        "r": 0.6902
+       }
+      },
+      {
+       "hex": "#AC367AFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2118,
+        "r": 0.6745
+       }
+      },
+      {
+       "hex": "#AB357AFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2078,
+        "r": 0.6706
+       }
+      },
+      {
+       "hex": "#AA357AFF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2078,
+        "r": 0.6667
+       }
+      },
+      {
+       "hex": "#A9357AFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2078,
+        "r": 0.6627
+       }
+      },
+      {
+       "hex": "#A8347BFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.6588
+       }
+      },
+      {
+       "hex": "#A6347BFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.651
+       }
+      },
+      {
+       "hex": "#A4347BFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.6431
+       }
+      },
+      {
+       "hex": "#A2337BFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2,
+        "r": 0.6353
+       }
+      },
+      {
+       "hex": "#A1337BFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2,
+        "r": 0.6314
+       }
+      },
+      {
+       "hex": "#A1337CFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.2,
+        "r": 0.6314
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Mogiana Natural: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). medium-dark roast; families cocoa 78%, fruit 22%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:707b3deb10659674622e191efcce9e7163dc43a8,",
+   "key": "707b3deb10659674622e191efcce9e7163dc43a8",
+   "name": "Ondo/Coffee/Mogiana Natural",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#F87088FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.5333,
+        "g": 0.4392,
+        "r": 0.9725
+       }
+      },
+      {
+       "hex": "#EC627DFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4902,
+        "g": 0.3843,
+        "r": 0.9255
+       }
+      },
+      {
+       "hex": "#D8496CFF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4235,
+        "g": 0.2863,
+        "r": 0.8471
+       }
+      },
+      {
+       "hex": "#D24167FF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.4039,
+        "g": 0.2549,
+        "r": 0.8235
+       }
+      },
+      {
+       "hex": "#D04067FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4039,
+        "g": 0.251,
+        "r": 0.8157
+       }
+      },
+      {
+       "hex": "#CA3D68FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4078,
+        "g": 0.2392,
+        "r": 0.7922
+       }
+      },
+      {
+       "hex": "#C33969FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.4118,
+        "g": 0.2235,
+        "r": 0.7647
+       }
+      },
+      {
+       "hex": "#BA3469FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4118,
+        "g": 0.2039,
+        "r": 0.7294
+       }
+      },
+      {
+       "hex": "#B02F69FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4118,
+        "g": 0.1843,
+        "r": 0.6902
+       }
+      },
+      {
+       "hex": "#A62A69FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.4118,
+        "g": 0.1647,
+        "r": 0.651
+       }
+      },
+      {
+       "hex": "#9C2668FF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4078,
+        "g": 0.149,
+        "r": 0.6118
+       }
+      },
+      {
+       "hex": "#932268FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4078,
+        "g": 0.1333,
+        "r": 0.5765
+       }
+      },
+      {
+       "hex": "#8B1E66FF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.4,
+        "g": 0.1176,
+        "r": 0.5451
+       }
+      },
+      {
+       "hex": "#851C66FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4,
+        "g": 0.1098,
+        "r": 0.5216
+       }
+      },
+      {
+       "hex": "#821A65FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.3961,
+        "g": 0.102,
+        "r": 0.5098
+       }
+      },
+      {
+       "hex": "#811A65FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.3961,
+        "g": 0.102,
+        "r": 0.5059
+       }
+      },
+      {
+       "hex": "#801964FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.3922,
+        "g": 0.098,
+        "r": 0.502
+       }
+      },
+      {
+       "hex": "#7E1963FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.3882,
+        "g": 0.098,
+        "r": 0.4941
+       }
+      },
+      {
+       "hex": "#7C1861FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.3804,
+        "g": 0.0941,
+        "r": 0.4863
+       }
+      },
+      {
+       "hex": "#79175FFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.3725,
+        "g": 0.0902,
+        "r": 0.4745
+       }
+      },
+      {
+       "hex": "#76155DFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.3647,
+        "g": 0.0824,
+        "r": 0.4627
+       }
+      },
+      {
+       "hex": "#73145BFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.3569,
+        "g": 0.0784,
+        "r": 0.451
+       }
+      },
+      {
+       "hex": "#71145AFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.3529,
+        "g": 0.0784,
+        "r": 0.4431
+       }
+      },
+      {
+       "hex": "#701359FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.349,
+        "g": 0.0745,
+        "r": 0.4392
+       }
+      },
+      {
+       "hex": "#6F1358FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.3451,
+        "g": 0.0745,
+        "r": 0.4353
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Mogiana Natural on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:22cfa0a68808ce7923ee1cb3d4156fdbac22f9fe,",
+   "key": "22cfa0a68808ce7923ee1cb3d4156fdbac22f9fe",
+   "name": "Ondo/Coffee on black/Mogiana Natural",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#FD7C91FF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.5686,
+        "g": 0.4863,
+        "r": 0.9922
+       }
+      },
+      {
+       "hex": "#F26D86FF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.5255,
+        "g": 0.4275,
+        "r": 0.949
+       }
+      },
+      {
+       "hex": "#E05373FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.451,
+        "g": 0.3255,
+        "r": 0.8784
+       }
+      },
+      {
+       "hex": "#DB4B6EFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.4314,
+        "g": 0.2941,
+        "r": 0.8588
+       }
+      },
+      {
+       "hex": "#D94A6FFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4353,
+        "g": 0.2902,
+        "r": 0.851
+       }
+      },
+      {
+       "hex": "#D64970FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4392,
+        "g": 0.2863,
+        "r": 0.8392
+       }
+      },
+      {
+       "hex": "#D14672FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.4471,
+        "g": 0.2745,
+        "r": 0.8196
+       }
+      },
+      {
+       "hex": "#CB4373FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.451,
+        "g": 0.2627,
+        "r": 0.7961
+       }
+      },
+      {
+       "hex": "#C54075FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4588,
+        "g": 0.251,
+        "r": 0.7725
+       }
+      },
+      {
+       "hex": "#BE3D77FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.4667,
+        "g": 0.2392,
+        "r": 0.7451
+       }
+      },
+      {
+       "hex": "#B83B78FF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4706,
+        "g": 0.2314,
+        "r": 0.7216
+       }
+      },
+      {
+       "hex": "#B23879FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4745,
+        "g": 0.2196,
+        "r": 0.698
+       }
+      },
+      {
+       "hex": "#AC367AFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2118,
+        "r": 0.6745
+       }
+      },
+      {
+       "hex": "#A8357BFF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2078,
+        "r": 0.6588
+       }
+      },
+      {
+       "hex": "#A6347BFF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.651
+       }
+      },
+      {
+       "hex": "#A5347BFF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.6471
+       }
+      },
+      {
+       "hex": "#A5347BFF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.6471
+       }
+      },
+      {
+       "hex": "#A4347BFF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2039,
+        "r": 0.6431
+       }
+      },
+      {
+       "hex": "#A2337BFF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2,
+        "r": 0.6353
+       }
+      },
+      {
+       "hex": "#A1337CFF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.2,
+        "r": 0.6314
+       }
+      },
+      {
+       "hex": "#9F337CFF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.2,
+        "r": 0.6235
+       }
+      },
+      {
+       "hex": "#9E327CFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.1961,
+        "r": 0.6196
+       }
+      },
+      {
+       "hex": "#9C327CFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.1961,
+        "r": 0.6118
+       }
+      },
+      {
+       "hex": "#9B327CFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.1961,
+        "r": 0.6078
+       }
+      },
+      {
+       "hex": "#9B327CFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.1961,
+        "r": 0.6078
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Gayo Wet-Hulled: its one gradient, rim (left) to core (right), 25 stops from coffeeStops(coffee, light). dark roast; families roast 78%, cocoa 22%. The mark's rings sample it; use it whole only for a swatch or bar.",
+   "id": "S:334eff2f8783e630662e8776ff3d2cb3d80f5b98,",
+   "key": "334eff2f8783e630662e8776ff3d2cb3d80f5b98",
+   "name": "Ondo/Coffee/Gayo Wet-Hulled",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#8F1F6EFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.4314,
+        "g": 0.1216,
+        "r": 0.5608
+       }
+      },
+      {
+       "hex": "#871C69FF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4118,
+        "g": 0.1098,
+        "r": 0.5294
+       }
+      },
+      {
+       "hex": "#7B1760FF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.3765,
+        "g": 0.0902,
+        "r": 0.4824
+       }
+      },
+      {
+       "hex": "#77165EFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.3686,
+        "g": 0.0863,
+        "r": 0.4667
+       }
+      },
+      {
+       "hex": "#73175FFF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.3725,
+        "g": 0.0902,
+        "r": 0.451
+       }
+      },
+      {
+       "hex": "#6C1861FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.3804,
+        "g": 0.0941,
+        "r": 0.4235
+       }
+      },
+      {
+       "hex": "#621A63FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.3882,
+        "g": 0.102,
+        "r": 0.3843
+       }
+      },
+      {
+       "hex": "#561B63FF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.3882,
+        "g": 0.1059,
+        "r": 0.3373
+       }
+      },
+      {
+       "hex": "#491C62FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.3843,
+        "g": 0.1098,
+        "r": 0.2863
+       }
+      },
+      {
+       "hex": "#3C1D5FFF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.3725,
+        "g": 0.1137,
+        "r": 0.2353
+       }
+      },
+      {
+       "hex": "#301D5AFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.3529,
+        "g": 0.1137,
+        "r": 0.1882
+       }
+      },
+      {
+       "hex": "#251D54FF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.3294,
+        "g": 0.1137,
+        "r": 0.1451
+       }
+      },
+      {
+       "hex": "#1D1C4EFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.3059,
+        "g": 0.1098,
+        "r": 0.1137
+       }
+      },
+      {
+       "hex": "#161B49FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.2863,
+        "g": 0.1059,
+        "r": 0.0863
+       }
+      },
+      {
+       "hex": "#121B46FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.2745,
+        "g": 0.1059,
+        "r": 0.0706
+       }
+      },
+      {
+       "hex": "#111B45FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.2706,
+        "g": 0.1059,
+        "r": 0.0667
+       }
+      },
+      {
+       "hex": "#111B45FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.2706,
+        "g": 0.1059,
+        "r": 0.0667
+       }
+      },
+      {
+       "hex": "#111A44FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.2667,
+        "g": 0.102,
+        "r": 0.0667
+       }
+      },
+      {
+       "hex": "#111A43FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.2627,
+        "g": 0.102,
+        "r": 0.0667
+       }
+      },
+      {
+       "hex": "#111941FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.2549,
+        "g": 0.098,
+        "r": 0.0667
+       }
+      },
+      {
+       "hex": "#111840FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.251,
+        "g": 0.0941,
+        "r": 0.0667
+       }
+      },
+      {
+       "hex": "#11183EFF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.2431,
+        "g": 0.0941,
+        "r": 0.0667
+       }
+      },
+      {
+       "hex": "#10173DFF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.2392,
+        "g": 0.0902,
+        "r": 0.0627
+       }
+      },
+      {
+       "hex": "#10173DFF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.2392,
+        "g": 0.0902,
+        "r": 0.0627
+       }
+      },
+      {
+       "hex": "#10173CFF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.2353,
+        "g": 0.0902,
+        "r": 0.0627
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "Gayo Wet-Hulled on black: coffeeStops(coffee, dark), the families' lighter steps. For bars or swatches on #000. Marks keep the light stops on both grounds.",
+   "id": "S:88f4e327adbe9d891603d717ba8bbacc407160c5,",
+   "key": "88f4e327adbe9d891603d717ba8bbacc407160c5",
+   "name": "Ondo/Coffee on black/Gayo Wet-Hulled",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#AD357AFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2078,
+        "r": 0.6784
+       }
+      },
+      {
+       "hex": "#A9357AFF",
+       "position": 0.0417,
+       "rgba": {
+        "a": 1,
+        "b": 0.4784,
+        "g": 0.2078,
+        "r": 0.6627
+       }
+      },
+      {
+       "hex": "#A2337BFF",
+       "position": 0.0833,
+       "rgba": {
+        "a": 1,
+        "b": 0.4824,
+        "g": 0.2,
+        "r": 0.6353
+       }
+      },
+      {
+       "hex": "#A0337CFF",
+       "position": 0.125,
+       "rgba": {
+        "a": 1,
+        "b": 0.4863,
+        "g": 0.2,
+        "r": 0.6275
+       }
+      },
+      {
+       "hex": "#9D3580FF",
+       "position": 0.1667,
+       "rgba": {
+        "a": 1,
+        "b": 0.502,
+        "g": 0.2078,
+        "r": 0.6157
+       }
+      },
+      {
+       "hex": "#983887FF",
+       "position": 0.2083,
+       "rgba": {
+        "a": 1,
+        "b": 0.5294,
+        "g": 0.2196,
+        "r": 0.5961
+       }
+      },
+      {
+       "hex": "#913D90FF",
+       "position": 0.25,
+       "rgba": {
+        "a": 1,
+        "b": 0.5647,
+        "g": 0.2392,
+        "r": 0.5686
+       }
+      },
+      {
+       "hex": "#88429AFF",
+       "position": 0.2917,
+       "rgba": {
+        "a": 1,
+        "b": 0.6039,
+        "g": 0.2588,
+        "r": 0.5333
+       }
+      },
+      {
+       "hex": "#7C48A2FF",
+       "position": 0.3333,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.2824,
+        "r": 0.4863
+       }
+      },
+      {
+       "hex": "#704EA8FF",
+       "position": 0.375,
+       "rgba": {
+        "a": 1,
+        "b": 0.6588,
+        "g": 0.3059,
+        "r": 0.4392
+       }
+      },
+      {
+       "hex": "#6353ABFF",
+       "position": 0.4167,
+       "rgba": {
+        "a": 1,
+        "b": 0.6706,
+        "g": 0.3255,
+        "r": 0.3882
+       }
+      },
+      {
+       "hex": "#5658ACFF",
+       "position": 0.4583,
+       "rgba": {
+        "a": 1,
+        "b": 0.6745,
+        "g": 0.3451,
+        "r": 0.3373
+       }
+      },
+      {
+       "hex": "#4B5DABFF",
+       "position": 0.5,
+       "rgba": {
+        "a": 1,
+        "b": 0.6706,
+        "g": 0.3647,
+        "r": 0.2941
+       }
+      },
+      {
+       "hex": "#4260A9FF",
+       "position": 0.5417,
+       "rgba": {
+        "a": 1,
+        "b": 0.6627,
+        "g": 0.3765,
+        "r": 0.2588
+       }
+      },
+      {
+       "hex": "#3D61A8FF",
+       "position": 0.5833,
+       "rgba": {
+        "a": 1,
+        "b": 0.6588,
+        "g": 0.3804,
+        "r": 0.2392
+       }
+      },
+      {
+       "hex": "#3B62A7FF",
+       "position": 0.625,
+       "rgba": {
+        "a": 1,
+        "b": 0.6549,
+        "g": 0.3843,
+        "r": 0.2314
+       }
+      },
+      {
+       "hex": "#3C61A7FF",
+       "position": 0.6667,
+       "rgba": {
+        "a": 1,
+        "b": 0.6549,
+        "g": 0.3804,
+        "r": 0.2353
+       }
+      },
+      {
+       "hex": "#3C60A7FF",
+       "position": 0.7083,
+       "rgba": {
+        "a": 1,
+        "b": 0.6549,
+        "g": 0.3765,
+        "r": 0.2353
+       }
+      },
+      {
+       "hex": "#3D5FA6FF",
+       "position": 0.75,
+       "rgba": {
+        "a": 1,
+        "b": 0.651,
+        "g": 0.3725,
+        "r": 0.2392
+       }
+      },
+      {
+       "hex": "#3D5EA5FF",
+       "position": 0.7917,
+       "rgba": {
+        "a": 1,
+        "b": 0.6471,
+        "g": 0.3686,
+        "r": 0.2392
+       }
+      },
+      {
+       "hex": "#3E5DA4FF",
+       "position": 0.8333,
+       "rgba": {
+        "a": 1,
+        "b": 0.6431,
+        "g": 0.3647,
+        "r": 0.2431
+       }
+      },
+      {
+       "hex": "#3F5CA3FF",
+       "position": 0.875,
+       "rgba": {
+        "a": 1,
+        "b": 0.6392,
+        "g": 0.3608,
+        "r": 0.2471
+       }
+      },
+      {
+       "hex": "#3F5BA3FF",
+       "position": 0.9167,
+       "rgba": {
+        "a": 1,
+        "b": 0.6392,
+        "g": 0.3569,
+        "r": 0.2471
+       }
+      },
+      {
+       "hex": "#405AA2FF",
+       "position": 0.9583,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.3529,
+        "r": 0.251
+       }
+      },
+      {
+       "hex": "#405AA2FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.6353,
+        "g": 0.3529,
+        "r": 0.251
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "description": "The Scan a bag card's dark glass (top to bottom 44, 36 at 8 %, 33 at 40 %, 32 at 88 %, 38). Pair with effect Ondo/Glass/Dark. The only card with glass.",
+   "id": "S:fb516b2dcb6213c9630a042b06ec876ad89b4e2c,",
+   "key": "fb516b2dcb6213c9630a042b06ec876ad89b4e2c",
+   "name": "Ondo/Glass/Dark · Card",
+   "paints": [
+    {
+     "blendMode": "NORMAL",
+     "gradientStops": [
+      {
+       "hex": "#2C2C2CFF",
+       "position": 0,
+       "rgba": {
+        "a": 1,
+        "b": 0.1725,
+        "g": 0.1725,
+        "r": 0.1725
+       }
+      },
+      {
+       "hex": "#242424FF",
+       "position": 0.08,
+       "rgba": {
+        "a": 1,
+        "b": 0.1412,
+        "g": 0.1412,
+        "r": 0.1412
+       }
+      },
+      {
+       "hex": "#212121FF",
+       "position": 0.4,
+       "rgba": {
+        "a": 1,
+        "b": 0.1294,
+        "g": 0.1294,
+        "r": 0.1294
+       }
+      },
+      {
+       "hex": "#202020FF",
+       "position": 0.88,
+       "rgba": {
+        "a": 1,
+        "b": 0.1255,
+        "g": 0.1255,
+        "r": 0.1255
+       }
+      },
+      {
+       "hex": "#262626FF",
+       "position": 1,
+       "rgba": {
+        "a": 1,
+        "b": 0.149,
+        "g": 0.149,
+        "r": 0.149
+       }
+      }
+     ],
+     "gradientTransform": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       -1,
+       0,
+       1
+      ]
+     ],
+     "opacity": 1,
+     "type": "GRADIENT_LINEAR",
+     "visible": true
+    }
+   ]
+  }
+ ],
+ "text": [
+  {
+   "description": "David's sentence: 'Make me 2 cups of Geisha'. Inter Medium 40, lines every 49 px (the browser's normal line height). Fixed words white 38 %, the words you can change white.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 40,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:c671c4835bb2b5a7a11cd7ebd397e50866decbdc,",
+   "key": "c671c4835bb2b5a7a11cd7ebd397e50866decbdc",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -3.700000047683716
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 49
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Sentence 40",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Timers on the machine's display. Tracked -5.7 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 64,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:b6f207d2587829144835423ebad2febbf13c43fa,",
+   "key": "b6f207d2587829144835423ebad2febbf13c43fa",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -5.699999809265137
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 64
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Number 64",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A big number on a level picker. Tracked -3.7 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 56,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:4a434557aa33a47b863de240e7c12cae09ffac57,",
+   "key": "4a434557aa33a47b863de240e7c12cae09ffac57",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -3.700000047683716
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 56
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Number 56",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A page's statement: 'Ondo needs water'. Big statements on every page, never 17 px headers. Tracked -3.7 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 34,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:c0b493e9707503db3b1ef39fe591a76c5081766b,",
+   "key": "c0b493e9707503db3b1ef39fe591a76c5081766b",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -3.700000047683716
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Statement 34",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A page title, at y 118. David: 'Header size across pages need to be made smaller.' Tracked -3.0 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 26,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:8f3fceada45d01ec9a1927ad8174372a60b6f444,",
+   "key": "8f3fceada45d01ec9a1927ad8174372a60b6f444",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -3
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 32
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Title 26",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A circle's value (250, 15, Off). Tabular figures. Tracked -2.2 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 22,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:5a11bedae82f6ab6d06cfd0373fba20059e84bf2,",
+   "key": "5a11bedae82f6ab6d06cfd0373fba20059e84bf2",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -2.200000047683716
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 26
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Value 22",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Tracked -1.3 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 20,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:9a42c921b3fd7db0729c49eeda00b07d6a42288e,",
+   "key": "9a42c921b3fd7db0729c49eeda00b07d6a42288e",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -1.2999999523162842
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Heading 20",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Lines of detail.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 17,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:51160e57bc3dfa0315945003f33fbc31a7feb8bf,",
+   "key": "51160e57bc3dfa0315945003f33fbc31a7feb8bf",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Body 17",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Warnings and row names.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 17,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:1ff77d17be0f0ce83bcc44d14b33da17ac214fbe,",
+   "key": "1ff77d17be0f0ce83bcc44d14b33da17ac214fbe",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Body 17 Medium",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A coffee's name on its card; list rows (Scan a bag).",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 16,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:23c8e2739b7be4b1ebbe38ef1d9a1bb884a68b1e,",
+   "key": "23c8e2739b7be4b1ebbe38ef1d9a1bb884a68b1e",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Label 16",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Short labels: 'Brew', not 'Brew now'.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 16,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:3f236fdf9697ac1924815f3dd9aecb6059c62ab5,",
+   "key": "3f236fdf9697ac1924815f3dd9aecb6059c62ab5",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Button 16",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A coffee's notes and small secondary lines.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 15,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:b4e585faf83ff360fc403c4c5686873c029a080d,",
+   "key": "b4e585faf83ff360fc403c4c5686873c029a080d",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Detail 15",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "The lead pill's word; the taste axes' names; the top-row key.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 15,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:2628c8753a3780a388c5de5611e14e5af301502c,",
+   "key": "2628c8753a3780a388c5de5611e14e5af301502c",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Detail 15 Medium",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A roaster's name, a row's small detail. A circle's unit is Regular 13 on a 26 line, 50 %.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 13,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:cf44681127250fcda8541c1d7de8d01fe616fe8f,",
+   "key": "cf44681127250fcda8541c1d7de8d01fe616fe8f",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Small 13",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Status words (Ready, Pouring, Scheduled) and roast levels.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 13,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:46f7113791a3cdbff62ed0682ee12af30ca1b0db,",
+   "key": "46f7113791a3cdbff62ed0682ee12af30ca1b0db",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Small 13 Medium",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A circle's name (Water, Coffee, Milk).",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 12,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:2e459043f478d316f9489f0f3d2ccb2e4487f1a9,",
+   "key": "2e459043f478d316f9489f0f3d2ccb2e4487f1a9",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 14
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Caption 12",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Captions in the system frames only.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 11,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:bffe35b38f1dc9fdac48cdb4d9469602306014f8,",
+   "key": "bffe35b38f1dc9fdac48cdb4d9469602306014f8",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 14
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Micro 11",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "iOS status bar time: SF Pro Semibold 17/22, tracked -0.75 so '3:40' is 37.7 wide as in the app.",
+   "fontName": {
+    "family": "SF Pro",
+    "style": "Semibold",
+    "variationSettings": {
+     "wdth": 100,
+     "wght": 590
+    }
+   },
+   "fontSize": 17,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:0e4b90a49c2da2afc95d6d30ca85a7f956305851,",
+   "key": "0e4b90a49c2da2afc95d6d30ca85a7f956305851",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.75
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 22
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Status 17",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A wheel's rows (cups, drink, day, time): the picked row white, the rest fading and turning away. Tracked -3.7 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 40,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:a3869746b1fe544931b6160b56c27548f0159041,",
+   "key": "a3869746b1fe544931b6160b56c27548f0159041",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -3.700000047683716
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 48
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Wheel 40",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Tracked -3.7 % so it sets as wide as the app's Inter (optical sizes) and lines break as the dump.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 36,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:92b41d725605fc2d3a0629fc80a1ce3b88034227,",
+   "key": "92b41d725605fc2d3a0629fc80a1ce3b88034227",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -3.700000047683716
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 44
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Statement 36",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A segment's word, one line (Inter Medium 15/16). kit: .segment",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 15,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:b50bc00f2f4b3debd57ea10c6d7d4e213e2cd0f2,",
+   "key": "b50bc00f2f4b3debd57ea10c6d7d4e213e2cd0f2",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Segment 15",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "A two-line segment's word (Inter Medium 15/18), above its detail in Caption 12.",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 15,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:8a8df143f51ee4388745e436523731ad3159c75a,",
+   "key": "8a8df143f51ee4388745e436523731ad3159c75a",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Segment 15 · Two lines",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "Off | On in a switch (Inter Medium 14/16).",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 14,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:d6d8d38e58a6c5444319941aac4ffb35e3077b4e,",
+   "key": "d6d8d38e58a6c5444319941aac4ffb35e3077b4e",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "listSpacing": 0,
+   "name": "Ondo/Switch 14",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 64,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:3655dd186227e20da3c8117365878bf5e575f21f,",
+   "key": "3655dd186227e20da3c8117365878bf5e575f21f",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -2
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 72
+   },
+   "listSpacing": 0,
+   "name": "Handoff/Page title",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 22,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:fb237fede11f5b5871acda60a5a08992a8c0b747,",
+   "key": "fb237fede11f5b5871acda60a5a08992a8c0b747",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -0.5
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 34
+   },
+   "listSpacing": 0,
+   "name": "Handoff/Intro",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 32,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:f9d0df76fecd63848c59b4414c7122dd53ceed13,",
+   "key": "f9d0df76fecd63848c59b4414c7122dd53ceed13",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": -1
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "listSpacing": 0,
+   "name": "Handoff/Section title",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 18,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:eb20e18e613a804be4110667fa7c2b3f8a9acc03,",
+   "key": "eb20e18e613a804be4110667fa7c2b3f8a9acc03",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 28
+   },
+   "listSpacing": 0,
+   "name": "Handoff/Section text",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 18,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:7fab369699a18763f9070533e1190432f321883f,",
+   "key": "7fab369699a18763f9070533e1190432f321883f",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "listSpacing": 0,
+   "name": "Handoff/Screen name",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "",
+   "fontName": {
+    "family": "Inter",
+    "style": "Regular",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 400
+    }
+   },
+   "fontSize": 16,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:75d161d389091a55968fc767630cf6b590a25643,",
+   "key": "75d161d389091a55968fc767630cf6b590a25643",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "listSpacing": 0,
+   "name": "Handoff/Note",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  },
+  {
+   "description": "",
+   "fontName": {
+    "family": "Inter",
+    "style": "Medium",
+    "variationSettings": {
+     "slnt": 0,
+     "wght": 500
+    }
+   },
+   "fontSize": 14,
+   "hangingList": false,
+   "hangingPunctuation": false,
+   "id": "S:eb785f57212b7e43415df6ae231993eebd3cd6b2,",
+   "key": "eb785f57212b7e43415df6ae231993eebd3cd6b2",
+   "leadingTrim": "NONE",
+   "letterSpacing": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "listSpacing": 0,
+   "name": "Handoff/Arrow",
+   "paragraphIndent": 0,
+   "paragraphSpacing": 0,
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE"
+  }
+ ],
+ "effect": [
+  {
+   "description": "Light glass's rim on black: inner #fff 2 top and 1.66 bottom, side hairlines #a0a0a0 (±1.33, spread −0.83), outline 0.5 #d7d7d7. No drop: on black it can't show. Keys, segments, the lit alarm.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": 2
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": -1.659999966621399
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#A0A0A0FF",
+     "offset": {
+      "x": -1.3300000429153442,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.6275,
+      "g": 0.6275,
+      "r": 0.6275
+     },
+     "showShadowBehindNode": false,
+     "spread": -0.8299999833106995,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#A0A0A0FF",
+     "offset": {
+      "x": 1.3300000429153442,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.6275,
+      "g": 0.6275,
+      "r": 0.6275
+     },
+     "showShadowBehindNode": false,
+     "spread": -0.8299999833106995,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#D7D7D7FF",
+     "offset": {
+      "x": 0,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.8431,
+      "g": 0.8431,
+      "r": 0.8431
+     },
+     "showShadowBehindNode": false,
+     "spread": 0.5,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:8b73530309e1b392e7f549155444158d12a56f14,",
+   "key": "8b73530309e1b392e7f549155444158d12a56f14",
+   "name": "Ondo/Glass/Light"
+  },
+  {
+   "description": "Brew on black: the light rim plus a barely-there drop (0 6.5 6 0.5, black 1.5 %). Rest and pressed.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": 2
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": -1.659999966621399
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#A0A0A0FF",
+     "offset": {
+      "x": -1.3300000429153442,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.6275,
+      "g": 0.6275,
+      "r": 0.6275
+     },
+     "showShadowBehindNode": false,
+     "spread": -0.8299999833106995,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#A0A0A0FF",
+     "offset": {
+      "x": 1.3300000429153442,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.6275,
+      "g": 0.6275,
+      "r": 0.6275
+     },
+     "showShadowBehindNode": false,
+     "spread": -0.8299999833106995,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#D7D7D7FF",
+     "offset": {
+      "x": 0,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.8431,
+      "g": 0.8431,
+      "r": 0.8431
+     },
+     "showShadowBehindNode": false,
+     "spread": 0.5,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#00000004",
+     "offset": {
+      "x": 0,
+      "y": 6.5
+     },
+     "radius": 6,
+     "rgba": {
+      "a": 0.015,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": 0.5,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:8cfb4eb4d544f2d718e79d5e904e03e97ff24561,",
+   "key": "8cfb4eb4d544f2d718e79d5e904e03e97ff24561",
+   "name": "Ondo/Glass/Light · Primary"
+  },
+  {
+   "description": "Raised glass on the sheet: rims as Brew's, side hairlines #b4b4b4, outline 0.5 #d2d2d2, drops 0 1 1.5 black 7 % + 0 6 14 −2 black 6 %. Circles, keys on the sheet, the menu / back button, the pill.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": 2
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": -1.659999966621399
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#B4B4B4FF",
+     "offset": {
+      "x": -1.3300000429153442,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.7059,
+      "g": 0.7059,
+      "r": 0.7059
+     },
+     "showShadowBehindNode": false,
+     "spread": -0.8299999833106995,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#B4B4B4FF",
+     "offset": {
+      "x": 1.3300000429153442,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.7059,
+      "g": 0.7059,
+      "r": 0.7059
+     },
+     "showShadowBehindNode": false,
+     "spread": -0.8299999833106995,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#D2D2D2FF",
+     "offset": {
+      "x": 0,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.8235,
+      "g": 0.8235,
+      "r": 0.8235
+     },
+     "showShadowBehindNode": false,
+     "spread": 0.5,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#00000012",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 1.5,
+     "rgba": {
+      "a": 0.07,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": 0,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#0000000F",
+     "offset": {
+      "x": 0,
+      "y": 6
+     },
+     "radius": 14,
+     "rgba": {
+      "a": 0.06,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": -2,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:6f94c2ecfe13a16db3545d23f2ac38182cb51e8b,",
+   "key": "6f94c2ecfe13a16db3545d23f2ac38182cb51e8b",
+   "name": "Ondo/Glass/Raised"
+  },
+  {
+   "description": "Raised glass pressed (circles, keys on the sheet): a flatter drop, inner #fff 1, outline 0.5 #c8c8c8, drop 0 0.5 1 black 8 %.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#C8C8C8FF",
+     "offset": {
+      "x": 0,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.7843,
+      "g": 0.7843,
+      "r": 0.7843
+     },
+     "showShadowBehindNode": false,
+     "spread": 0.5,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#00000014",
+     "offset": {
+      "x": 0,
+      "y": 0.5
+     },
+     "radius": 1,
+     "rgba": {
+      "a": 0.08,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": 0,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:d25b04d11a81cd12373a30a86be2f6fda8d8f52c,",
+   "key": "d25b04d11a81cd12373a30a86be2f6fda8d8f52c",
+   "name": "Ondo/Glass/Raised · Pressed"
+  },
+  {
+   "description": "Dark glass's rims: inner #5c5c5c 0.34 + #464646 1.01, top and bottom. Keys on black, the alarm.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#5C5C5CFF",
+     "offset": {
+      "x": 0,
+      "y": 0.3400000035762787
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.3608,
+      "g": 0.3608,
+      "r": 0.3608
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#464646FF",
+     "offset": {
+      "x": 0,
+      "y": 1.0099999904632568
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.2745,
+      "g": 0.2745,
+      "r": 0.2745
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#5C5C5CFF",
+     "offset": {
+      "x": 0,
+      "y": -0.3400000035762787
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.3608,
+      "g": 0.3608,
+      "r": 0.3608
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#464646FF",
+     "offset": {
+      "x": 0,
+      "y": -1.0099999904632568
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.2745,
+      "g": 0.2745,
+      "r": 0.2745
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:cdf161a0da4953edd75ed9b6c549127e0f17f435,",
+   "key": "cdf161a0da4953edd75ed9b6c549127e0f17f435",
+   "name": "Ondo/Glass/Dark"
+  },
+  {
+   "description": "Dark glass on the sheet (a picked key): the dark rims plus a black 0.5 outline.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#5C5C5CFF",
+     "offset": {
+      "x": 0,
+      "y": 0.3400000035762787
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.3608,
+      "g": 0.3608,
+      "r": 0.3608
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#464646FF",
+     "offset": {
+      "x": 0,
+      "y": 1.0099999904632568
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.2745,
+      "g": 0.2745,
+      "r": 0.2745
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#5C5C5CFF",
+     "offset": {
+      "x": 0,
+      "y": -0.3400000035762787
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.3608,
+      "g": 0.3608,
+      "r": 0.3608
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#464646FF",
+     "offset": {
+      "x": 0,
+      "y": -1.0099999904632568
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.2745,
+      "g": 0.2745,
+      "r": 0.2745
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#000000FF",
+     "offset": {
+      "x": 0,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": 0.5,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:0b78943d9506ac2f24adc6357ad3f94ca25da5c1,",
+   "key": "0b78943d9506ac2f24adc6357ad3f94ca25da5c1",
+   "name": "Ondo/Glass/Dark · On sheet"
+  },
+  {
+   "description": "An open circle on the sheet: dark glass, black 0.5 outline, drops 0 1 1.5 black 14 % + 0 6 14 −2 black 10 %.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#5C5C5CFF",
+     "offset": {
+      "x": 0,
+      "y": 0.3400000035762787
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.3608,
+      "g": 0.3608,
+      "r": 0.3608
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#464646FF",
+     "offset": {
+      "x": 0,
+      "y": 1.0099999904632568
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.2745,
+      "g": 0.2745,
+      "r": 0.2745
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#5C5C5CFF",
+     "offset": {
+      "x": 0,
+      "y": -0.3400000035762787
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.3608,
+      "g": 0.3608,
+      "r": 0.3608
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#464646FF",
+     "offset": {
+      "x": 0,
+      "y": -1.0099999904632568
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0.2745,
+      "g": 0.2745,
+      "r": 0.2745
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#000000FF",
+     "offset": {
+      "x": 0,
+      "y": 0
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": 0.5,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#00000024",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 1.5,
+     "rgba": {
+      "a": 0.14,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": 0,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#0000001A",
+     "offset": {
+      "x": 0,
+      "y": 6
+     },
+     "radius": 14,
+     "rgba": {
+      "a": 0.1,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": -2,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:78741f88632dc7b74cee441f17ccfddfc2190d4c,",
+   "key": "78741f88632dc7b74cee441f17ccfddfc2190d4c",
+   "name": "Ondo/Glass/Dark · Open circle"
+  },
+  {
+   "description": "Black glass (the main action on the sheet): inner white 24 % 1 top, drops 0 1 1.5 black 16 % + 0 6 14 −3 black 14 %.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFF3D",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 0.24,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#00000029",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 1.5,
+     "rgba": {
+      "a": 0.16,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": 0,
+     "type": "DROP_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#00000024",
+     "offset": {
+      "x": 0,
+      "y": 6
+     },
+     "radius": 14,
+     "rgba": {
+      "a": 0.14,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "showShadowBehindNode": false,
+     "spread": -3,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:31ced850e3c73f16a7289fb97e25c81f40ace3a3,",
+   "key": "31ced850e3c73f16a7289fb97e25c81f40ace3a3",
+   "name": "Ondo/Glass/Black"
+  },
+  {
+   "description": "A well in black (the segmented track): inner black 70 % (0, 1, 1.5) top, white 10 % 0.5 bottom.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#000000B2",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 1.5,
+     "rgba": {
+      "a": 0.7,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFF1A",
+     "offset": {
+      "x": 0,
+      "y": -0.5
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 0.1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:f22031f011f614e783a893635f4d06d01659d189,",
+   "key": "f22031f011f614e783a893635f4d06d01659d189",
+   "name": "Ondo/Well/On black"
+  },
+  {
+   "description": "A well in the sheet (the segmented track, a locked circle): inner black 9 % (0, 1, 1.5) top, #fff 1 bottom.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#00000017",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 1.5,
+     "rgba": {
+      "a": 0.09,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": -1
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:2f7c4eb659b737f3891680a56d87d318815387d3,",
+   "key": "2f7c4eb659b737f3891680a56d87d318815387d3",
+   "name": "Ondo/Well/On sheet"
+  },
+  {
+   "description": "The sheet's foot: inner #fff 1.5 at its edge, black 4.5 % 2.5 above it (its thickness), outer white 28 % 0.5 where it meets the black. Shadows can't fall on black, so the sheet rises by its lit lip, not a drop.",
+   "effects": [
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFFFF",
+     "offset": {
+      "x": 0,
+      "y": -1.5
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 1,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#0000000B",
+     "offset": {
+      "x": 0,
+      "y": -2.5
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 0.045,
+      "b": 0,
+      "g": 0,
+      "r": 0
+     },
+     "spread": 0,
+     "type": "INNER_SHADOW",
+     "visible": true
+    },
+    {
+     "blendMode": "NORMAL",
+     "hex": "#FFFFFF47",
+     "offset": {
+      "x": 0,
+      "y": 0.5
+     },
+     "radius": 0,
+     "rgba": {
+      "a": 0.28,
+      "b": 1,
+      "g": 1,
+      "r": 1
+     },
+     "showShadowBehindNode": false,
+     "spread": 0,
+     "type": "DROP_SHADOW",
+     "visible": true
+    }
+   ],
+   "id": "S:0a6990ff6feba85c90dae768d06efd3b9f5727f1,",
+   "key": "0a6990ff6feba85c90dae768d06efd3b9f5727f1",
+   "name": "Ondo/Sheet/Edge"
+  }
+ ]
+}

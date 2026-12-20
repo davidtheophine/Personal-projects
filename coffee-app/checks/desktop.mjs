@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // A desktop version, end to end on the built prototype (dist/) in headless Chrome: the app loads in the browser window
 // on its screen's route; the sidebar sends it to another screen; moving around inside the app marks the screen it
-// reached; the pills reach the app; Screen only and full screen (its controls waking over the page, Esc in it); a
-// comment pinned inside the page, which stays with its screen; the canvas, if it has iterations; and its twin, if it
-// has one. It reads the prototype off the page (window.__prototype) and checks its first desktop version (a tab's, or
-// else a round's canvas), so it runs on any prototype made from the harness that has one.
+// reached; the pills reach the app, and the chrome's light or dark its <html>; Screen only and full screen (its
+// controls waking over the page, Esc in it); a comment pinned inside the page, which stays with its screen; the canvas,
+// if it has iterations; and its twin, if it has one. It reads the prototype off the page (window.__prototype) and
+// checks its first desktop version (a tab's, or else a round's canvas), so it runs on any prototype made from the
+// harness that has one.
 //
 // Usage: npm run check (it builds first), or alone after a build: node checks/desktop.mjs. Screenshots go to a folder
 // in the temp dir, which it prints.
@@ -95,6 +96,22 @@ if (theme) {
   await page.locator(`.frame-versions .frame-pill-menu[aria-label="${theme.name}"] [role=menuitemradio]`, { hasText: "Light" }).click()
   await wait(300)
 }
+
+// ---- 3b. The chrome's light or dark is on the app's <html> (a round's canvas dresses by it) and turns with ⌘⇧L; the
+// product's own light / dark (its theme pick) stays as it was
+const chrome = () => page.evaluate(() => document.documentElement.dataset.appearance)
+const pageLook = () => app().evaluate(() => document.documentElement.dataset.frameAppearance)
+const picked = () => app().evaluate(() => JSON.stringify(window.__protoPicks ?? {}))
+const lookBefore = await chrome()
+const picksBefore = await picked()
+ok((await pageLook()) === lookBefore, `the app's <html> has the chrome's light or dark (${await pageLook()})`)
+await page.keyboard.press("Meta+Shift+L")
+await wait(300)
+ok((await chrome()) !== lookBefore && (await pageLook()) === (await chrome()), `…and turns with it on ⌘⇧L, without a reload (${await pageLook()})`)
+ok((await picked()) === picksBefore, "…leaving the app's own picks (its theme) as they were")
+await page.keyboard.press("Meta+Shift+L")
+await wait(300)
+ok((await pageLook()) === lookBefore, "…and back")
 
 // ---- 4. Screen only, then full screen
 await page.locator(".frame-view-switcher [role=radio][aria-label='Screen only']").click()

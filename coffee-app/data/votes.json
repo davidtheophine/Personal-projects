@@ -1,6 +1,6 @@
 {
   "note": "David's votes on the canvas: yes (✓, he likes it), no (✗, not for him), on a frame (<direction>/<frame>), a section of a direction's row (<direction>/section-<group>) or a whole direction (<direction>/direction). A frame's own vote wins over its section's, and a section's over its direction's. Claude Code reads this file when he says to do his votes; only the prototype writes it.",
-  "updatedAt": "2026-12-18T23:49:38.070Z",
+  "updatedAt": "2026-12-20T00:50:02.928Z",
   "votes": {
     "bold/direction": {
       "vote": "no",
@@ -22,7 +22,7 @@
       "scope": "direction",
       "direction": "home",
       "name": "Home accessory (the whole direction)",
-      "at": "2026-12-18T22:56:06.179Z"
+      "at": "2026-12-20T00:50:02.927Z"
     },
     "instrument/direction": {
       "vote": "yes",
@@ -563,6 +563,22 @@
       "name": "Taste check · Recalibrated · Settings and reasons (the whole section)",
       "at": "2026-12-18T23:14:59.390Z",
       "group": "Recalibrated · Settings and reasons"
+    },
+    "r5-menu/section-the-menu-pages-that-say-how-it-is": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r5-menu",
+      "name": "The menu · The menu · Pages that say how it is (the whole section)",
+      "at": "2026-12-19T01:49:13.134Z",
+      "group": "The menu · Pages that say how it is"
+    },
+    "r5-menu/section-the-menu-the-machine-at-the-head": {
+      "vote": "no",
+      "scope": "section",
+      "direction": "r5-menu",
+      "name": "The menu · The menu · The machine at the head (the whole section)",
+      "at": "2026-12-19T01:49:15.317Z",
+      "group": "The menu · The machine at the head"
     }
   }
 }

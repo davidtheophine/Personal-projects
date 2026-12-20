@@ -1,0 +1,30 @@
+# k-rated-before-after--rated-gayo  "Gayo, bitter"  section: Recalibrated · Before and after  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=before-after].page_65 @0,0 402x874  bg:rgb(0, 0, 0) | pos:absolute | flex:column gap normal jc normal ai normal | pad:102px 0px 112px 0px
+      div.baTop_78 @0,102 402x579  flex:column gap normal jc center ai normal | pad:16px 0px 8px 0px
+        div.baMark_86 @0,256 402x235
+          svg @0,256 402x235  SVG(7901 chars, in json)
+        div[part=before-after-key].key_90 @16,515 370x20  flex:row gap 24px jc center ai normal
+          span.keyItem_100 @102.9,515 82.7x20  flex:row gap 10px jc normal ai center
+            TEXT "This cup" @124.9,515 60.7x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+            i.swatchLine_114 @102.9,519 12x12  radius:2px | bT:1px dashed rgba(255, 255, 255, 0.85) | bR:1px dashed rgba(255, 255, 255, 0.85) | bB:1px dashed rgba(255, 255, 255, 0.85) | bL:1px dashed rgba(255, 255, 255, 0.85)
+          span.keyItem_100 @209.6,515 89.5x20  flex:row gap 10px jc normal ai center
+            TEXT "Next time" @231.6,515 67.5x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+            i.swatch_106 @209.6,519 12x12  bg:rgb(160, 51, 124) | radius:2px
+      div.baWords_124 @16,681 370x81
+        h1.statement_128 @16,681 370x49
+          TEXT "next time" @200.3,681 174.5x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+          span.lead_138 @16,681 184.3x49
+            TEXT "Less bitter" @16,681 184.3x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+        p.detail_142 @16,738 370x24
+          TEXT "2° cooler and a coarser grind" @16,740 231.3x20  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+      div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+        button[part=primary].primary_178 {ground=black action=done} @16,799 370x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+          span @181,817 40x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+            TEXT "Done" @181,815 40x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=light} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(255, 255, 255)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(255, 255, 255) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

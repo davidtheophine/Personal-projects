@@ -1,0 +1,94 @@
+# live-activity-island  "Live Activity, the island's ticket"  section: Live Activity  2058x270  box bg rgb(22, 22, 22)
+div.strip_241 @0,0 2058x270  bg:rgb(22, 22, 22) | flex:row gap 32px jc normal ai flow-start | pad:40px 40px 40px 40px
+  div.cell_256 @40,40 370x120  flex:column gap 14px jc normal ai normal
+    button[part=live-activity].activity_90 aria="Starts today, 2 cups of Geisha, 6:00pm" @40,40 370x90  bg:rgb(0, 0, 0) | radius:24px | flex:column gap 16px jc normal ai normal | pad:18px 20px 20px 20px
+      span.diTop_200 @60,58 330x52  flex:row gap 14px jc normal ai center
+        svg @60,58 52x52  overflow:hidden  SVG(875 chars, in json)
+        span.diText_205 @126,62 146.2x44  flex:column gap normal jc normal ai normal
+          span.diHead_211 @126,62 146.2x24
+            TEXT "Starts today" @126,62 113x24  font:500 20px/24px Inter color:rgb(255, 255, 255)
+          span.diSub_225 @126,86 146.2x20
+            TEXT "2 cups of" @126,86 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.keep_216 @196.5,86 48.6x19
+              TEXT "Geisha" @196.5,86 48.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.diBig_231 @286.2,61.5 103.8x45
+          TEXT "6:00" @286.2,60.5 72.2x41  font:500 34px/40px Inter color:rgb(255, 255, 255) ls:-0.68px num:tabular-nums
+          span.diUnit_219 @360.4,74.5 29.6x24
+            TEXT "pm" @360.4,74.5 29.6x24  font:500 20px/40px Inter color:rgb(255, 255, 255) num:tabular-nums
+    span.cap_261 @40,144 370x16
+      TEXT "starts itself at 6:00pm" @109.8,144 134.3x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @40,144 66.2x16
+        TEXT "Scheduled" @40,144 66.2x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @442,40 370x162  flex:column gap 14px jc normal ai normal
+    button[part=live-activity].activity_90 aria="Grinding, 2 cups of Geisha, 1:50" @442,40 370x132  bg:rgb(0, 0, 0) | radius:24px | flex:column gap 16px jc normal ai normal | pad:18px 20px 20px 20px
+      span.diTop_200 @462,58 330x52  flex:row gap 14px jc normal ai center
+        svg @462,58 52x52  overflow:hidden  SVG(1331 chars, in json)
+        span.diText_205 @528,62 177.8x44  flex:column gap normal jc normal ai normal
+          span.diHead_211 @528,62 177.8x24
+            TEXT "Grinding" @528,62 79.7x24  font:500 20px/24px Inter color:rgb(255, 255, 255)
+          span.diSub_225 @528,86 177.8x20
+            TEXT "2 cups of" @528,86 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.keep_216 @598.5,86 48.6x19
+              TEXT "Geisha" @598.5,86 48.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.diBig_231 @719.8,64 72.2x40
+          TEXT "1:50" @719.8,63 72.2x41  font:500 34px/40px Inter color:rgb(255, 255, 255) ls:-0.68px num:tabular-nums
+      svg aria="Grinding" @462,126 330x26  SVG(21578 chars, in json)
+    span.cap_261 @442,186 370x16
+      TEXT "a snapshot per stage" @498.8,186 129.1x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @442,186 53.1x16
+        TEXT "Grinding" @442,186 53.1x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @844,40 370x162  flex:column gap 14px jc normal ai normal
+    button[part=live-activity].activity_90 aria="Blooming, 2 cups of Geisha, 1:31" @844,40 370x132  bg:rgb(0, 0, 0) | radius:24px | flex:column gap 16px jc normal ai normal | pad:18px 20px 20px 20px
+      span.diTop_200 @864,58 330x52  flex:row gap 14px jc normal ai center
+        svg @864,58 52x52  overflow:hidden  SVG(2248 chars, in json)
+        span.diText_205 @930,62 177.8x44  flex:column gap normal jc normal ai normal
+          span.diHead_211 @930,62 177.8x24
+            TEXT "Blooming" @930,62 87.6x24  font:500 20px/24px Inter color:rgb(255, 255, 255)
+          span.diSub_225 @930,86 177.8x20
+            TEXT "2 cups of" @930,86 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.keep_216 @1000.5,86 48.6x19
+              TEXT "Geisha" @1000.5,86 48.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.diBig_231 @1121.8,64 72.2x40
+          TEXT "1:31" @1121.8,63 72.2x41  font:500 34px/40px Inter color:rgb(255, 255, 255) ls:-0.68px num:tabular-nums
+      svg aria="Blooming" @864,126 330x26  SVG(21648 chars, in json)
+    span.cap_261 @844,186 370x16
+      b @844,186 58.2x16
+        TEXT "Blooming" @844,186 58.2x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @1246,40 370x162  flex:column gap 14px jc normal ai normal
+    button[part=live-activity].activity_90 aria="Pouring, 2 cups of Geisha, 0:50" @1246,40 370x132  bg:rgb(0, 0, 0) | radius:24px | flex:column gap 16px jc normal ai normal | pad:18px 20px 20px 20px
+      span.diTop_200 @1266,58 330x52  flex:row gap 14px jc normal ai center
+        svg @1266,58 52x52  overflow:hidden  SVG(3612 chars, in json)
+        span.diText_205 @1332,62 177.8x44  flex:column gap normal jc normal ai normal
+          span.diHead_211 @1332,62 177.8x24
+            TEXT "Pouring" @1332,62 72.2x24  font:500 20px/24px Inter color:rgb(255, 255, 255)
+          span.diSub_225 @1332,86 177.8x20
+            TEXT "2 cups of" @1332,86 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.keep_216 @1402.5,86 48.6x19
+              TEXT "Geisha" @1402.5,86 48.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.diBig_231 @1523.8,64 72.2x40
+          TEXT "0:50" @1523.8,63 72.2x41  font:500 34px/40px Inter color:rgb(255, 255, 255) ls:-0.68px num:tabular-nums
+      svg aria="Pouring" @1266,126 330x26  SVG(21613 chars, in json)
+    span.cap_261 @1246,186 370x16
+      TEXT "the timer runs on its own" @1297.9,186 151.7x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @1246,186 48.2x16
+        TEXT "Pouring" @1246,186 48.2x16  font:500 13px/16px Inter color:rgb(255, 255, 255)
+  div.cell_256 @1648,40 370x162  flex:column gap 14px jc normal ai normal
+    button[part=live-activity].activity_90 aria="Ready to pour, 2 cups of Geisha, 3:43pm" @1648,40 370x132  bg:rgb(0, 0, 0) | radius:24px | flex:column gap 16px jc normal ai normal | pad:18px 20px 20px 20px
+      span.diTop_200 @1668,58 330x52  flex:row gap 14px jc normal ai center
+        svg @1668,58 52x52  overflow:hidden  SVG(5901 chars, in json)
+        span.diText_205 @1734,62 146.2x44  flex:column gap normal jc normal ai normal
+          span.diHead_211 @1734,62 146.2x24
+            TEXT "Ready to pour" @1734,62 130.3x24  font:500 20px/24px Inter color:rgb(255, 255, 255)
+          span.diSub_225 @1734,86 146.2x20
+            TEXT "2 cups of" @1734,86 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+            span.keep_216 @1804.5,86 48.6x19
+              TEXT "Geisha" @1804.5,86 48.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.5)
+        span.diBig_231 @1894.2,61.5 103.8x45
+          TEXT "3:43" @1894.2,60.5 72.2x41  font:500 34px/40px Inter color:rgb(255, 255, 255) ls:-0.68px num:tabular-nums
+          span.diUnit_219 @1968.4,74.5 29.6x24
+            TEXT "pm" @1968.4,74.5 29.6x24  font:500 20px/40px Inter color:rgb(255, 255, 255) num:tabular-nums
+      svg aria="Done" @1668,126 330x26  SVG(20750 chars, in json)
+    span.cap_261 @1648,186 370x16
+      TEXT "its last state" @1690.7,186 73.2x16  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.5)
+      b @1648,186 39x16
+        TEXT "Ready" @1648,186 39x16  font:500 13px/16px Inter color:rgb(255, 255, 255)

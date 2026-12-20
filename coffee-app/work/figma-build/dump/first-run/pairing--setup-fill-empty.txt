@@ -1,0 +1,36 @@
+# pairing--setup-fill-empty  "Water: empty, add water and beans"  section: Fill it  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x571  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      div[part=machine].machine_37 @26,41 351x353  pos:absolute
+        img @26,41 351x353  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div.hero_30 @0,363 402x200  pos:absolute
+        div.gauge_38 @0,363 402x200
+          div.readout_42 @0,363 402x80  pos:absolute | flex:column gap 4px jc normal ai center
+            span.readName_52 @137.7,363 126.7x20
+              TEXT "Water in the tank" @137.7,363 126.7x20  font:400 16px/20px Inter color:rgba(0, 0, 0, 0.5)
+            span.readValue_58 @157.1,387 87.8x56  flex:row gap 6px jc normal ai baseline
+              TEXT "0" @157.1,381 35x68  font:500 56px/56px Inter color:rgb(0, 0, 0) ls:-1.12px num:tabular-nums
+              span.readUnit_68 @198.1,417 46.8x21
+                TEXT "cups" @198.1,415 46.8x25  font:400 21px/21px Inter color:rgba(0, 0, 0, 0.5) num:tabular-nums
+          svg @0,449 402x92  pos:absolute  SVG(10290 chars, in json)
+    div[part=fit].fit_243 @16,608 370x154  pos:absolute
+      div @16,608 370x154
+        p[part=sentence].sentence_249 @16,608 370x98
+          span.line_11 @16,608 370x49
+            TEXT "Fill the tank" @16,608 203.4x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+          span.on_5 @16,657 185.3x49
+            TEXT "with water" @16,657 185.3x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+        p.detail_16 @16,714 370x48
+          TEXT "Up to the line is about 8 cups. Ondo reads the level as you pour." @16,716 362.7x44 (2 lines)  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=key].key_277 {ground=black} @16,799 78.7x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+        TEXT "Later" @36,815 38.7x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+      button[part=primary].primary_178 {ground=black action=done} @102.7,799 283.3x52  bg:rgba(255, 255, 255, 0.08) | radius:56px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @224.4,817 40x16
+          TEXT "Done" @224.4,815 40x20  font:500 16px/16px Inter color:rgba(255, 255, 255, 0.56) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

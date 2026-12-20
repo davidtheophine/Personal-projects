@@ -6,11 +6,12 @@ import { useCallback, useSyncExternalStore } from "react"
  * are shared by every prototype built from the starter, so the chrome follows you from one to the next.
  * - data-sidebar: the sidebar card open or closed (⌘.).
  * - data-appearance: the chrome light or dark (⌘⇧L), following the system until picked. The screens keep their own
- *   Light / Dark, a choice under the phone.
+ *   Light / Dark, a choice under the phone. A desktop version's page gets the chrome's too, as data-frame-appearance
+ *   (bridge.ts), for a page that's part of the frame's look, like a round's canvas.
  * - data-view: the screens in a phone, or on their own.
  */
 const SIDEBAR_KEY = "proto-frame-sidebar"
-const APPEARANCE_KEY = "proto-frame-appearance"
+export const APPEARANCE_KEY = "proto-frame-appearance"
 const VIEW_KEY = "proto-frame-view"
 const drawerQuery = "(max-width: 760px)"
 const darkQuery = "(prefers-color-scheme: dark)"
@@ -38,8 +39,10 @@ function storedAppearance(): Appearance | null {
   const v = read(APPEARANCE_KEY)
   return v === "light" || v === "dark" ? v : null
 }
+/** The chrome's appearance as the frame starts it: the one last picked, else the system's */
+export const chromeAppearance = (): Appearance => storedAppearance() ?? (matchMedia(darkQuery).matches ? "dark" : "light")
 function applyAppearance() {
-  root().dataset.appearance = storedAppearance() ?? (matchMedia(darkQuery).matches ? "dark" : "light")
+  root().dataset.appearance = chromeAppearance()
 }
 
 /** Before the first paint, so nothing opens moving */

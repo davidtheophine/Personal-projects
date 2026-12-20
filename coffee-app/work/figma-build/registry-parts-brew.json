@@ -1,0 +1,39 @@
+{
+ "_status": "done",
+ "_page": "↳ Ondo · 06 Brewing (2779:2142), section Parts · brew (2792:10057)",
+ "_note": "Brewing's own parts: the machine's display while it brews (rings or steamed milk), the coffee's Contour on it, and the ruler's line and pin. Hidden layers inside instances are skipped by the plugin API by default: set figma.skipInvisibleInstanceChildren = false before showing a hidden ring or the Outline.",
+ "Display/Brewing": {
+  "id": "2792:11058",
+  "type": "COMPONENT",
+  "props": { "Drink": "TEXT", "Time left": "TEXT", "Stage": "TEXT", "Coffee": "TEXT", "Contour (nested, exposed)": "Display/Contour: Coffee variant + ring visibility" },
+  "size": "270.8x330.1 (the display of a 1012 machine)",
+  "use": "div.display_50 with an svg 'The machine: …' that has rings (brewing--*, done): d = createInstance(); topSheet.appendChild(d); d.x = 65.4; d.y = 101.2; d.name = 'Display', over a Machine (rescale 1012/450 at -154,-50) with Show drinks off. Drink = the svg's first text ('Drip coffee', 'Latte', 'Espresso'), Time left = the end-anchored text ('2:06', 'Ready', '6:00pm'), Stage = the text at y 116, Coffee = the dim text at y 125. On the nested Contour set Coffee and hide Ring NN above the svg's path count; the scheduled state shows Outline only and Stage dim. For a 224x274 tile (display-rings): rescale(274/330.1), x = 24 - 29.38*k so the content sits at 2x."
+ },
+ "Display/Milk": {
+  "id": "2792:11079",
+  "type": "COMPONENT",
+  "props": { "Drink": "TEXT", "Cups": "TEXT", "Figure": "TEXT", "Stage": "TEXT" },
+  "size": "270.8x330.1",
+  "use": "Steamed milk's display (no rings): place like Display/Brewing. Drink 'Steamed milk', Cups '1 cup', Figure = the big text ('0:51', 'Ready'), Stage = the foot ('Heating', 'To pour')."
+ },
+ "Display/Contour": {
+  "id": "2792:10121",
+  "type": "COMPONENT_SET",
+  "variants": { "Coffee": ["Geisha", "Hambela Natural", "Pink Bourbon", "Gayo Wet-Hulled"] },
+  "size": "231.3x173.5 (sits in Display/Brewing at 19.74, 67.47)",
+  "use": "Not placed alone: it is the nested, exposed Contour of Display/Brewing. 12 vector rings (Ring 01 · rim … Ring 12 · core) in the coffee's gradient steps, from the app's own Contour stack, plus a hidden Outline (dim stroke) for the scheduled state."
+ },
+ "Brew ruler/Line": {
+  "id": "2792:11088",
+  "type": "COMPONENT_SET",
+  "variants": { "State": ["Unlit", "Lit"] },
+  "size": "3x15.12, radius 1",
+  "use": "One line of div.track_67's svg (370x60). Each phone's Ruler is a 370x60 horizontal auto-layout (gap 8) of 'Stage · <name>' columns (vertical, gap 7.28: a 'Lines' row bottom-aligned, 36 tall, item spacing = the stage's pitch - 3, then the label in Ondo/Small 13 Medium, white for the current stage, dim otherwise). Unlit = white 20 % rects; Lit = the rest (white 72 % for steamed milk, else override the fill with the rect's colour); resize the instance to a rect's height when it isn't 15.12."
+ },
+ "Brew ruler/Pin": {
+  "id": "2792:11089",
+  "type": "COMPONENT",
+  "size": "3x36, radius 1.5, white",
+  "use": "The svg's last rect (3x36 at y 0) while brewing: instance in the Ruler, layoutPositioning ABSOLUTE, x = its x, y 0. Done screens have none."
+ }
+}

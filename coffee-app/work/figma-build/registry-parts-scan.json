@@ -1,0 +1,13 @@
+{
+  "_status": "done",
+  "_page": "↳ Ondo · 10 A new bag (2779:2146), section Parts · A new bag (2792:4969)",
+  "Viewfinder": {
+    "id": "2792:4981",
+    "type": "COMPONENT_SET",
+    "variants": { "State": ["Aim", "Reading"] },
+    "variantIds": { "State=Aim": "2792:4973", "State=Reading": "2792:4977" },
+    "props": {},
+    "size": "220x290",
+    "use": "span.frame_265 on the scan sheet's feed (scan, scan-reading, scan-over-carousel): four white corners round the bag (#222, radius 14). State=Aim waits for Scan the label; State=Reading has the corners drawn in to 80 % while Ondo reads. Place at the frame's x,y inside the Feed (feed-local: 91,154.5 for Aim, 91,179 for Reading)."
+  }
+}

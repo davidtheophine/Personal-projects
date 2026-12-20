@@ -1,0 +1,2567 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2139",
+  "name": "↳ Ondo · 03 First run"
+ },
+ "top": [
+  {
+   "chars": "First run",
+   "h": 72,
+   "id": "2819:14495",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 244,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "Setting up a new Ondo takes three moves: bring the phone close and the machine offers to connect, fill the tank and the hopper while it reads its own levels, then add your first coffee. I wanted it to feel like the machine finds you.",
+   "h": 102,
+   "id": "2819:14496",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "Pairing the machine",
+     "h": 40,
+     "id": "2819:14498",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 297,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Start, hold the phone near the machine, and Connect when its card rises.",
+     "h": 28,
+     "id": "2819:14499",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2787:2178",
+     "name": "pair-hello · Hello",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Hello",
+     "h": 24,
+     "id": "2819:14500",
+     "name": "Name · Hello",
+     "type": "TEXT",
+     "w": 44,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2787:2196",
+     "name": "pair-near · Searching",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "Bring it close",
+     "h": 24,
+     "id": "2819:14501",
+     "name": "Name · Bring it close",
+     "type": "TEXT",
+     "w": 112,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2787:2210",
+     "name": "pair-found · Card up",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "A card rises",
+     "h": 24,
+     "id": "2819:14502",
+     "name": "Name · A card rises",
+     "type": "TEXT",
+     "w": 102,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2787:2240",
+     "name": "pair-connected · Connecting",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1926,
+     "y": 284
+    },
+    {
+     "chars": "Connecting",
+     "h": 24,
+     "id": "2819:14503",
+     "name": "Name · Connecting",
+     "type": "TEXT",
+     "w": 100,
+     "x": 1926,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2787:2254",
+     "name": "pair-connected · Connected",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 2528,
+     "y": 284
+    },
+    {
+     "chars": "Connected",
+     "h": 24,
+     "id": "2819:14504",
+     "name": "Name · Connected",
+     "type": "TEXT",
+     "w": 95,
+     "x": 2528,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:14505",
+     "name": "Arrow · Start",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14506",
+     "name": "Arrow label · Start",
+     "type": "INSTANCE",
+     "w": 58,
+     "x": 593,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:14508",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:14509",
+     "name": "Arrow · Connect",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1742,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14510",
+     "name": "Arrow label · Connect",
+     "type": "INSTANCE",
+     "w": 81,
+     "x": 1785.5,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:14512",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 2344,
+     "y": 721
+    },
+    {
+     "h": 108,
+     "id": "2819:14513",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 1324,
+     "y": 1222
+    }
+   ],
+   "h": 1474,
+   "id": "2819:14497",
+   "name": "Pairing the machine",
+   "type": "SECTION",
+   "w": 3050,
+   "x": 0,
+   "y": 318
+  },
+  {
+   "children": [
+    {
+     "chars": "Filling it up",
+     "h": 40,
+     "id": "2819:14516",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 162,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Water first, then beans. The number climbs as you pour.",
+     "h": 28,
+     "id": "2819:14517",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2787:2270",
+     "name": "setup-fill · Water, empty",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Fill the tank",
+     "h": 24,
+     "id": "2819:14518",
+     "name": "Name · Fill the tank",
+     "type": "TEXT",
+     "w": 100,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2787:2289",
+     "name": "setup-fill · Water, 5 cups",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "Water coming up",
+     "h": 24,
+     "id": "2819:14519",
+     "name": "Name · Water coming up",
+     "type": "TEXT",
+     "w": 146,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2787:2303",
+     "name": "setup-fill · Beans, 12 cups",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "Fill the hopper",
+     "h": 24,
+     "id": "2819:14520",
+     "name": "Name · Fill the hopper",
+     "type": "TEXT",
+     "w": 124,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2787:2317",
+     "name": "setup-fill · Beans, full",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1926,
+     "y": 284
+    },
+    {
+     "chars": "The hopper is full",
+     "h": 24,
+     "id": "2819:14521",
+     "name": "Name · The hopper is full",
+     "type": "TEXT",
+     "w": 150,
+     "x": 1926,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:14522",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:14523",
+     "name": "Arrow · Done",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14524",
+     "name": "Arrow label · Done",
+     "type": "INSTANCE",
+     "w": 60,
+     "x": 1194,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:14526",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1742,
+     "y": 721
+    },
+    {
+     "h": 132,
+     "id": "2819:14527",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 120,
+     "y": 1222
+    }
+   ],
+   "h": 1474,
+   "id": "2819:14515",
+   "name": "Filling it up",
+   "type": "SECTION",
+   "w": 2448,
+   "x": 0,
+   "y": 1952
+  },
+  {
+   "children": [
+    {
+     "chars": "The first coffee",
+     "h": 40,
+     "id": "2819:14530",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 231,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Scan its bag, pick one from your coffees, or go straight Home.",
+     "h": 28,
+     "id": "2819:14531",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2787:2335",
+     "name": "setup-coffee · First coffee",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Your first coffee",
+     "h": 24,
+     "id": "2819:14532",
+     "name": "Name · Your first coffee",
+     "type": "TEXT",
+     "w": 139,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:14533",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 802,
+     "y": 354
+    },
+    {
+     "h": 0,
+     "id": "2819:14534",
+     "name": "Arrow · Later",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 538,
+     "y": 366
+    },
+    {
+     "h": 32,
+     "id": "2819:14535",
+     "name": "Arrow label · Later",
+     "type": "INSTANCE",
+     "w": 59,
+     "x": 632.5,
+     "y": 350
+    },
+    {
+     "chars": "Coffees · page 09",
+     "h": 24,
+     "id": "2819:14537",
+     "name": "Exit · Coffees · page 09",
+     "type": "TEXT",
+     "w": 154,
+     "x": 802,
+     "y": 1033
+    },
+    {
+     "h": 64,
+     "id": "2819:14538",
+     "name": "Arrow · Pick one",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 538,
+     "y": 1045
+    },
+    {
+     "h": 32,
+     "id": "2819:14539",
+     "name": "Arrow label · Pick one",
+     "type": "INSTANCE",
+     "w": 81,
+     "x": 637.5,
+     "y": 1029
+    },
+    {
+     "chars": "A new bag · page 10",
+     "h": 24,
+     "id": "2819:14541",
+     "name": "Exit · A new bag · page 10",
+     "type": "TEXT",
+     "w": 174,
+     "x": 802,
+     "y": 1161
+    },
+    {
+     "h": 64,
+     "id": "2819:14542",
+     "name": "Arrow · Scan your bag",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14543",
+     "name": "Arrow label · Scan your bag",
+     "type": "INSTANCE",
+     "w": 120,
+     "x": 618,
+     "y": 1157
+    },
+    {
+     "h": 108,
+     "id": "2819:14545",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 120,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:14529",
+   "name": "The first coffee",
+   "type": "SECTION",
+   "w": 1240,
+   "x": 0,
+   "y": 3586
+  }
+ ],
+ "screens": [
+  {
+   "h": 874,
+   "id": "2787:2178",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2178",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      595
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3131",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -33.5,
+      86,
+      470,
+      470
+     ],
+     "id": "2791:3132",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      634,
+      370,
+      130
+     ],
+     "id": "2791:3150",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      634,
+      205,
+      98
+     ],
+     "chars": "Let's set up\nyour Ondo",
+     "id": "2791:3151",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      740,
+      370,
+      24
+     ],
+     "chars": "Plug it in and keep your phone close by.",
+     "id": "2791:3152",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12413",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3153",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "pair-hello · Hello",
+   "section": "Pairing the machine",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2196",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2196",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      595
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3469",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -33.5,
+      86,
+      470,
+      470
+     ],
+     "id": "2791:3470",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:3488",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Key · Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      634,
+      370,
+      130
+     ],
+     "id": "2791:3491",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      634,
+      295,
+      98
+     ],
+     "chars": "Hold your phone\nnear Ondo",
+     "id": "2791:3492",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      740,
+      370,
+      24
+     ],
+     "chars": "Keep it close until it appears.",
+     "id": "2791:3493",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12416",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3494",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "pair-near · Searching",
+   "section": "Pairing the machine",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2210",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2210",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      595
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3503",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -33.5,
+      86,
+      470,
+      470
+     ],
+     "id": "2791:3504",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:3522",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Key · Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      634,
+      370,
+      130
+     ],
+     "id": "2791:3525",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      634,
+      295,
+      98
+     ],
+     "chars": "Hold your phone\nnear Ondo",
+     "id": "2791:3526",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      740,
+      370,
+      24
+     ],
+     "chars": "Keep it close until it appears.",
+     "id": "2791:3527",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12420",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "fill": [
+      "#000000A3"
+     ],
+     "id": "2791:4439",
+     "p": "Scrim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      8,
+      414,
+      386,
+      452
+     ],
+     "id": "2791:4440",
+     "inst": {
+      "key": "52a2976e48793a06e8a4b4d4a0295c4fe4be572f",
+      "main": "Pair card",
+      "props": {
+       "Detail": "Next to this iPhone, and not set up yet.",
+       "Name": "Ondo"
+      }
+     },
+     "p": "Pair card",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/sheet-foot",
+      "topRightRadius": "radius/sheet-foot"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:4462",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "pair-found · Card up",
+   "section": "Pairing the machine",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2240",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2240",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      644
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3528",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -33.5,
+      110,
+      470,
+      470
+     ],
+     "id": "2791:3529",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      682,
+      370,
+      81
+     ],
+     "id": "2791:3547",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      682,
+      360,
+      49
+     ],
+     "chars": "Connecting to Ondo",
+     "id": "2791:3548",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      739,
+      370,
+      24
+     ],
+     "chars": "It takes a few seconds.",
+     "id": "2791:3549",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12424",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3550",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "pair-connected · Connecting",
+   "section": "Pairing the machine",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1926,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2254",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2254",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      644
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3559",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -33.5,
+      110,
+      470,
+      470
+     ],
+     "id": "2791:3560",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      682,
+      370,
+      81
+     ],
+     "id": "2791:3578",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      682,
+      337,
+      49
+     ],
+     "chars": "Ondo is connected",
+     "id": "2791:3579",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      739,
+      370,
+      24
+     ],
+     "chars": "Next, fill it with water and beans.",
+     "id": "2791:3580",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12428",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3581",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "pair-connected · Connected",
+   "section": "Pairing the machine",
+   "type": "FRAME",
+   "w": 402,
+   "x": 2528,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2270",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2270",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      571
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3590",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      25,
+      41,
+      353,
+      353
+     ],
+     "id": "2791:3591",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      363,
+      402,
+      80
+     ],
+     "id": "2803:8127",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Water in the tank",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "0"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Gauge / Level readout",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      449,
+      402,
+      92
+     ],
+     "id": "2803:8132",
+     "inst": {
+      "key": "a7ae9fcc6c62e9ae032870ccae53af61c6b566fb",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Water 0"
+      }
+     },
+     "p": "Top sheet / Gauge / Fill gauge · Water 0",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      154
+     ],
+     "id": "2791:3609",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      610,
+      204,
+      98
+     ],
+     "chars": "Fill the tank\nwith water",
+     "id": "2791:3610",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      716,
+      370,
+      48
+     ],
+     "chars": "Up to the line is about 8 cups. Ondo reads the level as you pour.",
+     "id": "2791:3611",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12431",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3612",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "setup-fill · Water, empty",
+   "section": "Filling it up",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2289",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2289",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      571
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3621",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      25,
+      41,
+      353,
+      353
+     ],
+     "id": "2791:3622",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      363,
+      402,
+      80
+     ],
+     "id": "2803:8162",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Water in the tank",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "5"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Gauge / Level readout",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      449,
+      402,
+      92
+     ],
+     "id": "2803:8167",
+     "inst": {
+      "key": "f7ff57384f49b88c822754c2caa92f5af99444b7",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Water 5"
+      }
+     },
+     "p": "Top sheet / Gauge / Fill gauge · Water 5",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      154
+     ],
+     "id": "2791:3640",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      610,
+      204,
+      98
+     ],
+     "chars": "Fill the tank\nwith water",
+     "id": "2791:3641",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      716,
+      370,
+      48
+     ],
+     "chars": "Up to the line is about 8 cups. Ondo reads the level as you pour.",
+     "id": "2791:3642",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12437",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3643",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "setup-fill · Water, 5 cups",
+   "section": "Filling it up",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2303",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2303",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      571
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3652",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      25,
+      41,
+      353,
+      353
+     ],
+     "id": "2791:3653",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      363,
+      402,
+      80
+     ],
+     "id": "2803:8197",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Beans in the hopper",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "12"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Gauge / Level readout",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      449,
+      402,
+      92
+     ],
+     "id": "2803:8202",
+     "inst": {
+      "key": "c80222655e3b8f5b4e107bf714185ffbd00e5611",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Beans 12"
+      }
+     },
+     "p": "Top sheet / Gauge / Fill gauge · Beans 12",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:3671",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Key · Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      610,
+      370,
+      154
+     ],
+     "id": "2791:3674",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      610,
+      254,
+      98
+     ],
+     "chars": "Fill the hopper\nwith beans",
+     "id": "2791:3675",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      716,
+      370,
+      48
+     ],
+     "chars": "Up to the line is about 20 cups. Ondo weighs them as you pour.",
+     "id": "2791:3676",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12442",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3677",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "setup-fill · Beans, 12 cups",
+   "section": "Filling it up",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2317",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2317",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      644
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3686",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -22,
+      31,
+      446,
+      446
+     ],
+     "id": "2791:3687",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap4 pad0,0,0,0",
+     "b": [
+      0,
+      436,
+      402,
+      80
+     ],
+     "id": "2803:8232",
+     "inst": {
+      "key": "3710d8a457fa625bb42a9fb30ca7e85eda77b2df",
+      "main": "Level readout",
+      "props": {
+       "Name": "Beans in the hopper",
+       "Show unit": true,
+       "Unit": "cups",
+       "Value": "20"
+      },
+      "setKey": "a123669f062951da99aa1ee9d4a75961e0984041",
+      "variant": {
+       "Size": "Gauge"
+      }
+     },
+     "p": "Top sheet / Gauge / Level readout",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      0,
+      522,
+      402,
+      92
+     ],
+     "id": "2803:8237",
+     "inst": {
+      "key": "769745aefda2b67de778741984c4d590b515fb5a",
+      "main": "Fill gauge",
+      "setKey": "98bd6490012836a8c74edfa7860701745ed42534",
+      "variant": {
+       "Gauge": "Beans 20"
+      }
+     },
+     "p": "Top sheet / Gauge / Fill gauge · Beans 20",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:3705",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Key · Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      682,
+      370,
+      81
+     ],
+     "id": "2791:3708",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      682,
+      307,
+      49
+     ],
+     "chars": "The hopper is full",
+     "id": "2791:3709",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      739,
+      370,
+      24
+     ],
+     "chars": "Ondo is ready for its first coffee.",
+     "id": "2791:3710",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12447",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3711",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "setup-fill · Beans, full",
+   "section": "Filling it up",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1926,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2787:2335",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2787:2335",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      595
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2791:3720",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      -33.5,
+      86,
+      470,
+      470
+     ],
+     "id": "2791:3721",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap4 pad0,16,0,16",
+     "b": [
+      316,
+      62,
+      70,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2791:3739",
+     "inst": {
+      "key": "e33ee8e5cce1bc6e252c9cd4306f496aa007e45c",
+      "main": "Lead pill",
+      "props": {
+       "Label": "Later"
+      },
+      "setKey": "2a05949c363ab9eebda47ed781fa419b23b77a00",
+      "variant": {
+       "Kind": "Skip",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Lead pill · Later",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Black"
+     }
+    },
+    {
+     "al": "V gap8 pad0,0,0,0",
+     "b": [
+      16,
+      634,
+      370,
+      130
+     ],
+     "id": "2791:3741",
+     "p": "Words",
+     "t": "FRAME",
+     "vars": {
+      "itemSpacing": "space/gap-s"
+     }
+    },
+    {
+     "b": [
+      16,
+      634,
+      250,
+      98
+     ],
+     "chars": "Now add your\nfirst coffee",
+     "id": "2791:3742",
+     "p": "Words / Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      740,
+      370,
+      24
+     ],
+     "chars": "Scan its bag and Ondo sets the recipe itself.",
+     "id": "2791:3743",
+     "p": "Words / Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:12452",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2791:3744",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "setup-coffee · First coffee",
+   "section": "The first coffee",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  }
+ ],
+ "nonOndoBindings": []
+}

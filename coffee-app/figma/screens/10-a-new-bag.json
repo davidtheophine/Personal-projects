@@ -1,0 +1,3304 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2146",
+  "name": "↳ Ondo · 10 A new bag"
+ },
+ "top": [
+  {
+   "chars": "A new bag",
+   "h": 72,
+   "id": "2819:14547",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 314,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "When you buy a new bag of coffee, you add it by showing Ondo the label. I wanted it to be as quick as showing a friend the bag: aim, it reads, and the coffee's own picture appears with its recipe already set. Then it's in your coffees, ready to brew.",
+   "h": 102,
+   "id": "2819:14548",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "Scanning a new bag",
+     "h": 40,
+     "id": "2819:14550",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 303,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Aim the camera at the label. Ondo reads it by itself, then shows the coffee it found.",
+     "h": 28,
+     "id": "2819:14551",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2789:2434",
+     "name": "scan · Over the library",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Show me the label",
+     "h": 24,
+     "id": "2819:14552",
+     "name": "Name · Show me the label",
+     "type": "TEXT",
+     "w": 158,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2789:2454",
+     "name": "scan-reading · Reading",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 722,
+     "y": 284
+    },
+    {
+     "chars": "Reading the label",
+     "h": 24,
+     "id": "2819:14553",
+     "name": "Name · Reading the label",
+     "type": "TEXT",
+     "w": 149,
+     "x": 722,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2789:2467",
+     "name": "scan-found · Kiambu AA",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1324,
+     "y": 284
+    },
+    {
+     "chars": "Found",
+     "h": 24,
+     "id": "2819:14554",
+     "name": "Name · Found",
+     "type": "TEXT",
+     "w": 54,
+     "x": 1324,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2789:2485",
+     "name": "library · Kiambu AA added",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1926,
+     "y": 284
+    },
+    {
+     "chars": "In your coffees",
+     "h": 24,
+     "id": "2819:14555",
+     "name": "Name · In your coffees",
+     "type": "TEXT",
+     "w": 129,
+     "x": 1926,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:14556",
+     "name": "Arrow · Scan the label",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14557",
+     "name": "Arrow label · Scan the label",
+     "type": "INSTANCE",
+     "w": 119,
+     "x": 562.5,
+     "y": 1093
+    },
+    {
+     "h": 0,
+     "id": "2819:14559",
+     "name": "Arrow · by itself",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1140,
+     "y": 721
+    },
+    {
+     "h": 0,
+     "id": "2819:14560",
+     "name": "Arrow · Add to my coffees",
+     "type": "VECTOR",
+     "w": 168,
+     "x": 1742,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14561",
+     "name": "Arrow label · Add to my coffees",
+     "type": "INSTANCE",
+     "w": 147,
+     "x": 1752.5,
+     "y": 1093
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:14563",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 2608,
+     "y": 354
+    },
+    {
+     "h": 0,
+     "id": "2819:14564",
+     "name": "Arrow · Back",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 2344,
+     "y": 366
+    },
+    {
+     "h": 32,
+     "id": "2819:14565",
+     "name": "Arrow label · Back",
+     "type": "INSTANCE",
+     "w": 57,
+     "x": 2439.5,
+     "y": 350
+    },
+    {
+     "chars": "Coffees · page 09",
+     "h": 24,
+     "id": "2819:14567",
+     "name": "Exit · Coffees · page 09",
+     "type": "TEXT",
+     "w": 154,
+     "x": 2608,
+     "y": 716
+    },
+    {
+     "h": 0,
+     "id": "2819:14568",
+     "name": "Arrow · Tap Kiambu AA",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 2344,
+     "y": 728
+    },
+    {
+     "h": 32,
+     "id": "2819:14569",
+     "name": "Arrow label · Tap Kiambu AA",
+     "type": "INSTANCE",
+     "w": 127,
+     "x": 2404.5,
+     "y": 712
+    },
+    {
+     "h": 108,
+     "id": "2819:14573",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 1324,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:14549",
+   "name": "Scanning a new bag",
+   "type": "SECTION",
+   "w": 2882,
+   "x": 0,
+   "y": 318
+  },
+  {
+   "children": [
+    {
+     "chars": "Brewing it straight away",
+     "h": 40,
+     "id": "2819:14576",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 362,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Tap Brew it instead, and the new coffee goes straight into the order on Home.",
+     "h": 28,
+     "id": "2819:14577",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2789:2499",
+     "name": "sentence · Kiambu AA, now",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "In the order",
+     "h": 24,
+     "id": "2819:14578",
+     "name": "Name · In the order",
+     "type": "TEXT",
+     "w": 100,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "chars": "Brewing · page 06",
+     "h": 24,
+     "id": "2819:14579",
+     "name": "Exit · Brewing · page 06",
+     "type": "TEXT",
+     "w": 156,
+     "x": 802,
+     "y": 1097
+    },
+    {
+     "h": 0,
+     "id": "2819:14580",
+     "name": "Arrow · Brew",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:14581",
+     "name": "Arrow label · Brew",
+     "type": "INSTANCE",
+     "w": 59,
+     "x": 632.5,
+     "y": 1093
+    }
+   ],
+   "h": 1278,
+   "id": "2819:14575",
+   "name": "Brewing it straight away",
+   "type": "SECTION",
+   "w": 1240,
+   "x": 0,
+   "y": 1928
+  },
+  {
+   "children": [
+    {
+     "chars": "From the carousel",
+     "h": 40,
+     "id": "2819:14584",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 271,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "The carousel's Scan a bag card opens the same camera over it. The new coffee comes back in focus, one tap from the order.",
+     "h": 56,
+     "id": "2819:14585",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2789:2516",
+     "name": "scan · Over the carousel",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 312
+    },
+    {
+     "chars": "Over the carousel",
+     "h": 24,
+     "id": "2819:14586",
+     "name": "Name · Over the carousel",
+     "type": "TEXT",
+     "w": 153,
+     "x": 120,
+     "y": 276
+    },
+    {
+     "h": 874,
+     "id": "2789:2533",
+     "name": "coffee · Kiambu AA in focus",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 312
+    },
+    {
+     "chars": "Back on the carousel",
+     "h": 24,
+     "id": "2819:14587",
+     "name": "Name · Back on the carousel",
+     "type": "TEXT",
+     "w": 180,
+     "x": 642,
+     "y": 276
+    }
+   ],
+   "h": 1306,
+   "id": "2819:14583",
+   "name": "From the carousel",
+   "type": "SECTION",
+   "w": 1240,
+   "x": 0,
+   "y": 3366
+  }
+ ],
+ "screens": [
+  {
+   "h": 874,
+   "id": "2789:2434",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2789:2434",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "id": "2792:10850",
+     "p": "Behind · Your coffees",
+     "r": 27.899999618530273,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      28.95,
+      113.66,
+      37.2,
+      37.2
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.86 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.54 r0",
+      "DROP_SHADOW #B4B4B4FF -1.24,0 r0 s-0.77",
+      "DROP_SHADOW #B4B4B4FF 1.24,0 r0 s-0.77",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.47",
+      "DROP_SHADOW #00000012 0,0.93 r1.39",
+      "DROP_SHADOW #0000000F 0,5.58 r13.02 s-1.86"
+     ],
+     "id": "2792:10851",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Back",
+     "r": 37.20000076293945,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      28.95,
+      165.74,
+      344.1,
+      30
+     ],
+     "id": "2792:10854",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Your coffees"
+      }
+     },
+     "p": "Behind · Your coffees / Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      28.95,
+      578.66,
+      84,
+      23
+     ],
+     "chars": "Had before",
+     "font": "Inter Regular",
+     "id": "2792:10856",
+     "p": "Behind · Your coffees / Had before",
+     "size": 15.8100004196167,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap7.440000057220459 pad0,14.880000114440918,0,14.880000114440918",
+     "b": [
+      14.07,
+      799.07,
+      373.86,
+      48.36
+     ],
+     "id": "2793:8488",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Behind · Your coffees / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      214.1,
+      164.61,
+      159.96
+     ],
+     "id": "2794:9980",
+     "inst": {
+      "key": "254e7c98c46221fbcdc433960d2fce0299ef8255",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Picked"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Geisha",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      208.44,
+      214.1,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10004",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Hambela Natural",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Hambela Natural",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      388.94,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10028",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Pink Bourbon",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Pink Bourbon",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      612.14,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10052",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Kiambu AA",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Kiambu AA",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      208.44,
+      612.14,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10076",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Nyamasheke",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Nyamasheke",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "fill": [
+      "#00000073"
+     ],
+     "id": "2792:10857",
+     "p": "Behind · Your coffees / Dim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      806
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0",
+      "DROP_SHADOW #00000080 0,-1 r2"
+     ],
+     "id": "2792:10858",
+     "p": "Camera sheet",
+     "r": [
+      40,
+      40,
+      0,
+      0
+     ],
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      559
+     ],
+     "fill": [
+      "#141414FF"
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0"
+     ],
+     "id": "2792:10859",
+     "p": "Camera sheet / Feed",
+     "r": 40,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      91,
+      222.5,
+      220,
+      290
+     ],
+     "id": "2792:10860",
+     "inst": {
+      "key": "c158102faffa5932d991fe1e1537ff8dd0bdc566",
+      "main": "Viewfinder",
+      "setKey": "746eb92c5e61aaa7e48676d0d33aa353b2dcd4c9",
+      "variant": {
+       "State": "Aim"
+      }
+     },
+     "p": "Camera sheet / Feed / Viewfinder",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      183,
+      74,
+      36,
+      5
+     ],
+     "fill": [
+      "#FFFFFF3D"
+     ],
+     "id": "2792:10863",
+     "p": "Camera sheet / Grabber",
+     "r": 3,
+     "t": "RECTANGLE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      82,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:10864",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Camera sheet / Close the camera",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      664,
+      328,
+      98
+     ],
+     "chars": "Show me the label\non your bag",
+     "id": "2792:10868",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8491",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:10869",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "scan · Over the library",
+   "section": "Scanning a new bag",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2789:2454",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2789:2454",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "id": "2792:10878",
+     "p": "Behind · Your coffees",
+     "r": 27.899999618530273,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      28.95,
+      113.66,
+      37.2,
+      37.2
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.86 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.54 r0",
+      "DROP_SHADOW #B4B4B4FF -1.24,0 r0 s-0.77",
+      "DROP_SHADOW #B4B4B4FF 1.24,0 r0 s-0.77",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.47",
+      "DROP_SHADOW #00000012 0,0.93 r1.39",
+      "DROP_SHADOW #0000000F 0,5.58 r13.02 s-1.86"
+     ],
+     "id": "2792:10879",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Back",
+     "r": 37.20000076293945,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      28.95,
+      165.74,
+      344.1,
+      30
+     ],
+     "id": "2792:10882",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Your coffees"
+      }
+     },
+     "p": "Behind · Your coffees / Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      28.95,
+      578.66,
+      84,
+      23
+     ],
+     "chars": "Had before",
+     "font": "Inter Regular",
+     "id": "2792:10884",
+     "p": "Behind · Your coffees / Had before",
+     "size": 15.8100004196167,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap7.440000057220459 pad0,14.880000114440918,0,14.880000114440918",
+     "b": [
+      14.07,
+      799.07,
+      373.86,
+      48.36
+     ],
+     "id": "2793:8494",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Behind · Your coffees / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      214.1,
+      164.61,
+      159.96
+     ],
+     "id": "2794:10148",
+     "inst": {
+      "key": "254e7c98c46221fbcdc433960d2fce0299ef8255",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Picked"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Geisha",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      208.44,
+      214.1,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10172",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Hambela Natural",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Hambela Natural",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      388.94,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10196",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Pink Bourbon",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Pink Bourbon",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      612.14,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10220",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Kiambu AA",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Kiambu AA",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      208.44,
+      612.14,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10244",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Nyamasheke",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Nyamasheke",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "fill": [
+      "#00000073"
+     ],
+     "id": "2792:10885",
+     "p": "Behind · Your coffees / Dim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      806
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0",
+      "DROP_SHADOW #00000080 0,-1 r2"
+     ],
+     "id": "2792:10886",
+     "p": "Camera sheet",
+     "r": [
+      40,
+      40,
+      0,
+      0
+     ],
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      608
+     ],
+     "fill": [
+      "#141414FF"
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0"
+     ],
+     "id": "2792:10887",
+     "p": "Camera sheet / Feed",
+     "r": 40,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      91,
+      247,
+      220,
+      290
+     ],
+     "id": "2792:10888",
+     "inst": {
+      "key": "bdd3adf482ef516ba374ba2b4d0b50c03fc848c2",
+      "main": "Viewfinder",
+      "setKey": "746eb92c5e61aaa7e48676d0d33aa353b2dcd4c9",
+      "variant": {
+       "State": "Reading"
+      }
+     },
+     "p": "Camera sheet / Feed / Viewfinder",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      183,
+      74,
+      36,
+      5
+     ],
+     "fill": [
+      "#FFFFFF3D"
+     ],
+     "id": "2792:10891",
+     "p": "Camera sheet / Grabber",
+     "r": 3,
+     "t": "RECTANGLE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      82,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:10892",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Camera sheet / Close the camera",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      713,
+      339,
+      49
+     ],
+     "chars": "Reading the label…",
+     "id": "2792:10896",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8497",
+     "inst": {
+      "key": "8c040e5abb80f4edceed7de46d87394b8b4280ad",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:10897",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "scan-reading · Reading",
+   "section": "Scanning a new bag",
+   "type": "FRAME",
+   "w": 402,
+   "x": 722,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2789:2467",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2789:2467",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "id": "2792:10906",
+     "p": "Behind · Your coffees",
+     "r": 27.899999618530273,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      28.95,
+      113.66,
+      37.2,
+      37.2
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.86 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.54 r0",
+      "DROP_SHADOW #B4B4B4FF -1.24,0 r0 s-0.77",
+      "DROP_SHADOW #B4B4B4FF 1.24,0 r0 s-0.77",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.47",
+      "DROP_SHADOW #00000012 0,0.93 r1.39",
+      "DROP_SHADOW #0000000F 0,5.58 r13.02 s-1.86"
+     ],
+     "id": "2792:10907",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Back",
+     "r": 37.20000076293945,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      28.95,
+      165.74,
+      344.1,
+      30
+     ],
+     "id": "2792:10910",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Your coffees"
+      }
+     },
+     "p": "Behind · Your coffees / Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      28.95,
+      578.66,
+      84,
+      23
+     ],
+     "chars": "Had before",
+     "font": "Inter Regular",
+     "id": "2792:10912",
+     "p": "Behind · Your coffees / Had before",
+     "size": 15.8100004196167,
+     "t": "TEXT",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap7.440000057220459 pad0,14.880000114440918,0,14.880000114440918",
+     "b": [
+      14.07,
+      799.07,
+      373.86,
+      48.36
+     ],
+     "id": "2793:8500",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Behind · Your coffees / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      214.1,
+      164.61,
+      159.96
+     ],
+     "id": "2794:10316",
+     "inst": {
+      "key": "254e7c98c46221fbcdc433960d2fce0299ef8255",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Picked"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Geisha",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      208.44,
+      214.1,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10340",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Hambela Natural",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Hambela Natural",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      388.94,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10364",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Pink Bourbon",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Pink Bourbon",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      28.95,
+      612.14,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10388",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Kiambu AA",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Kiambu AA",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      208.44,
+      612.14,
+      164.61,
+      159.96
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10412",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Nyamasheke",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Your coffees / Card · Nyamasheke",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "fill": [
+      "#00000073"
+     ],
+     "id": "2792:10913",
+     "p": "Behind · Your coffees / Dim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      806
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0",
+      "DROP_SHADOW #00000080 0,-1 r2"
+     ],
+     "id": "2792:10914",
+     "p": "Camera sheet",
+     "r": [
+      40,
+      40,
+      0,
+      0
+     ],
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      507
+     ],
+     "fill": [
+      "#141414FF"
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0"
+     ],
+     "id": "2792:10915",
+     "p": "Camera sheet / Feed",
+     "r": 40,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      -70.79,
+      168.24,
+      511,
+      361
+     ],
+     "id": "2793:8508",
+     "inst": {
+      "key": "09041c4f176de516d428b748b0494e0c61611534",
+      "main": "Coffee mark hero/Kiambu AA"
+     },
+     "p": "Camera sheet / Feed / Contour",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      183,
+      74,
+      36,
+      5
+     ],
+     "fill": [
+      "#FFFFFF3D"
+     ],
+     "id": "2792:10916",
+     "p": "Camera sheet / Grabber",
+     "r": 3,
+     "t": "RECTANGLE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      82,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:10917",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Camera sheet / Back to the camera",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      612,
+      370,
+      150
+     ],
+     "id": "2792:10920",
+     "p": "Found",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      612,
+      200,
+      48
+     ],
+     "chars": "Kiambu AA",
+     "id": "2792:10921",
+     "p": "Found / Name",
+     "t": "TEXT",
+     "textStyle": "Ondo/Wheel 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap0 pad6,0,0,0",
+     "b": [
+      16,
+      660,
+      283,
+      102
+     ],
+     "id": "2792:10922",
+     "p": "Found / What it read",
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      16,
+      666,
+      283,
+      24
+     ],
+     "chars": "Northline Roasters · Kiambu, Kenya",
+     "id": "2792:10923",
+     "p": "Found / What it read / Roaster and origin",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      690,
+      155,
+      24
+     ],
+     "chars": "Washed, light roast",
+     "id": "2792:10924",
+     "p": "Found / What it read / Process and roast",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      248,
+      24
+     ],
+     "chars": "Set to 94° · 45 s · Medium-fine",
+     "id": "2792:10925",
+     "p": "Found / What it read / Recipe",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      254,
+      24
+     ],
+     "chars": "Hotter and finer for a light roast",
+     "id": "2792:10926",
+     "p": "Found / What it read / Why",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8503",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:10927",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "scan-found · Kiambu AA",
+   "section": "Scanning a new bag",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1324,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2789:2485",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2789:2485",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:10980",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      118,
+      370,
+      32
+     ],
+     "id": "2792:10983",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "Your coffees"
+      }
+     },
+     "p": "Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      562,
+      90,
+      24
+     ],
+     "chars": "Had before",
+     "id": "2792:10985",
+     "p": "Had before",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      16,
+      170,
+      177,
+      172
+     ],
+     "id": "2794:10587",
+     "inst": {
+      "key": "254e7c98c46221fbcdc433960d2fce0299ef8255",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Picked"
+      }
+     },
+     "p": "Your coffees / Card · Geisha",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      209,
+      170,
+      177,
+      172
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10611",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Hambela Natural",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Your coffees / Card · Hambela Natural",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      16,
+      358,
+      177,
+      172
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10635",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Pink Bourbon",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Your coffees / Card · Pink Bourbon",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      209,
+      358,
+      177,
+      172
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10659",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Kiambu AA",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Your coffees / Card · Kiambu AA",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      16,
+      598,
+      177,
+      172
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10683",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Nyamasheke",
+       "Roaster": "Low Tide Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Your coffees / Card · Nyamasheke",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      209,
+      598,
+      177,
+      172
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10707",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Tarrazú Honey",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Your coffees / Card · Tarrazú Honey",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8559",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:10986",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "library · Kiambu AA added",
+   "section": "Scanning a new bag",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1926,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2789:2499",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2789:2499",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      578
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:10995",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:10996",
+     "inst": {
+      "key": "89d1396a37ed77266d09612edcf724d42952052d",
+      "main": "Menu button",
+      "setKey": "8d46ae34c00873f9914cde8709406c3bdf9c9bb7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Menu",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      2,
+      72,
+      398,
+      398
+     ],
+     "id": "2792:10999",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      463,
+      402,
+      80
+     ],
+     "id": "2793:8562",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "b": [
+      16,
+      615,
+      200,
+      147
+     ],
+     "chars": "Make me\n2 cups of\nKiambu AA",
+     "id": "2792:11017",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      227.1,
+      715.6,
+      44,
+      44
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2793:8579",
+     "inst": {
+      "key": "480d9a676e6558181989edd8529f14a76c4e94ca",
+      "main": "Key · Small",
+      "props": {
+       "Label": "What it means"
+      },
+      "setKey": "d01d72a5bad403d8c252d89de0e0bb451ea74978",
+      "variant": {
+       "Content": "Icon",
+       "State": "Rest"
+      }
+     },
+     "p": "Schedule it",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8582",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:11018",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "sentence · Kiambu AA, now",
+   "section": "Brewing it straight away",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2789:2516",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2789:2516",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "id": "2792:10936",
+     "p": "Behind · Home carousel",
+     "r": 27.899999618530273,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      515.22
+     ],
+     "fillStyle": "Ondo/Sheet/Ground",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,-1.39 r0",
+      "INNER_SHADOW #0000000B 0,-2.33 r0",
+      "DROP_SHADOW #FFFFFF47 0,0.47 r0"
+     ],
+     "id": "2792:10937",
+     "p": "Behind · Home carousel / Top sheet",
+     "r": [
+      22.31999969482422,
+      22.31999969482422,
+      37.20000076293945,
+      37.20000076293945
+     ],
+     "t": "FRAME"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      28.95,
+      113.66,
+      37.2,
+      37.2
+     ],
+     "fillStyle": "Ondo/Glass/Raised",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.86 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.54 r0",
+      "DROP_SHADOW #B4B4B4FF -1.24,0 r0 s-0.77",
+      "DROP_SHADOW #B4B4B4FF 1.24,0 r0 s-0.77",
+      "DROP_SHADOW #D2D2D2FF 0,0 r0 s0.47",
+      "DROP_SHADOW #00000012 0,0.93 r1.39",
+      "DROP_SHADOW #0000000F 0,5.58 r13.02 s-1.86"
+     ],
+     "id": "2792:10938",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Home carousel / Top sheet / Back",
+     "r": 37.20000076293945,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      28.02,
+      122.96,
+      346.89,
+      346.89
+     ],
+     "id": "2792:10941",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Behind · Home carousel / Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap29.760000228881836 pad0,0,0,0",
+     "b": [
+      14.07,
+      464.27,
+      373.86,
+      74.4
+     ],
+     "id": "2793:8540",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Behind · Home carousel / Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap7.440000057220459 pad0,14.880000114440918,0,14.880000114440918",
+     "b": [
+      14.07,
+      799.07,
+      373.86,
+      48.36
+     ],
+     "id": "2793:8537",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Behind · Home carousel / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "V gap0 pad6.249600410461426,9.374401092529297,9.374401092529297,9.374401092529297",
+     "b": [
+      -13.3,
+      618.37,
+      124.99,
+      133.59
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10484",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Pink Bourbon",
+       "Roaster": "Low Tide Coffee",
+       "Shade": true
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Home carousel / Card · Pink Bourbon",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad7.440000057220459,11.15999984741211,11.15999984741211,11.15999984741211",
+     "b": [
+      126.6,
+      605.63,
+      148.8,
+      159.03
+     ],
+     "fillStyle": "Ondo/Glass/Light",
+     "fx": [
+      "INNER_SHADOW #FFFFFFFF 0,1.86 r0",
+      "INNER_SHADOW #FFFFFFFF 0,-1.54 r0",
+      "DROP_SHADOW #A0A0A0FF -1.24,0 r0 s-0.77",
+      "DROP_SHADOW #A0A0A0FF 1.24,0 r0 s-0.77",
+      "DROP_SHADOW #D7D7D7FF 0,0 r0 s0.47"
+     ],
+     "id": "2794:10508",
+     "inst": {
+      "key": "bc12aba3df4338ded29c5baf09247a050e48d0d2",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Scan picked"
+      }
+     },
+     "p": "Behind · Home carousel / Card · Scan a bag",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad6.249600410461426,9.374401092529297,9.374401092529297,9.374401092529297",
+     "b": [
+      290.28,
+      618.37,
+      124.99,
+      133.59
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10516",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "All coffees",
+       "Roaster": "Yours and past ones",
+       "Shade": true
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Behind · Home carousel / Card · All coffees",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "b": [
+      14.07,
+      56,
+      373.86,
+      812.82
+     ],
+     "fill": [
+      "#00000073"
+     ],
+     "id": "2792:10959",
+     "p": "Behind · Home carousel / Dim",
+     "t": "RECTANGLE"
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      806
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0",
+      "DROP_SHADOW #00000080 0,-1 r2"
+     ],
+     "id": "2792:10960",
+     "p": "Camera sheet",
+     "r": [
+      40,
+      40,
+      0,
+      0
+     ],
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      0,
+      68,
+      402,
+      559
+     ],
+     "fill": [
+      "#141414FF"
+     ],
+     "fx": [
+      "INNER_SHADOW #FFFFFF33 0,0.5 r0"
+     ],
+     "id": "2792:10961",
+     "p": "Camera sheet / Feed",
+     "r": 40,
+     "t": "FRAME"
+    },
+    {
+     "b": [
+      91,
+      222.5,
+      220,
+      290
+     ],
+     "id": "2792:10962",
+     "inst": {
+      "key": "c158102faffa5932d991fe1e1537ff8dd0bdc566",
+      "main": "Viewfinder",
+      "setKey": "746eb92c5e61aaa7e48676d0d33aa353b2dcd4c9",
+      "variant": {
+       "State": "Aim"
+      }
+     },
+     "p": "Camera sheet / Feed / Viewfinder",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      183,
+      74,
+      36,
+      5
+     ],
+     "fill": [
+      "#FFFFFF3D"
+     ],
+     "id": "2792:10965",
+     "p": "Camera sheet / Grabber",
+     "r": 3,
+     "t": "RECTANGLE"
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      82,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:10966",
+     "inst": {
+      "key": "5e134d7cdba7f5493dd059383b3449ef1424818a",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Camera sheet / Close the camera",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      16,
+      664,
+      328,
+      98
+     ],
+     "chars": "Show me the label\non your bag",
+     "id": "2792:10970",
+     "p": "Sentence",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8556",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:10971",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "scan · Over the carousel",
+   "section": "From the carousel",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 312
+  },
+  {
+   "h": 874,
+   "id": "2789:2533",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2789:2533",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      0,
+      402,
+      554
+     ],
+     "effectStyle": "Ondo/Sheet/Edge",
+     "fillStyle": "Ondo/Sheet/Ground",
+     "id": "2792:11027",
+     "p": "Top sheet",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/sheet-foot",
+      "bottomRightRadius": "radius/sheet-foot",
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "H gap0 pad0,0,0,0",
+     "b": [
+      16,
+      62,
+      40,
+      40
+     ],
+     "effectStyle": "Ondo/Glass/Raised",
+     "fillStyle": "Ondo/Glass/Raised",
+     "id": "2792:11028",
+     "inst": {
+      "key": "320b4a0ac0308316a02ada50e56d6674850715e9",
+      "main": "Back button",
+      "setKey": "750332d525f11438123843f0329bbbd0b2e104f7",
+      "variant": {
+       "Ground": "Sheet",
+       "State": "Rest"
+      }
+     },
+     "p": "Top sheet / Back",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "Ink"
+     }
+    },
+    {
+     "b": [
+      15,
+      72,
+      373,
+      373
+     ],
+     "id": "2792:11031",
+     "inst": {
+      "key": "d6fd270ca61601944f9d6360cd1b097b3362b7d2",
+      "main": "Machine",
+      "props": {
+       "Show drinks": true
+      }
+     },
+     "p": "Top sheet / Machine",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      0,
+      439,
+      402,
+      80
+     ],
+     "id": "2793:8585",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Top sheet / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "V gap0 pad6.720000267028809,10.079999923706055,10.079999923706055,10.079999923706055",
+     "b": [
+      -29.4,
+      604.7,
+      134.4,
+      143.64
+     ],
+     "fill": [
+      "#FFFFFF24"
+     ],
+     "id": "2794:10780",
+     "inst": {
+      "key": "f324fe03e6883cb3bb8b9ece9dd97d23b76b17f3",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Pink Bourbon",
+       "Roaster": "Low Tide Coffee",
+       "Shade": true
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Rest"
+      }
+     },
+     "p": "Carousel / Card · Pink Bourbon",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      121,
+      591,
+      160,
+      171
+     ],
+     "id": "2794:10804",
+     "inst": {
+      "key": "254e7c98c46221fbcdc433960d2fce0299ef8255",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Kiambu AA",
+       "Roaster": "Northline Roasters",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Picked"
+      }
+     },
+     "p": "Carousel / Card · Kiambu AA",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "V gap0 pad6.720000267028809,10.079999923706055,10.079999923706055,10.079999923706055",
+     "b": [
+      297,
+      604.7,
+      134.4,
+      143.64
+     ],
+     "fillStyle": "Ondo/Glass/Dark · Card",
+     "fx": [
+      "INNER_SHADOW #5C5C5CFF 0,0.29 r0",
+      "INNER_SHADOW #464646FF 0,0.85 r0",
+      "INNER_SHADOW #5C5C5CFF 0,-0.29 r0",
+      "INNER_SHADOW #464646FF 0,-0.85 r0"
+     ],
+     "id": "2794:10828",
+     "inst": {
+      "key": "db6d90598a2703088a727284f428e250c26f1150",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": true
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Scan"
+      }
+     },
+     "p": "Carousel / Card · Scan a bag",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2793:8601",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:11049",
+     "inst": {
+      "key": "aed7aea56ec8f9852ac07dca49d5f62de0746105",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Dark"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "coffee · Kiambu AA in focus",
+   "section": "From the carousel",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 312
+  }
+ ],
+ "nonOndoBindings": []
+}

@@ -1,0 +1,113 @@
+# coffees--scan-over-carousel  "The camera, over the carousel"  section: Camera  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=scan].page_129 {over=coffee} @0,0 402x874  bg:rgb(0, 0, 0) | pos:absolute
+      div[part=behind].behind_180 @14.1,56 373.9x812.8  bg:rgb(0, 0, 0) | radius:30px | transform:matrix(0.93, 0, 0, 0.93, 0, 56) | overflow:hidden | pos:absolute
+        div[part=top-sheet].sheet_25 @14.1,56 373.9x515.2  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+          button[part=avatar].avatar_99.topLeft_121 aria="Back" {ground=sheet} @29,113.7 37.2x37.2  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+            svg @38.3,123 18.6x18.6  overflow:hidden  SVG(483 chars, in json)
+          div.machineCut_147 @14.1,56 373.9x515.2  clip:inset(0px) | pos:absolute
+            div[part=machine].machine_37 @28,123 346.9x348.7  pos:absolute
+              img @28,123 346.9x348.7  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+          div[part=circles].circles_137.circles_127 @14.1,464.3 373.9x74.4  pos:absolute | flex:row gap 32px jc center ai center
+            button[part=circle].circle_137.circle_3.circle_2 aria="Water, 250 ml per cup" @59.6,464.3 74.4x74.4  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+              span.value_5 @70.7,481 52.2x27  flex:row gap 2px jc normal ai baseline
+                TEXT "250" @70.7,481 36.8x24.2  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+                span.unit_13 @109.4,483.8 13.5x24.2  opacity:0.5
+                  TEXT "ml" @109.4,488.5 13.5x14.9  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+              span.name_19 @81.4,508.9 31x13  opacity:0.5
+                TEXT "Water" @81.4,508 31x14  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+            button[part=circle].circle_137.circle_3.circle_2 aria="Coffee, 15 g per cup" @163.8,464.3 74.4x74.4  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+              span.value_5 @186.4,481 29.1x27  flex:row gap 2px jc normal ai baseline
+                TEXT "15" @186.4,481 19.9x24.2  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+                span.unit_13 @208.1,483.8 7.4x24.2  opacity:0.5
+                  TEXT "g" @208.1,488.5 7.4x14.9  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center
+              span.name_19 @183.3,508.9 35.4x13  opacity:0.5
+                TEXT "Coffee" @183.3,508 35.4x14  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+            button[part=circle].circle_137.circle_3.circle_2 aria="Milk, off per cup" @268,464.3 74.4x74.4  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+              span.value_5 @290.8,482.4 28.7x24.2  flex:row gap 2px jc normal ai baseline
+                TEXT "Off" @290.8,482.4 28.7x24.2  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center
+              span.name_19 @294.3,507.5 21.6x13  opacity:0.5
+                TEXT "Milk" @294.3,506.6 21.6x14  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center
+        div[part=fit].fit_243.block_9 @14.1,605.6 373.9x159  pos:absolute
+          div @14.1,592.6 373.9x185.1
+            div[part=carousel].track_12.centred_32 {look=focus} @14.1,592.6 373.9x185.1  overflow:auto hidden | flex:row gap 16px jc normal ai normal | pad:14px 121px 14px 121px
+              button[part=card].card_42 aria="Geisha" {coffee=geisha} @-293,618.4 125x133.6  bg:rgba(255, 255, 255, 0.14) | radius:16px | transform:matrix(0.84, 0, 0, 0.84, 64, 0) | flex:column gap normal jc flow-end ai flow-start | pad:8px 12px 12px 12px
+                span.drawnMark_87 @-283.6,626.2 106.2x75  pos:absolute | flex:row gap normal jc center ai center
+                  svg aria="Geisha" @-283.6,628.5 106.2x70.3  overflow:hidden  SVG(4638 chars, in json)
+                span.name_98 @-283.6,714.4 106.2x15.6  overflow:hidden
+                  TEXT "Geisha" @-283.6,714.4 40.9x15.6  font:500 16px/20px Inter color:rgb(255, 255, 255)
+                span.roaster_72 @-283.6,730.1 106.2x12.5  overflow:hidden
+                  TEXT "Kite Hill Coffee" @-283.6,730.1 71.4x12.5  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.38)
+                span.shade_80 @-293,618.4 125x133.6  bg:rgb(0, 0, 0) | radius:16px | opacity:0.7 | pos:absolute
+              button[part=card].card_42 aria="Hambela Natural" {coffee=hambela} @-153.1,618.4 125x133.6  bg:rgba(255, 255, 255, 0.14) | radius:16px | transform:matrix(0.84, 0, 0, 0.84, 38.4, 0) | flex:column gap normal jc flow-end ai flow-start | pad:8px 12px 12px 12px
+                span.drawnMark_87 @-143.8,626.2 106.2x75  pos:absolute | flex:row gap normal jc center ai center
+                  svg aria="Hambela Natural" @-143.8,628.5 106.2x70.3  overflow:hidden  SVG(4580 chars, in json)
+                span.name_98 @-143.8,714.4 106.2x15.6  overflow:hidden
+                  TEXT "Hambela Natural" @-143.8,714.4 98.7x15.6  font:500 16px/20px Inter color:rgb(255, 255, 255)
+                span.roaster_72 @-143.8,730.1 106.2x12.5  overflow:hidden
+                  TEXT "Northline Roasters" @-143.8,730.1 88.7x12.5  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.38)
+                span.shade_80 @-153.1,618.4 125x133.6  bg:rgb(0, 0, 0) | radius:16px | opacity:0.7 | pos:absolute
+              button[part=card].card_42 aria="Pink Bourbon" {coffee=pink} @-13.3,618.4 125x133.6  bg:rgba(255, 255, 255, 0.14) | radius:16px | transform:matrix(0.84, 0, 0, 0.84, 12.8, 0) | flex:column gap normal jc flow-end ai flow-start | pad:8px 12px 12px 12px
+                span.drawnMark_87 @-3.9,626.2 106.2x75  pos:absolute | flex:row gap normal jc center ai center
+                  svg aria="Pink Bourbon" @-3.9,628.5 106.2x70.3  overflow:hidden  SVG(4592 chars, in json)
+                span.name_98 @-3.9,714.4 106.2x15.6  overflow:hidden
+                  TEXT "Pink Bourbon" @-3.9,714.4 79.5x15.6  font:500 16px/20px Inter color:rgb(255, 255, 255)
+                span.roaster_72 @-3.9,730.1 106.2x12.5  overflow:hidden
+                  TEXT "Low Tide Coffee" @-3.9,730.1 79x12.5  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.38)
+                span.shade_80 @-13.3,618.4 125x133.6  bg:rgb(0, 0, 0) | radius:16px | opacity:0.45 | pos:absolute
+              button[part=card].card_42 aria="Scan a bag" {on=true light=true raised=true glass=true coffee=scan} @126.6,605.6 148.8x159  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:16px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px | transform:matrix(1, 0, 0, 1, 0, 0) | flex:column gap normal jc flow-end ai flow-start | pad:8px 12px 12px 12px
+                span.drawnMark_87 @137.8,614.9 126.5x89.3  pos:absolute | flex:row gap normal jc center ai center
+                  svg @172.2,622.4 57.7x74.4  SVG(805 chars, in json)
+                span.name_98 @137.8,720 126.5x18.6  overflow:hidden
+                  TEXT "Scan a bag" @137.8,720 78.5x18.6  font:500 16px/20px Inter color:rgb(0, 0, 0)
+                span.roaster_72 @137.8,738.6 126.5x14.9  overflow:hidden
+                  TEXT "Add a new coffee" @137.8,738.6 100.4x14.9  font:400 13px/16px Inter color:rgba(0, 0, 0, 0.5)
+              button[part=card].card_42 aria="All coffees" {coffee=library} @290.3,618.4 125x133.6  bg:rgba(255, 255, 255, 0.14) | radius:16px | transform:matrix(0.84, 0, 0, 0.84, -12.8, 0) | flex:column gap normal jc flow-end ai flow-start | pad:8px 12px 12px 12px
+                span.drawnMark_87 @299.7,626.2 106.2x75  pos:absolute | flex:row gap normal jc center ai center
+                  span.mini_120 @316.1,630.1 73.4x67.2  grid:26px 26px 26px gap 4px 8px
+                    svg aria="Geisha" @316.1,630.1 20.3x20.3  overflow:hidden  SVG(2666 chars, in json)
+                    svg aria="Hambela Natural" @342.6,630.1 20.3x20.3  overflow:hidden  SVG(2627 chars, in json)
+                    svg aria="Pink Bourbon" @369.2,630.1 20.3x20.3  overflow:hidden  SVG(2646 chars, in json)
+                    svg aria="Kiambu AA" @316.1,653.5 20.3x20.3  overflow:hidden  SVG(2667 chars, in json)
+                    svg aria="Nyamasheke" @342.6,653.5 20.3x20.3  overflow:hidden  SVG(2668 chars, in json)
+                    svg aria="Tarrazú Honey" @369.2,653.5 20.3x20.3  overflow:hidden  SVG(2637 chars, in json)
+                    svg aria="Huehuetenango" @316.1,676.9 20.3x20.3  overflow:hidden  SVG(2643 chars, in json)
+                    svg aria="Mogiana Natural" @342.6,676.9 20.3x20.3  overflow:hidden  SVG(2617 chars, in json)
+                    svg aria="Gayo Wet-Hulled" @369.2,676.9 20.3x20.3  overflow:hidden  SVG(2636 chars, in json)
+                span.name_98 @299.7,714.4 106.2x15.6  overflow:hidden
+                  TEXT "All coffees" @299.7,714.4 62.7x15.6  font:500 16px/20px Inter color:rgb(255, 255, 255)
+                span.roaster_72 @299.7,730.1 106.2x12.5  overflow:hidden
+                  TEXT "Yours and past ones" @299.7,730.1 98x12.5  font:400 13px/16px Inter color:rgba(255, 255, 255, 0.38)
+                span.shade_80 @290.3,618.4 125x133.6  bg:rgb(0, 0, 0) | radius:16px | opacity:0.45 | pos:absolute
+        div[part=bar].bar_166 @14.1,799.1 373.9x48.4  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+          button[part=primary].primary_178 {ground=black action=scan a bag} @29,799.1 344.1x48.4  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+            span @161.7,815.8 78.5x14.9  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+              TEXT "Scan a bag" @161.7,813.9 78.5x18.6  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+        span.behindDim_188 @14.1,56 373.9x812.8  bg:rgb(0, 0, 0) | radius:30px | opacity:0.45 | pos:absolute
+      button.behindTap_205 aria="Close the camera" @0,0 402x68  pos:absolute
+      div.sheetRise_217 @0,0 402x874  pos:absolute
+        div[part=camera-sheet].camSheet_227 @0,68 402x806  bg:rgb(0, 0, 0) | radius:40px 40px 0px 0px | shadow:rgba(255, 255, 255, 0.2) 0px 0.5px 0px 0px inset, rgba(0, 0, 0, 0.5) 0px -1px 2px 0px | pos:absolute
+          div.feed_247 @0,68 402x559  bg:rgb(20, 20, 20) | radius:40px | shadow:rgba(255, 255, 255, 0.2) 0px 0.5px 0px 0px inset | overflow:hidden | pos:absolute
+            button.feedArt_255 aria="Scan the label" @0,68 402x559  pos:absolute | grid:402px gap normal | pad:40px 0px 0px 0px
+              span.frame_265 @91,222.5 220x290  grid:220px gap normal
+                span.bag_271 @121.8,263.1 158.4x208.8  bg:rgb(34, 34, 34) | radius:14px
+                span.corners_275 @91,222.5 220x290  pos:absolute
+                  svg @91,222.5 220x290  SVG(494 chars, in json)
+          span.grabber_235 @183,74 36x5  bg:rgba(255, 255, 255, 0.24) | radius:3px | pos:absolute
+          button[part=avatar].avatar_99.topLeft_121 aria="Close the camera" {ground=black} @16,82 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+            svg @26,92 20x20  overflow:hidden  SVG(384 chars, in json)
+        div[part=fit].fit_243 @16,664 370x98  pos:absolute
+          p[part=sentence].sentence_249 @16,664 370x98
+            TEXT "Show me" @16,664 175.1x49 + "on your bag" @16,713 209.9x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+            span.on_136 @191.1,664 150.5x49
+              TEXT "the label" @191.1,664 150.5x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+        div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+          button[part=primary].primary_178 {ground=black action=scan the label} @16,799 370x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+            span @147.5,817 107x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+              TEXT "Scan the label" @147.5,815 107x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=light} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(255, 255, 255)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(255, 255, 255) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

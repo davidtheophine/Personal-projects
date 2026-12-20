@@ -1,0 +1,1992 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2138",
+  "name": "↳ Ondo · 02 Design system"
+ },
+ "top": [
+  {
+   "chars": "Design system",
+   "h": 72,
+   "id": "2823:2345",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 436,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "I kept Ondo black and white, with buttons made of lit glass, so the only colour comes from the coffee. Everything is set in Inter, in two weights.",
+   "h": 68,
+   "id": "2823:2346",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "Colour",
+     "h": 40,
+     "id": "2823:2348",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 100,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Black and the pale sheet, white ink in three strengths, and two signals.",
+     "h": 28,
+     "id": "2823:2349",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 160,
+     "id": "2823:2350",
+     "name": "Swatch · Black",
+     "type": "RECTANGLE",
+     "w": 160,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "chars": "Black",
+     "h": 24,
+     "id": "2823:2351",
+     "name": "Black",
+     "type": "TEXT",
+     "w": 47,
+     "x": 120,
+     "y": 428
+    },
+    {
+     "chars": "#000000",
+     "h": 28,
+     "id": "2823:2352",
+     "name": "#000000",
+     "type": "TEXT",
+     "w": 79,
+     "x": 120,
+     "y": 456
+    },
+    {
+     "h": 160,
+     "id": "2823:2353",
+     "name": "Swatch · Sheet",
+     "type": "RECTANGLE",
+     "w": 160,
+     "x": 328,
+     "y": 248
+    },
+    {
+     "chars": "Sheet",
+     "h": 24,
+     "id": "2823:2354",
+     "name": "Sheet",
+     "type": "TEXT",
+     "w": 51,
+     "x": 328,
+     "y": 428
+    },
+    {
+     "chars": "#F2F2F2",
+     "h": 28,
+     "id": "2823:2355",
+     "name": "#F2F2F2",
+     "type": "TEXT",
+     "w": 76,
+     "x": 328,
+     "y": 456
+    },
+    {
+     "h": 160,
+     "id": "2823:2356",
+     "name": "Tile · White ink",
+     "type": "RECTANGLE",
+     "w": 160,
+     "x": 536,
+     "y": 248
+    },
+    {
+     "h": 80,
+     "id": "2823:2357",
+     "name": "Swatch · White ink",
+     "type": "RECTANGLE",
+     "w": 80,
+     "x": 576,
+     "y": 288
+    },
+    {
+     "chars": "White ink",
+     "h": 24,
+     "id": "2823:2358",
+     "name": "White ink",
+     "type": "TEXT",
+     "w": 81,
+     "x": 536,
+     "y": 428
+    },
+    {
+     "chars": "#FFFFFF",
+     "h": 28,
+     "id": "2823:2359",
+     "name": "#FFFFFF",
+     "type": "TEXT",
+     "w": 75,
+     "x": 536,
+     "y": 456
+    },
+    {
+     "h": 160,
+     "id": "2823:2360",
+     "name": "Tile · Dim ink",
+     "type": "RECTANGLE",
+     "w": 160,
+     "x": 744,
+     "y": 248
+    },
+    {
+     "h": 80,
+     "id": "2823:2361",
+     "name": "Swatch · Dim ink",
+     "type": "RECTANGLE",
+     "w": 80,
+     "x": 784,
+     "y": 288
+    },
+    {
+     "chars": "Dim ink",
+     "h": 24,
+     "id": "2823:2362",
+     "name": "Dim ink",
+     "type": "TEXT",
+     "w": 64,
+     "x": 744,
+     "y": 428
+    },
+    {
+     "chars": "#FFFFFF at 38%",
+     "h": 28,
+     "id": "2823:2363",
+     "name": "#FFFFFF at 38%",
+     "type": "TEXT",
+     "w": 139,
+     "x": 744,
+     "y": 456
+    },
+    {
+     "h": 160,
+     "id": "2823:2364",
+     "name": "Tile · Detail ink",
+     "type": "RECTANGLE",
+     "w": 160,
+     "x": 952,
+     "y": 248
+    },
+    {
+     "h": 80,
+     "id": "2823:2365",
+     "name": "Swatch · Detail ink",
+     "type": "RECTANGLE",
+     "w": 80,
+     "x": 992,
+     "y": 288
+    },
+    {
+     "chars": "Detail ink",
+     "h": 24,
+     "id": "2823:2366",
+     "name": "Detail ink",
+     "type": "TEXT",
+     "w": 80,
+     "x": 952,
+     "y": 428
+    },
+    {
+     "chars": "#FFFFFF at 56%",
+     "h": 28,
+     "id": "2823:2367",
+     "name": "#FFFFFF at 56%",
+     "type": "TEXT",
+     "w": 139,
+     "x": 952,
+     "y": 456
+    },
+    {
+     "h": 160,
+     "id": "2823:2368",
+     "name": "Swatch · Warn",
+     "type": "RECTANGLE",
+     "w": 160,
+     "x": 1160,
+     "y": 248
+    },
+    {
+     "chars": "Warn",
+     "h": 24,
+     "id": "2823:2369",
+     "name": "Warn",
+     "type": "TEXT",
+     "w": 45,
+     "x": 1160,
+     "y": 428
+    },
+    {
+     "chars": "#EFD186",
+     "h": 28,
+     "id": "2823:2370",
+     "name": "#EFD186",
+     "type": "TEXT",
+     "w": 77,
+     "x": 1160,
+     "y": 456
+    },
+    {
+     "h": 160,
+     "id": "2823:2371",
+     "name": "Swatch · Danger",
+     "type": "RECTANGLE",
+     "w": 160,
+     "x": 1368,
+     "y": 248
+    },
+    {
+     "chars": "Danger",
+     "h": 24,
+     "id": "2823:2372",
+     "name": "Danger",
+     "type": "TEXT",
+     "w": 63,
+     "x": 1368,
+     "y": 428
+    },
+    {
+     "chars": "#F47B74",
+     "h": 28,
+     "id": "2823:2373",
+     "name": "#F47B74",
+     "type": "TEXT",
+     "w": 77,
+     "x": 1368,
+     "y": 456
+    }
+   ],
+   "h": 604,
+   "id": "2823:2347",
+   "name": "Colour",
+   "type": "SECTION",
+   "w": 1648,
+   "x": 0,
+   "y": 284
+  },
+  {
+   "children": [
+    {
+     "chars": "Type",
+     "h": 40,
+     "id": "2823:2375",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 75,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Medium for what you read first, Regular for everything else.",
+     "h": 28,
+     "id": "2823:2376",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 527,
+     "id": "2823:2377",
+     "name": "Type samples",
+     "type": "FRAME",
+     "w": 869,
+     "x": 120,
+     "y": 248
+    }
+   ],
+   "h": 895,
+   "id": "2823:2374",
+   "name": "Type",
+   "type": "SECTION",
+   "w": 1240,
+   "x": 0,
+   "y": 1048
+  },
+  {
+   "children": [
+    {
+     "chars": "Components",
+     "h": 40,
+     "id": "2823:2391",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 194,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "One material: lit glass on black, light catching the top edge.",
+     "h": 28,
+     "id": "2823:2392",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 1074,
+     "id": "2823:2393",
+     "name": "Components",
+     "type": "FRAME",
+     "w": 1706,
+     "x": 120,
+     "y": 248
+    }
+   ],
+   "h": 1442,
+   "id": "2823:2390",
+   "name": "Components",
+   "type": "SECTION",
+   "w": 1946,
+   "x": 0,
+   "y": 2103
+  },
+  {
+   "children": [
+    {
+     "chars": "The coffee picture",
+     "h": 40,
+     "id": "2823:2536",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 276,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Each coffee draws its own picture from how it tastes.",
+     "h": 28,
+     "id": "2823:2537",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 460,
+     "id": "2823:2538",
+     "name": "Two coffees",
+     "type": "FRAME",
+     "w": 1291,
+     "x": 120,
+     "y": 248
+    }
+   ],
+   "h": 828,
+   "id": "2823:2535",
+   "name": "The coffee picture",
+   "type": "SECTION",
+   "w": 1531,
+   "x": 0,
+   "y": 3705
+  }
+ ],
+ "screens": [
+  {
+   "h": 604,
+   "id": "2823:2347",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      1648,
+      604
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2823:2347",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      100,
+      40
+     ],
+     "chars": "Colour",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2348",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      28
+     ],
+     "chars": "Black and the pale sheet, white ink in three strengths, and two signals.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2349",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      248,
+      160,
+      160
+     ],
+     "id": "2823:2350",
+     "p": "Swatch · Black",
+     "r": 16,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      120,
+      428,
+      47,
+      24
+     ],
+     "chars": "Black",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2351",
+     "p": "Black",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      120,
+      456,
+      79,
+      28
+     ],
+     "chars": "#000000",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2352",
+     "p": "#000000",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      328,
+      248,
+      160,
+      160
+     ],
+     "id": "2823:2353",
+     "p": "Swatch · Sheet",
+     "r": 16,
+     "stroke": [
+      "#00000014"
+     ],
+     "sw": 1,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/sheet/ground"
+      ]
+     }
+    },
+    {
+     "b": [
+      328,
+      428,
+      51,
+      24
+     ],
+     "chars": "Sheet",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2354",
+     "p": "Sheet",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      328,
+      456,
+      76,
+      28
+     ],
+     "chars": "#F2F2F2",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2355",
+     "p": "#F2F2F2",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      536,
+      248,
+      160,
+      160
+     ],
+     "id": "2823:2356",
+     "p": "Tile · White ink",
+     "r": 16,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      576,
+      288,
+      80,
+      80
+     ],
+     "id": "2823:2357",
+     "p": "Swatch · White ink",
+     "r": 10,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      536,
+      428,
+      81,
+      24
+     ],
+     "chars": "White ink",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2358",
+     "p": "White ink",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      536,
+      456,
+      75,
+      28
+     ],
+     "chars": "#FFFFFF",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2359",
+     "p": "#FFFFFF",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      744,
+      248,
+      160,
+      160
+     ],
+     "id": "2823:2360",
+     "p": "Tile · Dim ink",
+     "r": 16,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      784,
+      288,
+      80,
+      80
+     ],
+     "id": "2823:2361",
+     "p": "Swatch · Dim ink",
+     "r": 10,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      744,
+      428,
+      64,
+      24
+     ],
+     "chars": "Dim ink",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2362",
+     "p": "Dim ink",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      744,
+      456,
+      139,
+      28
+     ],
+     "chars": "#FFFFFF at 38%",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2363",
+     "p": "#FFFFFF at 38%",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      952,
+      248,
+      160,
+      160
+     ],
+     "id": "2823:2364",
+     "p": "Tile · Detail ink",
+     "r": 16,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      992,
+      288,
+      80,
+      80
+     ],
+     "id": "2823:2365",
+     "p": "Swatch · Detail ink",
+     "r": 10,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      952,
+      428,
+      80,
+      24
+     ],
+     "chars": "Detail ink",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2366",
+     "p": "Detail ink",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      952,
+      456,
+      139,
+      28
+     ],
+     "chars": "#FFFFFF at 56%",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2367",
+     "p": "#FFFFFF at 56%",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1160,
+      248,
+      160,
+      160
+     ],
+     "id": "2823:2368",
+     "p": "Swatch · Warn",
+     "r": 16,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/warn"
+      ]
+     }
+    },
+    {
+     "b": [
+      1160,
+      428,
+      45,
+      24
+     ],
+     "chars": "Warn",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2369",
+     "p": "Warn",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1160,
+      456,
+      77,
+      28
+     ],
+     "chars": "#EFD186",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2370",
+     "p": "#EFD186",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      1368,
+      248,
+      160,
+      160
+     ],
+     "id": "2823:2371",
+     "p": "Swatch · Danger",
+     "r": 16,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/danger"
+      ]
+     }
+    },
+    {
+     "b": [
+      1368,
+      428,
+      63,
+      24
+     ],
+     "chars": "Danger",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2372",
+     "p": "Danger",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name"
+    },
+    {
+     "b": [
+      1368,
+      456,
+      77,
+      28
+     ],
+     "chars": "#F47B74",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2373",
+     "p": "#F47B74",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    }
+   ],
+   "name": "Colour",
+   "section": null,
+   "type": "SECTION",
+   "w": 1648,
+   "x": 0,
+   "y": 284
+  },
+  {
+   "h": 895,
+   "id": "2823:2374",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      1240,
+      895
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2823:2374",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      75,
+      40
+     ],
+     "chars": "Type",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2375",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      28
+     ],
+     "chars": "Medium for what you read first, Regular for everything else.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2376",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      248,
+      869,
+      527
+     ],
+     "id": "2823:2377",
+     "p": "Type samples",
+     "r": 24,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      424,
+      320,
+      469,
+      49
+     ],
+     "chars": "Make me 2 cups of Geisha",
+     "id": "2823:2378",
+     "p": "Type samples / Make me 2 cups of Geisha",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ],
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      192,
+      334.5,
+      91,
+      20
+     ],
+     "chars": "Sentence 40",
+     "id": "2823:2379",
+     "p": "Type samples / Sentence 40",
+     "t": "TEXT",
+     "textStyle": "Ondo/Detail 15",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      424,
+      409,
+      333,
+      44
+     ],
+     "chars": "Ondo has all it needs",
+     "id": "2823:2380",
+     "p": "Type samples / Ondo has all it needs",
+     "t": "TEXT",
+     "textStyle": "Ondo/Statement 36",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      192,
+      421,
+      97,
+      20
+     ],
+     "chars": "Statement 36",
+     "id": "2823:2381",
+     "p": "Type samples / Statement 36",
+     "t": "TEXT",
+     "textStyle": "Ondo/Detail 15",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      424,
+      493,
+      169,
+      32
+     ],
+     "chars": "Tune the taste",
+     "id": "2823:2382",
+     "p": "Type samples / Tune the taste",
+     "t": "TEXT",
+     "textStyle": "Ondo/Title 26",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      192,
+      499,
+      54,
+      20
+     ],
+     "chars": "Title 26",
+     "id": "2823:2383",
+     "p": "Type samples / Title 26",
+     "t": "TEXT",
+     "textStyle": "Ondo/Detail 15",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      424,
+      565,
+      184,
+      24
+     ],
+     "chars": "Tell me when it's ready",
+     "id": "2823:2384",
+     "p": "Type samples / Tell me when it's ready",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      192,
+      567,
+      57,
+      20
+     ],
+     "chars": "Body 17",
+     "id": "2823:2385",
+     "p": "Type samples / Body 17",
+     "t": "TEXT",
+     "textStyle": "Ondo/Detail 15",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      424,
+      629,
+      238,
+      20
+     ],
+     "chars": "Brews at 94° · 45 s · Medium-fine",
+     "id": "2823:2386",
+     "p": "Type samples / Brews at 94° · 45 s · Medium-fine",
+     "t": "TEXT",
+     "textStyle": "Ondo/Detail 15",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      192,
+      629,
+      61,
+      20
+     ],
+     "chars": "Detail 15",
+     "id": "2823:2387",
+     "p": "Type samples / Detail 15",
+     "t": "TEXT",
+     "textStyle": "Ondo/Detail 15",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      424,
+      689,
+      85,
+      14
+     ],
+     "chars": "Kite Hill Coffee",
+     "id": "2823:2388",
+     "p": "Type samples / Kite Hill Coffee",
+     "t": "TEXT",
+     "textStyle": "Ondo/Caption 12",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      192,
+      686,
+      76,
+      20
+     ],
+     "chars": "Caption 12",
+     "id": "2823:2389",
+     "p": "Type samples / Caption 12",
+     "t": "TEXT",
+     "textStyle": "Ondo/Detail 15",
+     "vars": {
+      "fills": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    }
+   ],
+   "name": "Type",
+   "section": null,
+   "type": "SECTION",
+   "w": 1240,
+   "x": 0,
+   "y": 1048
+  },
+  {
+   "h": 1442,
+   "id": "2823:2390",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      1946,
+      1442
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2823:2390",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      194,
+      40
+     ],
+     "chars": "Components",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2391",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      28
+     ],
+     "chars": "One material: lit glass on black, light catching the top edge.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2392",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      248,
+      1706,
+      1074
+     ],
+     "id": "2823:2393",
+     "p": "Components",
+     "r": 24,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "al": "H gap0 pad16,16,16,16",
+     "b": [
+      200,
+      328,
+      370,
+      52
+     ],
+     "effectStyle": "Ondo/Glass/Light · Primary",
+     "fillStyle": "Ondo/Glass/Light",
+     "id": "2823:2394",
+     "inst": {
+      "key": "08312838eb4dcb28fc295e35f77636c974c4bb8f",
+      "main": "Primary",
+      "props": {
+       "Label": "Brew"
+      },
+      "setKey": "73a2e9a4ca3be5e60443657933ea098ae8b59d05",
+      "variant": {
+       "Ground": "Black",
+       "State": "Rest",
+       "Tone": "Default"
+      }
+     },
+     "p": "Components / Primary",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": {
+       "nonOndo": "radius/pill"
+      },
+      "bottomRightRadius": {
+       "nonOndo": "radius/pill"
+      },
+      "topLeftRadius": {
+       "nonOndo": "radius/pill"
+      },
+      "topRightRadius": {
+       "nonOndo": "radius/pill"
+      }
+     }
+    },
+    {
+     "al": "H gap0 pad0,20,0,20",
+     "b": [
+      634,
+      328,
+      80,
+      52
+     ],
+     "effectStyle": "Ondo/Glass/Dark",
+     "fillStyle": "Ondo/Glass/Dark",
+     "id": "2823:2396",
+     "inst": {
+      "key": "76576ed9a95167e0d4cb489c9a4cfe17331e9da2",
+      "main": "Key",
+      "props": {
+       "Label": "Later"
+      },
+      "setKey": "686c13ffa17f747ca8b6c273469c52baa0bb84f9",
+      "variant": {
+       "Content": "Text",
+       "Ground": "Black",
+       "State": "Rest"
+      }
+     },
+     "p": "Components / Key",
+     "r": 40,
+     "t": "INSTANCE",
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      778,
+      328,
+      402,
+      52
+     ],
+     "id": "2823:2398",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Components / Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "b": [
+      200,
+      532,
+      466,
+      144
+     ],
+     "id": "2823:2403",
+     "p": "Components / Sheet",
+     "r": 24,
+     "t": "RECTANGLE",
+     "vars": {
+      "fills": [
+       "color/sheet/ground"
+      ]
+     }
+    },
+    {
+     "al": "H gap32 pad0,0,0,0",
+     "b": [
+      232,
+      564,
+      402,
+      80
+     ],
+     "id": "2823:2404",
+     "inst": {
+      "key": "31340a21e2995d3b6da46187a27be11f9958d843",
+      "main": "Circles"
+     },
+     "p": "Components / Circles",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xl"
+     }
+    },
+    {
+     "al": "H gap4 pad4,4,4,4",
+     "b": [
+      730,
+      578,
+      370,
+      52
+     ],
+     "effectStyle": "Ondo/Well/On black",
+     "fillStyle": "Ondo/Well/On black",
+     "id": "2823:2420",
+     "inst": {
+      "key": "3d28dab6c0ebd1dc1c71bc0393752715af3b266e",
+      "main": "Segmented",
+      "setKey": "bb389a1b0d6e400e36ac06dfddc577c49ac67c5f",
+      "variant": {
+       "Ground": "Black",
+       "Lines": "One",
+       "Options": "2"
+      }
+     },
+     "p": "Components / Segmented",
+     "r": 40,
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-xs",
+      "paddingBottom": "space/gap-xs",
+      "paddingLeft": "space/gap-xs",
+      "paddingRight": "space/gap-xs",
+      "paddingTop": "space/gap-xs"
+     }
+    },
+    {
+     "al": "H gap2 pad3,3,3,3",
+     "b": [
+      1164,
+      584,
+      118,
+      40
+     ],
+     "effectStyle": "Ondo/Well/On black",
+     "fillStyle": "Ondo/Well/On black",
+     "id": "2823:2427",
+     "inst": {
+      "key": "dad98fcce2cc23d857bf7fe4fcc1eae45f3eea0c",
+      "main": "Switch",
+      "setKey": "a789f38ba6f9f9afbf68163b02d15f19cb069899",
+      "variant": {
+       "Size": "Settings",
+       "Value": "On"
+      }
+     },
+     "p": "Components / Switch",
+     "r": 40,
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      200,
+      828,
+      402,
+      219
+     ],
+     "id": "2823:2434",
+     "inst": {
+      "key": "d5c4535bba2f0f35354f6b8e5cdb17640df4faf8",
+      "main": "Wheel/Drink",
+      "props": {
+       "Above 1": "Cappuccino",
+       "Above 2": "Americano",
+       "Below 1": "Drip coffee",
+       "Below 2": "Steamed milk",
+       "Picked": "Latte",
+       "Show above 1": true,
+       "Show above 2": true,
+       "Show below 1": true,
+       "Show below 2": true
+      }
+     },
+     "p": "Components / Wheel/Drink",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "V gap0 pad8,12,12,12",
+     "b": [
+      666,
+      852,
+      160,
+      171
+     ],
+     "id": "2823:2441",
+     "inst": {
+      "key": "254e7c98c46221fbcdc433960d2fce0299ef8255",
+      "main": "Coffee card",
+      "props": {
+       "Name": "Geisha",
+       "Roaster": "Kite Hill Coffee",
+       "Shade": false
+      },
+      "setKey": "5452370418c1e48fb0c1ba43c2226a8ed0e59489",
+      "variant": {
+       "State": "Picked"
+      }
+     },
+     "p": "Components / Coffee card",
+     "t": "INSTANCE",
+     "vars": {
+      "bottomLeftRadius": "radius/card",
+      "bottomRightRadius": "radius/card",
+      "fills": [
+       "color/sheet/ground"
+      ],
+      "topLeftRadius": "radius/card",
+      "topRightRadius": "radius/card"
+     }
+    },
+    {
+     "b": [
+      1402,
+      328,
+      344,
+      874
+     ],
+     "id": "2823:2465",
+     "inst": {
+      "key": "31e89a29ec815bbc16fd2085d1df3cf4a383c2e1",
+      "main": "Menu sheet"
+     },
+     "p": "Components / Menu sheet",
+     "t": "INSTANCE",
+     "vars": {
+      "fills": [
+       "color/ground/menu"
+      ]
+     },
+     "modes": {
+      "Ondo · Icon ink": "White"
+     }
+    },
+    {
+     "b": [
+      200,
+      396,
+      67,
+      24
+     ],
+     "chars": "Primary",
+     "id": "2823:2526",
+     "p": "Components / Primary",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      634,
+      396,
+      32,
+      24
+     ],
+     "chars": "Key",
+     "id": "2823:2527",
+     "p": "Components / Key",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      794,
+      396,
+      29,
+      24
+     ],
+     "chars": "Bar",
+     "id": "2823:2528",
+     "p": "Components / Bar",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      200,
+      692,
+      60,
+      24
+     ],
+     "chars": "Circles",
+     "id": "2823:2529",
+     "p": "Components / Circles",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      730,
+      692,
+      99,
+      24
+     ],
+     "chars": "Segmented",
+     "id": "2823:2530",
+     "p": "Components / Segmented",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1164,
+      692,
+      59,
+      24
+     ],
+     "chars": "Switch",
+     "id": "2823:2531",
+     "p": "Components / Switch",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      285,
+      1063,
+      55,
+      24
+     ],
+     "chars": "Wheel",
+     "id": "2823:2532",
+     "p": "Components / Wheel",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      666,
+      1063,
+      102,
+      24
+     ],
+     "chars": "Coffee card",
+     "id": "2823:2533",
+     "p": "Components / Coffee card",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      1402,
+      1218,
+      102,
+      24
+     ],
+     "chars": "Menu sheet",
+     "id": "2823:2534",
+     "p": "Components / Menu sheet",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    }
+   ],
+   "name": "Components",
+   "section": null,
+   "type": "SECTION",
+   "w": 1946,
+   "x": 0,
+   "y": 2103
+  },
+  {
+   "h": 828,
+   "id": "2823:2535",
+   "kind": "board",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      1531,
+      828
+     ],
+     "fill": [
+      "#FFFFFFFF"
+     ],
+     "id": "2823:2535",
+     "p": "",
+     "r": 2,
+     "stroke": [
+      "#0000001A"
+     ],
+     "sw": 1,
+     "t": "SECTION"
+    },
+    {
+     "b": [
+      120,
+      120,
+      276,
+      40
+     ],
+     "chars": "The coffee picture",
+     "fill": [
+      "#111111FF"
+     ],
+     "id": "2823:2536",
+     "p": "Section title",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section title"
+    },
+    {
+     "b": [
+      120,
+      172,
+      1000,
+      28
+     ],
+     "chars": "Each coffee draws its own picture from how it tastes.",
+     "fill": [
+      "#5A5A5AFF"
+     ],
+     "id": "2823:2537",
+     "p": "Section text",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text"
+    },
+    {
+     "b": [
+      120,
+      248,
+      1291,
+      460
+     ],
+     "id": "2823:2538",
+     "p": "Two coffees",
+     "r": 24,
+     "t": "FRAME",
+     "vars": {
+      "fills": [
+       "color/ground/black"
+      ]
+     }
+    },
+    {
+     "b": [
+      184,
+      312,
+      402,
+      284
+     ],
+     "id": "2823:2539",
+     "inst": {
+      "key": "0c8f09cb8f9885b8d19b91f2a6bfaa4fdf3346b9",
+      "main": "Coffee mark hero/Geisha"
+     },
+     "p": "Two coffees / Geisha",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      626,
+      373,
+      175,
+      28
+     ],
+     "chars": "Its shape is its taste.",
+     "id": "2823:2583",
+     "p": "Two coffees / Callout · Its shape is its taste.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      451,
+      387,
+      159,
+      0
+     ],
+     "id": "2823:2584",
+     "p": "Two coffees / Leader",
+     "t": "LINE",
+     "vars": {
+      "strokes": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      448,
+      384,
+      6,
+      6
+     ],
+     "id": "2823:2585",
+     "p": "Two coffees / Dot",
+     "t": "ELLIPSE",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      626,
+      483,
+      223,
+      28
+     ],
+     "chars": "Its colours are its flavours.",
+     "id": "2823:2586",
+     "p": "Two coffees / Callout · Its colours are its flavours.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      434,
+      497,
+      176,
+      0
+     ],
+     "id": "2823:2587",
+     "p": "Two coffees / Leader",
+     "t": "LINE",
+     "vars": {
+      "strokes": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      431,
+      494,
+      6,
+      6
+     ],
+     "id": "2823:2588",
+     "p": "Two coffees / Dot",
+     "t": "ELLIPSE",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      626,
+      428,
+      173,
+      28
+     ],
+     "chars": "Its depth is its roast.",
+     "id": "2823:2589",
+     "p": "Two coffees / Callout · Its depth is its roast.",
+     "t": "TEXT",
+     "textStyle": "Handoff/Section text",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      374,
+      442,
+      236,
+      0
+     ],
+     "id": "2823:2590",
+     "p": "Two coffees / Leader",
+     "t": "LINE",
+     "vars": {
+      "strokes": [
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      371,
+      439,
+      6,
+      6
+     ],
+     "id": "2823:2591",
+     "p": "Two coffees / Dot",
+     "t": "ELLIPSE",
+     "vars": {
+      "fills": [
+       "color/ink/on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      945,
+      312,
+      402,
+      284
+     ],
+     "id": "2823:2592",
+     "inst": {
+      "key": "3601229384383394b958329bcb9e29d80c0520ef",
+      "main": "Coffee mark hero/Gayo Wet-Hulled"
+     },
+     "p": "Two coffees / Gayo Wet-Hulled",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      184,
+      620,
+      171,
+      24
+     ],
+     "chars": "Geisha, a light roast",
+     "id": "2823:2636",
+     "p": "Two coffees / Geisha, a light roast",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      945,
+      620,
+      258,
+      24
+     ],
+     "chars": "Gayo Wet-Hulled, a dark roast",
+     "id": "2823:2637",
+     "p": "Two coffees / Gayo Wet-Hulled, a dark roast",
+     "t": "TEXT",
+     "textStyle": "Handoff/Screen name",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    }
+   ],
+   "name": "The coffee picture",
+   "section": null,
+   "type": "SECTION",
+   "w": 1531,
+   "x": 0,
+   "y": 3705
+  }
+ ],
+ "nonOndoBindings": [
+  "variable \"radius/pill\" on Components"
+ ]
+}

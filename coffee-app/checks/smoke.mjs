@@ -209,9 +209,14 @@ ok(await page.locator(".cm-target").isVisible(), "what a click would pin to ligh
 await page.mouse.click(spot.x, spot.y)
 await wait(300)
 ok(await page.locator(".cm-composer textarea").isVisible(), "a click opens the composer")
-// there's no sign-in: the first comment asks for a name, kept for the next ones
-ok(await page.locator(".cm-composer .cm-name").isVisible() && await page.locator(".cm-post").isDisabled(), "the first comment asks for a name")
-await page.locator(".cm-composer .cm-name").fill("Test Viewer")
+// there's no sign-in: the first comment asks for a name, kept for the next ones, unless the prototype names its
+// commenter (GUIDE.md, "Comments")
+const author = P.commenter ?? "Test Viewer"
+if (P.commenter) ok((await page.locator(".cm-composer .cm-name").count()) === 0, `the prototype names its commenter (${P.commenter}): the first comment doesn't ask`)
+else {
+  ok(await page.locator(".cm-composer .cm-name").isVisible() && await page.locator(".cm-post").isDisabled(), "the first comment asks for a name")
+  await page.locator(".cm-composer .cm-name").fill("Test Viewer")
+}
 await page.locator(".cm-composer textarea").click()
 await shot("06-composer")
 await page.keyboard.type("Smoke test comment")
@@ -220,7 +225,7 @@ await wait(500)
 ok((await page.locator(".cm-composer").count()) === 0 && (await page.locator(".cm-popover").count()) === 0 && (await page.locator(".cm-catcher").count()) === 0, "Enter posts it and closes everything")
 ok(await page.locator(".cm-pin:not(.is-draft)").count() === 1, "a pin where it was left")
 let saved = await stored()
-ok(saved.length === 1 && saved[0].tab === latest.id && saved[0].page === `${latest.id}:${where}` && saved[0].anchor.kind === "el" && saved[0].href === `#${where}` && saved[0].author.name === "Test Viewer", `saved in this browser, on the component, by its name: ${JSON.stringify(saved[0] && { page: saved[0].page, kind: saved[0].anchor.kind, version: saved[0].version, author: saved[0].author })}`)
+ok(saved.length === 1 && saved[0].tab === latest.id && saved[0].page === `${latest.id}:${where}` && saved[0].anchor.kind === "el" && saved[0].href === `#${where}` && saved[0].author.name === author, `saved in this browser, on the component, by its name: ${JSON.stringify(saved[0] && { page: saved[0].page, kind: saved[0].anchor.kind, version: saved[0].version, author: saved[0].author })}`)
 if (scrollScreen) {
   ok(!!saved[0].anchor.sc, "it knows the page that scrolls under it")
   const before = await pinBox()

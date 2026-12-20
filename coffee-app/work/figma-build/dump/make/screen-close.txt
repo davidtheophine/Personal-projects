@@ -1,0 +1,17 @@
+# screen-close  "The machine's display, at 2× (latte)"  section: Drink, on the machine  223x273  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=flat} @0,0 223x273  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div.screen_23 @0,0 223.2x273.3  transform:matrix(2, 0, 0, 2, 0, 0) | overflow:hidden | pos:absolute
+    span.screenRow_30 @24,60.5 125.2x23.3  opacity:0.16 | transform:matrix3d(0.930798, 0, 0, 0, 0, 0.660007, 0.656335, 0, 0, -0.705132, 0.709076, 0, 0, -32.4361, -13.3825, 1) | pos:absolute
+      TEXT "Americano" @24,61.8 125.2x20.7  font:500 13px/18px Inter color:rgb(255, 255, 255)
+    span.screenRow_30 @24,85.4 146.7x32.5  opacity:0.38 | transform:matrix3d(0.981049, 0, 0, 0, 0, 0.906894, 0.374167, 0, 0, -0.381394, 0.924412, 0, 0, -17.5441, -3.47703, 1) | pos:absolute
+      TEXT "Cappuccino" @24,87.2 146.7x28.9  font:500 13px/18px Inter color:rgb(255, 255, 255)
+    span.screenRow_30 @24,118.7 62.1x36  transform:matrix(1, 0, 0, 1, 0, 0) | pos:absolute
+      TEXT "Latte" @24,120.7 62.1x32  font:500 13px/18px Inter color:rgb(255, 255, 255)
+    span.screenRow_30 @24,155.4 135.2x32.5  opacity:0.38 | transform:matrix3d(0.981049, 0, 0, 0, 0, 0.906894, -0.374167, 0, 0, 0.381394, 0.924412, 0, 0, 17.5441, -3.47703, 1) | pos:absolute
+      TEXT "Drip coffee" @24,157.2 135.2x28.9  font:500 13px/18px Inter color:rgb(255, 255, 255)
+    span.screenRow_30 @24,189.5 155.7x23.3  opacity:0.16 | transform:matrix3d(0.930798, 0, 0, 0, 0, 0.660007, -0.656335, 0, 0, 0.705132, 0.709076, 0, 0, 32.4361, -13.3825, 1) | pos:absolute
+      TEXT "Steamed milk" @24,190.8 155.6x20.7  font:500 13px/18px Inter color:rgb(255, 255, 255)
+  div[part=status-bar].status_63 {ink=dark} @0,0 223x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @129,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

@@ -1,0 +1,424 @@
+{
+ "_status": "done",
+ "_page": "↳ Ondo · 02 Design system (2779:2138)",
+ "_sections": {
+  "Page header": "2793:8237 (0,0)",
+  "Foundations · Colour": "2792:9702",
+  "Foundations · Type": "2792:10332",
+  "Foundations · Layout": "2792:11515 (Home and a page, with redlines)",
+  "Material · Lit glass": "2792:13502",
+  "Components · Chrome": "2788:2892",
+  "Components · Icons": "2788:2336",
+  "Components · Buttons and keys": "2791:2883",
+  "Components · Circles": "2791:3222",
+  "Components · Segmented": "2792:5521"
+ },
+ "_how": "Instance with (await figma.getNodeByIdAsync(id)); for a COMPONENT_SET pick the variant by name, e.g. set.children.find(c => c.name === 'Ground=Black, State=Rest') then .createInstance(); set TEXT/BOOLEAN/INSTANCE_SWAP props with lib.js props(inst, { Label: 'Brew' }). Never detach.",
+ "Status bar": {
+  "id": "2788:2914",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ink": [
+    "Dark",
+    "Light"
+   ]
+  },
+  "props": {},
+  "size": "402x62",
+  "use": "div[part=status-bar] {ink=dark|light} at (0,0): Ink=Dark when the dump says ink=dark (over the pale sheet), Ink=Light for ink=light (over black). Place it last (on top) at x 0, y 0. The time is always 3:40."
+ },
+ "Menu button": {
+  "id": "2788:4298",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ground": [
+    "Sheet",
+    "Black"
+   ],
+   "State": [
+    "Rest",
+    "Pressed"
+   ]
+  },
+  "props": {},
+  "size": "40x40",
+  "use": "button[part=avatar] aria=\"Menu\" (Home's top left, @16,62 40x40): Ground from its {ground=sheet|black} (both look the same in Lit glass), State=Rest. Place at the dumped x,y."
+ },
+ "Back button": {
+  "id": "2788:4311",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ground": [
+    "Sheet",
+    "Black"
+   ],
+   "State": [
+    "Rest",
+    "Pressed"
+   ]
+  },
+  "props": {
+   "Icon": "INSTANCE_SWAP"
+  },
+  "size": "40x40",
+  "use": "button[part=avatar] aria=\"Back\" / \"Back to …\" (@16,62 40x40, a 20x20 chevron-left svg): Ground from {ground=…}. aria=\"Close the camera\": set Icon to icon/x (2788:2379). Place at the dumped x,y (some dumps catch it mid-press at 37.2: use 40x40 at the un-scaled box)."
+ },
+ "Lead pill": {
+  "id": "2788:4342",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Kind": [
+    "Status ›",
+    "Status",
+    "Skip"
+   ],
+   "State": [
+    "Rest",
+    "Pressed"
+   ]
+  },
+  "props": {
+   "Label": "TEXT"
+  },
+  "size": "hug x 40 (Needs water › = 138x40)",
+  "use": "button[part=lead] at the top right (y 62, right edge 386): Kind='Status ›' when it has a 14x14 chevron svg ('Needs water', 'Descale due'); Kind='Status' for a plain word ('Ready'); Kind='Skip' for first run's 'Later' (12px text, 70 wide). Set Label to the dump's TEXT. It hugs: set x = 386 - width (right-aligned), y = 62. Figma's Inter runs ~1 px wider than the app's, so right-align rather than copying the dump's x."
+ },
+ "Page title": {
+  "id": "2788:4352",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Text": "TEXT"
+  },
+  "size": "370x32",
+  "use": "h1[part=page-title] (@16,118 370x32): Text = the dump's TEXT. Place at x 16, y 118 (layout/title-top)."
+ },
+ "Warning": {
+  "id": "2788:4354",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "Text": "TEXT"
+  },
+  "size": "370x24",
+  "use": "p[part=warning] (soft yellow 17/24 on black): Text = the dump's TEXT; place at the p's x,y (width 370; it grows in height if it wraps). Never on the pale sheet."
+ },
+ "Primary": {
+  "id": "2791:2899",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ground": [
+    "Black",
+    "Sheet"
+   ],
+   "State": [
+    "Rest",
+    "Pressed",
+    "Disabled"
+   ]
+  },
+  "props": {
+   "Label": "TEXT"
+  },
+  "size": "370x52 (fills the Bar)",
+  "use": "button[part=primary] {ground=black|sheet action=…}: the bar's one main action. Ground from {ground=…} (Black = light glass with a grey gradient word; Sheet = black glass with white word: the pairing card's 'Connect'). Set Label to the dump's TEXT ('Brew', 'Done', 'Save', 'Fill the tank'…). State=Disabled when the dump's bg is rgba(255,255,255,0.08) on black (or the flat grey on the sheet); Pressed only when the dump catches gx-press. Inside a bar use the Bar component (its Primary fills); alone, place a 370x52 instance at the dumped x,y."
+ },
+ "Key": {
+  "id": "2791:2948",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ground": [
+    "Black",
+    "Sheet"
+   ],
+   "Content": [
+    "Icon",
+    "Text"
+   ],
+   "State": [
+    "Rest",
+    "Pressed",
+    "Disabled",
+    "On"
+   ]
+  },
+  "props": {
+   "Label": "TEXT",
+   "Icon": "INSTANCE_SWAP"
+  },
+  "size": "Icon hugs, padding 0 16 = 52x52; Text hugs, padding 0 20, min 52 ('Later' = 80x52)",
+  "use": "button[part=key] {ground=… on=…}: a secondary action, dark glass on black / raised glass on the sheet. Content=Icon for an svg key (backKey 'Back' 52x52 = icon/chevron-left; − / + = icon/minus, icon/plus); Content=Text otherwise, Label = the dump's TEXT ('Later', 'Skip', 'Reset', 'Details', 'Tune the taste', 'Now'…). State=On for {on=true} (the picked key: light glass, black word); Disabled when its word is white 25 %. key.cancelKey_… ('Cancel', 100.7 wide): set the instance's paddingLeft/Right to 24. key.wide_… (370x52, 'Stop'): use Bar Layout=Key, or set the instance to FILL / width 370. In a bar use the Bar component; elsewhere place at the dumped x,y."
+ },
+ "Key · Small": {
+  "id": "2791:2972",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Content": [
+    "Icon",
+    "Text"
+   ],
+   "State": [
+    "Rest",
+    "Pressed"
+   ]
+  },
+  "props": {
+   "Label": "TEXT",
+   "Icon": "INSTANCE_SWAP"
+  },
+  "size": "Icon 44x44; Text hugs x 40 ('What it means' = 139x40)",
+  "use": "Content=Icon: the sentence's inline clock key, key.inKey_….clockKey_… aria='Schedule it' 44x44 (clock 22, white 92 %): place at the dumped x,y inside the sentence. Content=Text: the top-row key key.topKey_… (40 tall, Medium 15/16, 'What it means' at y 62): set Label, right-align it (x = 386 - width), y 62. Both on black only."
+ },
+ "Bar": {
+  "id": "2791:3214",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ground": [
+    "Black",
+    "Sheet"
+   ],
+   "Layout": [
+    "Primary",
+    "Key + Primary",
+    "Key"
+   ]
+  },
+  "props": {
+   "(nested, exposed)": "Key and Primary: set their Label / State / Icon on the Bar instance"
+  },
+  "size": "402x52",
+  "use": "div[part=bar].bar_… @16,799 370x52 (pad 0 16 gap 8): place the Bar at x 0, y 799 (layout/bar-top). Layout=Primary when the bar holds only button[part=primary]; Layout='Key + Primary' when a button[part=key] comes first (Later | Done, Back | Done, Cancel | Brew): set the nested Key's Label (or Content=Icon + Icon for 'Back') and the Primary's Label. The nested Key HUGs and the Primary FILLs, so switching the nested Key to Content=Icon gives Back 52 wide (16 px side padding) and the Primary 310 at x 76, as in home/sheet--level-water and make/sentence--cups (fixed 18 Dec: icon keys used to keep 80); don't resize the nested Key, set its Content/Label instead. Layout=Key for div[part=bar].keyBar_… holding one wide key (370x52, 'Stop'): set the Key's Label. Ground=Sheet only for a bar on a pale card."
+ },
+ "Circle": {
+  "id": "2791:3246",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "State": [
+    "Rest",
+    "Pressed",
+    "Open",
+    "Locked"
+   ]
+  },
+  "props": {
+   "Value": "TEXT",
+   "Unit": "TEXT",
+   "Name": "TEXT",
+   "Show unit": "BOOLEAN"
+  },
+  "size": "80x80",
+  "use": "button/div[part=circle] (aria 'Water, 250 ml per cup'; also disc_… 'Bloom, 45 s', circle_191 'Water for 6 cups'): Value = the value TEXT ('250', 'Off'), Unit = the unit TEXT ('ml', 'g', 's', 'cups'), Name = the name TEXT. 'Off' has no unit: Show unit = false. State: Rest by default; Open for .open_… / {open=true} (dark glass, white ink: it's being edited); Locked for .locked_… / {locked=true} (a well while brewing); Pressed only for gx-press. Three in a row: use Circles."
+ },
+ "Circles": {
+  "id": "2791:3252",
+  "type": "COMPONENT",
+  "variants": {},
+  "props": {
+   "(nested, exposed)": "Circle · Water, Circle · Coffee, Circle · Milk: set each one's Value / Unit / Name / Show unit / State"
+  },
+  "size": "402x80",
+  "use": "div[part=circles] (flex row gap 32, centred; circles at x 49, 161, 273): place at x 0 and the dump's y (Home ready: 512). Defaults Water 250 ml · Coffee 15 g · Milk Off; override each nested Circle from the dump (e.g. Milk 200 ml: Value 200, Unit ml, Show unit true)."
+ },
+ "Segmented": {
+  "id": "2792:5613",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ground": [
+    "Black",
+    "Sheet"
+   ],
+   "Options": [
+    "2",
+    "3"
+   ],
+   "Lines": [
+    "One",
+    "Two"
+   ]
+  },
+  "props": {
+   "(nested, exposed)": "Segment · <label>: set each one's Label / Detail and Picked (exactly one On)"
+  },
+  "size": "370 x hug (52 one line, 53 two lines)",
+  "use": "div[part=segmented].segmented_… {ground=…} (not .switch_…, see Switch): Ground from {ground=…}; Options = how many button[part=segment] it holds; Lines=Two when each segment has a detail line under its word (Short / 190 ml), else One. Resize the instance's width to the dump's (308, 356, 316, 428…); the segments share it equally and the height hugs. For each nested Segment set Label (and Detail) to the dump's TEXTs and Picked=On for the one with {on=true}, Off for the rest. Place at the dumped x,y."
+ },
+ "Segment": {
+  "id": "2792:5545",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Ground": [
+    "Black",
+    "Sheet"
+   ],
+   "Lines": [
+    "One",
+    "Two"
+   ],
+   "Picked": [
+    "Off",
+    "On"
+   ]
+  },
+  "props": {
+   "Label": "TEXT",
+   "Detail": "TEXT"
+  },
+  "size": "hug x 44 min (45 two lines)",
+  "use": "button[part=segment]: lives inside Segmented (already nested there; you only set its props). Picked=On for {on=true}."
+ },
+ "Switch": {
+  "id": "2792:5634",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Size": [
+    "Settings",
+    "Brews"
+   ],
+   "Value": [
+    "Off",
+    "On"
+   ]
+  },
+  "props": {},
+  "size": "118x40 (Settings), 118x50 (Brews)",
+  "use": "div[part=segmented].segmented_….switch_… (Off | On): Size=Settings for switch_112 (118x40: the settings toggles 'Sounds', 'Keep it warm'… at x 268, right edge 386); Size=Brews for switch_84 (118x50: a brew on the schedule, 'Weekdays at 7:00am'). Value = the label of the segment with {on=true}. Place at the dumped x,y."
+ },
+ "Segment · Switch": {
+  "id": "2792:5554",
+  "type": "COMPONENT_SET",
+  "variants": {
+   "Size": [
+    "Settings",
+    "Brews"
+   ],
+   "Picked": [
+    "Off",
+    "On"
+   ]
+  },
+  "props": {
+   "Label": "TEXT"
+  },
+  "size": "55x34 / 54x44",
+  "use": "A half of Switch (already nested; don't place alone)."
+ },
+ "icon/menu": {
+  "id": "2788:2343",
+  "type": "COMPONENT",
+  "size": "20x20",
+  "use": "The menu's two lines (inside Menu button)."
+ },
+ "icon/chevron-left": {
+  "id": "2788:2350",
+  "type": "COMPONENT",
+  "size": "20x20",
+  "use": "Back (Back button, a Key's Icon)."
+ },
+ "icon/chevron-right": {
+  "id": "2788:2357",
+  "type": "COMPONENT",
+  "size": "20x20",
+  "use": "A › (the lead pill uses it at 14x14, 50 %). For other sizes resize the instance (the glyph scales)."
+ },
+ "icon/clock": {
+  "id": "2788:2372",
+  "type": "COMPONENT",
+  "size": "24x24",
+  "use": "Schedule it: the alarm / the sentence's inline key (22x22 there)."
+ },
+ "icon/x": {
+  "id": "2788:2379",
+  "type": "COMPONENT",
+  "size": "20x20",
+  "use": "Close the camera (Back button's Icon)."
+ },
+ "icon/settings": {
+  "id": "2788:2390",
+  "type": "COMPONENT",
+  "size": "20x20",
+  "use": "The menu's Settings row gear (Lucide settings, 1.75 stroke)."
+ },
+ "icon/minus": {
+  "id": "2788:2398",
+  "type": "COMPONENT",
+  "size": "20x20",
+  "use": "A key's − (the app's Inter Medium 24 glyph, outlined)."
+ },
+ "icon/plus": {
+  "id": "2788:2406",
+  "type": "COMPONENT",
+  "size": "20x20",
+  "use": "A key's + (outlined Inter Medium 24 glyph)."
+ },
+ "_icons_note": "Every icon is one filled vector named 'Glyph' (fill bound to color/ink/on-sheet); recolour an instance by overriding Glyph's fill (white on dark glass: bind color/ink/on-black).",
+ "styles": {
+  "paint": {
+   "Ondo/Glass/Black": "S:9fac57476aa208a4838b4476bf6253388aeea263,",
+   "Ondo/Glass/Black · Pressed": "S:0a5e6a009f6a9ff5dca97699a1787c966b1ef6db,",
+   "Ondo/Glass/Dark": "S:3b49c2e1024f5934fb3d153a2b3b454960de2a7d,",
+   "Ondo/Glass/Dark · Pressed": "S:fc83b868d235eec045762c519b385b8ee7c5e4fe,",
+   "Ondo/Glass/Disabled · Key on black": "S:47d9d02cd6bad9b31ff9f2e43ff6c73bc3f7f50e,",
+   "Ondo/Glass/Disabled · Key on sheet": "S:17f435da3792f2b8ec4962287beace85410a6469,",
+   "Ondo/Glass/Disabled · Primary on black": "S:a8b6eb2838a38d35d845eda02e9448a166c33c03,",
+   "Ondo/Glass/Disabled · Primary on sheet": "S:59fd9ad078412104f83d63e5d2eb7084055a947e,",
+   "Ondo/Glass/Label on light": "S:bbccff690ca409c15e1154f0148b4f639307a45c,",
+   "Ondo/Glass/Light": "S:ac7a7ff40fd7b1205a9781cac0c252d9bfdb0393,",
+   "Ondo/Glass/Light · Pressed": "S:4bfa71bee2c933bbc71b6a3136285ec4c33581f1,",
+   "Ondo/Glass/Raised": "S:90d48ec0e1a8c0c685bf88af2c96a6e5ea00e522,",
+   "Ondo/Glass/Raised · Pressed": "S:7c685906f796079a64ce3d9878e436df69e50cdf,",
+   "Ondo/Sheet/Ground": "S:7c75839410318c4d6b298480e24af5c9403bec3c,",
+   "Ondo/Well/Locked circle": "S:e1ade63c143c8c49562d968bbfe399af1fca2e67,",
+   "Ondo/Well/On black": "S:cfea17c689276aa88736fc04aa0fb8d78aabc0a3,",
+   "Ondo/Well/On sheet": "S:f850f82a8a0ae96b3e999b20480f7c6a5177de90,"
+  },
+  "effect": {
+   "Ondo/Glass/Black": "S:31ced850e3c73f16a7289fb97e25c81f40ace3a3,",
+   "Ondo/Glass/Dark": "S:cdf161a0da4953edd75ed9b6c549127e0f17f435,",
+   "Ondo/Glass/Dark · On sheet": "S:0b78943d9506ac2f24adc6357ad3f94ca25da5c1,",
+   "Ondo/Glass/Dark · Open circle": "S:78741f88632dc7b74cee441f17ccfddfc2190d4c,",
+   "Ondo/Glass/Light": "S:8b73530309e1b392e7f549155444158d12a56f14,",
+   "Ondo/Glass/Light · Primary": "S:8cfb4eb4d544f2d718e79d5e904e03e97ff24561,",
+   "Ondo/Glass/Raised": "S:6f94c2ecfe13a16db3545d23f2ac38182cb51e8b,",
+   "Ondo/Glass/Raised · Pressed": "S:d25b04d11a81cd12373a30a86be2f6fda8d8f52c,",
+   "Ondo/Sheet/Edge": "S:0a6990ff6feba85c90dae768d06efd3b9f5727f1,",
+   "Ondo/Well/On black": "S:f22031f011f614e783a893635f4d06d01659d189,",
+   "Ondo/Well/On sheet": "S:2f7c4eb659b737f3891680a56d87d318815387d3,"
+  },
+  "text": {
+   "Ondo/Sentence 40": "S:c671c4835bb2b5a7a11cd7ebd397e50866decbdc,",
+   "Ondo/Number 64": "S:b6f207d2587829144835423ebad2febbf13c43fa,",
+   "Ondo/Number 56": "S:4a434557aa33a47b863de240e7c12cae09ffac57,",
+   "Ondo/Statement 34": "S:c0b493e9707503db3b1ef39fe591a76c5081766b,",
+   "Ondo/Statement 36": "S:92b41d725605fc2d3a0629fc80a1ce3b88034227,",
+   "Ondo/Title 26": "S:8f3fceada45d01ec9a1927ad8174372a60b6f444,",
+   "Ondo/Value 22": "S:5a11bedae82f6ab6d06cfd0373fba20059e84bf2,",
+   "Ondo/Heading 20": "S:9a42c921b3fd7db0729c49eeda00b07d6a42288e,",
+   "Ondo/Body 17": "S:51160e57bc3dfa0315945003f33fbc31a7feb8bf,",
+   "Ondo/Body 17 Medium": "S:1ff77d17be0f0ce83bcc44d14b33da17ac214fbe,",
+   "Ondo/Label 16": "S:23c8e2739b7be4b1ebbe38ef1d9a1bb884a68b1e,",
+   "Ondo/Button 16": "S:3f236fdf9697ac1924815f3dd9aecb6059c62ab5,",
+   "Ondo/Detail 15": "S:b4e585faf83ff360fc403c4c5686873c029a080d,",
+   "Ondo/Detail 15 Medium": "S:2628c8753a3780a388c5de5611e14e5af301502c,",
+   "Ondo/Small 13": "S:cf44681127250fcda8541c1d7de8d01fe616fe8f,",
+   "Ondo/Small 13 Medium": "S:46f7113791a3cdbff62ed0682ee12af30ca1b0db,",
+   "Ondo/Caption 12": "S:2e459043f478d316f9489f0f3d2ccb2e4487f1a9,",
+   "Ondo/Micro 11": "S:bffe35b38f1dc9fdac48cdb4d9469602306014f8,",
+   "Ondo/Status 17": "S:0e4b90a49c2da2afc95d6d30ca85a7f956305851,",
+   "Ondo/Wheel 40": "S:a3869746b1fe544931b6160b56c27548f0159041,",
+   "Ondo/Segment 15": "S:b50bc00f2f4b3debd57ea10c6d7d4e213e2cd0f2,",
+   "Ondo/Segment 15 · Two lines": "S:8a8df143f51ee4388745e436523731ad3159c75a,",
+   "Ondo/Switch 14": "S:d6d8d38e58a6c5444319941aac4ffb35e3077b4e,",
+   "_note": "Apply with await text.setTextStyleIdAsync(id). Which style for which dump font: 500 40px/48-49 = Sentence 40 (Wheel 40 in a wheel), 500 34px/40 = Statement 34, 500 26px/32 = Title 26, 500 22px/26 = Value 22, 500 20px/24 = Heading 20, 400 17px/24 = Body 17, 500 17px/24 = Body 17 Medium, 500 16px/20 = Label 16, 500 16px/16 = Button 16, 400 15px/20 = Detail 15, 500 15px/20 = Detail 15 Medium, 400 13px/16 = Small 13, 500 13px/16 = Small 13 Medium, 400 12px/14 = Caption 12, 400 11px/14 = Micro 11, 590 17px -apple-system = Status 17."
+  },
+  "_use": {
+   "the top sheet (div[part=top-sheet])": "fill style Ondo/Sheet/Ground + effect Ondo/Sheet/Edge, radius 24 24 40 40, clip content",
+   "a segmented track": "Ondo/Well/On black (or On sheet) fill + the matching Ondo/Well effect",
+   "a locked circle": "Ondo/Well/Locked circle + effect Ondo/Well/On sheet",
+   "light glass on black (bgi starting rgb(253,253,253))": "Ondo/Glass/Light + effect Ondo/Glass/Light (Ondo/Glass/Light · Primary on Brew)",
+   "raised glass (bgi starting rgb(255,255,255))": "Ondo/Glass/Raised + effect Ondo/Glass/Raised",
+   "dark glass (bgi starting rgb(45,45,45))": "Ondo/Glass/Dark + effect Ondo/Glass/Dark",
+   "a gradient word on light glass (span bgi rgba(0,0,0,.9) → rgba(102,102,102,.9))": "text fill style Ondo/Glass/Label on light",
+   "spread shadows": "spread only renders on frames with a fill and clip content on: set clipsContent = true on any glass frame you build by hand"
+  }
+ }
+}

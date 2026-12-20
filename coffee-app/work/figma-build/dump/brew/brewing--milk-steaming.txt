@@ -1,0 +1,28 @@
+# brewing--milk-steaming  "Steamed milk, steaming"  section: Steamed milk  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x569  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      button[part=avatar].avatar_99.topLeft_121 aria="Menu" {ground=sheet} @16,62 40x40  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:40px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | pos:absolute | grid:40px gap normal
+        svg @26,72 20x20  overflow:hidden  SVG(461 chars, in json)
+      div[part=machine].machine_37 @-154,-50 1012x1012  pos:absolute
+        img @-154,-50 1012x1012  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+        div.display_50 @65.4,101.2 270.8x330.1  bg:rgb(0, 0, 0) | radius:2px | overflow:hidden | pos:absolute
+          svg aria="The machine: 0:16" @65.4,101.2 270.8x330.1  overflow:hidden  SVG(1334 chars, in json)
+    div[part=fit].fit_243 @16,606 370x156  pos:absolute
+      div.statement_23 @16,606 370x48  flex:row gap 16px jc space-between ai baseline
+        span @16,606 169.5x48
+          TEXT "Steaming" @16,605 169.5x49  font:500 40px/48px Inter color:rgb(255, 255, 255)
+        span.num_18.on_4 @297.9,606 88.1x48
+          TEXT "0:16" @297.9,605 88.1x49  font:500 40px/48px Inter color:rgb(255, 255, 255) num:tabular-nums
+      p.detail_34 @16,658 370x24
+        TEXT "Frothing it to a fine foam" @16,660 195.2x20  font:500 17px/24px Inter color:rgba(255, 255, 255, 0.38)
+      div.track_67 @16,702 370x60
+        svg aria="Steaming" @16,702 370x60  SVG(26751 chars, in json)
+    div[part=bar].keyBar_71 @16,799 370x52  pos:absolute | flex:row gap normal jc normal ai normal
+      button[part=key].key_277.wide_79 {ground=black} @16,799 370x52  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:40px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset | flex:row gap normal jc center ai center | pad:0px 20px 0px 20px
+        TEXT "Stop" @183.5,815 35x20  font:500 16px/16px Inter color:rgb(255, 255, 255) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")

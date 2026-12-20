@@ -1,0 +1,1372 @@
+{
+ "file": "JjYZ36KumcZZpcTq4FxorT",
+ "exported": "2026-12-19",
+ "page": {
+  "id": "2779:2143",
+  "name": "↳ Ondo · 07 Taste check"
+ },
+ "top": [
+  {
+   "chars": "Taste check",
+   "h": 72,
+   "id": "2819:15625",
+   "name": "Title",
+   "type": "TEXT",
+   "w": 358,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "chars": "After a cup, Ondo asks how it was. You slide one arc from sour to bitter, tell Ondo, and it says what it will change next time. I wanted the machine to learn your taste without you ever touching a number.",
+   "h": 102,
+   "id": "2819:15626",
+   "name": "Intro",
+   "type": "TEXT",
+   "w": 880,
+   "x": 0,
+   "y": 96
+  },
+  {
+   "children": [
+    {
+     "chars": "Telling Ondo how it tasted",
+     "h": 40,
+     "id": "2819:15628",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 391,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Slide the arc to how it tasted and tap Tell Ondo, or Skip. Either way, you end up back Home.",
+     "h": 28,
+     "id": "2819:15629",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:3317",
+     "name": "rate · At rest",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "How was it?",
+     "h": 24,
+     "id": "2819:15630",
+     "name": "Name · How was it?",
+     "type": "TEXT",
+     "w": 104,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:3344",
+     "name": "rated · Before and after · A touch sour",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1042,
+     "y": 284
+    },
+    {
+     "chars": "A touch less sour",
+     "h": 24,
+     "id": "2819:15631",
+     "name": "Name · A touch less sour",
+     "type": "TEXT",
+     "w": 149,
+     "x": 1042,
+     "y": 248
+    },
+    {
+     "h": 0,
+     "id": "2819:15632",
+     "name": "Arrow · Slide to sour, then Tell Ondo",
+     "type": "VECTOR",
+     "w": 488,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15633",
+     "name": "Arrow label · Slide to sour, then Tell Ondo",
+     "type": "INSTANCE",
+     "w": 212,
+     "x": 716,
+     "y": 1093
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:15635",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 802,
+     "y": 1161
+    },
+    {
+     "h": 64,
+     "id": "2819:15636",
+     "name": "Arrow · Skip",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 538,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15637",
+     "name": "Arrow label · Skip",
+     "type": "INSTANCE",
+     "w": 53,
+     "x": 651.5,
+     "y": 1157
+    },
+    {
+     "chars": "Home · page 04",
+     "h": 24,
+     "id": "2819:15639",
+     "name": "Exit · Home · page 04",
+     "type": "TEXT",
+     "w": 137,
+     "x": 1724,
+     "y": 1097
+    },
+    {
+     "h": 0,
+     "id": "2819:15640",
+     "name": "Arrow · Done",
+     "type": "VECTOR",
+     "w": 248,
+     "x": 1460,
+     "y": 1109
+    },
+    {
+     "h": 32,
+     "id": "2819:15641",
+     "name": "Arrow label · Done",
+     "type": "INSTANCE",
+     "w": 60,
+     "x": 1554,
+     "y": 1093
+    },
+    {
+     "h": 108,
+     "id": "2819:15643",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 120,
+     "y": 1222
+    },
+    {
+     "h": 108,
+     "id": "2819:15645",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 1042,
+     "y": 1222
+    }
+   ],
+   "h": 1474,
+   "id": "2819:15627",
+   "name": "Telling Ondo how it tasted",
+   "type": "SECTION",
+   "w": 1981,
+   "x": 0,
+   "y": 318
+  },
+  {
+   "children": [
+    {
+     "chars": "Holding the arc",
+     "h": 40,
+     "id": "2819:15648",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 229,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Hold the arc and the scale spreads out so a small move is easy; the lines near the pin take the taste's colour.",
+     "h": 28,
+     "id": "2819:15649",
+     "name": "Hold the arc and the scale spreads out s…",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:3527",
+     "name": "rate · Held near sour",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Near sour",
+     "h": 24,
+     "id": "2819:15650",
+     "name": "Name · Near sour",
+     "type": "TEXT",
+     "w": 85,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:3536",
+     "name": "rate · Held near perfect",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 284
+    },
+    {
+     "chars": "Near perfect",
+     "h": 24,
+     "id": "2819:15651",
+     "name": "Name · Near perfect",
+     "type": "TEXT",
+     "w": 109,
+     "x": 642,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:3545",
+     "name": "rate · Held near bitter",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 1164,
+     "y": 284
+    },
+    {
+     "chars": "Near bitter",
+     "h": 24,
+     "id": "2819:15652",
+     "name": "Name · Near bitter",
+     "type": "TEXT",
+     "w": 93,
+     "x": 1164,
+     "y": 248
+    }
+   ],
+   "h": 1278,
+   "id": "2819:15647",
+   "name": "Holding the arc",
+   "type": "SECTION",
+   "w": 1686,
+   "x": 0,
+   "y": 1952
+  },
+  {
+   "children": [
+    {
+     "chars": "Just right, or bitter",
+     "h": 40,
+     "id": "2819:15654",
+     "name": "Section title",
+     "type": "TEXT",
+     "w": 280,
+     "x": 120,
+     "y": 120
+    },
+    {
+     "chars": "Just right keeps everything as it was. A bitter cup goes the other way from a sour one.",
+     "h": 28,
+     "id": "2819:15655",
+     "name": "Section text",
+     "type": "TEXT",
+     "w": 1000,
+     "x": 120,
+     "y": 172
+    },
+    {
+     "h": 874,
+     "id": "2788:3362",
+     "name": "rated · Before and after · Perfect",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 120,
+     "y": 284
+    },
+    {
+     "chars": "Just right",
+     "h": 24,
+     "id": "2819:15656",
+     "name": "Name · Just right",
+     "type": "TEXT",
+     "w": 82,
+     "x": 120,
+     "y": 248
+    },
+    {
+     "h": 874,
+     "id": "2788:3375",
+     "name": "rated · Before and after · Bitter",
+     "screen": true,
+     "type": "FRAME",
+     "w": 402,
+     "x": 642,
+     "y": 284
+    },
+    {
+     "chars": "Less bitter",
+     "h": 24,
+     "id": "2819:15657",
+     "name": "Name · Less bitter",
+     "type": "TEXT",
+     "w": 92,
+     "x": 642,
+     "y": 248
+    },
+    {
+     "h": 108,
+     "id": "2819:15658",
+     "name": "Note",
+     "type": "INSTANCE",
+     "w": 402,
+     "x": 642,
+     "y": 1222
+    }
+   ],
+   "h": 1450,
+   "id": "2819:15653",
+   "name": "Just right, or bitter",
+   "type": "SECTION",
+   "w": 1240,
+   "x": 0,
+   "y": 3390
+  }
+ ],
+ "screens": [
+  {
+   "h": 874,
+   "id": "2788:3317",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:3317",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      118,
+      370,
+      32
+     ],
+     "id": "2792:11326",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "How was it?"
+      }
+     },
+     "p": "Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      154,
+      176,
+      24
+     ],
+     "chars": "Your 2 cups of Geisha",
+     "id": "2792:11328",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      168,
+      141,
+      192,
+      639
+     ],
+     "id": "2792:11329",
+     "inst": {
+      "key": "74efae42ef3f30a06fe463cb8776573ee6981814",
+      "main": "Rating arc",
+      "setKey": "072a7edad3701f8d953850f261faa506a315ab79",
+      "variant": {
+       "State": "At rest"
+      }
+     },
+     "p": "Rating arc",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2792:11377",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:11382",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "rate · At rest",
+   "section": "Telling Ondo how it tasted",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:3344",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:3344",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      181.5,
+      402,
+      335
+     ],
+     "id": "2792:13341",
+     "inst": {
+      "key": "4577ec212ef4bbc48b32c7214e4cd207db1d7df0",
+      "main": "Before and after mark",
+      "setKey": "a5b47eeed927700479f0f0d2f534b5b529461839",
+      "variant": {
+       "Rating": "A touch sour"
+      }
+     },
+     "p": "Mark",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap24 pad0,0,0,0",
+     "b": [
+      16,
+      540.5,
+      370,
+      20
+     ],
+     "id": "2792:13360",
+     "inst": {
+      "key": "d2d74dac88ceda0fdc151b1e16013f67a3157df0",
+      "main": "Before and after key",
+      "setKey": "f941ff0a37574656163ddad00d072b204aca40b9",
+      "variant": {
+       "Items": "Two"
+      }
+     },
+     "p": "Key",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      632,
+      307,
+      98
+     ],
+     "chars": "A touch less sour\nnext time",
+     "id": "2792:13367",
+     "p": "Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      206,
+      24
+     ],
+     "chars": "1° hotter and a finer grind",
+     "id": "2792:13368",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2792:13369",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:13372",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "rated · Before and after · A touch sour",
+   "section": "Telling Ondo how it tasted",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1042,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:3527",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:3527",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      118,
+      370,
+      32
+     ],
+     "id": "2792:11823",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "How was it?"
+      }
+     },
+     "p": "Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      154,
+      176,
+      24
+     ],
+     "chars": "Your 2 cups of Geisha",
+     "id": "2792:11825",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      168,
+      141,
+      192,
+      639
+     ],
+     "id": "2792:11826",
+     "inst": {
+      "key": "db58c04dbbc6140c01b684141540cfc1e2c8375a",
+      "main": "Rating arc",
+      "setKey": "072a7edad3701f8d953850f261faa506a315ab79",
+      "variant": {
+       "State": "Held near sour"
+      }
+     },
+     "p": "Rating arc",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2792:11874",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:11879",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "rate · Held near sour",
+   "section": "Holding the arc",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:3536",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:3536",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      118,
+      370,
+      32
+     ],
+     "id": "2792:11937",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "How was it?"
+      }
+     },
+     "p": "Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      154,
+      176,
+      24
+     ],
+     "chars": "Your 2 cups of Geisha",
+     "id": "2792:11939",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      168,
+      141,
+      192,
+      639
+     ],
+     "id": "2792:11940",
+     "inst": {
+      "key": "7e4962e2964f9bdb8cda4b0c56158522793e777b",
+      "main": "Rating arc",
+      "setKey": "072a7edad3701f8d953850f261faa506a315ab79",
+      "variant": {
+       "State": "Held near perfect"
+      }
+     },
+     "p": "Rating arc",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2792:11988",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:11993",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "rate · Held near perfect",
+   "section": "Holding the arc",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:3545",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:3545",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "al": "V gap0 pad0,0,0,0",
+     "b": [
+      16,
+      118,
+      370,
+      32
+     ],
+     "id": "2792:12076",
+     "inst": {
+      "key": "d399dff00766bedcfeb2e7c9770da4d1f696c4cb",
+      "main": "Page title",
+      "props": {
+       "Text": "How was it?"
+      }
+     },
+     "p": "Page title",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      154,
+      176,
+      24
+     ],
+     "chars": "Your 2 cups of Geisha",
+     "id": "2792:12078",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      168,
+      141,
+      192,
+      639
+     ],
+     "id": "2792:12079",
+     "inst": {
+      "key": "7030755f9dbd55f6cab0a21308113a2c26feca45",
+      "main": "Rating arc",
+      "setKey": "072a7edad3701f8d953850f261faa506a315ab79",
+      "variant": {
+       "State": "Held near bitter"
+      }
+     },
+     "p": "Rating arc",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2792:12127",
+     "inst": {
+      "key": "ba25e733ca4bb08181f0434cb10a630e300120f3",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Key + Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:12132",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "rate · Held near bitter",
+   "section": "Holding the arc",
+   "type": "FRAME",
+   "w": 402,
+   "x": 1164,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:3362",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:3362",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      196,
+      402,
+      282
+     ],
+     "id": "2792:13381",
+     "inst": {
+      "key": "6c6eebf82ff09db5789fad2b925df7e67c6172b0",
+      "main": "Before and after mark",
+      "setKey": "a5b47eeed927700479f0f0d2f534b5b529461839",
+      "variant": {
+       "Rating": "Perfect"
+      }
+     },
+     "p": "Mark",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap24 pad0,0,0,0",
+     "b": [
+      16,
+      502,
+      370,
+      20
+     ],
+     "id": "2792:13395",
+     "inst": {
+      "key": "5b3c16cb76d61ecc56fd151d3e20bb9c22787308",
+      "main": "Before and after key",
+      "setKey": "f941ff0a37574656163ddad00d072b204aca40b9",
+      "variant": {
+       "Items": "One"
+      }
+     },
+     "p": "Key",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      608,
+      299,
+      98
+     ],
+     "chars": "Just right,\nnothing changes",
+     "id": "2792:13399",
+     "p": "Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      714,
+      355,
+      48
+     ],
+     "chars": "Your next Geisha brews the same: 94°, 45 s,\nMedium-fine",
+     "id": "2792:13400",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2792:13401",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:13404",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "rated · Before and after · Perfect",
+   "section": "Just right, or bitter",
+   "type": "FRAME",
+   "w": 402,
+   "x": 120,
+   "y": 284
+  },
+  {
+   "h": 874,
+   "id": "2788:3375",
+   "kind": "screen",
+   "layers": [
+    {
+     "b": [
+      0,
+      0,
+      402,
+      874
+     ],
+     "id": "2788:3375",
+     "p": "",
+     "t": "FRAME",
+     "vars": {
+      "bottomLeftRadius": "radius/screen",
+      "bottomRightRadius": "radius/screen",
+      "fills": [
+       "color/ground/black"
+      ],
+      "topLeftRadius": "radius/screen",
+      "topRightRadius": "radius/screen"
+     }
+    },
+    {
+     "b": [
+      0,
+      232.5,
+      402,
+      282
+     ],
+     "id": "2792:13413",
+     "inst": {
+      "key": "e3de4ed3655bbccb3e52a41ea8d0aa461ba80ac7",
+      "main": "Before and after mark",
+      "setKey": "a5b47eeed927700479f0f0d2f534b5b529461839",
+      "variant": {
+       "Rating": "Bitter"
+      }
+     },
+     "p": "Mark",
+     "t": "INSTANCE"
+    },
+    {
+     "al": "H gap24 pad0,0,0,0",
+     "b": [
+      16,
+      538.5,
+      370,
+      20
+     ],
+     "id": "2792:13432",
+     "inst": {
+      "key": "d2d74dac88ceda0fdc151b1e16013f67a3157df0",
+      "main": "Before and after key",
+      "setKey": "f941ff0a37574656163ddad00d072b204aca40b9",
+      "variant": {
+       "Items": "Two"
+      }
+     },
+     "p": "Key",
+     "t": "INSTANCE"
+    },
+    {
+     "b": [
+      16,
+      681,
+      362,
+      49
+     ],
+     "chars": "Less bitter next time",
+     "id": "2792:13439",
+     "p": "Statement",
+     "t": "TEXT",
+     "textStyle": "Ondo/Sentence 40",
+     "vars": {
+      "textRangeFills": [
+       "color/ink/on-black",
+       "color/ink/dim-on-black"
+      ]
+     }
+    },
+    {
+     "b": [
+      16,
+      738,
+      234,
+      24
+     ],
+     "chars": "2° cooler and a coarser grind",
+     "id": "2792:13440",
+     "p": "Detail",
+     "t": "TEXT",
+     "textStyle": "Ondo/Body 17",
+     "vars": {
+      "fills": [
+       "color/ink/detail-on-black"
+      ]
+     }
+    },
+    {
+     "al": "H gap8 pad0,16,0,16",
+     "b": [
+      0,
+      799,
+      402,
+      52
+     ],
+     "id": "2792:13441",
+     "inst": {
+      "key": "ad81ec936b31c4c0211c377de01f73a4d07f4cc9",
+      "main": "Bar",
+      "setKey": "a56b9752f6434cb6814455ba42f040ae9e5a0a46",
+      "variant": {
+       "Ground": "Black",
+       "Layout": "Primary"
+      }
+     },
+     "p": "Bar",
+     "t": "INSTANCE",
+     "vars": {
+      "itemSpacing": "space/gap-s",
+      "paddingLeft": "space/margin",
+      "paddingRight": "space/margin"
+     }
+    },
+    {
+     "al": "H gap0 pad2,16,0,16",
+     "b": [
+      0,
+      0,
+      402,
+      62
+     ],
+     "id": "2792:13444",
+     "inst": {
+      "key": "3cfcb39f68097481608783694af50c93b226b559",
+      "main": "Status bar",
+      "setKey": "ed1eaa0c8ff1e19758d2d328c4550a7731767989",
+      "variant": {
+       "Ink": "Light"
+      }
+     },
+     "p": "Status bar",
+     "t": "INSTANCE"
+    }
+   ],
+   "name": "rated · Before and after · Bitter",
+   "section": "Just right, or bitter",
+   "type": "FRAME",
+   "w": 402,
+   "x": 642,
+   "y": 284
+  }
+ ],
+ "nonOndoBindings": []
+}

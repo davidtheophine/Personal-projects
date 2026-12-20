@@ -215,34 +215,71 @@ function Run({ ctx }: { ctx: R5Ctx }) {
 
 /* ---------- the care page: the machine and its three circles; under it, what it needs now ---------- */
 
-/** the care page's sheet: as tall as his sentence sheet, so the needs sit right under it whatever they say */
-const CARE_SHEET = 560
+/**
+ * The care page says it the way the other care pages do (his "the headers need to be bigger to match the aesthetic
+ * …of the rest of the pages"; "very little text… too much space"): one statement at the sentence's size, what it means
+ * in a line under it, then anything else it needs, as the descale page lists what you'll need. The sheet sizes from the
+ * words (SheetPage), so there's no dead black between them. What stops a brew is said in yellow over the statement,
+ * as Home says it.
+ */
+function CareWords({ ctx }: { ctx: R5Ctx }) {
+  const needs = needsOf(ctx)
+  const m = ctx.machine
+  const name = m.name
+  if (!needs.length)
+    return (
+      <>
+        <Statement>
+          {name} has <W>all it needs</W>
+        </Statement>
+        <Detail className={s.gapS}>
+          Water for <W>{m.water} cups</W>, beans for <W>{m.beans}</W>. The next descale is in <W>{m.descaleIn} brews</W>.
+        </Detail>
+      </>
+    )
+  const [first, ...rest] = needs
+  const supplies = needs.filter((n) => n.k !== "descale")
+  const both = supplies.length === 2
+  const soon = !first.block && first.k !== "descale"
+  const head =
+    first.k === "descale" ? (
+      <>
+        Time to <W>descale</W>
+      </>
+    ) : both ? (
+      <>
+        {name} needs <W>water</W> and <W>beans</W>
+      </>
+    ) : (
+      <>
+        {name} needs <W>{first.k === "water" ? "water" : "beans"}</W>
+        {soon ? " soon" : ""}
+      </>
+    )
+  const others = both ? rest.filter((n) => n.k === "descale") : rest
+  return (
+    <>
+      {first.block && <Warning className={s.careWarn}>{first.line.replace(/^Add (water|beans) to brew/, "Not enough $1 for")}</Warning>}
+      <Statement>{head}</Statement>
+      <Detail className={s.gapS}>{both ? `${supplies[0].detail} ${supplies[1].detail}` : first.detail}</Detail>
+      {others.map((n) => (
+        <Detail key={n.k} className={s.gapM}>
+          <W>{n.line}</W>
+          <br />
+          {n.detail}
+        </Detail>
+      ))}
+    </>
+  )
+}
 
 function CarePage({ ctx }: { ctx: R5Ctx }) {
-  const needs = needsOf(ctx)
-  const first = needs[0]
+  const first = needsOf(ctx)[0]
   return (
     <SheetPage
       ctx={ctx}
-      sheetH={CARE_SHEET}
       hero={{ h: 115, node: <CareCircles ctx={ctx} /> }}
-      block={
-        <div className={s.needs} data-part="care-needs">
-          {needs.length ? (
-            needs.map((n) => (
-              <div key={n.k} className={s.need}>
-                {n.block ? <Warning>{n.line}</Warning> : <p className={s.needLine}>{n.line}</p>}
-                <p className={s.needDetail}>{n.detail}</p>
-              </div>
-            ))
-          ) : (
-            <div className={s.need}>
-              <p className={s.needLine}>{ctx.machine.name} has all it needs</p>
-              <p className={s.needDetail}>The next descale is in {ctx.machine.descaleIn} brews.</p>
-            </div>
-          )}
-        </div>
-      }
+      block={<CareWords ctx={ctx} />}
       bar={first ? <Bar label={first.action} alarm={false} onPress={() => ctx.go(first.fix)} /> : <Bar label="Done" alarm={false} onPress={ctx.back} />}
     />
   )

@@ -218,7 +218,8 @@ export const PROTOTYPE: Prototype = {
       groups: R5_SIDEBAR.map((g) => ({ title: g.title, screens: g.views.map((id) => ({ id, label: R5_LABEL[id], component: R5Screen })) })),
       choices: [
         // a pill per key screen, on its views: its ideas (src/round5/keys.tsx); every other screen is in its pick
-        ...R5_KEYS.map((k) => ({
+        // (a key screen down to one idea, Home since the usuals went, has no pill: nothing to pick)
+        ...R5_KEYS.filter((k) => k.ideas.length > 1).map((k) => ({
           id: `r5-k-${k.id}`,
           label: k.name,
           options: k.ideas.map((i) => ({ id: i.id, label: i.label })),

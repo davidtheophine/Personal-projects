@@ -1,0 +1,185 @@
+# nine-key  "The nine coffees, drawn"  section: The nine coffees  1270x1252  box bg rgb(0, 0, 0)
+div.nine_96 @0,0 1270x1252  bg:rgb(0, 0, 0) | grid:402px 402px 402px gap 16px | pad:16px 16px 16px 16px
+  div.cell_105 @16,16 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Geisha: Acidity bright, Aroma fragrant, Sweetness sweet, Body light, Bitterness mild" @16,16 402x284  SVG(11494 chars, in json)
+    span.cellName_112 @16,304 402x24  pad:0px 16px 0px 16px
+      TEXT "Geisha" @32,306 55.4x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @32,332 370x68  grid:12px 55.7656px 282.234px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,336 12x12  bg:rgb(250, 235, 122) | radius:2px
+        span.family_50 @54,332 55.8x20  pad:0px 14px 0px 0px
+          TEXT "Citrus" @54,332 41.8x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @119.8,332 282.2x20  overflow:hidden
+          TEXT "Bergamot" @119.8,332 68.4x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,360 12x12  bg:rgb(227, 187, 253) | radius:2px
+        span.family_50 @54,356 55.8x20  pad:0px 14px 0px 0px
+          TEXT "Floral" @54,356 39x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @119.8,356 282.2x20  overflow:hidden
+          TEXT "Jasmine" @119.8,356 59x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,384 12x12  bg:rgb(255, 146, 163) | radius:2px
+        span.family_50 @54,380 55.8x20  pad:0px 14px 0px 0px
+          TEXT "Fruit" @54,380 31.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @119.8,380 282.2x20  overflow:hidden
+          TEXT "White peach" @119.8,380 88.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @434,16 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Hambela Natural: Acidity bright, Aroma fragrant, Sweetness sweet, Body full, Bitterness mild" @434,16 402x284  SVG(11426 chars, in json)
+    span.cellName_112 @434,304 402x24  pad:0px 16px 0px 16px
+      TEXT "Hambela Natural" @450,306 133.8x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @450,332 370x68  grid:12px 134.25px 203.75px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,336 12x12  bg:rgb(217, 172, 251) | radius:2px
+        span.family_50 @472,332 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Floral" @472,332 39x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @616.3,332 203.8x20  overflow:hidden
+          TEXT "Rose" @616.3,332 35x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,360 12x12  bg:rgb(136, 136, 255) | radius:2px
+        span.family_50 @472,356 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Berry & wine" @472,356 89.9x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @616.3,356 203.8x20  overflow:hidden
+          TEXT "Blueberry" @616.3,356 68.8x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,384 12x12  bg:rgb(183, 69, 130) | radius:2px
+        span.family_50 @472,380 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Caramel & cocoa" @472,380 120.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @616.3,380 203.8x20  overflow:hidden
+          TEXT "Cacao nib" @616.3,380 71.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @852,16 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Pink Bourbon: Acidity bright, Aroma fragrant, Sweetness sweet, Body full, Bitterness mild" @852,16 402x284  SVG(11430 chars, in json)
+    span.cellName_112 @852,304 402x24  pad:0px 16px 0px 16px
+      TEXT "Pink Bourbon" @868,306 107.7x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @868,332 370x68  grid:12px 134.25px 203.75px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @868,336 12x12  bg:rgb(227, 187, 253) | radius:2px
+        span.family_50 @890,332 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Floral" @890,332 39x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @1034.3,332 203.8x20  overflow:hidden
+          TEXT "Hibiscus" @1034.3,332 60.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @868,360 12x12  bg:rgb(255, 146, 163) | radius:2px
+        span.family_50 @890,356 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Fruit" @890,356 31.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @1034.3,356 203.8x20  overflow:hidden
+          TEXT "Strawberry" @1034.3,356 78.6x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @868,384 12x12  bg:rgb(205, 109, 156) | radius:2px
+        span.family_50 @890,380 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Caramel & cocoa" @890,380 120.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @1034.3,380 203.8x20  overflow:hidden
+          TEXT "Cane sugar" @1034.3,380 80.9x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @16,428 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Kiambu AA: Acidity bright, Aroma fragrant, Sweetness sweet, Body full, Bitterness mild" @16,428 402x284  SVG(11523 chars, in json)
+    span.cellName_112 @16,716 402x24  pad:0px 16px 0px 16px
+      TEXT "Kiambu AA" @32,718 89.6x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @32,744 370x68  grid:12px 103.922px 234.078px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,748 12x12  bg:rgb(250, 235, 122) | radius:2px
+        span.family_50 @54,744 103.9x20  pad:0px 14px 0px 0px
+          TEXT "Citrus" @54,744 41.8x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @167.9,744 234.1x20  overflow:hidden
+          TEXT "Grapefruit" @167.9,744 71.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,772 12x12  bg:rgb(127, 228, 205) | radius:2px
+        span.family_50 @54,768 103.9x20  pad:0px 14px 0px 0px
+          TEXT "Tea & herbal" @54,768 88.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @167.9,768 234.1x20  overflow:hidden
+          TEXT "Black tea" @167.9,768 64.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,796 12x12  bg:rgb(157, 162, 255) | radius:2px
+        span.family_50 @54,792 103.9x20  pad:0px 14px 0px 0px
+          TEXT "Berry & wine" @54,792 89.9x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @167.9,792 234.1x20  overflow:hidden
+          TEXT "Blackcurrant" @167.9,792 89.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @434,428 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Nyamasheke: Acidity bright, Aroma fragrant, Sweetness sweet, Body light, Bitterness mild" @434,428 402x284  SVG(11466 chars, in json)
+    span.cellName_112 @434,716 402x24  pad:0px 16px 0px 16px
+      TEXT "Nyamasheke" @450,718 104.3x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @450,744 370x68  grid:12px 102.344px 235.656px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,748 12x12  bg:rgb(250, 230, 90) | radius:2px
+        span.family_50 @472,744 102.3x20  pad:0px 14px 0px 0px
+          TEXT "Citrus" @472,744 41.8x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @584.3,744 235.7x20  overflow:hidden
+          TEXT "Lemon" @584.3,744 48.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,772 12x12  bg:rgb(89, 219, 196) | radius:2px
+        span.family_50 @472,768 102.3x20  pad:0px 14px 0px 0px
+          TEXT "Tea & herbal" @472,768 88.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @584.3,768 235.7x20  overflow:hidden
+          TEXT "Black tea" @584.3,768 64.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,796 12x12  bg:rgb(251, 113, 137) | radius:2px
+        span.family_50 @472,792 102.3x20  pad:0px 14px 0px 0px
+          TEXT "Fruit" @472,792 31.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @584.3,792 235.7x20  overflow:hidden
+          TEXT "Red apple" @584.3,792 70.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @852,428 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Tarrazú Honey: Acidity bright, Aroma fragrant, Sweetness sweet, Body full, Bitterness mild" @852,428 402x284  SVG(11431 chars, in json)
+    span.cellName_112 @852,716 402x24  pad:0px 16px 0px 16px
+      TEXT "Tarrazú Honey" @868,718 117.6x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @868,744 370x44  grid:12px 134.25px 203.75px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @868,748 12x12  bg:rgb(251, 113, 137) | radius:2px
+        span.family_50 @890,744 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Fruit" @890,744 31.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @1034.3,744 203.8x20  overflow:hidden
+          TEXT "Apricot" @1034.3,744 51.2x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @868,772 12x12  bg:rgb(183, 69, 130) | radius:2px
+        span.family_50 @890,768 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Caramel & cocoa" @890,768 120.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @1034.3,768 203.8x20  overflow:hidden
+          TEXT "Honey, Almond" @1034.3,768 107.4x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @16,840 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Huehuetenango: Acidity soft, Aroma quiet, Sweetness sweet, Body full, Bitterness mild" @16,840 402x284  SVG(11456 chars, in json)
+    span.cellName_112 @16,1128 402x24  pad:0px 16px 0px 16px
+      TEXT "Huehuetenango" @32,1130 128.4x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @32,1156 370x44  grid:12px 134.25px 203.75px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,1160 12x12  bg:rgb(237, 91, 121) | radius:2px
+        span.family_50 @54,1156 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Fruit" @54,1156 31.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @198.3,1156 203.8x20  overflow:hidden
+          TEXT "Plum" @198.3,1156 35.1x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @32,1184 12x12  bg:rgb(171, 53, 122) | radius:2px
+        span.family_50 @54,1180 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Caramel & cocoa" @54,1180 120.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @198.3,1180 203.8x20  overflow:hidden
+          TEXT "Milk chocolate, Brown sugar" @198.3,1180 199.7x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @434,840 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Mogiana Natural: Acidity soft, Aroma quiet, Sweetness sweet, Body full, Bitterness bitter" @434,840 402x284  SVG(11353 chars, in json)
+    span.cellName_112 @434,1128 402x24  pad:0px 16px 0px 16px
+      TEXT "Mogiana Natural" @450,1130 132x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @450,1156 370x44  grid:12px 134.25px 203.75px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,1160 12x12  bg:rgb(219, 75, 110) | radius:2px
+        span.family_50 @472,1156 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Fruit" @472,1156 31.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @616.3,1156 203.8x20  overflow:hidden
+          TEXT "Dried cherry" @616.3,1156 88.3x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @450,1184 12x12  bg:rgb(165, 52, 123) | radius:2px
+        span.family_50 @472,1180 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Caramel & cocoa" @472,1180 120.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @616.3,1180 203.8x20  overflow:hidden
+          TEXT "Hazelnut, Dark chocolate" @616.3,1180 177.5x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+  div.cell_105 @852,840 402x396  flex:column gap normal jc normal ai normal
+    svg aria="Gayo Wet-Hulled: Acidity soft, Aroma fragrant, Sweetness dry, Body full, Bitterness bitter" @852,840 402x284  SVG(11396 chars, in json)
+    span.cellName_112 @852,1128 402x24  pad:0px 16px 0px 16px
+      TEXT "Gayo Wet-Hulled" @868,1130 136.3x20  font:500 17px/24px Inter color:rgb(255, 255, 255)
+    div.key_37 @868,1156 370x44  grid:12px 134.25px 203.75px gap 4px 10px
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @868,1160 12x12  bg:rgb(160, 51, 124) | radius:2px
+        span.family_50 @890,1156 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Caramel & cocoa" @890,1156 120.3x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @1034.3,1156 203.8x20  overflow:hidden
+          TEXT "Dark cocoa" @1034.3,1156 80.9x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)
+      div.keyRow_47 @-8828,-292 0x0
+        i.swatch_53 @868,1184 12x12  bg:rgb(59, 98, 167) | radius:2px
+        span.family_50 @890,1180 134.3x20  pad:0px 14px 0px 0px
+          TEXT "Roast & spice" @890,1180 95.6x19  font:400 15px/20px Inter color:rgb(255, 255, 255)
+        span.notes_64 @1034.3,1180 203.8x20  overflow:hidden
+          TEXT "Cedar, Clove" @1034.3,1180 90.3x19  font:400 15px/20px Inter color:rgba(255, 255, 255, 0.56)

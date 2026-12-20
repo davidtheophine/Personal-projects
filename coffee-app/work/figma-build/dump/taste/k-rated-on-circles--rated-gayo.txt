@@ -1,0 +1,40 @@
+# k-rated-on-circles--rated-gayo  "Gayo, bitter"  section: Recalibrated · On the circles  402x874  box bg rgb(0, 0, 0)
+div.phone_3 {r5-phone=true skin=lit-glass} @0,0 402x874  bg:rgb(0, 0, 0) | radius:24px | overflow:hidden
+  div[part=app].app_372 @0,0 402x874  bg:rgb(0, 0, 0) | overflow:hidden | pos:absolute
+    div[part=top-sheet].sheet_25 @0,0 402x620  bgi:linear-gradient(rgb(242, 242, 242), rgb(242, 242, 242) calc(100% - 24px), rgb(239, 239, 239) calc(100% - 3px), rgb(242, 242, 242)) | radius:24px 24px 40px 40px | shadow:rgb(255, 255, 255) 0px -1.5px 0px 0px inset, rgba(0, 0, 0, 0.043) 0px -2.5px 0px 0px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0px 0px | overflow:hidden | pos:absolute
+      div[part=machine].machine_37 @-20,72 442x444  pos:absolute
+        img @-20,72 442x444  overflow:clip | pos:absolute  src:/r3/machine.png fit:cover
+      div[part=circles].circles_137 @0,505 402x80  pos:absolute | flex:row gap 32px jc center ai center
+        div[part=circle].circle_137.disc_16 aria="Temperature, 85°, was 87°" {on=true} @49,505 80x80  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:80px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset, rgb(0, 0, 0) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.14) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.1) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.discValue_32 @70.2,524.5 37.5x26  flex:row gap 2px jc center ai baseline
+            TEXT "85°" @70.2,524.5 37.5x26  font:500 22px/26px Inter color:rgb(255, 255, 255) ls:-0.22px align:center num:tabular-nums
+          span.discName_56 @75.6,551.5 26.7x14  opacity:0.5
+            TEXT "Heat" @75.6,550.5 26.7x15  font:400 12px/14px Inter color:rgb(255, 255, 255) align:center num:tabular-nums
+        div[part=circle].circle_137.disc_16 aria="Grind, Coarse, was Medium-coarse" {on=true} @161,505 80x80  bgi:linear-gradient(rgb(45, 45, 45), rgb(35, 35, 35) 10%, rgb(33, 33, 33) 20%, rgb(33, 33, 33) 35%, rgb(32, 32, 32) 60%, rgb(32, 32, 32) 85%, rgb(39, 39, 39) 98%, rgb(43, 43, 43)) | radius:80px | shadow:rgb(92, 92, 92) 0px 0.34px 0px 0px inset, rgb(70, 70, 70) 0px 1.01px 0px 0px inset, rgb(92, 92, 92) 0px -0.34px 0px 0px inset, rgb(70, 70, 70) 0px -1.01px 0px 0px inset, rgb(0, 0, 0) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.14) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.1) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.discValue_32 {word=true} @173.8,527.5 54.4x18
+            TEXT "Coarse" @173.8,526.5 54.4x20  font:500 16px/18px Inter color:rgb(255, 255, 255) align:center num:tabular-nums
+          span.discName_56 @185.5,548.5 30.9x14  opacity:0.5
+            TEXT "Grind" @185.5,547.5 30.9x15  font:400 12px/14px Inter color:rgb(255, 255, 255) align:center num:tabular-nums
+        div[part=circle].circle_137.disc_16 aria="Bloom, 30 s" @273,505 80x80  bgi:linear-gradient(rgb(255, 255, 255), rgb(252, 252, 252) 8%, rgb(249, 249, 249) 22%, rgb(247, 247, 247) 50%, rgb(247, 247, 247) 82%, rgb(251, 251, 251) 94%, rgb(255, 255, 255)) | radius:80px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(180, 180, 180) -1.33px 0px 0px -0.83px, rgb(180, 180, 180) 1.33px 0px 0px -0.83px, rgb(210, 210, 210) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.06) 0px 6px 14px -2px | flex:column gap 1px jc center ai center
+          span.discValue_32 @294.6,523 36.9x29  flex:row gap 2px jc center ai baseline
+            TEXT "30" @294.6,523 28x26  font:500 22px/26px Inter color:rgb(0, 0, 0) ls:-0.22px align:center num:tabular-nums
+            span.discUnit_50 @324.6,526 6.9x26  opacity:0.5
+              TEXT "s" @324.6,531 6.9x16  font:400 13px/26px Inter color:rgb(0, 0, 0) align:center num:tabular-nums
+          span.discName_56 @295.2,553 35.7x14  opacity:0.5
+            TEXT "Bloom" @295.2,552 35.7x15  font:400 12px/14px Inter color:rgb(0, 0, 0) align:center num:tabular-nums
+    div[part=fit].fit_243 @16,657 370x105  pos:absolute
+      p[part=sentence].sentence_249 @16,657 370x49
+        TEXT "next time" @200.3,657 174.5x49  font:500 40px/normal Inter color:rgba(255, 255, 255, 0.38)
+        span.on_135 @16,657 184.3x49
+          TEXT "Less bitter" @16,657 184.3x49  font:500 40px/normal Inter color:rgb(255, 255, 255)
+      p.detail_142 @16,714 370x48
+        TEXT "Coarser grounds let the water through sooner, and cooler water pulls out less bitterness" @16,716 365.7x44 (2 lines)  font:400 17px/24px Inter color:rgba(255, 255, 255, 0.56)
+    div[part=bar].bar_166 @0,799 402x52  pos:absolute | flex:row gap 8px jc normal ai center | pad:0px 16px 0px 16px
+      button[part=primary].primary_178 {ground=black action=done} @16,799 370x52  bgi:linear-gradient(rgb(253, 253, 253), rgb(250, 250, 250) 2%, rgb(248, 248, 248) 4.5%, rgb(246, 246, 246) 8.5%, rgb(244, 244, 244) 13%, rgb(242, 242, 242) 18%, rgb(242, 242, 242) 35%, rgb(244, 244, 244) 43%, rgb(246, 246, 246) 55%, rgb(246, 246, 246) 83%, rgb(248, 248, 248) 92%, rgb(250, 250, 250) 96%, rgb(253, 253, 253) 99%, rgb(254, 254, 254)) | radius:56px | shadow:rgb(255, 255, 255) 0px 2px 0px 0px inset, rgb(255, 255, 255) 0px -1.66px 0px 0px inset, rgb(160, 160, 160) -1.33px 0px 0px -0.83px, rgb(160, 160, 160) 1.33px 0px 0px -0.83px, rgb(215, 215, 215) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.016) 0px 6.5px 6px 0.5px | flex:row gap normal jc center ai center | pad:16px 16px 16px 16px
+        span @181,817 40x16  bgi:linear-gradient(rgba(0, 0, 0, 0.9), rgba(102, 102, 102, 0.9))
+          TEXT "Done" @181,815 40x20  font:500 16px/16px Inter color:rgba(0, 0, 0, 0) align:center
+  div[part=side-sheet].side_405 @-344,0 344x874  bg:rgb(22, 22, 22) | transform:matrix(1, 0, 0, 1, -344, 0) | overflow:hidden | pos:absolute
+  div[part=status-bar].status_63 {ink=dark} @0,0 402x62  pos:absolute | flex:row gap normal jc space-between ai center | pad:2px 16px 0px 16px
+    span.statusTime_81 @16,20 78x24  flex:row gap normal jc center ai center | pad:2px 0px 0px 0px
+      TEXT "3:40" @36.2,23 37.7x20  font:590 17px/22px -apple-system color:rgb(0, 0, 0)
+    span.statusLevels_90 @308,21 78x22  bg:rgb(0, 0, 0) | mask:url("http://127.0.0.1:58063/assets/status-levels-DE5v34Wu.svg")
