@@ -126,11 +126,11 @@ body,
   gap: 10px;
 }
 
-/* the timeline (timeline.jsx): a lane for the times, then the scenes as clips, each its name over its
-   frames; press anywhere on it and drag */
+/* the timeline (timeline.jsx): a lane for the times, the notes' pins, then the scenes as clips, each its
+   name over its frames, then the sound's lanes; press anywhere on it and drag */
 .film-time {
   position: relative;
-  height: calc(var(--lane) + var(--name) + var(--strip));
+  height: calc(var(--lane) + var(--pins) + var(--name) + var(--strip) + var(--audio));
   touch-action: none;
   user-select: none;
   -webkit-user-select: none;
@@ -139,14 +139,17 @@ body,
 }
 .film-clip {
   position: absolute;
-  top: var(--lane);
-  bottom: 0;
+  top: calc(var(--lane) + var(--pins));
+  bottom: var(--audio);
   border-radius: 6px;
   background: var(--dk-surface);
   overflow: hidden;
 }
 .film-clip.on {
   background: var(--dk-fill-active);
+}
+.film-clip.sel {
+  box-shadow: inset 0 0 0 1.5px #fff;
 }
 .film-clip-name {
   display: block;
@@ -275,4 +278,196 @@ body,
     animation: none;
     transition: none;
   }
+}
+/* a word on the sound, beside its switch, while it's made (or why it couldn't be) */
+.film-note {
+  flex: none;
+  font: 500 12.5px/1 var(--dk-sans);
+  color: var(--dk-secondary);
+  animation: film-in 160ms var(--dk-ease);
+}
+
+/* the notes left on the timeline: a pin at a moment, a bar along a stretch; done ones faint */
+.film-pin {
+  position: absolute;
+  top: calc(var(--lane) + 3px);
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+}
+.film-pin.span {
+  margin-left: 0;
+  top: calc(var(--lane) + 4px);
+  height: 4px;
+  border-radius: 2px;
+}
+.film-pin.done {
+  opacity: 0.3;
+}
+.film-pin.on {
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.28);
+}
+/* the sound's lanes, each its stem's waveform and its clips (drawn), its name a switch */
+.film-lanes {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--audio);
+}
+.film-alane {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-radius: 6px;
+  background: var(--dk-surface);
+  overflow: hidden;
+}
+.film-alane canvas {
+  display: block;
+  transition: opacity 140ms var(--dk-ease);
+}
+.film-alane.off canvas {
+  opacity: 0.28;
+}
+.film-alane-name {
+  position: absolute;
+  left: 4px;
+  top: 3px;
+  padding: 2px 5px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--dk-surface);
+  font: 500 11px/1 var(--dk-sans);
+  color: var(--dk-label);
+  cursor: pointer;
+  transition: color 120ms var(--dk-ease);
+}
+.film-alane-name:hover {
+  color: var(--dk-text);
+}
+.film-alane.off .film-alane-name {
+  color: var(--dk-dim);
+}
+.film-alane-name:focus-visible {
+  outline: 1.5px solid #fff;
+}
+/* a stretch of time, picked (Shift and drag) */
+.film-range {
+  position: absolute;
+  top: var(--lane);
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow:
+    inset 1px 0 0 rgba(255, 255, 255, 0.8),
+    inset -1px 0 0 rgba(255, 255, 255, 0.8);
+  pointer-events: none;
+}
+/* the notes: what's picked, a note on it, and the notes so far */
+.film-notes {
+  /* (a set height, its list scrolling in it: a note added never moves the stage or the timeline) */
+  display: grid;
+  grid-template-rows: 34px minmax(0, 1fr);
+  height: 132px;
+  gap: 8px;
+  font: 400 13px/1.35 var(--dk-sans);
+  color: var(--dk-text);
+}
+.film-notes-pick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.film-notes-what {
+  font-weight: 500;
+  white-space: nowrap;
+}
+.film-notes-when {
+  color: var(--dk-secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.film-notes-pick textarea {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 34px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dk-surface);
+  font: inherit;
+  color: var(--dk-text);
+  resize: none;
+  outline: none;
+}
+.film-notes-pick textarea:focus-visible {
+  box-shadow: 0 0 0 1.5px #fff;
+}
+.film-notes-pick textarea::placeholder {
+  color: var(--dk-dim);
+}
+.film-notes-hint {
+  color: var(--dk-dim);
+}
+.film-notes-list {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.film-note-row {
+  display: grid;
+  grid-template-columns: 92px minmax(120px, auto) 1fr auto;
+  align-items: baseline;
+  gap: 10px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.film-note-row:hover,
+.film-note-row.on {
+  background: var(--dk-surface);
+}
+.film-note-row.done .film-note-text {
+  color: var(--dk-dim);
+  text-decoration: line-through;
+}
+.film-note-row button {
+  border: 0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: none;
+  font: 500 12px/1 var(--dk-sans);
+  color: var(--dk-secondary);
+  cursor: pointer;
+}
+.film-note-row button:hover {
+  color: var(--dk-text);
+}
+.film-save {
+  flex: none;
+  height: 34px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  font: 500 13px/1 var(--dk-sans);
+  color: #111;
+  cursor: pointer;
+  transition: transform 120ms var(--dk-ease), opacity 120ms var(--dk-ease);
+}
+.film-save:active {
+  transform: scale(0.97);
+}
+.film-save:disabled {
+  opacity: 0.35;
+  cursor: default;
 }

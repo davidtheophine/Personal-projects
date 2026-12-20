@@ -10,25 +10,43 @@
 //   poster, which cuts on its star to the first place again.
 import { Spring } from '../app/Levels.jsx'
 
-export const LOOP = 17.5
 export const FPS = 60
-export const FRAMES = LOOP * FPS
 export const BEAT = 0.5
+
+// the colour's scene, quicker: its story was made 3.5 s long and plays in 2.5 (David, 2026-12-18: "make
+// this part a bit faster"). Every time in the story below is as it was made, played through K: the colour's
+// stretch pressed into its new time, everything after it moved up (each move keeps its own ease, only
+// shorter, so nothing lurches where the stretch starts)
+const COLOUR = { from: 4.75, to: 8.25, takes: 2.5 }
+/** a story time as it was made → as it plays */
+export const K = (t) =>
+  t <= COLOUR.from ? t : t <= COLOUR.to ? COLOUR.from + ((t - COLOUR.from) * COLOUR.takes) / (COLOUR.to - COLOUR.from) : t - (COLOUR.to - COLOUR.from - COLOUR.takes)
 
 // (the story's scenes on its own clock, from its first frame; it starts as the cuts end, at STORY_AT)
 const STORY_SCENES = [
   { key: 'ground', name: 'Ground', from: 0, to: 1 },
   { key: 'wind', name: 'Wind', from: 1, to: 2.75 },
   { key: 'strands', name: 'Strands', from: 2.75, to: 4.75 },
-  { key: 'colour', name: 'Colour', from: 4.75, to: 8.25 },
-  { key: 'print', name: 'Print', from: 8.25, to: 8.75 },
+  { key: 'colour', name: 'Colour', from: 4.75, to: K(8.25) },
+  { key: 'print', name: 'Print', from: K(8.25), to: K(8.75) },
 ]
 export const STORY_AT = 4.5 // the cuts' end (HOME), where the story starts
+export const LAND = K(8.5) // the eye's at rest over the print from here (the story's own clock)
+export const STORY_END = K(8.75) // (on its clock) the story's last frame: the print, the very one the levels hold
+// the 3D stack: the print, landed, opens at once into its levels; turns, and is closed into the poster
+export const OPEN = STORY_AT + STORY_END
+export const CLOSE = OPEN + 2.25
+// the close: away from rest quickly but not at once (a short ease in, so its names go over a few
+// frames, not one), then a long landing without creeping; still quicker than the open
+export const CLOSE_T = 0.9
+export const POSTER = CLOSE + CLOSE_T // the poster, home, to the end
+export const LOOP = Math.round((POSTER + 1.1) * FPS) / FPS
+export const FRAMES = Math.round(LOOP * FPS)
 export const SCENES = [
   { key: 'places', name: 'Places', from: 0, to: STORY_AT },
   ...STORY_SCENES.map((c) => ({ ...c, from: c.from + STORY_AT, to: c.to + STORY_AT })),
-  { key: 'levels', name: 'Levels', from: 13.25, to: 16.4 },
-  { key: 'poster', name: 'Poster', from: 16.4, to: 17.5 },
+  { key: 'levels', name: 'Levels', from: OPEN, to: POSTER },
+  { key: 'poster', name: 'Poster', from: POSTER, to: LOOP },
 ]
 export const sceneAt = (t) => SCENES.find((s) => t >= s.from && t < s.to) || SCENES[SCENES.length - 1]
 
@@ -154,8 +172,6 @@ function pchip(ts, ys) {
 // tall): a 30° eye this far off sees 1.8 print widths top to bottom
 export const FOV = 30 * RAD
 export const FLAT = 0.9 / Math.tan(FOV / 2)
-export const LAND = 8.5 // the eye's at rest over the print from here (the story's own clock)
-export const STORY_END = 8.75 // (on its clock) the story's last frame: the print, the very one the levels hold
 
 /**
  * The camera's poses and the moves between them, from what the place is (P: { hw the heading that runs
@@ -184,11 +200,11 @@ export function cameraKeys(P) {
       // (each close pose slides just far enough that no corner of the frame sees past it)
       { at: [1.95, 4.5], ease: [0.45, 0.5], to: close(4.5, [...f, 30, hw + 4 * s, 0.42, 30]) },
       // creeping on along them as the strands come
-      { at: [3.847, 7.1], ease: [0.5, 0.5], to: close(7.1, [...f, 29, hw - 14 * s, 0.34, 30]) },
+      { at: [3.847, K(7.1)], ease: [0.5, 0.5], to: close(K(7.1), [...f, 29, hw - 14 * s, 0.34, 30]) },
       // back out, one long breath, and on up over the print as it presses flat: going back first and
       // rising after, so the coloured ground goes by whole, three-quarters on
-      { at: [4.7, 8.3], ease: [0.5, 0.45], to: [0, 0, 0, null, null, FLAT, null] },
-      { at: [5.9, LAND], ease: [0.45, 0.5], to: [null, null, null, 90, 0, null, null] },
+      { at: [4.7, K(8.3)], ease: [0.5, 0.45], to: [0, 0, 0, null, null, FLAT, null] },
+      { at: [K(5.9), LAND], ease: [0.45, 0.5], to: [null, null, null, 90, 0, null, null] },
     ],
   }
 }
@@ -292,7 +308,7 @@ export function cameraOf({ from, moves }) {
 export const STORY = {
   lift: 1.6, // the relief as tall as the levels draw it, and this much again, so it reads as a model
   rise: [0, 0.8], // the ground rises at once (ease out, from the cut), and presses flat again (press)
-  press: [7.8, LAND],
+  press: [K(7.8), LAND],
   base: 0.03, // the block under it (the levels' BASE)
   // the clouds the wind brings: a bank blown in from upwind at a steady speed (its front from just short
   // of the print's upwind edge to its downwind one, in), high, casting their shadows, the hills pushing
@@ -311,7 +327,7 @@ export const STORY = {
   windIn: [1.35, 2.45],
   straggle: 0.3,
   windTip: 0.02,
-  windGo: [7.0, 7.8], // and go (where the strands haven't already taken them)
+  windGo: [K(7.0), K(7.8)], // and go (where the strands haven't already taken them)
   apart: [16, 5], // css px between them, seen whole and close in (closer: more of them)
   // as polished wire: how wide (css px), how sharp the sun's glint along it, how dark its shadow on the
   // plaster, how much of the air's warmth bleeds into the plaster under them
@@ -332,13 +348,13 @@ export const STORY = {
     [0.8, 60],
     [3.847, -40],
     [4.381, -52],
-    [6.5, -85],
-    [7.9, 20],
+    [K(6.5), -85],
+    [K(7.9), 20],
     [LAND, 0],
   ],
   // and the strands' shine lifted through the story (the print's own sheen, polish and glints by the time
   // it lands): up as the eye comes close, down as it presses flat
-  shine: { sheen: 0.7, polish: 0.8, glints: 0.8, up: [3.61, 4.263], down: [7.8, 8.25] },
+  shine: { sheen: 0.7, polish: 0.8, glints: 0.8, up: [3.61, 4.263], down: [K(7.8), K(8.25)] },
   // the plaster lit as a model's on a turntable is: from the eye's upper left (upwind), raking, so its
   // hills read as hills whichever way the hour's sun is; the sheet's relief too, until it's pressed flat
   // and lit by the sun as the print is
@@ -356,27 +372,27 @@ export const STORY = {
   // close view, across it, then on to the downwind edge ([t, where, 1: from the close view's mark])
   // (the eye's watched the wire a while before they reach it, and it watches them come)
   form: [
-    [4.75, -0.5, 0],
-    [5.3, -0.1, 1],
-    [6.4, 0.1, 1],
-    [7.9, 0.8, 0],
+    [K(4.75), -0.5, 0],
+    [K(5.3), -0.1, 1],
+    [K(6.4), 0.1, 1],
+    [K(7.9), 0.8, 0],
   ],
   spread: 0.12, // how far each strand leads or trails the front
   lag: 0.03, // the finer ones, after
   tip: 0.004,
-  fine: [3.551, 4.263, 6.7, 7.7], // close in, the print's own strands and a little finer: each one a thread
+  fine: [3.551, 4.263, K(6.7), K(7.7)], // close in, the print's own strands and a little finer: each one a thread
   fineCap: 1.5,
-  focus: [3.432, 4.322, 6.5, 7.7], // soft away from the eye's mark close in
+  focus: [3.432, 4.322, K(6.5), K(7.7)], // soft away from the eye's mark close in
   soft: 1.4,
   // going in, the ground beyond the eye's mark falls away into the room's dark (from this many times
   // the mark's distance to this many, at most this much; coming as the eye goes down to the wires and
   // going as it pulls back)
-  depth: { from: 1.0, to: 1.85, most: 0.82, at: [2.839, 4.026, 6.6, 8] },
+  depth: { from: 1.0, to: 1.85, most: 0.82, at: [2.839, 4.026, K(6.6), K(8)] },
   warmth: 0.85, // the wind's lines show the air's warmth this strongly where it changes most (its 90th percentile)
-  eye: [7.8, LAND], // to the print's own eye
-  mark: [8.15, 8.35], // its star
-  paper: [8.25, 8.5], // and its words (the levels' print, as the stack holds it), quickly, so they're read
-  shadow: [0, 0.3, 8.2, LAND], // the print's shadow on the page: going as it lifts, coming as it lands
+  eye: [K(7.8), LAND], // to the print's own eye
+  mark: [K(8.15), K(8.35)], // its star
+  paper: [K(8.25), K(8.5)], // and its words (the levels' print, as the stack holds it), quickly, so they're read
+  shadow: [0, 0.3, K(8.2), LAND], // the print's shadow on the page: going as it lifts, coming as it lands
   gloss: { way: [0.86, -0.5], speed: 2.0, still: 0.35 }, // the places' light (glossAt): which way it runs, how fast (tilt a second), the quick cuts' tilt
 }
 const formAt = (t, mark) => {
@@ -532,13 +548,8 @@ export function montageAt(t) {
   return i
 }
 
-// --- the 3D stack: the release page's open and close, a slow turn, a pointer's run up the names ---
-export const OPEN = STORY_AT + STORY_END // the print, landed, opens at once into its levels
-export const CLOSE = OPEN + 2.25
-// the close: away from rest quickly but not at once (a short ease in, so its names go over a few
-// frames, not one), then a long landing without creeping; still quicker than the open
-export const CLOSE_T = 0.9
-export const POSTER = CLOSE + CLOSE_T // the poster, home, to the end
+// --- the 3D stack: the release page's open and close (OPEN, CLOSE, CLOSE_T, POSTER: at the top), a slow
+// turn, a pointer's run up the names ---
 export const closeEase = bezier(0.45, 0, 0.12, 1)
 export const YAW = -32 // the release page's (app/Levels.jsx YAW)
 export const PITCH = 24 // (and PITCH)

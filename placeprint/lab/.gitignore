@@ -6,3 +6,5 @@ dist/
 data/
 # the launch film's renders (scripts/film-export.mjs)
 film/out/
+# the launch film’s sounds, fetched and cut (scripts/film-sounds.mjs)
+film/sounds/

@@ -1,7 +1,12 @@
-// The film's timeline, under its stage: the scenes as clips as long as they last (script.js's SCENES and
-// LOOP, read as they are), each with its frames along it; the white playhead with its scene and time
-// over it; and under the pointer a faint line with the time a click lands on. Press anywhere on it and
-// drag to scrub: the playhead stays under the pointer, and the frame follows it.
+// The film's timeline, under its stage, the rig it's reviewed on: the scenes as clips as long as they
+// last (script.js's SCENES and LOOP, read as they are), each with its frames along it; under them the
+// sound's lanes (its track's: Chords' piano, strings, percussion; Weather's woodwinds, brass, timpani
+// and log drum; both tracks' foley and air), each clip of the score where it sounds (notes
+// by their pitch) over its stem's waveform; over them the notes left on it; the white playhead with its
+// scene and time over it; and under the pointer a faint line with the time a click lands on.
+// Press anywhere and drag to scrub: the playhead stays under the pointer, and the frame follows it.
+// A click picks what's under it (a scene, a clip: the playhead goes to its hit; a note), Shift and drag
+// picks a stretch of time, and a lane's name turns it off and on (Alt: it alone).
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { FPS, LOOP, SCENES, sceneAt } from './script.js'
 
@@ -10,6 +15,16 @@ const NAME = 22 // a clip's name
 const STRIP = 40 // its frames
 const TILE = Math.round((STRIP * 16) / 9)
 const GAP = 2 // between clips
+const PINS = 12 // the notes left on it, over the clips
+// the sound's lanes, a track's buses in order: how tall each is (the first two have notes; every track
+// has five, so the rig stays the same height whichever plays)
+const LANE_H = [40, 40, 26, 26, 26]
+/** a track's lanes (its buses: [bus, name]) */
+export const lanesOf = (buses) => buses.map(([bus, name], i) => ({ bus, name, h: LANE_H[i] ?? 26 }))
+const LANE_GAP = 3
+const AUDIO_TOP = 8 // (between the scenes and the lanes)
+const AUDIO = AUDIO_TOP + LANE_H.reduce((a, h) => a + h + LANE_GAP, 0)
+const laneTop = (k) => AUDIO_TOP + LANE_H.slice(0, k).reduce((a, h) => a + (h ?? 26) + LANE_GAP, 0)
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
 const cls = (...xs) => xs.filter(Boolean).join(' ')
 const lastFrame = () => Math.max(0, Math.ceil(LOOP * FPS - 1e-6) - 1)
@@ -37,7 +52,7 @@ function clipsOf(width) {
  * the film's frames). shoot(times, w, h): the film's frames at those times, w × h px each (data URLs),
  * or null till the film's made. look: what the frames look like (when it changes, they're shot again).
  */
-export function Timeline({ t, width, playing, onScrub, shoot, look }) {
+export function Timeline({ t, width, playing, onScrub, shoot, look, lanes = [], sounds = [], waves = null, heard = {}, onLane, sel = null, onSelect, notes = [], onPick }) {
   const box = useRef(null)
   const head = useRef(null)
   const ghost = useRef(null)
@@ -46,11 +61,15 @@ export function Timeline({ t, width, playing, onScrub, shoot, look }) {
   const [hold, setHold] = useState(null) // where it is while held (px)
   const [over, setOver] = useState(null) // where it is while it's only over it
   const clips = useMemo(() => clipsOf(width), [width])
+  const laid = useMemo(() => layLanes(sounds, width, lanes), [sounds, width, lanes])
+  const pressed = useRef(null) // where the press began, and whether it's picking a stretch
+  const [range, setRange] = useState(null) // [from px, to px] while a stretch is picked
   const timeAt = (x) => clamp(Math.round((x / width) * LOOP * FPS), 0, lastFrame()) / FPS
   const xOf = (e) => clamp(e.clientX - box.current.getBoundingClientRect().left, 0, width)
   const scene = sceneAt(t)
   const x = hold ?? (t / LOOP) * width
 
+  const yOf = (e) => e.clientY - box.current.getBoundingClientRect().top
   const down = (e) => {
     if (e.button !== 0 || held.current != null) return
     // (the press focuses it as a pointer does, so its keyboard ring stays off)
@@ -58,12 +77,26 @@ export function Timeline({ t, width, playing, onScrub, shoot, look }) {
     held.current = e.pointerId
     const at = xOf(e)
     last.current = at
-    setHold(at)
+    pressed.current = { x: at, y: yOf(e), stretch: e.shiftKey, far: false }
     setOver(null)
+    if (e.shiftKey) {
+      setRange([at, at])
+      return
+    }
+    setHold(at)
     onScrub('start', timeAt(at))
   }
   const move = (e) => {
     const at = xOf(e)
+    const p = pressed.current
+    if (held.current === e.pointerId && p) {
+      if (Math.abs(at - p.x) > 3) p.far = true
+      if (p.stretch) {
+        last.current = at
+        setRange([p.x, at])
+        return
+      }
+    }
     if (held.current === e.pointerId) {
       last.current = at
       setHold(at)
@@ -75,9 +108,59 @@ export function Timeline({ t, width, playing, onScrub, shoot, look }) {
     if (held.current !== e.pointerId) return
     held.current = null
     const at = last.current
-    setHold(null)
+    const p = pressed.current
+    pressed.current = null
     setOver(inside && e.pointerType !== 'touch' ? at : null)
+    if (p && p.stretch) {
+      setRange(null)
+      const [a, b] = [Math.min(p.x, at), Math.max(p.x, at)]
+      if (b - a > 3 && onSelect) onSelect({ kind: 'range', label: `${timeAt(a).toFixed(2)}–${timeAt(b).toFixed(2)} s`, from: timeAt(a), to: timeAt(b) })
+      return
+    }
+    setHold(null)
+    // a click (not a drag): pick what's under it
+    const hit = p && !p.far && inside ? pick(p.x, p.y) : undefined
+    if (hit && hit.kind === 'clip') {
+      onSelect && onSelect(hit)
+      onScrub('end', clamp(Math.round(hit.at * FPS), 0, lastFrame()) / FPS)
+      return
+    }
+    if (hit && hit.kind === 'note') {
+      onPick && onPick(hit.note)
+      onScrub('end', clamp(Math.round(hit.note.what.from * FPS), 0, lastFrame()) / FPS)
+      return
+    }
+    if (hit !== undefined && onSelect) onSelect(hit)
     onScrub('end', timeAt(at))
+  }
+  // what a click at (x, y) is on: a note's pin, a scene, a clip of the sound; null: nothing (it picks nothing)
+  const pick = (x, y) => {
+    if (y < LANE + PINS && y >= LANE - 2) {
+      let best = null
+      for (const n of notes) {
+        const d = Math.abs((n.what.from / LOOP) * width - x)
+        if (d < 8 && (!best || d < best.d)) best = { d, n }
+      }
+      return best ? { kind: 'note', note: best.n } : null
+    }
+    const top = LANE + PINS + NAME + STRIP
+    if (y < top) {
+      const s = sceneAt(timeAt(x))
+      return { kind: 'scene', key: s.key, label: s.name, from: s.from, to: s.to }
+    }
+    const k = lanes.findIndex((l, i) => y >= top + laneTop(i) && y < top + laneTop(i) + l.h)
+    if (k < 0) return null
+    const L = lanes[k]
+    const yy = y - top - laneTop(k)
+    let best = null
+    for (const c of laid[L.bus] || []) {
+      if (x < c.x0 - 4 || x > c.x1 + 4) continue
+      const d = Math.abs(c.xh - x) * 0.6 + Math.abs(c.y + c.h / 2 - yy) * 2 + (x < c.x0 || x > c.x1 ? 6 : 0)
+      if (!best || d < best.d) best = { d, c }
+    }
+    if (!best) return null
+    const c = best.c.clip
+    return { kind: 'clip', i: c.i, bus: c.bus, key: c.key, label: c.name, at: c.at, from: c.from, to: c.to }
   }
   const up = (e) => {
     const r = box.current.getBoundingClientRect()
@@ -142,7 +225,7 @@ export function Timeline({ t, width, playing, onScrub, shoot, look }) {
     <div
       ref={box}
       className={cls('film-time', hold != null && 'held')}
-      style={{ width, '--lane': `${LANE}px`, '--name': `${NAME}px`, '--strip': `${STRIP}px` }}
+      style={{ width, '--lane': `${LANE}px`, '--pins': `${PINS}px`, '--name': `${NAME}px`, '--strip': `${STRIP}px`, '--audio': `${AUDIO}px` }}
       role="slider"
       tabIndex={0}
       aria-label="Time"
@@ -157,8 +240,14 @@ export function Timeline({ t, width, playing, onScrub, shoot, look }) {
       onLostPointerCapture={(e) => end(e, false)}
       onPointerLeave={() => held.current == null && setOver(null)}
     >
+      {notes.map((n) => {
+        const a = (n.what.from / LOOP) * width
+        const b = (Math.max(n.what.from, n.what.to ?? n.what.from) / LOOP) * width
+        const spans = n.what.kind !== 'clip' && b - a > 4
+        return <i key={n.id} className={cls('film-pin', n.done && 'done', sel && sel.note === n.id && 'on', spans && 'span')} style={{ left: a, width: spans ? b - a : undefined }} title={n.text} />
+      })}
       {clips.map((c) => (
-        <div key={c.key} className={cls('film-clip', c.s.key === scene.key && 'on')} style={{ left: c.left, width: c.w }}>
+        <div key={c.key} className={cls('film-clip', c.s.key === scene.key && 'on', sel && sel.kind === 'scene' && sel.key === c.s.key && 'sel')} style={{ left: c.left, width: c.w }}>
           <span className="film-clip-name">{c.s.name}</span>
           <div className="film-strip" aria-hidden="true">
             {c.tiles.map((tile) => {
@@ -168,6 +257,13 @@ export function Timeline({ t, width, playing, onScrub, shoot, look }) {
           </div>
         </div>
       ))}
+      <div className="film-lanes">
+        {lanes.map((L, k) => (
+          <Lane key={L.bus} lane={L} top={laneTop(k)} width={width} laid={laid[L.bus] || []} wave={waves && waves[L.bus]} on={heard[L.bus] !== false} sel={sel && sel.kind === 'clip' && sel.bus === L.bus ? sel.i : null} onLane={onLane} />
+        ))}
+      </div>
+      {sel && sel.kind === 'range' ? <i className="film-range" style={{ left: (sel.from / LOOP) * width, width: ((sel.to - sel.from) / LOOP) * width }} /> : null}
+      {range ? <i className="film-range" style={{ left: Math.min(...range), width: Math.abs(range[1] - range[0]) }} /> : null}
       {ghostAt != null ? (
         <>
           <i className="film-line ghost" style={{ transform: `translateX(${ghostAt}px)` }} />
@@ -180,6 +276,102 @@ export function Timeline({ t, width, playing, onScrub, shoot, look }) {
       <span className="film-stamp" ref={head}>
         {say(t)}
       </span>
+    </div>
+  )
+}
+
+// --- the sound's lanes ---
+
+/** each lane's clips laid out on a timeline this wide: x where it's heard from (x0) and to (x1), where its
+ * hit is (xh), and its row (y, h): a note by its pitch, a sound by its kind, a row each */
+function layLanes(sounds, width, lanes) {
+  const out = {}
+  for (const L of lanes) {
+    const cs = sounds.filter((c) => c.bus === L.bus)
+    const notes = cs.filter((c) => c.midi != null)
+    const kinds = [...new Set(cs.filter((c) => c.midi == null).map((c) => c.name))]
+    const lo = Math.min(...notes.map((c) => c.midi))
+    const hi = Math.max(...notes.map((c) => c.midi))
+    const rows = kinds.length + (notes.length ? 0 : 0)
+    // (a lane with notes and sounds: the notes take the top, the sounds a row each under them)
+    const soundH = notes.length ? Math.min(5, (L.h - 6) / Math.max(1, rows + 4)) : (L.h - 4) / Math.max(1, rows)
+    const noteSpan = L.h - 6 - (notes.length ? rows * (soundH + 1) : 0)
+    out[L.bus] = cs.map((c) => {
+      const x = (v) => ((((v % LOOP) + LOOP) % LOOP) / LOOP) * width
+      const x0 = (c.from / LOOP) * width
+      const x1 = Math.max(x0 + 1.5, (c.to / LOOP) * width)
+      let y
+      let h
+      if (c.midi != null) {
+        y = 3 + (hi > lo ? (1 - (c.midi - lo) / (hi - lo)) : 0.5) * Math.max(0, noteSpan - 2)
+        h = 2
+      } else {
+        const r = kinds.indexOf(c.name)
+        h = Math.max(2, soundH - 1)
+        y = notes.length ? L.h - 3 - (rows - r) * (soundH + 1) : 2 + r * (soundH)
+      }
+      return { clip: c, x0, x1, xh: x(c.at), y, h }
+    })
+  }
+  return out
+}
+
+/** one lane: its stem's waveform (faint), its clips over it (each a bar where it sounds, brighter at its
+ * hit), the picked one white; its name, which turns it off and on (Alt: it alone) */
+function Lane({ lane, top, width, laid, wave, on, sel, onLane }) {
+  const ref = useRef(null)
+  useLayoutEffect(() => {
+    const cv = ref.current
+    if (!cv) return
+    const dpr = Math.min(2, window.devicePixelRatio || 1)
+    cv.width = Math.round(width * dpr)
+    cv.height = Math.round(lane.h * dpr)
+    const g = cv.getContext('2d')
+    g.setTransform(dpr, 0, 0, dpr, 0, 0)
+    g.clearRect(0, 0, width, lane.h)
+    if (wave) {
+      g.fillStyle = 'rgba(255, 255, 255, 0.09)'
+      const n = wave.length
+      for (let px = 0; px < width; px++) {
+        const a = Math.floor((px / width) * n)
+        const b = Math.max(a + 1, Math.floor(((px + 1) / width) * n))
+        let m = 0
+        for (let i = a; i < b; i++) m = Math.max(m, wave[i])
+        const hh = Math.min(1, m) * (lane.h - 2)
+        g.fillRect(px, (lane.h - hh) / 2, 1, hh)
+      }
+    }
+    for (const c of laid) {
+      const picked = c.clip.i === sel
+      if (picked) continue
+      g.fillStyle = 'rgba(255, 255, 255, 0.22)'
+      g.fillRect(c.x0, c.y, Math.max(1, Math.min(width, c.x1) - c.x0), c.h)
+      g.fillStyle = 'rgba(255, 255, 255, 0.7)'
+      g.fillRect(c.xh - 0.5, c.y - 1, 1.5, c.h + 2)
+      if (c.x1 > width) {
+        g.fillStyle = 'rgba(255, 255, 255, 0.22)' // (what rings past the end, at the start: it loops)
+        g.fillRect(0, c.y, c.x1 - width, c.h)
+      }
+    }
+    const p = laid.find((c) => c.clip.i === sel)
+    if (p) {
+      g.fillStyle = '#fff'
+      g.fillRect(p.x0, p.y - 1, Math.max(2, Math.min(width, p.x1) - p.x0), p.h + 2)
+      g.fillRect(p.xh - 1, p.y - 4, 2, p.h + 8)
+    }
+  }, [width, lane, laid, wave, sel])
+  return (
+    <div className={cls('film-alane', !on && 'off')} style={{ top, height: lane.h }}>
+      <canvas ref={ref} style={{ width, height: lane.h }} aria-hidden="true" />
+      <button
+        type="button"
+        className="film-alane-name"
+        title={`${on ? 'Turn off' : 'Turn on'} the ${lane.name.toLowerCase()} (Alt: hear it alone)`}
+        onPointerDown={(e) => e.stopPropagation()}
+        onClick={(e) => onLane && onLane(lane.bus, e.altKey)}
+      >
+        {lane.name}
+      </button>
     </div>
   )
 }

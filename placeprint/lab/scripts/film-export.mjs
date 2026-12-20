@@ -13,6 +13,18 @@
 //   node scripts/film-export.mjs --frames 0-59    a range, for a quick test: film/out/placeprint-16x9-test.mp4 alone
 //   node scripts/film-export.mjs --pngs DIR       also keep the PNGs, DIR/frame-0000.png …
 //   node scripts/film-export.mjs --at 0,2500      stills only: film/out/still-0.png, still-2500.png
+//   node scripts/film-export.mjs --sound          the sound only (film/?export&sound: no pictures made), each
+//                                                 track's: the first's (Chords) film/out/placeprint-16x9.wav
+//                                                 (the mix, 24-bit), its stems and the mix without its hall in
+//                                                 film/out/sound/, a spectrum (sound/spectrum.png) and a sheet
+//                                                 of each stem's loudness every half second; the others' the
+//                                                 same, named for them (placeprint-16x9-weather.wav, sound/weather/);
+//                                                 then muxed: the first into the MP4s already there, each other
+//                                                 into a copy of them named for it (placeprint-16x9-weather.mp4,
+//                                                 placeprint-16x9-2160-weather.mp4)
+// A full export writes the sound too, and muxes it in (AAC, 256 kb/s, 48 kHz): film/sounds/ must be made
+// (node scripts/film-sounds.mjs). The sound's checks: its loudness and true peak (ffmpeg's ebur128, not
+// the page's own meter), that it loops without a click, and each MP4's audio stream.
 // Exits non-zero if the export fails or a file isn't what it should be (frames, duration, rate, size, pixel
 // format, profile, colour tags); the seam, blank or stuck frames and the colour round trip only warn. The
 // seam is checked as the stage says it is (data-seam): "cut" is a cut the film makes there on purpose, so
@@ -22,7 +34,7 @@ import { createServer } from 'vite'
 import { spawn } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { once } from 'node:events'
-import { mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { basename, dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -38,12 +50,12 @@ const FPS = 60
 const READY = '(window.__film && (window.__film.ready || window.__film.error)) || window.__error'
 const READY_MS = 10 * 60_000 // (the first run downloads terrain)
 // s: where something always moves (film/script.js): the places (the slow push in through the cuts, to
-// HOME 4.5), the story (from the ground's first rise to the eye's landing, LAND 8.5 on its own clock),
-// the levels' open, turn, looks and close (its last frames settle under a pixel: POSTER is 16.4) and the
+// HOME 4.5), the story (from the ground's first rise to the eye's landing, LAND 7.5 on its own clock),
+// the levels' open, turn, looks and close (its last frames settle under a pixel: POSTER is 15.4) and the
 // last print's light running on (from rest, so its first frames move under a pixel); between them the
 // print rests
-const MOVING = [[0, 4.48], [4.55, 12.98], [13.27, 16.35], [16.7, 17.48]]
-const COVER = 11.75 // s: the cover: the coloured ground whole, still risen, before it presses flat
+const MOVING = [[0, 4.48], [4.55, 11.98], [12.27, 15.35], [15.7, 16.48]]
+const COVER = 11.4 // s: the cover: the coloured ground whole (all its strands laid), still risen, before it presses flat (at 11.43)
 const THUMB = { w: 384, h: 216 } // what the frame checks measure, and the contact sheet's tiles
 const GROUND = 0.2126 * 0x14 + 0.7152 * 0x14 + 0.0722 * 0x16 // the stage's ground, #141416, as luma
 const FILES = {
@@ -55,7 +67,14 @@ const FILES = {
   contact: 'contact.png',
   seam: 'seam.png',
 }
-const HELP = 'node scripts/film-export.mjs [--frames a-b] [--pngs DIR] [--at ms,ms]'
+const HELP = 'node scripts/film-export.mjs [--frames a-b] [--pngs DIR] [--at ms,ms] [--sound]'
+const SOUND = { dir: 'sound', loud: -15, ceiling: -1 }
+// a track's files: the first's are the film's own, the others' named for them (i: its place in the list)
+const soundFiles = (track, i) => ({
+  mix: i === 0 ? 'placeprint-16x9.wav' : `placeprint-16x9-${track}.wav`,
+  dir: i === 0 ? SOUND.dir : join(SOUND.dir, track),
+  mp4: [FILES.master, FILES.cut].map((f) => (i === 0 ? f : f.replace(/\.mp4$/, `-${track}.mp4`))),
+})
 // the sheets' frame numbers, under each tile (this ffmpeg has no drawtext): a 3 × 5 pixel font
 const DIGITS = ['111101101101111', '010110010010111', '111001111100111', '111001111001111', '101101111001001', '111100111001111', '111100111101111', '111001001001001', '111101111101111', '111101111001111']
 const LABEL = { h: 26, scale: 3, colour: [142, 142, 148] }
@@ -70,6 +89,10 @@ const opts = {}
       process.exit(0)
     }
     const k = argv[i].startsWith('--') ? argv[i].slice(2) : ''
+    if (k === 'sound') {
+      opts.sound = true
+      continue
+    }
     if (!['frames', 'pngs', 'at'].includes(k) || argv[i + 1] == null) die(`what's ${argv[i]}?\n${HELP}`)
     opts[k] = argv[++i]
   }
@@ -83,6 +106,7 @@ if (opts.frames != null) {
 const stills = opts.at == null ? null : opts.at.split(',').map((s) => s.trim()).filter(Boolean)
 if (stills && (!stills.length || stills.some((s) => !/^\d+(\.\d+)?$/.test(s)))) die(`--at wants times in ms (as 0,2500), not ${opts.at}`)
 if (stills && (range || opts.pngs)) die('--at only writes stills: leave out --frames and --pngs')
+if (opts.sound && (range || opts.pngs || stills)) die('--sound only makes the sound: leave out --frames, --pngs and --at')
 const pngDir = opts.pngs ? resolve(opts.pngs) : null
 
 // --- the export ---
@@ -116,7 +140,18 @@ try {
   await page.setViewport(VIEW)
   page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`))
   page.on('console', (m) => m.type() === 'error' && errors.push(`console error: ${m.text()}`))
-  await page.goto(`${BASE}film/?export`, { waitUntil: 'domcontentloaded', timeout: 180_000 })
+  await page.goto(`${BASE}film/?export${opts.sound ? '&sound' : ''}`, { waitUntil: 'domcontentloaded', timeout: 180_000 })
+  if (opts.sound) {
+    // --- the sound only ---
+    await page.waitForFunction('window.__film && window.__film.sound', { timeout: 60_000 })
+    const made = await soundOut(page)
+    await browser.close()
+    browser = null
+    console.log('\nchecks')
+    for (const t of made) if (!(await soundChecks(t))) code = 1
+    if (!(await muxAll(made))) code = 1
+    throw null // (done: on to the end)
+  }
 
   // ready: polled, each look a short call (one long wait would run into the protocol's timeout), and
   // what the stage says it's making printed as it changes
@@ -237,15 +272,17 @@ try {
     for (const o of outs) renameSync(o.part, o.file)
     if (poster) writeFileSync(join(OUT, FILES.poster), poster)
     if (cover) writeFileSync(join(OUT, FILES.cover), cover)
+    const made = full ? await soundOut(page) : null
     await browser.close()
     browser = null
+    if (made && !(await muxAll(made))) code = 1
 
     // --- the checks ---
     const tc = Date.now()
     console.log('\nchecks')
     const line = (state, words) => console.log(`  ${state.padEnd(4)} ${words}`)
     for (const o of outs) {
-      const r = await probe(o.file, { frames: count, w: o.w, h: o.h })
+      const r = await probe(o.file, { frames: count, w: o.w, h: o.h, audio: !!made })
       line(r.bad.length ? 'FAIL' : 'ok', r.line + (r.bad.length ? `\n       ${r.bad.join('; ')}` : ''))
       if (r.bad.length) code = 1
     }
@@ -303,6 +340,7 @@ try {
       const sg = (v) => `${v >= 0 ? '+' : '−'}${Math.abs(v).toFixed(2)}`
       line(d.bias.some((v) => Math.abs(v) > 1) ? 'warn' : 'ok', `colour round trip (${o.name} frame ${a}, decoded by its tags, against its PNG): mean Δ R ${sg(d.bias[0])} G ${sg(d.bias[1])} B ${sg(d.bias[2])}, mean |Δ| ${((d.mean[0] + d.mean[1] + d.mean[2]) / 3).toFixed(2)}`)
     }
+    if (made) for (const t of made) if (!(await soundChecks(t))) code = 1
     if (full) {
       const tiles = []
       for (let i = 0; i < N; i += 10) tiles.push(i)
@@ -316,8 +354,10 @@ try {
     console.log(`time: ready ${tReady.toFixed(1)} s · ${count} frames ${clock(tFrames)} (${(count / tFrames).toFixed(2)} fps) · ffmpeg's tail ${tTail.toFixed(1)} s · checks ${tChecks.toFixed(1)} s`)
   }
 } catch (e) {
-  console.error(`\nfilm-export: ${e && e.message ? e.message : e}`)
-  code = 1
+  if (e !== null) {
+    console.error(`\nfilm-export: ${e && e.message ? e.message : e}`)
+    code = 1
+  }
 } finally {
   if (enc) enc.stop()
   for (const o of outs) rmSync(o.part, { force: true })
@@ -491,7 +531,7 @@ async function probe(file, want) {
   const bad = []
   if (Number(s.nb_read_frames) !== want.frames) bad.push(`${s.nb_read_frames} frames, not ${want.frames}`)
   if (!(Math.abs(dur - secs) <= 0.001)) bad.push(`the stream lasts ${dur} s, not ${secs.toFixed(3)}`)
-  if (!(Math.abs(fdur - secs) <= 0.001)) bad.push(`the file lasts ${fdur} s, not ${secs.toFixed(3)}`)
+  if (!(Math.abs(fdur - secs) <= (want.audio ? 0.03 : 0.001))) bad.push(`the file lasts ${fdur} s, not ${secs.toFixed(3)}`)
   if (s.r_frame_rate !== `${FPS}/1` || s.avg_frame_rate !== `${FPS}/1`) bad.push(`${s.r_frame_rate} fps (on average ${s.avg_frame_rate}), not ${FPS}/1`)
   if (s.width !== want.w || s.height !== want.h) bad.push(`${s.width}×${s.height}, not ${want.w}×${want.h}`)
   if (s.pix_fmt !== 'yuv420p') bad.push(`${s.pix_fmt}, not yuv420p`)
@@ -539,4 +579,169 @@ async function sheet(file, frames, cols, thumbs) {
   })
   const rows = Math.ceil(frames.length / cols)
   await run(FFMPEG, ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', `${W}x${H}`, '-framerate', '1', '-i', 'pipe:0', '-vf', `tile=${cols}x${rows}:padding=4:margin=8:color=black`, '-frames:v', '1', '-update', '1', file], raw)
+}
+
+// --- the sound ---
+
+/** the sound from the page (window.__film.sound): the mix, its stems and the mix without its hall, as WAVs */
+async function soundOut(page) {
+  const { tracks, loop } = await page.evaluate(() => ({ tracks: window.__film.tracks, loop: window.__film.loop }))
+  const out = []
+  for (const [i, T] of tracks.entries()) {
+    const t = Date.now()
+    const files = soundFiles(T.key, i)
+    const dir = join(OUT, files.dir)
+    mkdirSync(dir, { recursive: true })
+    let info = null
+    for (const which of ['mix', ...T.buses, 'dry']) {
+      const r = await page.evaluate((w, k) => window.__film.sound(w, k), which, T.key)
+      if (which === 'mix') info = r
+      writeFileSync(which === 'mix' ? join(OUT, files.mix) : join(dir, `${which}.wav`), Buffer.from(r.wav, 'base64'))
+    }
+    console.log(`${T.name}'s sound in ${((Date.now() - t) / 1000).toFixed(1)} s: ${rel(join(OUT, files.mix))} (turned ${info.gain >= 0 ? 'up' : 'down'} ${Math.abs(info.gain).toFixed(1)} dB to ${info.lufs.toFixed(1)} LUFS, true peak ${info.peak.toFixed(2)} dBTP, the limiter's most ${info.reduced.toFixed(1)} dB; the paper's peaks shaved ${info.shaved.toFixed(1)} dB at most, on their own), stems in ${rel(dir)}`)
+    out.push({ ...T, ...info, files, loop })
+  }
+  return out
+}
+
+/** a 24-bit (or 16-bit) PCM WAV's channels, as floats */
+function readWav(file) {
+  const b = readFileSync(file)
+  let o = 12
+  let fmt = null
+  while (o + 8 <= b.length) {
+    const id = b.toString('latin1', o, o + 4)
+    const size = b.readUInt32LE(o + 4)
+    if (id === 'fmt ') fmt = { ch: b.readUInt16LE(o + 10), rate: b.readUInt32LE(o + 12), bits: b.readUInt16LE(o + 22) }
+    if (id === 'data') {
+      const B = fmt.bits / 8
+      const n = size / (B * fmt.ch)
+      const out = [...Array(fmt.ch)].map(() => new Float32Array(n))
+      for (let i = 0; i < n; i++)
+        for (let c = 0; c < fmt.ch; c++) {
+          const p = o + 8 + (i * fmt.ch + c) * B
+          out[c][i] = B === 3 ? ((b[p] | (b[p + 1] << 8) | (b[p + 2] << 16)) << 8 >> 8) / 8388608 : b.readInt16LE(p) / 32768
+        }
+      return { ...fmt, data: out }
+    }
+    o += 8 + size + (size % 2)
+  }
+  throw new Error(`${file} has no data`)
+}
+/** ffmpeg's own measure of a file: integrated loudness and true peak */
+async function ebur128(file) {
+  const p = spawn(FFMPEG, ['-hide_banner', '-nostats', '-i', file, '-map', '0:a:0', '-af', 'ebur128=peak=true', '-f', 'null', '-'], { stdio: ['ignore', 'ignore', 'pipe'] })
+  let err = ''
+  p.stderr.on('data', (d) => (err += d))
+  await once(p, 'close')
+  const summary = err.slice(err.lastIndexOf('Summary:'))
+  const I = Number((/I:\s+(-?[\d.]+) LUFS/.exec(summary) || [])[1])
+  const TP = Number((/True peak:\s+Peak:\s+(-?[\d.]+|-inf) dBFS/.exec(summary) || [])[1])
+  return { I, TP }
+}
+/** momentary loudness (LUFS, a 400 ms window centred on each time), round the loop */
+function moments(ch, rate, times) {
+  const K = [[[1.53512485958697, -2.69169618940638, 1.19839281085285], [1, -1.69065929318241, 0.73248077421585]], [[1, -2, 1], [1, -1.99004745483398, 0.99007225036621]]]
+  const n = ch[0].length
+  const P = new Float64Array(n)
+  for (const x of ch) {
+    const st = K.map(() => [0, 0, 0, 0])
+    for (let pass = 0; pass < 2; pass++)
+      for (let i = 0; i < n; i++) {
+        let v = x[i]
+        for (let f = 0; f < 2; f++) {
+          const [bb, a] = K[f]
+          const q = st[f]
+          const y = bb[0] * v + bb[1] * q[0] + bb[2] * q[1] - a[1] * q[2] - a[2] * q[3]
+          q[1] = q[0]
+          q[0] = v
+          q[3] = q[2]
+          q[2] = y
+          v = y
+        }
+        if (pass === 1) P[i] += v * v
+      }
+  }
+  const W = Math.round(0.4 * rate)
+  return times.map((t) => {
+    let z = 0
+    const c = Math.round(t * rate)
+    for (let k = -W / 2; k < W / 2; k++) z += P[(((c + k) % n) + n) % n]
+    const l = -0.691 + 10 * Math.log10(z / W + 1e-20)
+    return l < -60 ? null : l
+  })
+}
+/** the sound's checks: loudness and true peak by ffmpeg, the loop's seam, a spectrum, and each stem's
+ * loudness every half second (a sheet to read the mix by) */
+async function soundChecks(info) {
+  const line = (state, words) => console.log(`  ${state.padEnd(4)} ${words}`)
+  let ok = true
+  const { files } = info
+  console.log(`  ${info.name}`)
+  const mixFile = join(OUT, files.mix)
+  const m = await ebur128(mixFile)
+  const loudOk = Math.abs(m.I - SOUND.loud) <= 0.5
+  const peakOk = m.TP <= SOUND.ceiling + 0.05
+  line(loudOk && peakOk ? 'ok' : 'FAIL', `${files.mix}: ${m.I.toFixed(1)} LUFS integrated (want ${SOUND.loud} ± 0.5), true peak ${m.TP.toFixed(2)} dBTP (want ≤ ${SOUND.ceiling}), by ffmpeg's ebur128 (the page measured ${info.lufs.toFixed(2)} LUFS round the loop)`)
+  if (!loudOk || !peakOk) ok = false
+  const w = readWav(mixFile)
+  const n = w.data[0].length
+  const want = Math.round(info.loop * w.rate)
+  if (w.rate !== 48000 || w.ch !== 2 || w.bits !== 24 || n !== want) {
+    line('FAIL', `${files.mix} is ${w.ch} ch, ${w.rate} Hz, ${w.bits}-bit, ${n} samples; want 2, 48000, 24, ${want}`)
+    ok = false
+  }
+  // the seam: its last sample to its first, against every other step (a click would be far out)
+  const steps = []
+  for (const x of w.data) for (let i = 1; i < n; i++) steps.push(Math.abs(x[i] - x[i - 1]))
+  steps.sort((a, b) => a - b)
+  const p999 = steps[Math.floor(steps.length * 0.999)]
+  const seam = Math.max(...w.data.map((x) => Math.abs(x[0] - x[n - 1])))
+  line(seam <= p999 ? 'ok' : 'warn', `the loop's seam: its last sample to its first steps ${seam.toFixed(4)}, the 99.9th percentile step anywhere ${p999.toFixed(4)}`)
+  // a spectrum of the mix
+  const spec = join(OUT, files.dir, 'spectrum.png')
+  await run(FFMPEG, ['-v', 'error', '-y', '-i', mixFile, '-lavfi', 'showspectrumpic=s=1750x512:mode=combined:color=intensity:scale=log:fscale=log:legend=1', '-update', '1', spec])
+  line('ok', `wrote ${rel(spec)}`)
+  // the sheet
+  const times = []
+  for (let t = 0; t < info.loop; t += 0.5) times.push(t + 0.25)
+  const cols = [['mix', w.data], ...info.buses.map((b) => [b, readWav(join(OUT, files.dir, `${b}.wav`)).data])]
+  const table = cols.map(([, ch]) => moments(ch, w.rate, times))
+  const cell = (v) => (v == null ? '   ·' : v.toFixed(0).padStart(4))
+  console.log(`\n  momentary loudness (LUFS) at each half second\n       ${cols.map(([k]) => k.padStart(7)).join('')}`)
+  times.forEach((t, r) => console.log(`  ${t.toFixed(2).padStart(5)} ${table.map((c) => `   ${cell(c[r])}`).join('')}`))
+  return ok
+}
+/** each track's mix muxed into the film's MP4s (their pictures copied; AAC, 256 kb/s): the first's into
+ * them, each other's into a copy named for it; and their audio checked */
+async function muxAll(tracks) {
+  const line = (state, words) => console.log(`  ${state.padEnd(4)} ${words}`)
+  let ok = true
+  for (const T of tracks)
+    for (const [k, name] of [FILES.master, FILES.cut].entries()) {
+      const src = join(OUT, name) // (the pictures: the film's own file)
+      const file = join(OUT, T.files.mp4[k])
+      if (!existsSync(src)) {
+        line('warn', `${name} isn't there: export the film to mux the sound into it`)
+        continue
+      }
+      const part = `${file}.part.mp4`
+      const args = (codec) => ['-v', 'error', '-y', '-i', src, '-i', join(OUT, T.files.mix), '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', codec, '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', part]
+      try {
+        await run(FFMPEG, args('aac_at')).catch(() => run(FFMPEG, args('aac')))
+        renameSync(part, file)
+      } catch (e) {
+        rmSync(part, { force: true })
+        line('FAIL', `couldn't mux ${T.name} into ${T.files.mp4[k]}: ${e.message}`)
+        ok = false
+        continue
+      }
+      const j = JSON.parse(String(await run(FFPROBE, ['-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=codec_name,sample_rate,channels,duration,bit_rate:format=duration', '-of', 'json', file])))
+      const a = (j.streams && j.streams[0]) || {}
+      const m = await ebur128(file)
+      const good = a.codec_name === 'aac' && Number(a.sample_rate) === 48000 && a.channels === 2 && Math.abs(Number(a.duration) - T.loop) <= 0.03
+      line(good ? (m.TP > SOUND.ceiling + 0.5 ? 'warn' : 'ok') : 'FAIL', `${T.files.mp4[k]} (${T.name}): its sound ${a.codec_name}, ${a.sample_rate} Hz, ${a.channels} ch, ${Number(a.duration).toFixed(3)} s, ${Math.round(a.bit_rate / 1000)} kb/s; ${m.I.toFixed(1)} LUFS, true peak ${m.TP.toFixed(2)} dBTP after the encoder; the file ${Number(j.format.duration).toFixed(3)} s`)
+      if (!good) ok = false
+    }
+  return ok
 }
