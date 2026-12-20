@@ -29,7 +29,7 @@ After changing an image in `assets/`, remake its JPEG copy: `python3 tools/small
 | `fonts/` | Inter |
 | `figma-notes.md` | the notes for the Figma file's stickies |
 | `research-competitive-audit.md` | the audit behind page 8 |
-| `tools/` | `small.py` (JPEG copies), `grid.py` (contact sheets: `python3 tools/grid.py out.png COLS WIDTH files…`), `render.swift` (render PDF pages with PDFKit), and the crop scripts used to cut assets |
+| `tools/` | `small.py` (JPEG copies), `shadow.py` (the phone's drop shadow as a PNG: blurred CSS shadows print as soft masks that Preview fills grey, so keep box-shadows unblurred), `grid.py` (contact sheets: `python3 tools/grid.py out.png COLS WIDTH files…`), `render.swift` (render PDF pages with PDFKit), and the crop scripts used to cut assets |
 | `v1-dark/` | the first, dark version, kept for reference |
 
 ## The rules it follows
