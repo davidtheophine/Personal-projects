@@ -1,4 +1,4 @@
-/* The film's page: the stage (1920 × 1080, the release page's dark card), and under it the scenes and
+/* The film's page: the stage (1920 × 1080, or its format's: format.js; the release page's dark card), and under it the scenes and
    a few controls in his dials. On the stage nothing moves on its own clock: the film poses every
    part each frame, so the release page's transitions are off here. */
 html,
@@ -83,7 +83,6 @@ body,
   pointer-events: none;
 }
 .film-safe {
-  inset: 54px 96px;
   border: 1px dashed rgba(255, 255, 255, 0.28);
 }
 .film-cross {
@@ -470,4 +469,18 @@ body,
 .film-save:disabled {
   opacity: 0.35;
   cursor: default;
+}
+
+/* 9:16, for a phone held upright: the names bigger, and their lines wrapped short, so they read there and
+   stay clear of the app's buttons on the right */
+#film-stage[data-format='9x16'] .lv-name {
+  max-width: 280px;
+  white-space: normal;
+}
+#film-stage[data-format='9x16'] .lv-name b {
+  font-size: 24px;
+}
+#film-stage[data-format='9x16'] .lv-words span {
+  font-size: 20px;
+  line-height: 1.25;
 }

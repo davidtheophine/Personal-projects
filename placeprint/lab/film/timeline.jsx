@@ -1,7 +1,7 @@
 // The film's timeline, under its stage, the rig it's reviewed on: the scenes as clips as long as they
 // last (script.js's SCENES and LOOP, read as they are), each with its frames along it; under them the
 // sound's lanes (its track's: Chords' piano, strings, percussion; Weather's woodwinds, brass, timpani
-// and log drum; both tracks' foley and air), each clip of the score where it sounds (notes
+// and log drum; Loom's strings, solo violin, harp, horns and percussion; every track's foley and air), each clip of the score where it sounds (notes
 // by their pitch) over its stem's waveform; over them the notes left on it; the white playhead with its
 // scene and time over it; and under the pointer a faint line with the time a click lands on.
 // Press anywhere and drag to scrub: the playhead stays under the pointer, and the frame follows it.
@@ -9,22 +9,29 @@
 // picks a stretch of time, and a lane's name turns it off and on (Alt: it alone).
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { FPS, LOOP, SCENES, sceneAt } from './script.js'
+import { FORMAT } from './format.js'
 
 const LANE = 18 // the times, over the clips
 const NAME = 22 // a clip's name
 const STRIP = 40 // its frames
-const TILE = Math.round((STRIP * 16) / 9)
+const TILE = Math.round((STRIP * FORMAT.w) / FORMAT.h) // (as the stage's shape)
 const GAP = 2 // between clips
 const PINS = 12 // the notes left on it, over the clips
-// the sound's lanes, a track's buses in order: how tall each is (the first two have notes; every track
-// has five, so the rig stays the same height whichever plays)
+// the sound's lanes, a track's buses in order: how tall each is (the first two have notes). Five fill the
+// lanes' room; a track with more shares the same room (each a little shorter), so the rig stays the same
+// height whichever plays
 const LANE_H = [40, 40, 26, 26, 26]
-/** a track's lanes (its buses: [bus, name]) */
-export const lanesOf = (buses) => buses.map(([bus, name], i) => ({ bus, name, h: LANE_H[i] ?? 26 }))
 const LANE_GAP = 3
+const ROOM = LANE_H.reduce((a, h) => a + h + LANE_GAP, 0)
+/** a track's lanes (its buses: [bus, name]) */
+export const lanesOf = (buses) => {
+  const want = buses.map((_, i) => LANE_H[i] ?? 26)
+  const k = Math.min(1, (ROOM - buses.length * LANE_GAP) / want.reduce((a, h) => a + h, 0))
+  return buses.map(([bus, name], i) => ({ bus, name, h: Math.floor(want[i] * k) }))
+}
 const AUDIO_TOP = 8 // (between the scenes and the lanes)
-const AUDIO = AUDIO_TOP + LANE_H.reduce((a, h) => a + h + LANE_GAP, 0)
-const laneTop = (k) => AUDIO_TOP + LANE_H.slice(0, k).reduce((a, h) => a + (h ?? 26) + LANE_GAP, 0)
+const AUDIO = AUDIO_TOP + ROOM
+const laneTop = (lanes, k) => AUDIO_TOP + lanes.slice(0, k).reduce((a, l) => a + l.h + LANE_GAP, 0)
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
 const cls = (...xs) => xs.filter(Boolean).join(' ')
 const lastFrame = () => Math.max(0, Math.ceil(LOOP * FPS - 1e-6) - 1)
@@ -148,10 +155,10 @@ export function Timeline({ t, width, playing, onScrub, shoot, look, lanes = [], 
       const s = sceneAt(timeAt(x))
       return { kind: 'scene', key: s.key, label: s.name, from: s.from, to: s.to }
     }
-    const k = lanes.findIndex((l, i) => y >= top + laneTop(i) && y < top + laneTop(i) + l.h)
+    const k = lanes.findIndex((l, i) => y >= top + laneTop(lanes, i) && y < top + laneTop(lanes, i) + l.h)
     if (k < 0) return null
     const L = lanes[k]
-    const yy = y - top - laneTop(k)
+    const yy = y - top - laneTop(lanes, k)
     let best = null
     for (const c of laid[L.bus] || []) {
       if (x < c.x0 - 4 || x > c.x1 + 4) continue
@@ -259,7 +266,7 @@ export function Timeline({ t, width, playing, onScrub, shoot, look, lanes = [], 
       ))}
       <div className="film-lanes">
         {lanes.map((L, k) => (
-          <Lane key={L.bus} lane={L} top={laneTop(k)} width={width} laid={laid[L.bus] || []} wave={waves && waves[L.bus]} on={heard[L.bus] !== false} sel={sel && sel.kind === 'clip' && sel.bus === L.bus ? sel.i : null} onLane={onLane} />
+          <Lane key={L.bus} lane={L} top={laneTop(lanes, k)} width={width} laid={laid[L.bus] || []} wave={waves && waves[L.bus]} on={heard[L.bus] !== false} sel={sel && sel.kind === 'clip' && sel.bus === L.bus ? sel.i : null} onLane={onLane} />
         ))}
       </div>
       {sel && sel.kind === 'range' ? <i className="film-range" style={{ left: (sel.from / LOOP) * width, width: ((sel.to - sel.from) / LOOP) * width }} /> : null}

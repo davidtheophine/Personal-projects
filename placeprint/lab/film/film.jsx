@@ -1,10 +1,11 @@
-// Placeprint’s launch film: a 16.5-second loop, 1920 × 1080: places cut on the star, then how a print is made with the print's
+// Placeprint’s launch film: a 16.5-second loop, 1920 × 1080 (or 4:3, or 9:16 for Reels: format.js): places cut on the star, then how a print is made with the print's
 // own shader (story.js), then showing it in the release page's own 3D levels (stage.js), on one
-// timeline (script.js), with its score: two tracks, Chords and Weather, over the same sounds (score.js,
-// weather.js, played from recordings by sound.js). Under it, the timeline (timeline.jsx): press anywhere on
+// timeline (script.js), with its score: three tracks, Chords, Weather and Loom, over the same sounds (score.js,
+// weather.js, loom.js, played from recordings by sound.js). Under it, the timeline (timeline.jsx): press anywhere on
 // it and drag to scrub. Space plays and pauses, ← → step a frame (Shift: ten). Sound plays at 1×, and the
 // picture follows it.
-// ?t=6.5 opens paused at a time; ?track=weather on the second track; ?export is the bare stage for
+// ?t=6.5 opens paused at a time; ?track=chords or ?track=weather on another track; ?format=9x16 or 4x3 in
+// another format (the Format switch reloads the page in it); ?export is the bare stage for
 // scripts/film-export.mjs (window.__film), and ?export&sound the sound alone.
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
@@ -15,6 +16,7 @@ import './film.css'
 import { Seg, Switch } from '../src/explorer/dials.jsx'
 import { LEVELS } from '../app/levels-art.js'
 import { DPR, RECT, STAGE, makeFilm } from './stage.js'
+import { FORMAT, FORMATS } from './format.js'
 import { FPS, LOOP, sceneAt } from './script.js'
 import { Player, TRACKS, busesOf, clips as soundClips, make, render, scale, wav } from './sound.js'
 import { ALL } from './score.js'
@@ -343,7 +345,7 @@ function Film() {
 
   const at = { left: RECT.x, top: RECT.y, width: RECT.w, height: RECT.h }
   const stage = (
-    <div id="film-stage" data-loop-ms={LOOP * 1000} data-seam="cut" style={{ width: STAGE.w, height: STAGE.h }}>
+    <div id="film-stage" data-loop-ms={LOOP * 1000} data-seam="cut" data-format={FORMAT.key} style={{ width: STAGE.w, height: STAGE.h }}>
       <div className="film-shade" ref={shade} style={at} />
       <canvas className="film-story" ref={story} aria-hidden="true" />
       <canvas className="film-paper" ref={paper} style={at} aria-hidden="true" />
@@ -364,7 +366,7 @@ function Film() {
       </div>
       {guides ? (
         <div className="film-guides" aria-hidden="true">
-          <i className="film-safe" />
+          <i className="film-safe" style={{ top: FORMAT.safe.top, right: FORMAT.safe.right, bottom: FORMAT.safe.bottom, left: FORMAT.safe.left }} />
           <i className="film-cross" style={{ left: RECT.x + RECT.w / 2, top: RECT.y + RECT.h / 2 }} />
         </div>
       ) : null}
@@ -416,7 +418,7 @@ function Film() {
           <div className="film-seg" title="Its score and sounds, every one a recording (film/CREDITS.md). It plays at 1×, and the picture follows it">
             <Switch label="Sound" value={sound} onChange={onSound} />
           </div>
-          <div className="film-seg" title="The music under the same sounds: Chords, piano and strings in A major; Weather, woodwinds and brass in C minor, in three, with the timpani. Switch while it plays to hear the other from the same moment">
+          <div className="film-seg" title="The music under the same sounds: Loom (the film's own), the harp, strings and a solo violin in D flat, with the effects tuned into its chords; Chords, piano and strings in A major; Weather, woodwinds and brass in C minor, in three, with the timpani. Switch while it plays to hear another from the same moment">
             <Seg label="Track" value={track} options={TRACKS.map((x) => [x.key, x.name])} onChange={onTrack} />
           </div>
           {sound && !have[track] ? (
@@ -427,6 +429,9 @@ function Film() {
             <span className="film-note">Sound plays at 1×</span>
           ) : null}
           <i className="film-gap" />
+          <div className="film-seg" title="The film cut for each medium: 16:9, 4:3, or 9:16 for Reels and Stories (its print bigger, kept clear of the app's words and buttons; Guides shows where they are). Switching reloads the page in it">
+            <Seg label="Format" value={FORMAT.key} options={Object.values(FORMATS).map((f) => [f.key, f.name])} onChange={toFormat} />
+          </div>
           <div className="film-seg" title="The wind comes in as clouds it combs into its lines, or as its lines alone">
             <Seg label="Wind" value={clouds ? 'clouds' : 'lines'} options={[['clouds', 'Clouds'], ['lines', 'Lines']]} onChange={(v) => setClouds(v === 'clouds')} />
           </div>
@@ -441,6 +446,14 @@ function Film() {
       </div>
     </div>
   )
+}
+
+/** the page again in another format, at the same moment, on the same track */
+function toFormat(key) {
+  const q = new URLSearchParams(location.search)
+  if (key === '16x9') q.delete('format')
+  else q.set('format', key)
+  location.search = q.toString()
 }
 
 /** each stem's waveform, small: the loudest of each of its stretches (both sides), on one scale for all

@@ -13,8 +13,12 @@
 //   node scripts/film-export.mjs --frames 0-59    a range, for a quick test: film/out/placeprint-16x9-test.mp4 alone
 //   node scripts/film-export.mjs --pngs DIR       also keep the PNGs, DIR/frame-0000.png …
 //   node scripts/film-export.mjs --at 0,2500      stills only: film/out/still-0.png, still-2500.png
+//   node scripts/film-export.mjs --format 9x16    the film in another format (film/format.js: 9x16 for Reels,
+//                                                 4x3; 16x9 without it): its files named for it,
+//                                                 placeprint-9x16-2160.mp4 (2160 × 3840) and so on; with any
+//                                                 of the others
 //   node scripts/film-export.mjs --sound          the sound only (film/?export&sound: no pictures made), each
-//                                                 track's: the first's (Chords) film/out/placeprint-16x9.wav
+//                                                 track's: the first's (Loom) film/out/placeprint-16x9.wav
 //                                                 (the mix, 24-bit), its stems and the mix without its hall in
 //                                                 film/out/sound/, a spectrum (sound/spectrum.png) and a sheet
 //                                                 of each stem's loudness every half second; the others' the
@@ -37,6 +41,7 @@ import { once } from 'node:events'
 import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { basename, dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { FORMATS } from '../film/format.js'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = join(root, 'film', 'out')
@@ -44,7 +49,14 @@ const FFMPEG = process.env.FFMPEG || '/opt/homebrew/bin/ffmpeg'
 const FFPROBE = process.env.FFPROBE || '/opt/homebrew/bin/ffprobe'
 const PORT = 6290
 const BASE = `http://localhost:${PORT}/` // (always this origin, so the page's tile cache carries over)
-const VIEW = { width: 1920, height: 1080, deviceScaleFactor: 2 }
+// the format (--format, read here first: the sizes and names below are its)
+const FORMAT = (() => {
+  const i = process.argv.indexOf('--format')
+  const k = i < 0 ? '16x9' : process.argv[i + 1]
+  if (!FORMATS[k]) die(`--format wants ${Object.keys(FORMATS).join(', ')}, not ${k}`)
+  return FORMATS[k]
+})()
+const VIEW = { width: FORMAT.w, height: FORMAT.h, deviceScaleFactor: 2 }
 const FPS = 60
 // (an expression, passed as a string: a function here would be truthy at once)
 const READY = '(window.__film && (window.__film.ready || window.__film.error)) || window.__error'
@@ -55,23 +67,25 @@ const READY_MS = 10 * 60_000 // (the first run downloads terrain)
 // last print's light running on (from rest, so its first frames move under a pixel); between them the
 // print rests
 const MOVING = [[0, 4.48], [4.55, 11.98], [12.27, 15.35], [15.7, 16.48]]
-const COVER = 11.4 // s: the cover: the coloured ground whole (all its strands laid), still risen, before it presses flat (at 11.43)
-const THUMB = { w: 384, h: 216 } // what the frame checks measure, and the contact sheet's tiles
+const COVER = FORMAT.cover // s: the cover (format.js): at 16:9 the coloured ground whole (all its strands laid), still risen, before it presses flat (at 11.43)
+// what the frame checks measure, and the contact sheet's tiles (384 × 216 at 16:9; as tall again, upright)
+const THUMB = FORMAT.w >= FORMAT.h ? { w: Math.round((216 * FORMAT.w) / FORMAT.h), h: 216 } : { w: Math.round((384 * FORMAT.w) / FORMAT.h), h: 384 }
 const GROUND = 0.2126 * 0x14 + 0.7152 * 0x14 + 0.0722 * 0x16 // the stage's ground, #141416, as luma
+const NAME = `placeprint-${FORMAT.key}`
 const FILES = {
-  master: 'placeprint-16x9-2160.mp4',
-  cut: 'placeprint-16x9.mp4',
-  test: 'placeprint-16x9-test.mp4',
-  poster: 'placeprint-16x9-poster.png',
-  cover: 'placeprint-16x9-cover.png',
-  contact: 'contact.png',
-  seam: 'seam.png',
+  master: `${NAME}-2160.mp4`,
+  cut: `${NAME}.mp4`,
+  test: `${NAME}-test.mp4`,
+  poster: `${NAME}-poster.png`,
+  cover: `${NAME}-cover.png`,
+  contact: FORMAT.key === '16x9' ? 'contact.png' : `contact-${FORMAT.key}.png`,
+  seam: FORMAT.key === '16x9' ? 'seam.png' : `seam-${FORMAT.key}.png`,
 }
-const HELP = 'node scripts/film-export.mjs [--frames a-b] [--pngs DIR] [--at ms,ms] [--sound]'
+const HELP = 'node scripts/film-export.mjs [--format 16x9|4x3|9x16] [--frames a-b] [--pngs DIR] [--at ms,ms] [--sound]'
 const SOUND = { dir: 'sound', loud: -15, ceiling: -1 }
 // a track's files: the first's are the film's own, the others' named for them (i: its place in the list)
 const soundFiles = (track, i) => ({
-  mix: i === 0 ? 'placeprint-16x9.wav' : `placeprint-16x9-${track}.wav`,
+  mix: i === 0 ? `${NAME}.wav` : `${NAME}-${track}.wav`,
   dir: i === 0 ? SOUND.dir : join(SOUND.dir, track),
   mp4: [FILES.master, FILES.cut].map((f) => (i === 0 ? f : f.replace(/\.mp4$/, `-${track}.mp4`))),
 })
@@ -93,7 +107,7 @@ const opts = {}
       opts.sound = true
       continue
     }
-    if (!['frames', 'pngs', 'at'].includes(k) || argv[i + 1] == null) die(`what's ${argv[i]}?\n${HELP}`)
+    if (!['frames', 'pngs', 'at', 'format'].includes(k) || argv[i + 1] == null) die(`what's ${argv[i]}?\n${HELP}`)
     opts[k] = argv[++i]
   }
 }
@@ -140,7 +154,7 @@ try {
   await page.setViewport(VIEW)
   page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`))
   page.on('console', (m) => m.type() === 'error' && errors.push(`console error: ${m.text()}`))
-  await page.goto(`${BASE}film/?export${opts.sound ? '&sound' : ''}`, { waitUntil: 'domcontentloaded', timeout: 180_000 })
+  await page.goto(`${BASE}film/?export${opts.sound ? '&sound' : ''}${FORMAT.key === '16x9' ? '' : `&format=${FORMAT.key}`}`, { waitUntil: 'domcontentloaded', timeout: 180_000 })
   if (opts.sound) {
     // --- the sound only ---
     await page.waitForFunction('window.__film && window.__film.sound', { timeout: 60_000 })
@@ -205,7 +219,7 @@ try {
     for (const s of stills) {
       if (!(Number(s) < stage.loopMs)) throw new Error(`--at ${s} is past the loop (${stage.loopMs} ms)`)
       await seek(Number(s))
-      const file = join(OUT, `still-${s}.png`)
+      const file = join(OUT, FORMAT.key === '16x9' ? `still-${s}.png` : `still-${FORMAT.key}-${s}.png`)
       writeFileSync(file, await shoot(false))
       console.log(rel(file))
     }

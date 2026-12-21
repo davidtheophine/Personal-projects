@@ -36,6 +36,7 @@ const free = () =>
 const PORT = Number(opt('--port')) || (await free())
 mkdirSync(OUT, { recursive: true })
 
+const CACHE = join(root, 'node_modules', `.vite-draft-${PORT}`) // (its own, so renders can run side by side; removed after)
 const t0 = Date.now()
 const errors = []
 const profile = mkdtempSync(join(tmpdir(), 'pp-draft-'))
@@ -46,7 +47,7 @@ try {
   server = await createServer({
     root,
     configFile: join(root, 'vite.config.js'),
-    cacheDir: join(root, 'node_modules', `.vite-draft-${PORT}`),
+    cacheDir: CACHE,
     logLevel: 'error',
     server: { port: PORT, strictPort: true, open: false, hmr: false },
     plugins: [draftSlot(track)],
@@ -95,6 +96,7 @@ try {
   if (browser) await browser.close().catch(() => {})
   if (server) await server.close().catch(() => {})
   rmSync(profile, { recursive: true, force: true })
+  rmSync(CACHE, { recursive: true, force: true })
 }
 process.exit(code)
 

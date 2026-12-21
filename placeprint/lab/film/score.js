@@ -1,11 +1,15 @@
 // The film's score: what sounds when, on the film's own times (script.js, through cues.js), so a retimed film
-// takes its sound with it. Two tracks, each its own music over the same sounds (sfx: the paper, the wind,
-// the stamp, the levels' slips and the close), both at the film's 120 BPM (a beat is half a second, a
-// sixteenth an eighth):
+// takes its sound with it. Three tracks, each its own music over the same sounds (sfx: the paper, the wind,
+// the stamp, the levels' slips and the close), all at the film's 120 BPM (a beat is half a second, a
+// sixteenth an eighth). Loom is the film's own (the rig's first, and the export's MP4s); the others are
+// there to compare:
 //   Chords   (here) piano and strings in A major, held chords that turn at the film's stages, a note on
 //            every cut
 //   Weather  (weather.js) woodwinds and brass in C minor, in three, a figure that moves under the cuts
 //            and a muted trumpet over it, landing in C major
+//   Loom     (loom.js) the harp, the strings and a solo violin in D flat, in free time: one five-note tune,
+//            the harmony turning where the picture does, the stamp, the swish, the book and the wind's
+//            harp tuned into its chords
 //
 // Chords: two builds that rhyme. The places climb the scale a beat at a time under the cuts (A B C# D E),
 // a note on every cut (the figure B E C# E) and the print turned over on every cut, with a cymbal rolled
@@ -22,12 +26,14 @@
 import { CLOSE, HOME, K, LOOKS, LOOP, MONTAGE, OPEN, POSTER, STORY } from './script.js'
 import { BLOOM, III, IV, LANDS, S16, STRANDS, T, V, WIND, closeMoments, glintTimes, grid } from './cues.js'
 import { weather } from './weather.js'
+import LOOM from './loom.js'
 import { DRAFTS } from './drafts/index.js'
 
 // every track: its music (onto the shared sounds), its buses (its stems, the rig's lanes, in order), and
 // the shared sounds tuned to it: the Aeolian harp (cents: Chords' into Dmaj9, its D as it sounds;
-// Weather's E flat major 9, C minor's) and, by kind, any other (tune: { stamp: cents, ... })
+// Weather's E flat major 9, C minor's; Loom's on A flat) and, by kind, any other (tune: { stamp: cents, ... })
 export const ALL = [
+  LOOM, // (the film's own, first: its buses, tuning and music in loom.js)
   { key: 'chords', name: 'Chords', buses: [['piano', 'Piano'], ['strings', 'Strings'], ['perc', 'Percussion'], ['foley', 'Foley'], ['air', 'Air']], harp: 432, music: (E) => chords(E) },
   { key: 'weather', name: 'Weather', buses: [['winds', 'Woodwinds'], ['brass', 'Brass'], ['perc', 'Percussion'], ['foley', 'Foley'], ['air', 'Air']], harp: 532, music: weather },
   // (tracks still being written, film/drafts/: rendered by scripts/film-draft.mjs, not on the rig)

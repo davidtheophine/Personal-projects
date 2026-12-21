@@ -1,4 +1,4 @@
-// The film's stage (1920 × 1080). Its layers, back to front:
+// The film's stage (1920 × 1080, or another format's: format.js). Its layers, back to front:
 //   the shadow   the release page's own, under the print whenever it lies flat on the page (one for
 //                the story's print, the levels' and the places', so nothing steps between them)
 //   the story    the print being made (story.js), drawn by the print's own shader through the film's eye
@@ -13,11 +13,12 @@ import { Engine } from '../src/render/engine.js'
 import { drawWords } from '../src/asset/words.jsx'
 import { canvasOf, designOf, engineOf, fontsReady, poster } from './designs.js'
 import { makeStory, headingAcross } from './story.js'
+import { FORMAT } from './format.js'
 import { FLAT, HERO, LAYOUT, MONTAGE, PITCH, RAD, STORY_AT, cameraKeys, cameraOf, frameAt, glossAt, storyAt } from './script.js'
 
-export const STAGE = { w: 1920, h: 1080 }
-// the print on the page: 600 × 900 css px, in the middle of the stage (its star at the stage's middle)
-export const RECT = { x: 660, y: 90, w: 600, h: 900 }
+export const STAGE = { w: FORMAT.w, h: FORMAT.h }
+// the print on the page: 600 × 900 css px (16:9), in the middle of the stage (its star at the stage's middle)
+export const RECT = FORMAT.rect
 export const DPR = 2 // the levels draw their print at its size at 2× (levels-art.js: min(DPR, 2600 / its height))
 // drawn sharp (paused, or exported), the story's drawn at twice that and the screen takes it down: its
 // strands, seen far off and edge on, come closer than a pixel, and one sample each would shimmer
@@ -42,7 +43,7 @@ const X = new THREE.Vector3(1, 0, 0)
 const Z = new THREE.Vector3(0, 0, 1)
 const tilt = (pitch, yaw, out = new THREE.Quaternion()) => out.setFromAxisAngle(X, -(90 - pitch) * RAD).multiply(new THREE.Quaternion().setFromAxisAngle(Z, yaw))
 // css px kept clear round the open stack: the names' column (340 wide, 44 from it) and its margins
-export const FRAME = { left: 300, namesW: 640, top: 64, bottom: 64 }
+export const FRAME = FORMAT.frame
 function fitFilm(v, room) {
   const { w, h } = v.size
   const u = v.unit

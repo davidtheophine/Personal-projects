@@ -9,6 +9,7 @@
 //   opens into its levels in 3D (the release page's own view and springs), turns, and closes into the
 //   poster, which cuts on its star to the first place again.
 import { Spring } from '../app/Levels.jsx'
+import { FORMAT } from './format.js'
 
 export const FPS = 60
 export const BEAT = 0.5
@@ -55,38 +56,38 @@ export const sceneAt = (t) => SCENES.find((s) => t >= s.from && t < s.to) || SCE
 // and the places the cuts run through: each its own print, its colourway one along the wheel from the
 // last, so the places change at every cut while the colour sweeps round
 export const HERO = { id: 'fuji', reach: 'city', colour: 'lagoon' }
-export const LAYOUT = 'sentence' // the words on the prints, unless a place has its own: the weather told as a sentence
+export const LAYOUT = 'monument' // the words on every print, the same arrangement on each, so the cuts match: Monument
 // the cuts: two on the beat, four on the eighths, then twenty on the sixteenths, the last to the
 // bare ground on the downbeat
 const CUTS = [0.5, 0.5, 0.25, 0.25, 0.25, 0.25, ...Array(20).fill(0.125)]
 export const PLACES_FROM = 0
 const PLACES = [
   // (the two slow ones by name: the cities everyone knows; each colourway one along the wheel from the last)
-  { id: 'newyork', reach: 'city', colour: 'reef', layout: 'monument' },
-  { id: 'london', reach: 'city', colour: 'emerald', layout: 'monument' },
-  { id: 'tokyo', reach: 'city', colour: 'chartreuse', layout: 'line' },
+  { id: 'newyork', reach: 'city', colour: 'reef' },
+  { id: 'london', reach: 'city', colour: 'emerald' },
+  { id: 'tokyo', reach: 'city', colour: 'chartreuse' },
   { id: 'rio', reach: 'city', colour: 'berry' },
-  { id: 'capetown', reach: 'region', colour: 'dusk', layout: 'monument' },
+  { id: 'capetown', reach: 'region', colour: 'dusk' },
   { id: 'reykjavik', reach: 'city', colour: 'pearl' },
-  { id: 'hongkong', reach: 'city', colour: 'aurora', layout: 'monument' },
-  { id: 'lisbon', reach: 'city', colour: 'abyss', layout: 'line' },
-  { id: 'merzouga', reach: 'sky', colour: 'polar', layout: 'line' },
+  { id: 'hongkong', reach: 'city', colour: 'aurora' },
+  { id: 'lisbon', reach: 'city', colour: 'abyss' },
+  { id: 'merzouga', reach: 'sky', colour: 'polar' },
   { id: 'paris', reach: 'city', colour: 'lagoon' },
-  { id: 'cairo', reach: 'city', colour: 'reef', layout: 'monument' },
-  { id: 'everest', reach: 'region', colour: 'emerald', layout: 'monument' },
-  { id: 'istanbul', reach: 'city', colour: 'chartreuse', layout: 'line' },
+  { id: 'cairo', reach: 'city', colour: 'reef' },
+  { id: 'everest', reach: 'region', colour: 'emerald' },
+  { id: 'istanbul', reach: 'city', colour: 'chartreuse' },
   { id: 'seoul', reach: 'city', colour: 'berry' },
-  { id: 'sydney', reach: 'city', colour: 'dusk', layout: 'line' },
-  { id: 'oslo', reach: 'city', colour: 'aurora', layout: 'monument' },
+  { id: 'sydney', reach: 'city', colour: 'dusk' },
+  { id: 'oslo', reach: 'city', colour: 'aurora' },
   { id: 'tromso', reach: 'region', colour: 'pearl' },
-  { id: 'suva', reach: 'city', colour: 'abyss', layout: 'line' },
-  { id: 'vancouver', reach: 'sky', colour: 'polar', layout: 'line' },
+  { id: 'suva', reach: 'city', colour: 'abyss' },
+  { id: 'vancouver', reach: 'sky', colour: 'polar' },
   { id: 'toronto', reach: 'city', colour: 'lagoon' },
-  { id: 'mexicocity', reach: 'city', colour: 'reef', layout: 'monument' },
-  { id: 'buenosaires', reach: 'city', colour: 'emerald', layout: 'line' },
-  { id: 'honolulu', reach: 'city', colour: 'chartreuse', layout: 'monument' },
+  { id: 'mexicocity', reach: 'city', colour: 'reef' },
+  { id: 'buenosaires', reach: 'city', colour: 'emerald' },
+  { id: 'honolulu', reach: 'city', colour: 'chartreuse' },
   { id: 'canyon', reach: 'region', colour: 'berry' },
-  { id: 'ushuaia', reach: 'region', colour: 'dusk', layout: 'line' },
+  { id: 'ushuaia', reach: 'region', colour: 'dusk' },
   { id: 'azores', reach: 'region', colour: 'aurora' },
 ]
 export const MONTAGE = (() => {
@@ -169,9 +170,9 @@ function pchip(ts, ys) {
 }
 
 // the print lying flat under the eye, filling the stage's print box (stage.js RECT: 900 of its 1080 px
-// tall): a 30° eye this far off sees 1.8 print widths top to bottom
+// tall, at 16:9): a 30° eye this far off sees 1.8 print widths top to bottom
 export const FOV = 30 * RAD
-export const FLAT = 0.9 / Math.tan(FOV / 2)
+export const FLAT = ((0.75 * FORMAT.h) / FORMAT.rect.h) / Math.tan(FOV / 2)
 
 /**
  * The camera's poses and the moves between them, from what the place is (P: { hw the heading that runs
@@ -193,9 +194,10 @@ export function cameraKeys(P) {
   return {
     // the ground, three-quarters on from the start (the cut to it is the loop's), drifting in as the
     // clouds come and are combed into the wind's lines
-    from: [k[0] * 0.3, k[1] * 0.3, k[2] * 0.3, 41, hw + 22 * s, 2.2, 30],
+    // (as far back, and as high, as the format needs to take it in: format.js far and high)
+    from: [k[0] * 0.3, k[1] * 0.3, k[2] * 0.3, 41 + FORMAT.high, hw + 22 * s, 2.2 * FORMAT.far, 30],
     moves: [
-      { at: [-1.2, 3.6], ease: [0, 0.5], to: [k[0] * 0.4, k[1] * 0.4, k[2] * 0.4, 38, hw + 17 * s, 1.95, 30] },
+      { at: [-1.2, 3.6], ease: [0, 0.5], to: [k[0] * 0.4, k[1] * 0.4, k[2] * 0.4, 38 + FORMAT.high, hw + 17 * s, 1.95 * FORMAT.far, 30] },
       // down to the wires, slowly from the drift and braking long, close along the print near its edge
       // (each close pose slides just far enough that no corner of the frame sees past it)
       { at: [1.95, 4.5], ease: [0.45, 0.5], to: close(4.5, [...f, 30, hw + 4 * s, 0.42, 30]) },

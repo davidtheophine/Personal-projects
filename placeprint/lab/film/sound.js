@@ -1,4 +1,4 @@
-// The film's sound: a track's score (score.js: Chords, or Weather from weather.js; both with the same foley
+// The film's sound: a track's score (score.js: Chords, Weather from weather.js or Loom from loom.js; all with the same foley
 // and air) played from recordings (sounds.js: every note a real instrument, every sound a real one, nothing
 // synthesised), offline, into one loop exactly as long as the film.
 // Whatever starts before the loop's start (the lead-in to a hit on it) is folded onto its end, and whatever
