@@ -474,7 +474,7 @@ body,
 /* 9:16, for a phone held upright: the names bigger, and their lines wrapped short, so they read there and
    stay clear of the app's buttons on the right */
 #film-stage[data-format='9x16'] .lv-name {
-  max-width: 280px;
+  max-width: 260px;
   white-space: normal;
 }
 #film-stage[data-format='9x16'] .lv-name b {

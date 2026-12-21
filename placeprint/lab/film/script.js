@@ -7,7 +7,8 @@
 //   wire; the strands are laid along them in the colours of the air they bring; the eye draws back as
 //   the colour rises, and it all presses flat into the print, with its star and its words; the print
 //   opens into its levels in 3D (the release page's own view and springs), turns, and closes into the
-//   poster, which cuts on its star to the first place again.
+//   poster, where the place's name gives way to the line (LINE), and which cuts on its star to the first
+//   place again.
 import { Spring } from '../app/Levels.jsx'
 import { FORMAT } from './format.js'
 
@@ -41,7 +42,9 @@ export const CLOSE = OPEN + 2.25
 // frames, not one), then a long landing without creeping; still quicker than the open
 export const CLOSE_T = 0.9
 export const POSTER = CLOSE + CLOSE_T // the poster, home, to the end
-export const LOOP = Math.round((POSTER + 1.1) * FPS) / FPS
+// (held a bar longer than it was, 2.6 s, for the line that takes the name's place to be read: LINE, below;
+// the loop is still a whole number of the Weather's bars of 1.5 s)
+export const LOOP = Math.round((POSTER + 2.6) * FPS) / FPS
 export const FRAMES = Math.round(LOOP * FPS)
 export const SCENES = [
   { key: 'places', name: 'Places', from: 0, to: STORY_AT },
@@ -191,18 +194,24 @@ export function cameraKeys(P) {
   const f = [P.flank[0], P.flank[1], P.flank[2] * L]
   const k = [P.peak[0], P.peak[1], P.peak[2] * L]
   const close = (t, pose) => onPrint([t, ...pose], P, L).slice(1)
+  // its headings as it comes in, close, creeps on and pulls back: looking across the wind (the wind
+  // running left to right), turning one way toward north-up; or, in an upright frame (format.js along),
+  // straight up the print's long side, north, all the way, so the model stands square in the frame and is
+  // seen whole across, and the eye only comes in, rises and goes back (Fuji's wind, 11° off north, runs
+  // its strands up the frame)
+  const H = FORMAT.along ? [0, 0, 0, 0] : [hw + 22 * s, hw + 17 * s, hw + 4 * s, hw - 14 * s]
   return {
     // the ground, three-quarters on from the start (the cut to it is the loop's), drifting in as the
     // clouds come and are combed into the wind's lines
     // (as far back, and as high, as the format needs to take it in: format.js far and high)
-    from: [k[0] * 0.3, k[1] * 0.3, k[2] * 0.3, 41 + FORMAT.high, hw + 22 * s, 2.2 * FORMAT.far, 30],
+    from: [k[0] * 0.3, k[1] * 0.3, k[2] * 0.3, 41 + FORMAT.high, H[0], 2.2 * FORMAT.far, 30],
     moves: [
-      { at: [-1.2, 3.6], ease: [0, 0.5], to: [k[0] * 0.4, k[1] * 0.4, k[2] * 0.4, 38 + FORMAT.high, hw + 17 * s, 1.95 * FORMAT.far, 30] },
+      { at: [-1.2, 3.6], ease: [0, 0.5], to: [k[0] * 0.4, k[1] * 0.4, k[2] * 0.4, 38 + FORMAT.high, H[1], 1.95 * FORMAT.far, 30] },
       // down to the wires, slowly from the drift and braking long, close along the print near its edge
       // (each close pose slides just far enough that no corner of the frame sees past it)
-      { at: [1.95, 4.5], ease: [0.45, 0.5], to: close(4.5, [...f, 30, hw + 4 * s, 0.42, 30]) },
+      { at: [1.95, 4.5], ease: [0.45, 0.5], to: close(4.5, [...f, 30, H[2], 0.42, 30]) },
       // creeping on along them as the strands come
-      { at: [3.847, K(7.1)], ease: [0.5, 0.5], to: close(K(7.1), [...f, 29, hw - 14 * s, 0.34, 30]) },
+      { at: [3.847, K(7.1)], ease: [0.5, 0.5], to: close(K(7.1), [...f, 29, H[3], 0.34, 30]) },
       // back out, one long breath, and on up over the print as it presses flat: going back first and
       // rising after, so the coloured ground goes by whole, three-quarters on
       { at: [4.7, K(8.3)], ease: [0.5, 0.45], to: [0, 0, 0, null, null, FLAT, null] },
@@ -581,6 +590,30 @@ export function glossAt(t) {
   const m = MONTAGE[i]
   const k = m.dur < 0.25 ? G.still * (i % 2 ? 1 : -1) : G.speed * (t - (m.at + m.dur / 2))
   return [G.way[0] * k, G.way[1] * k]
+}
+
+// --- the line at the end (David, 2026-12-21: "on that last Mount Fuji poster instead of 'Mount Fuji'"):
+// once the poster is still, the place's words go (a little up as they fade, quicker than the line comes)
+// and the line is set in the name's place, as the name is set, a line at a time and then the weather under
+// it, each rising a little into place as it fades in (on the violin's E flat, POSTER + 0.35). Type only fades
+// and slides. dy in the poster's units (1000 across).
+export const LINE = { text: 'Try your location.\nGive nature a paintbrush.', out: POSTER + 0.1, outT: 0.25, rise: 0.3, in: POSTER + 0.35, each: 0.22, inT: 0.6 }
+const UP = 8 // how far the place's words rise as they go
+const RISE = 14 // and how far below its place each of the line's comes in from
+/**
+ * The words on the poster at t, from LINE.out on (null before): out, how much of the place's words is left
+ * ({ a, dy }); line(i), its i-th line's ({ a, dy }: the name's lines, then the weather under them);
+ * rise, how far the print's quiet under the words has gone over from the name's to the line's (0..1).
+ */
+export function lineAt(t) {
+  if (t < LINE.out) return null
+  const o = easeOut(clamp((t - LINE.out) / LINE.outT, 0, 1))
+  const rise = easeOut(clamp((t - LINE.out - LINE.outT * 0.6) / LINE.rise, 0, 1))
+  const line = (i) => {
+    const u = easeOut(clamp((t - LINE.in - LINE.each * i) / LINE.inT, 0, 1))
+    return { a: u, dy: RISE * (1 - u) }
+  }
+  return { out: { a: 1 - o, dy: -UP * o }, line, rise }
 }
 /** which print shows (-1 the hero) and how far in the camera is (about the star) */
 export function placesAt(t) {

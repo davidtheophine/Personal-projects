@@ -1,4 +1,4 @@
-// Placeprint’s launch film: a 16.5-second loop, 1920 × 1080 (or 4:3, or 9:16 for Reels: format.js): places cut on the star, then how a print is made with the print's
+// Placeprint’s launch film: an 18-second loop, 1920 × 1080 (or 4:3, or 9:16 for Reels: format.js): places cut on the star, then how a print is made with the print's
 // own shader (story.js), then showing it in the release page's own 3D levels (stage.js), on one
 // timeline (script.js), with its score: three tracks, Chords, Weather and Loom, over the same sounds (score.js,
 // weather.js, loom.js, played from recordings by sound.js). Under it, the timeline (timeline.jsx): press anywhere on

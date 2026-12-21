@@ -61,11 +61,11 @@ const nearest = (px, py, pts) => {
   }
   return best
 }
-/** each level's height in the open stack (print widths, centred): a gap between each, and under the
- * wind room for the relief to rise into */
-const heights = (room) => {
-  const span = (N - 1) * GAP + room
-  return LEVELS.map((_, i) => span / 2 - i * GAP - (i === N - 1 ? room : 0))
+/** each level's height in the open stack (print widths, centred): a gap between each (GAP, or a view's
+ * own), and under the wind room for the relief to rise into */
+const heights = (room, gap = GAP) => {
+  const span = (N - 1) * gap + room
+  return LEVELS.map((_, i) => span / 2 - i * gap - (i === N - 1 ? room : 0))
 }
 /** sheets seen from `pitch` degrees above them, turned `yaw` (radians) about their own normal */
 // a level's own pose on its own, before any drag: the relief leant back and turned to show its slopes,
@@ -419,7 +419,7 @@ export class View {
     let r = 0
     let top = -Infinity
     let bottom = Infinity
-    const zz = heights(this.room())
+    const zz = heights(this.room(), this.gap)
     const zs = [zz[0] + 0.07 + 0.1, zz[N - 1] - 0.03 - 0.12] // (with the drawing's posts over and under it)
     for (let a = 0; a < 360; a += 10) {
       tilt(PITCH, a * RAD, q)
@@ -776,7 +776,7 @@ export class View {
     // leans back about the screen's own across, so that way always lies in it)
     const dx = Math.cos(yaw)
     const dy = -Math.sin(yaw)
-    const zz = heights(this.room())
+    const zz = heights(this.room(), this.gap)
     const zs = []
     let uZ = 0
     const pos = new THREE.Vector3()
