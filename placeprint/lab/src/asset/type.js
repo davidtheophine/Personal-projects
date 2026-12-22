@@ -64,12 +64,6 @@ export function fit(text, f, maxW, max, min, ls = 0) {
 }
 /** one line if it fits at a good size, else two balanced at a word break; → { lines, size } */
 export function wrap(text, f, maxW, max, min, ls = 0) {
-  // lines broken where the text says (the film's line set in a name's place), as big as its longest fits
-  if (String(text).includes('\n')) {
-    const lines = String(text).split('\n').map((l) => l.trim()).filter(Boolean)
-    const longest = lines.reduce((a, b) => (widthOf(a, f, 100, ls) >= widthOf(b, f, 100, ls) ? a : b))
-    return { lines, size: fit(longest, f, maxW, max, 2, ls) }
-  }
   // break at a space, or after a hyphen (Saint-Pierre-et-Miquelon)
   const words = String(text).trim().split(/(?<=-)|(?<=\s)/).filter((w) => w.trim())
   const join = (ws) => ws.join('').trim()

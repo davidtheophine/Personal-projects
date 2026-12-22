@@ -12,6 +12,8 @@ import { View } from '../app/Levels.jsx'
 import { LEVELS, levelsOf } from '../app/levels-art.js'
 import { Engine } from '../src/render/engine.js'
 import { drawWords } from '../src/asset/words.jsx'
+import { pickInk } from '../src/asset/prints.js'
+import { capOf, faceOf, fit as fitText, inkOf, widthOf } from '../src/asset/type.js'
 import { canvasOf, designOf, engineOf, fontsReady, poster } from './designs.js'
 import { makeStory, headingAcross } from './story.js'
 import { FORMAT } from './format.js'
@@ -32,6 +34,7 @@ const N = LEVELS.length
 // switch turns it off)
 export const LIGHT = { sway: 0.55 }
 const WHOLE = { x: 0.5, y: 0.5, zoom: 1 }
+const GROUND = '#141416' // the stage's own (app.css --card, dark): the print sinks into it at the end
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
 
 // --- the stack's framing: as View.fit, but over the film's turn alone, with room for its names ---
@@ -220,51 +223,173 @@ export async function makeFilm(els, progress = () => {}) {
   // the hero's, for the eye's way as the stack turns
   const lit = litOf(W, H)
 
-  // the poster at the end, its name giving way to the line: the line set in the name's place as the name
-  // is set (its own print, for the words' places, inks and the strands' quiet under them), the two drawn
-  // together, each word at its own strength and rise (script.js lineAt)
+  // the poster at the end, its name giving way to the line: the line's two halves over and under the star,
+  // each as wide as the print's margins allow, in the print's own face and ink (read from under them, with
+  // the strands quiet there, as a poster's words are), each at its own strength and rise; then the print
+  // sinking into the ground under them as they turn white (script.js lineAt)
   say('The line')
-  // (in an upright frame a little smaller than a name, so it keeps clear of the Reels buttons on the right: format.js lineSize)
-  const said = await poster({ ...heroD, title: LINE.text, ...(FORMAT.lineSize ? { nameSize: FORMAT.lineSize } : {}) }, { W, H, dpr: DPR })
+  const said = (() => {
+    const face = faceOf(heroD.face)
+    const ls = face.upper ? 0.02 : -0.01
+    // (the print's margin, words.jsx MARGIN; in an upright frame a little narrower, clear of the Reels
+    // buttons on the right: format.js lineSize)
+    const maxW = (1000 - 2 * 72) * (FORMAT.lineSize || 1)
+    const [top, ...below] = LINE.text.split('\n')
+    const CY = 750 // (the star, the print's middle)
+    const G = 64 // the clear room each side of it, to the first line's descenders and the next one's caps
+    // one size for every line: as big as the first fills the measure (the lines under the star are its
+    // second half, broken so it can be as big)
+    const size = Math.min(...[top, ...below].map((text) => fitText(text, face, maxW, 400, 20, ls)))
+    const lh = size * 0.94 // (Monument's leading)
+    const cap = capOf(face)
+    const items = [
+      { text: top, x: 500, y: CY - G - inkOf(top, face, size, ls).descent, size, f: face, ls, anchor: 'middle', role: 'name', group: 'name', at: 0 },
+      ...below.map((text, j) => ({ text, x: 500, y: CY + G + size * cap + j * lh, size, f: face, ls, anchor: 'middle', role: 'name', group: 'under', at: 1 })),
+    ]
+    // (the strands ease off under each group of lines, as quietOf in words.jsx has it)
+    const boxes = new Map()
+    for (const t of items) {
+      const w = widthOf(t.text, face, t.size, ls)
+      const pad = 4 + 0.08 * t.size
+      const r = [500 - w / 2 - pad, 500 + w / 2 + pad, t.y - t.size * cap - pad, t.y + t.size * 0.22 + pad * 0.6]
+      const g = boxes.get(t.group)
+      boxes.set(t.group, g ? [Math.min(g[0], r[0]), Math.max(g[1], r[1]), Math.min(g[2], r[2]), Math.max(g[3], r[3])] : r)
+    }
+    const quiet = [...boxes.entries()].map(([group, [x0, x1, y0, y1]]) => ({ group, rect: [Math.max(0, x0) / 1000, Math.max(0, 1500 - y1) / 1500, Math.min(1000, x1) / 1000, Math.min(1500, 1500 - y0) / 1500] }))
+    const layout = { w: 1000, h: 1500, items, quiet }
+    // (its mark the sparkle alone, not the star in glass: David, 2026-12-21, "not the sparkle inside glass.
+    // Just the sparkle")
+    const design = { ...hero.design, you: 'sparkle' }
+    const eng = engineOf()
+    // the sparkle as the shader cuts it, measured off the print: drawn with it and without, the pixels
+    // that differ are the sparkle (and its hair of shadow); its rays' turn (the 4-fold moment of them,
+    // weighted to the tips) and their length (as far out as they reach)
+    const R = Math.round(0.06 * W)
+    const probe = canvasOf(2 * R, 2 * R)
+    const pc = probe.getContext('2d', { willReadFrequently: true })
+    const grab = () => {
+      pc.clearRect(0, 0, 2 * R, 2 * R)
+      pc.drawImage(eng.canvas, W / 2 - R, H / 2 - R, 2 * R, 2 * R, 0, 0, 2 * R, 2 * R)
+      return pc.getImageData(0, 0, 2 * R, 2 * R).data
+    }
+    eng.draw({ ...design, you: 'none' }, hero.scene, { width: W, height: H, dpr: DPR, view: WHOLE, tilt: [0, 0], quiet })
+    const bare = grab()
+    eng.draw(design, hero.scene, { width: W, height: H, dpr: DPR, view: WHOLE, tilt: [0, 0], quiet })
+    const marked = grab()
+    let [c4, s4] = [0, 0]
+    const rs = []
+    for (let y = 0; y < 2 * R; y++)
+      for (let x = 0; x < 2 * R; x++) {
+        const i = 4 * (y * 2 * R + x)
+        const d = Math.max(Math.abs(marked[i] - bare[i]), Math.abs(marked[i + 1] - bare[i + 1]), Math.abs(marked[i + 2] - bare[i + 2]))
+        if (d < 40) continue
+        const [dx, dy] = [x + 0.5 - R, y + 0.5 - R]
+        const r = Math.hypot(dx, dy)
+        const th = Math.atan2(dy, dx)
+        c4 += r * r * Math.cos(4 * th)
+        s4 += r * r * Math.sin(4 * th)
+        rs.push(r)
+      }
+    rs.sort((p, q) => p - q)
+    const reach = rs.length ? rs[Math.floor(rs.length * 0.995)] : 0.0168 * W
+    const { ink, fills } = pickInk(eng, design, layout)
+    return { layout, ink, fills, design, scene: hero.scene, along: Math.atan2(s4, c4) / 4, reach }
+  })()
+  // the sparkle, white, as the shader cuts it (shaders.js youStar: four rays, √|x| + √|y| = 1, with a smaller
+  // one turned 45° behind it), its rays as the print's own, measured; L their length, device px
+  const SPARK = said.reach // (its rays' length, as measured)
+  const spark = canvasOf(Math.ceil(2.2 * SPARK), Math.ceil(2.2 * SPARK))
+  {
+    const c = spark.getContext('2d')
+    const star = (L, turn) => {
+      c.beginPath()
+      for (let i = 0; i <= 256; i++) {
+        const t = (i / 256) * 2 * Math.PI
+        const [cx, cy] = [Math.cos(t), Math.sin(t)]
+        const x = L * Math.sign(cx) * cx ** 4
+        const y = L * Math.sign(cy) * cy ** 4
+        const [rx, ry] = [x * Math.cos(turn) - y * Math.sin(turn), x * Math.sin(turn) + y * Math.cos(turn)]
+        i ? c.lineTo(spark.width / 2 + rx, spark.height / 2 + ry) : c.moveTo(spark.width / 2 + rx, spark.height / 2 + ry)
+      }
+      c.closePath()
+      c.fill()
+    }
+    // (one white, so the smaller star's tips read as the shape's own, not grey ticks on it)
+    c.fillStyle = '#FFFFFF'
+    star(0.46 * SPARK, said.along + Math.PI / 4)
+    star(SPARK, said.along)
+  }
   const lined = litOf(W, H)
   // (a group's ink at a strength: drawWords takes its alpha from the group, 0 as 1, so a word all gone isn't drawn)
   const faint = (fills, a) =>
     fills && Object.fromEntries(Object.entries(fills).map(([k, g]) => [k, g && { ...g, haloA: (g.haloA || 0) * a, alpha: { name: ((g.alpha && g.alpha.name) || 1) * a, small: ((g.alpha && g.alpha.small) || 1) * a, big: ((g.alpha && g.alpha.big) || 1) * a } }]))
   const wordsOf = (ctx, p, at) => {
     const L = p.layout
-    let i = 0
-    for (const t of L.items) {
-      const s = at(t, t.role === 'name' ? i++ : null)
-      if (s.a < 0.004) continue
+    L.items.forEach((t, i) => {
+      const s = at(t, i)
+      if (s.a < 0.004) return
       const one = { ...t, y: t.y + s.dy, opacity: (t.opacity ?? 1) * s.a }
       drawWords(ctx, { ...L, items: [one] }, faint(p.fills, s.a), p.ink, W / L.w)
-    }
+    })
+  }
+  // (the line in white, over the print gone dark)
+  const whiteOf = (ctx, L, at, w) => {
+    const k = W / L.w
+    L.items.forEach((t, i) => {
+      const s = at(t, i)
+      if (s.a * w < 0.004) return
+      const size = t.size * k
+      ctx.save()
+      ctx.globalAlpha = s.a * w
+      ctx.fillStyle = '#FFFFFF'
+      ctx.font = `${t.f.weight} ${size}px "${t.f.family}"`
+      ctx.letterSpacing = `${(t.ls || 0) * size}px`
+      ctx.textAlign = 'center'
+      ctx.textBaseline = 'alphabetic'
+      ctx.fillText(t.text, t.x * k, (t.y + s.dy) * k)
+      ctx.restore()
+    })
   }
   const lineOn = (k, tl) => {
-    const key = [k.out.a, k.out.dy, k.rise, ...[0, 1, 2, 3].flatMap((i) => [k.line(i).a, k.line(i).dy]), tl[0], tl[1]].map((x) => x.toFixed(5)).join(' ')
+    const key = [k.out.a, k.out.dy, k.rise, k.dark, k.white, ...[0, 1].flatMap((i) => [k.line(i).a, k.line(i).dy]), tl[0], tl[1]].map((x) => x.toFixed(5)).join(' ')
     if (lined.key === key) return lined.tex
     lined.key = key
-    const eng = engineOf()
-    const draw = (p) => {
-      const L = p.layout
-      eng.draw(p.design, p.scene, { width: W, height: H, dpr: DPR, view: WHOLE, tilt: tl, quiet: L.quiet && L.quiet.length ? L.quiet : undefined })
-    }
     const ctx = lined.canvas.getContext('2d')
-    // the print, its strands quiet under the name, then under the line
-    if (k.rise < 1) {
-      draw(hero)
-      ctx.drawImage(eng.canvas, 0, 0)
+    if (k.dark < 1) {
+      const eng = engineOf()
+      const draw = (p) => {
+        const L = p.layout
+        eng.draw(p.design, p.scene, { width: W, height: H, dpr: DPR, view: WHOLE, tilt: tl, quiet: L.quiet && L.quiet.length ? L.quiet : undefined })
+      }
+      // the print, its strands quiet under the name, then under the line
+      if (k.rise < 1) {
+        draw(hero)
+        ctx.drawImage(eng.canvas, 0, 0)
+      }
+      if (k.rise > 0) {
+        draw(said)
+        ctx.globalAlpha = k.rise
+        ctx.drawImage(eng.canvas, 0, 0)
+        ctx.globalAlpha = 1
+      }
+      // the place's words going, the line's coming
+      wordsOf(ctx, hero, () => k.out)
+      wordsOf(ctx, said, (t) => k.line(t.at))
     }
-    if (k.rise > 0) {
-      draw(said)
-      ctx.globalAlpha = k.rise
-      ctx.drawImage(eng.canvas, 0, 0)
+    // the print sinking into the ground, the line turning white over it
+    if (k.dark > 0) {
+      ctx.globalAlpha = k.dark
+      ctx.fillStyle = GROUND
+      ctx.fillRect(0, 0, W, H)
       ctx.globalAlpha = 1
     }
-    // the place's words going, the line's coming (the name's lines, then the weather under them)
-    const names = said.layout.items.filter((t) => t.role === 'name').length
-    wordsOf(ctx, hero, () => k.out)
-    wordsOf(ctx, said, (t, i) => k.line(i === null ? names : i))
+    whiteOf(ctx, said.layout, (t) => k.line(t.at), k.white)
+    // (and the sparkle stays, turning white with them)
+    if (k.white > 0.004) {
+      ctx.globalAlpha = k.white
+      ctx.drawImage(spark, W / 2 - spark.width / 2, H / 2 - spark.height / 2)
+      ctx.globalAlpha = 1
+    }
     lined.tex.needsUpdate = true
     return lined.tex
   }
@@ -340,11 +465,11 @@ export async function makeFilm(els, progress = () => {}) {
     }
     v.inspect.x = f.inspect
     v.layout()
-    // (its shadow is the stage's, so it's one and the same under every flat print)
-    els.shade.style.opacity = v.shade.material.opacity.toFixed(4)
+    const k = f.print < 0 ? lineAt(f.t) : null
+    // (its shadow is the stage's, so it's one and the same under every flat print; it goes as the print sinks away at the end)
+    els.shade.style.opacity = (v.shade.material.opacity * (k ? 1 - k.dark : 1)).toFixed(4)
     els.shade.style.transform = f.zoom !== 1 ? `scale(${f.zoom.toFixed(5)})` : ''
     v.shade.visible = false
-    const k = f.print < 0 ? lineAt(f.t) : null
     if (turned) sheet.sheet.uniforms.map.value = relight()
     else if (k) sheet.sheet.uniforms.map.value = lineOn(k, (opts.light && glossAt(f.t)) || [0, 0])
     else if (opts.light) {

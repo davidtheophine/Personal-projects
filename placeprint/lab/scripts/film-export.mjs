@@ -66,7 +66,7 @@ const READY_MS = 10 * 60_000 // (the first run downloads terrain)
 // the levels' open, turn, looks and close (its last frames settle under a pixel: POSTER is 15.4) and the
 // last print's light running on (from rest, so its first frames move under a pixel); between them the
 // print rests
-const MOVING = [[0, 4.48], [4.55, 11.98], [12.27, 15.35], [15.7, 16.48]]
+const MOVING = [[0, 4.48], [4.55, 11.98], [12.27, 15.35], [15.7, 16.48], [17.02, 17.88]] // (the last: the print sinking away under the line)
 const COVER = FORMAT.cover // s: the cover (format.js): at 16:9 the coloured ground whole (all its strands laid), still risen, before it presses flat (at 11.43)
 // what the frame checks measure, and the contact sheet's tiles (384 × 216 at 16:9; as tall again, upright)
 const THUMB = FORMAT.w >= FORMAT.h ? { w: Math.round((216 * FORMAT.w) / FORMAT.h), h: 216 } : { w: Math.round((384 * FORMAT.w) / FORMAT.h), h: 384 }

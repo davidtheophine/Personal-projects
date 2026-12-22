@@ -7,8 +7,8 @@
 //   wire; the strands are laid along them in the colours of the air they bring; the eye draws back as
 //   the colour rises, and it all presses flat into the print, with its star and its words; the print
 //   opens into its levels in 3D (the release page's own view and springs), turns, and closes into the
-//   poster, where the place's name gives way to the line (LINE), and which cuts on its star to the first
-//   place again.
+//   poster, where the place's name gives way to the line (LINE) and the print sinks away under it, white
+//   on the ground; then the first place again.
 import { Spring } from '../app/Levels.jsx'
 import { FORMAT } from './format.js'
 
@@ -42,9 +42,9 @@ export const CLOSE = OPEN + 2.25
 // frames, not one), then a long landing without creeping; still quicker than the open
 export const CLOSE_T = 0.9
 export const POSTER = CLOSE + CLOSE_T // the poster, home, to the end
-// (held a bar longer than it was, 2.6 s, for the line that takes the name's place to be read: LINE, below;
-// the loop is still a whole number of the Weather's bars of 1.5 s)
-export const LOOP = Math.round((POSTER + 2.6) * FPS) / FPS
+// (held 4.1 s, two bars longer than it was, for the line at the end to be read and the print to sink away
+// under it: LINE, below; the loop is still a whole number of the Weather's bars of 1.5 s)
+export const LOOP = Math.round((POSTER + 4.1) * FPS) / FPS
 export const FRAMES = Math.round(LOOP * FPS)
 export const SCENES = [
   { key: 'places', name: 'Places', from: 0, to: STORY_AT },
@@ -592,18 +592,22 @@ export function glossAt(t) {
   return [G.way[0] * k, G.way[1] * k]
 }
 
-// --- the line at the end (David, 2026-12-21: "on that last Mount Fuji poster instead of 'Mount Fuji'"):
-// once the poster is still, the place's words go (a little up as they fade, quicker than the line comes)
-// and the line is set in the name's place, as the name is set, a line at a time and then the weather under
-// it, each rising a little into place as it fades in (on the violin's E flat, POSTER + 0.35). Type only fades
-// and slides. dy in the poster's units (1000 across).
-export const LINE = { text: 'Try your location.\nGive nature a paintbrush.', out: POSTER + 0.1, outT: 0.25, rise: 0.3, in: POSTER + 0.35, each: 0.22, inT: 0.6 }
+// --- the line at the end (David, 2026-12-21: "on that last Mount Fuji poster instead of 'Mount Fuji'", then
+// "'Try your location' and 'Give nature a paintbrush' right above and below [the star]… more visually stunning…
+// The poster itself then just fades to black while the text becomes white, and the video ends"): once the
+// poster is still, the place's words go (a little up as they fade, quicker than the line comes); the line's
+// two halves come in over and under the star, as big as the first fills the print's measure (the second
+// broken in two so it can be), rising a little into
+// place (the first on the violin's E flat, POSTER + 0.35); then the print sinks into the ground as the words
+// turn white, and the film ends on them. Type only fades and slides. dy in the poster's units (1000 across).
+export const LINE = { text: 'Try your location.\nGive nature\na paintbrush.', out: POSTER + 0.1, outT: 0.25, rise: 0.3, in: POSTER + 0.35, each: 0.22, inT: 0.6, dark: POSTER + 1.6, darkT: 0.9 }
 const UP = 8 // how far the place's words rise as they go
 const RISE = 14 // and how far below its place each of the line's comes in from
 /**
  * The words on the poster at t, from LINE.out on (null before): out, how much of the place's words is left
- * ({ a, dy }); line(i), its i-th line's ({ a, dy }: the name's lines, then the weather under them);
- * rise, how far the print's quiet under the words has gone over from the name's to the line's (0..1).
+ * ({ a, dy }); line(i), its i-th line's ({ a, dy }); rise, how far the print's quiet under the words has gone
+ * over from the name's to the line's (0..1); dark, how far the print has sunk into the ground (0..1); white,
+ * how far the line's ink has turned white (0..1).
  */
 export function lineAt(t) {
   if (t < LINE.out) return null
@@ -613,7 +617,9 @@ export function lineAt(t) {
     const u = easeOut(clamp((t - LINE.in - LINE.each * i) / LINE.inT, 0, 1))
     return { a: u, dy: RISE * (1 - u) }
   }
-  return { out: { a: 1 - o, dy: -UP * o }, line, rise }
+  const dark = easeInOut(clamp((t - LINE.dark) / LINE.darkT, 0, 1))
+  const white = easeInOut(clamp((t - LINE.dark - 0.15) / (LINE.darkT - 0.15), 0, 1))
+  return { out: { a: 1 - o, dy: -UP * o }, line, rise, dark, white }
 }
 /** which print shows (-1 the hero) and how far in the camera is (about the star) */
 export function placesAt(t) {
