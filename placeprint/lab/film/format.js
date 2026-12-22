@@ -46,7 +46,9 @@ export const FORMATS = {
     w: 1080,
     h: 1920,
     rect: { x: -100, y: 0, w: 1280, h: 1920 },
-    frame: { left: 36, namesW: 380, top: 220, bottom: 400 },
+    // (the stack and its names centred together, across and down: David, 2026-12-21, "this should be centered";
+    // centre: the names' width as they set, wrapped at 260 px in film.css)
+    frame: { left: 36, namesW: 380, top: 310, bottom: 310, centre: 212 },
     safe: { top: 220, right: 140, bottom: 400, left: 60 },
     far: 1.85,
     high: 12,

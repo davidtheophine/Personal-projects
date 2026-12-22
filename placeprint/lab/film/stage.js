@@ -73,7 +73,12 @@ function fitFilm(v, room) {
   const roomH = h - FRAME.top - FRAME.bottom
   const s = Math.min(roomW / (2 * r), roomH / (top - bottom)) * u * 0.94
   v.s1 = s
-  const cx = FRAME.left + roomW / 2 - w / 2
+  let cx = FRAME.left + roomW / 2 - w / 2
+  if (FRAME.centre) {
+    // (the stack and its names as one group in the middle: the names stand 44 px off its right, Levels.jsx)
+    const stackW = (2 * r * s) / u
+    cx = (w - (stackW + 44 + FRAME.centre)) / 2 + stackW / 2 - w / 2
+  }
   const cy = FRAME.top + roomH / 2 - h / 2
   v.p1 = { x: cx * u, y: -cy * u - ((top + bottom) / 2) * s }
 }
