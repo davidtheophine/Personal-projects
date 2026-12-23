@@ -1,0 +1,222 @@
+{
+ "at-benefits.png": [
+  402,
+  942
+ ],
+ "at-concierge.png": [
+  402,
+  874
+ ],
+ "at-moment.png": [
+  402,
+  942
+ ],
+ "chart-hold.jpg": [
+  1440,
+  1080
+ ],
+ "chart-in.jpg": [
+  1440,
+  1080
+ ],
+ "chart-out.jpg": [
+  1440,
+  1080
+ ],
+ "film-hold.jpg": [
+  1600,
+  900
+ ],
+ "film-in.jpg": [
+  1600,
+  900
+ ],
+ "film-out.jpg": [
+  1600,
+  900
+ ],
+ "flip-hold.jpg": [
+  904,
+  1950
+ ],
+ "flip-in.jpg": [
+  904,
+  1950
+ ],
+ "flip-out.jpg": [
+  904,
+  1950
+ ],
+ "glance-hold.jpg": [
+  1440,
+  1080
+ ],
+ "glance-in.jpg": [
+  1440,
+  1080
+ ],
+ "glance-out.jpg": [
+  1440,
+  1080
+ ],
+ "harness.png": [
+  1440,
+  900
+ ],
+ "laser-hold.jpg": [
+  2034,
+  1892
+ ],
+ "laser-in.jpg": [
+  2034,
+  1892
+ ],
+ "laser-out.jpg": [
+  2034,
+  1892
+ ],
+ "margin-power.png": [
+  402,
+  1093
+ ],
+ "margin-rates.png": [
+  402,
+  1093
+ ],
+ "mock-out.jpg": [
+  1440,
+  1080
+ ],
+ "peek-hold.jpg": [
+  1206,
+  2622
+ ],
+ "peek-in.jpg": [
+  1206,
+  2622
+ ],
+ "peek-out.jpg": [
+  1206,
+  2622
+ ],
+ "raw-hold.jpg": [
+  902,
+  1968
+ ],
+ "raw-in.jpg": [
+  902,
+  1968
+ ],
+ "receipt-hold.jpg": [
+  842,
+  1816
+ ],
+ "receipt-in.jpg": [
+  842,
+  1816
+ ],
+ "receipt-out.jpg": [
+  842,
+  1816
+ ],
+ "relay-ascii.jpg": [
+  1874,
+  1080
+ ],
+ "relay-dec8.jpg": [
+  2354,
+  1624
+ ],
+ "relay-holo.jpg": [
+  1874,
+  1080
+ ],
+ "relay-parts.jpg": [
+  1874,
+  1080
+ ],
+ "sell-hold.jpg": [
+  902,
+  1980
+ ],
+ "sell-in.jpg": [
+  902,
+  1980
+ ],
+ "sell-out.jpg": [
+  902,
+  1980
+ ],
+ "statement-07.jpg": [
+  1189,
+  1684
+ ],
+ "statement-today.jpg": [
+  1191,
+  1684
+ ],
+ "swipe-hold.jpg": [
+  1440,
+  1080
+ ],
+ "swipe-in.jpg": [
+  1440,
+  1080
+ ],
+ "swipe-out.jpg": [
+  1440,
+  1080
+ ],
+ "tokens-hold.jpg": [
+  1920,
+  1080
+ ],
+ "tokens-in.jpg": [
+  1920,
+  1080
+ ],
+ "tokens-out.jpg": [
+  1920,
+  1080
+ ],
+ "trade-hold.jpg": [
+  814,
+  1786
+ ],
+ "trade-in.jpg": [
+  814,
+  1786
+ ],
+ "trade-out.jpg": [
+  814,
+  1786
+ ],
+ "watch-discover.jpg": [
+  760,
+  1652
+ ],
+ "watch-menu.jpg": [
+  760,
+  1652
+ ],
+ "watch-switcher.jpg": [
+  760,
+  1652
+ ],
+ "watch-web.png": [
+  2680,
+  984
+ ],
+ "words-hold.jpg": [
+  858,
+  1872
+ ],
+ "words-in.jpg": [
+  858,
+  1872
+ ],
+ "words-out.jpg": [
+  858,
+  1872
+ ]
+}

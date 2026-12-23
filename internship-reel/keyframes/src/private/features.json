@@ -1,0 +1,894 @@
+{
+  "watchlists": {
+    "role": "Owned custom watchlists on mobile and web from Oct 14: scoped v1, built the mobile prototype inside the real app (#99173), wrote the web PR stack and handed it to engineering (Matt Chan finished the review stack).",
+    "facts": [
+      {
+        "claim": "I owned the feature on mobile and web from Oct 14.",
+        "source": "facts.md Win 1 (brag doc)"
+      },
+      {
+        "claim": "Scope: add to several lists, rename, duplicate, delete, and create a list from the add sheet.",
+        "source": "facts.md Win 1 (brag doc)"
+      },
+      {
+        "claim": "Merged the watchlist SDK (#108299, Nov 26) and the bookmark checklist (#108300, Nov 30); core merged Dec 4.",
+        "source": "facts.md Win 1 (BD, GitHub); content.ts p2-web"
+      },
+      {
+        "claim": "Web PR for custom watchlist tabs on Holdings (#108301) approved Dec 14.",
+        "source": "facts.md Win 1"
+      },
+      {
+        "claim": "Mobile: split into an 8-PR stack behind a flag, ready for next cycle.",
+        "source": "facts.md Win 1; content.ts p2-mobile"
+      },
+      {
+        "claim": "Discover's watchlist section went from 12 requests to 4.",
+        "source": "facts.md Win 1 (brag doc)"
+      },
+      {
+        "claim": "Two backend fixes shipped with Tom: duplicate names, and removing an asset from every list at once.",
+        "source": "facts.md Win 1"
+      },
+      {
+        "claim": "Dec 7: live in production on web for all Wealthsimple employees (the employee playtest).",
+        "source": "facts.md Win 1; content.ts p2-web"
+      },
+      {
+        "claim": "Launch post had about 50 reactions (51 by Dec 16).",
+        "source": "facts.md Win 1 (J15); research.md"
+      },
+      {
+        "claim": "GA to all clients planned for the first week of the new year.",
+        "source": "facts.md Win 1 (Dec 14); HANDOFF.md"
+      }
+    ],
+    "released": "Web: internal only as of Dec 2026 (all employees since Dec 7), all clients planned for January 2027. Mobile: unreleased, behind a flag. HANDOFF.md: custom watchlists for all clients weren't public on Dec 16, so wait for launch or describe without screens. The mobile clips show the unreleased build.",
+    "clips": [
+      {
+        "id": "wl-web-rename",
+        "src": "/media/features/watchlists/wl-web-rename.mp4",
+        "file": "~/explainers/watchlists-web-case-study/clips/tabs-light.mp4",
+        "from": 3.2,
+        "to": 7.2,
+        "w": 1176,
+        "h": 330,
+        "fps": 30,
+        "shows": "Holdings watchlist: the ⋯ menu opens, Rename, 'Tech' becomes 'Tech picks', Save spins, the tab is renamed",
+        "platform": "web"
+      },
+      {
+        "id": "wl-web-create",
+        "src": "/media/features/watchlists/wl-web-create.mp4",
+        "file": "~/explainers/watchlists-web-case-study/clips/tabs-light.mp4",
+        "from": 18.6,
+        "to": 22.4,
+        "w": 1176,
+        "h": 624,
+        "fps": 30,
+        "shows": "New watchlist popover: type 'Energy', Create, a new Energy tab with its empty state",
+        "platform": "web"
+      },
+      {
+        "id": "wl-mobile-star",
+        "src": "/media/features/watchlists/wl-mobile-star.mp4",
+        "file": "~/explainers/watchlists-case-study/clips/save-after.mp4",
+        "from": 0.0,
+        "to": 2.0,
+        "w": 736,
+        "h": 1180,
+        "fps": 30,
+        "shows": "Stock page (Shopify): tap the star, 'Added to watchlist · Manage' toast. Cropped above the account balance bar",
+        "platform": "mobile"
+      },
+      {
+        "id": "wl-mobile-create",
+        "src": "/media/features/watchlists/wl-mobile-create.mp4",
+        "file": "~/explainers/watchlists-case-study/clips/save-after.mp4",
+        "from": 13.0,
+        "to": 16.8,
+        "w": 736,
+        "h": 1600,
+        "fps": 30,
+        "shows": "Set a nickname sheet: type 'Growth', Save spins, the Watchlists sheet with Growth checked",
+        "platform": "mobile"
+      },
+      {
+        "id": "wl-mobile-switch",
+        "src": "/media/features/watchlists/wl-mobile-switch.mp4",
+        "file": "~/Desktop/Screen Recording 2026-11-13 at 3.15.55 PM.mov",
+        "from": 27.3,
+        "to": 29.5,
+        "w": 662,
+        "h": 1444,
+        "fps": 60,
+        "shows": "Prototype: tap the list title, the Watchlists sheet rises, pick Mag 7, the list swaps from Dividend Stonks to Mag 7. A mouse cursor and click ring are visible; the bezel corners are filled with the screen's edge colour (mask with radius ~86 px if you want them round)",
+        "platform": "mobile"
+      },
+      {
+        "id": "wl-mobile-menu",
+        "src": "/media/features/watchlists/wl-mobile-menu.mp4",
+        "file": "~/explainers/watchlists-case-study/clips/delete-undo.mp4",
+        "from": 0.8,
+        "to": 2.6,
+        "w": 736,
+        "h": 1600,
+        "fps": 30,
+        "shows": "List ⋯ menu morphs open from the button: Duplicate list, Add asset, Rename, Delete list",
+        "platform": "mobile"
+      }
+    ],
+    "stills": [
+      {
+        "id": "wl-web-tabs",
+        "src": "/media/features/watchlists/wl-web-tabs.png",
+        "file": "~/explainers/internship-recap/img/watchlists-web.png",
+        "w": 2680,
+        "h": 984,
+        "shows": "Holdings watchlist card: tabs Watchlist, Tech, Big tech, Semiconductors, Canada, Ideas over a 6-row table, + New watchlist",
+        "platform": "web"
+      },
+      {
+        "id": "wl-web-delete",
+        "src": "/media/features/watchlists/wl-web-delete.png",
+        "file": "~/explainers/watchlists-web-case-study/img/delete-anchored.png (top 680 px)",
+        "w": 1680,
+        "h": 680,
+        "shows": "Full app page with sidebar: 'Delete \"Tech\"?' confirm anchored to the ⋯ button",
+        "platform": "web"
+      },
+      {
+        "id": "wl-web-search",
+        "src": "/media/features/watchlists/wl-web-search.png",
+        "file": "~/explainers/watchlists-web-case-study/img/search-hover.png",
+        "w": 1900,
+        "h": 570,
+        "shows": "Detail: add-asset search on a list's tab, 'NFLX' with a bookmark on the result",
+        "platform": "web"
+      },
+      {
+        "id": "wl-web-rename-still",
+        "src": "/media/features/watchlists/wl-web-rename.png",
+        "file": "~/explainers/watchlists-web-case-study/img/rename-mint.png",
+        "w": 1600,
+        "h": 608,
+        "shows": "Detail, large type: the Rename popover over the table, 'Tech' selected",
+        "platform": "web"
+      },
+      {
+        "id": "wl-mobile-switcher",
+        "src": "/media/features/watchlists/wl-mobile-switcher.jpg",
+        "file": "~/explainers/internship-recap/img/watchlists-mobile-switcher.jpg",
+        "w": 760,
+        "h": 1652,
+        "shows": "Mag 7 list with the Watchlists sheet: Watchlist, Mag 7 (checked), Dividends, Long term, Growth",
+        "platform": "mobile"
+      },
+      {
+        "id": "wl-mobile-menu-still",
+        "src": "/media/features/watchlists/wl-mobile-menu.jpg",
+        "file": "~/explainers/internship-recap/img/watchlists-mobile-menu.jpg",
+        "w": 760,
+        "h": 1652,
+        "shows": "List ⋯ menu open: Duplicate list, Add asset, Rename, Delete list",
+        "platform": "mobile"
+      },
+      {
+        "id": "wl-mobile-discover",
+        "src": "/media/features/watchlists/wl-mobile-discover.jpg",
+        "file": "~/explainers/internship-recap/img/watchlists-mobile-discover.jpg",
+        "w": 760,
+        "h": 1652,
+        "shows": "Discover, light: Top movers, then the Watchlists carousel (Dividends, Mag 7)",
+        "platform": "mobile"
+      },
+      {
+        "id": "wl-mobile-discover-dark",
+        "src": "/media/features/watchlists/wl-mobile-discover-dark.jpg",
+        "file": "~/explainers/watchlists-case-study/img/discover-after-dark.jpg",
+        "w": 760,
+        "h": 1652,
+        "shows": "Discover, dark: Top movers, then the Watchlists carousel (Long term, Dividends)",
+        "platform": "mobile"
+      }
+    ]
+  },
+  "activeTrader": {
+    "role": "Design DRI for Active Trader benefits v1 (named Oct 28); handed off to engineering Nov 17.",
+    "facts": [
+      {
+        "claim": "Nicole named me design DRI on Oct 28.",
+        "source": "facts.md Win 3 (brag doc); content.ts p2-open"
+      },
+      {
+        "claim": "Prototype featured at Design Runway on Nov 10; Sam said they'd start building mobile and web on Nov 11; handed off Nov 17.",
+        "source": "facts.md Win 3"
+      },
+      {
+        "claim": "3 weeks from DRI to ready to build (Oct 28 to Nov 17).",
+        "source": "facts.md Win 3; content.ts p2-benefits"
+      },
+      {
+        "claim": "Covers three ways to qualify, a benefits home in Profile, concierge pages, and Not active, Active and Ended states.",
+        "source": "facts.md Win 3"
+      },
+      {
+        "claim": "Gave the options margin rate its own card, because options traders care about it.",
+        "source": "facts.md Win 3 (rubric; Graham's feedback Nov 10)"
+      },
+      {
+        "claim": "When Brand paused new 3D assets, made the call to ship a hero without one, so v1 wasn't blocked.",
+        "source": "facts.md Win 3 (brag doc)"
+      },
+      {
+        "claim": "Reviewed Judy's web build and agreed the V1/V2 split with Brand.",
+        "source": "facts.md Win 3"
+      }
+    ],
+    "released": "Unreleased: not launched as of Dec 16. The screens are V2, David's final design (his pass on Sam Avishay's v1 walkthrough, Nov 6–17; ~/magic-workspace/sites/active-trader public/v2, shot with ?shot&solo=<id>&t=dark|light at 2x; each has its own status bar). The old at-* screens (screensPmPrototype) are the PM's prototype: David, Dec 21: 'all wrong', never use them. Profile and concierge screens are left out (a real colleague's name; people's photos).",
+    "screens": [
+      {
+        "id": "v2-hub-dark",
+        "src": "/media/features/active-trader/v2/hub-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Active Trader home, after qualifying: 'You're an Active Trader', Active until Dec 31, 142 U.S. option contracts in November; December progress; Your benefits: our lowest margin rate (2.99% CAD and 4.50% USD, Options bonus), lower futures fees ($0.75 USD per contract instead of $1 USD), 0% crypto spread",
+        "full": {
+          "src": "/media/features/active-trader/v2/hub-dark-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-hub-light",
+        "src": "/media/features/active-trader/v2/hub-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Active Trader home, after qualifying: 'You're an Active Trader', Active until Dec 31, 142 U.S. option contracts in November; December progress; Your benefits: our lowest margin rate (2.99% CAD and 4.50% USD, Options bonus), lower futures fees ($0.75 USD per contract instead of $1 USD), 0% crypto spread",
+        "full": {
+          "src": "/media/features/active-trader/v2/hub-light-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-hub-not-yet-dark",
+        "src": "/media/features/active-trader/v2/hub-not-yet-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Active Trader home before qualifying: Not qualified; benefits when you complete 50+ eligible trades or fill 100+ U.S. option contracts in a month; November progress 31 of 50 trades, 64 of 100 contracts; Exclusive benefits",
+        "full": {
+          "src": "/media/features/active-trader/v2/hub-not-yet-dark-full.png",
+          "w": 804,
+          "h": 3246
+        }
+      },
+      {
+        "id": "v2-hub-not-yet-light",
+        "src": "/media/features/active-trader/v2/hub-not-yet-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Active Trader home before qualifying: Not qualified; benefits when you complete 50+ eligible trades or fill 100+ U.S. option contracts in a month; November progress 31 of 50 trades, 64 of 100 contracts; Exclusive benefits",
+        "full": {
+          "src": "/media/features/active-trader/v2/hub-not-yet-light-full.png",
+          "w": 804,
+          "h": 3246
+        }
+      },
+      {
+        "id": "v2-status-dark",
+        "src": "/media/features/active-trader/v2/status-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "'How your status works' sheet over the home: with options bonus, 142 contracts in November so Active Trader until December 31; 50 or more eligible trades or 100 or more U.S. option contracts in a calendar month",
+        "full": {
+          "src": "/media/features/active-trader/v2/status-dark-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-status-light",
+        "src": "/media/features/active-trader/v2/status-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "'How your status works' sheet over the home: with options bonus, 142 contracts in November so Active Trader until December 31; 50 or more eligible trades or 100 or more U.S. option contracts in a calendar month",
+        "full": {
+          "src": "/media/features/active-trader/v2/status-light-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-rates-dark",
+        "src": "/media/features/active-trader/v2/rates-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Margin rates sheet: your rate 2.99% CAD / 4.50% USD; rates by amount borrowed; the Options traders row (2.99% / 4.50%) picked out",
+        "full": {
+          "src": "/media/features/active-trader/v2/rates-dark-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-rates-light",
+        "src": "/media/features/active-trader/v2/rates-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Margin rates sheet: your rate 2.99% CAD / 4.50% USD; rates by amount borrowed; the Options traders row (2.99% / 4.50%) picked out",
+        "full": {
+          "src": "/media/features/active-trader/v2/rates-light-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-margin-health-dark",
+        "src": "/media/features/active-trader/v2/margin-health-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Margin health: You're in good standing; margin available, usage, buying power, liquidity, cash",
+        "full": {
+          "src": "/media/features/active-trader/v2/margin-health-dark-full.png",
+          "w": 804,
+          "h": 2808
+        }
+      },
+      {
+        "id": "v2-margin-health-light",
+        "src": "/media/features/active-trader/v2/margin-health-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Margin health: You're in good standing; margin available, usage, buying power, liquidity, cash",
+        "full": {
+          "src": "/media/features/active-trader/v2/margin-health-light-full.png",
+          "w": 804,
+          "h": 2808
+        }
+      },
+      {
+        "id": "v2-interest-dark",
+        "src": "/media/features/active-trader/v2/interest-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Interest charge −$152.37 CAD on a margin account, at the Active Trader rate: $99.88 less than at the standard rate"
+      },
+      {
+        "id": "v2-interest-light",
+        "src": "/media/features/active-trader/v2/interest-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Interest charge −$152.37 CAD on a margin account, at the Active Trader rate: $99.88 less than at the standard rate"
+      },
+      {
+        "id": "v2-futures-dark",
+        "src": "/media/features/active-trader/v2/futures-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Futures order filled, /MESZ26 $3.00 USD: Active Trader $0.25 USD off each contract; You saved $1 USD on this trade",
+        "full": {
+          "src": "/media/features/active-trader/v2/futures-dark-full.png",
+          "w": 804,
+          "h": 1772
+        }
+      },
+      {
+        "id": "v2-futures-light",
+        "src": "/media/features/active-trader/v2/futures-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Futures order filled, /MESZ26 $3.00 USD: Active Trader $0.25 USD off each contract; You saved $1 USD on this trade",
+        "full": {
+          "src": "/media/features/active-trader/v2/futures-light-full.png",
+          "w": 804,
+          "h": 1772
+        }
+      },
+      {
+        "id": "v2-crypto-dark",
+        "src": "/media/features/active-trader/v2/crypto-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Crypto Review order: Active Trader 0% spread ($0.00 CAD); You're paying 0% spread for this trade"
+      },
+      {
+        "id": "v2-crypto-light",
+        "src": "/media/features/active-trader/v2/crypto-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Crypto Review order: Active Trader 0% spread ($0.00 CAD); You're paying 0% spread for this trade"
+      },
+      {
+        "id": "v2-requalified-dark",
+        "src": "/media/features/active-trader/v2/requalified-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Requalified: You're an Active Trader, active until Jan 31, 104 U.S. option contracts in December; Your benefits",
+        "full": {
+          "src": "/media/features/active-trader/v2/requalified-dark-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-requalified-light",
+        "src": "/media/features/active-trader/v2/requalified-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Requalified: You're an Active Trader, active until Jan 31, 104 U.S. option contracts in December; Your benefits",
+        "full": {
+          "src": "/media/features/active-trader/v2/requalified-light-full.png",
+          "w": 804,
+          "h": 2842
+        }
+      },
+      {
+        "id": "v2-ended-dark",
+        "src": "/media/features/active-trader/v2/ended-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "Status ended: Inactive since January 1; No longer active (options bonus margin rate, 25¢ off futures, $0 crypto spread, priority support…); Still the same",
+        "full": {
+          "src": "/media/features/active-trader/v2/ended-dark-full.png",
+          "w": 804,
+          "h": 2654
+        }
+      },
+      {
+        "id": "v2-ended-light",
+        "src": "/media/features/active-trader/v2/ended-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "Status ended: Inactive since January 1; No longer active (options bonus margin rate, 25¢ off futures, $0 crypto spread, priority support…); Still the same",
+        "full": {
+          "src": "/media/features/active-trader/v2/ended-light-full.png",
+          "w": 804,
+          "h": 2654
+        }
+      },
+      {
+        "id": "v2-disqualified-dark",
+        "src": "/media/features/active-trader/v2/disqualified-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "'You've been disqualified from Active Trader' sheet over the home",
+        "full": {
+          "src": "/media/features/active-trader/v2/disqualified-dark-full.png",
+          "w": 804,
+          "h": 2370
+        }
+      },
+      {
+        "id": "v2-disqualified-light",
+        "src": "/media/features/active-trader/v2/disqualified-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "'You've been disqualified from Active Trader' sheet over the home",
+        "full": {
+          "src": "/media/features/active-trader/v2/disqualified-light-full.png",
+          "w": 804,
+          "h": 2370
+        }
+      },
+      {
+        "id": "v2-apply-dark",
+        "src": "/media/features/active-trader/v2/apply-dark.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "dark",
+        "shows": "'Trade a lot somewhere else?' sheet: link your other brokerage account and we'll look at your trading there",
+        "full": {
+          "src": "/media/features/active-trader/v2/apply-dark-full.png",
+          "w": 804,
+          "h": 3246
+        }
+      },
+      {
+        "id": "v2-apply-light",
+        "src": "/media/features/active-trader/v2/apply-light.png",
+        "w": 804,
+        "h": 1748,
+        "theme": "light",
+        "shows": "'Trade a lot somewhere else?' sheet: link your other brokerage account and we'll look at your trading there",
+        "full": {
+          "src": "/media/features/active-trader/v2/apply-light-full.png",
+          "w": 804,
+          "h": 3246
+        }
+      }
+    ],
+    "objects": [
+      {
+        "id": "badge-rosette-earned-front-dark",
+        "src": "/media/features/active-trader/badge-rosette-earned-front-dark.png",
+        "file": "~/Downloads/active-trader-badge-cloisonne-rosette-in-rhodium-wave-guilloche-tuned.zip renders/earned-front-dark.png",
+        "w": 1147,
+        "h": 1324,
+        "alpha": true,
+        "shows": "Rhodium rosette badge, earned, front: '100+ CONTRACTS' on wave guilloche. For dark grounds"
+      },
+      {
+        "id": "badge-rosette-earned-back-dark",
+        "src": "/media/features/active-trader/badge-rosette-earned-back-dark.png",
+        "file": "same zip, renders/earned-back-dark.png",
+        "w": 1147,
+        "h": 1324,
+        "alpha": true,
+        "shows": "Rosette back: 'Qualified with options · 142 US option contracts · October 2026'. For dark grounds"
+      },
+      {
+        "id": "badge-rosette-earned-front-light",
+        "src": "/media/features/active-trader/badge-rosette-earned-front-light.png",
+        "file": "same zip, renders/earned-front-light.png",
+        "w": 1147,
+        "h": 1324,
+        "alpha": true,
+        "shows": "Rosette front tuned for light grounds (milled rim reads as a dashed edge)"
+      },
+      {
+        "id": "badge-hex-front-dark",
+        "src": "/media/features/active-trader/badge-hex-front-dark.png",
+        "file": "~/Downloads/active-trader-badge-two-tone-hex-seigaiha-scales-tuned.zip renders/front-dark.png",
+        "w": 1147,
+        "h": 1324,
+        "alpha": true,
+        "shows": "Two-tone hex badge front: 'ACTIVE TRADER · OPTIONS · OCT 2026', 100+ CONTRACTS on seigaiha scales"
+      },
+      {
+        "id": "badge-hex-back-dark",
+        "src": "/media/features/active-trader/badge-hex-back-dark.png",
+        "file": "same zip, renders/back-dark.png",
+        "w": 1147,
+        "h": 1324,
+        "alpha": true,
+        "shows": "Hex back: 'Qualified with options · 100+ US option contracts · October 2026'"
+      },
+      {
+        "id": "badge-silver-ghost-front-light",
+        "src": "/media/features/active-trader/badge-silver-ghost-front-light.png",
+        "file": "~/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ghost-front-light.png",
+        "w": 1147,
+        "h": 1324,
+        "alpha": true,
+        "shows": "Ghost (not yet earned) rosette: plain grey silhouette"
+      },
+      {
+        "id": "medal",
+        "src": "/media/features/active-trader/medal.png",
+        "file": "~/Downloads/AT medal.png",
+        "w": 617,
+        "h": 672,
+        "alpha": true,
+        "shows": "Flat gold hex medal with a $ centre, original with its soft drop shadow (and faint speckle halo)"
+      },
+      {
+        "id": "medal-clean",
+        "src": "/media/features/active-trader/medal-clean.png",
+        "file": "~/Downloads/AT medal.png (shadow and halo keyed out, cropped)",
+        "w": 474,
+        "h": 529,
+        "alpha": true,
+        "shows": "Same medal, shadow removed, tight crop: add your own shadow"
+      }
+    ],
+    "screensPmPrototype": [
+      {
+        "id": "at-moment",
+        "src": "/media/features/active-trader/at-moment.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "dark",
+        "shows": "'You're an Active Trader' moment: 142 US option contracts in October, benefits summary, See your benefits"
+      },
+      {
+        "id": "at-status",
+        "src": "/media/features/active-trader/at-status.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "dark",
+        "shows": "Benefits home: big '142' status card, Status / Qualified by, Your benefits list"
+      },
+      {
+        "id": "at-qualify",
+        "src": "/media/features/active-trader/at-qualify.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "dark",
+        "shows": "Ways to qualify: 50+ trades, 100+ option contracts, crypto route (later), then What you get"
+      },
+      {
+        "id": "at-rates",
+        "src": "/media/features/active-trader/at-rates.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "light",
+        "shows": "Your rates: options trader margin rate 2.99% CAD · 4.50% USD on its own green card over the margin table"
+      },
+      {
+        "id": "at-concierge-book",
+        "src": "/media/features/active-trader/at-concierge-book.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "light",
+        "shows": "Book time with your concierge: topic chips, day and time pickers, Daniel K. (initials avatar)"
+      },
+      {
+        "id": "at-concierge-booked",
+        "src": "/media/features/active-trader/at-concierge-booked.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "light",
+        "shows": "You're booked confirmation with Add to calendar"
+      },
+      {
+        "id": "at-ipo",
+        "src": "/media/features/active-trader/at-ipo.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "light",
+        "shows": "IPO: 'You have better odds' 1x vs 2x card (fictional Kestrel Robotics)"
+      },
+      {
+        "id": "at-crypto",
+        "src": "/media/features/active-trader/at-crypto.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "light",
+        "shows": "Buy Bitcoin review: Spread $0.00 · Active Trader, 'No spread for Active Traders' banner"
+      },
+      {
+        "id": "at-futures",
+        "src": "/media/features/active-trader/at-futures.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "light",
+        "shows": "Futures order filled: 'You saved $0.25 a contract', Active Trader price line"
+      },
+      {
+        "id": "at-profile",
+        "src": "/media/features/active-trader/at-profile.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "light",
+        "shows": "Profile with the Active Trader · Options bonus benefits row (fictional user Priya Shah, $priyatrades)"
+      },
+      {
+        "id": "at-grace",
+        "src": "/media/features/active-trader/at-grace.png",
+        "w": 802,
+        "h": 1746,
+        "alpha": true,
+        "theme": "dark",
+        "shows": "Status card '9' contracts in December, 'Your status runs through December 31' grace notice"
+      },
+      {
+        "id": "v1-moment",
+        "src": "/media/features/active-trader/v1-moment.png",
+        "w": 402,
+        "h": 942,
+        "alpha": true,
+        "theme": "dark",
+        "lowRes": true,
+        "shows": "v1 handoff: 'You're an Active Trader' with the W rosette badge hero (1x only)"
+      },
+      {
+        "id": "v1-benefits",
+        "src": "/media/features/active-trader/v1-benefits.png",
+        "w": 402,
+        "h": 942,
+        "alpha": true,
+        "theme": "dark",
+        "lowRes": true,
+        "shows": "v1 handoff: candlestick hero, Exclusive benefits list (futures, crypto spread, USD account, margin rate) (1x only)"
+      }
+    ],
+    "confidential": "David, Dec 21: the feature was paused for a while, so keep this section small and show no details: no concierge screens, no ways to qualify, no rates or benefit specifics. Screens are veiled in every cut (internal too); the badge faces carry qualifying text ('100+ CONTRACTS', 'Qualified with options…'), so they can't be shown as they are."
+  },
+  "mint": {
+    "role": "Mint 2.0 foundations with Anna (Design Systems): token audit and consolidation, naming convention, scales, dark mode; built the token analyzer/inspector as a beyond-scope tool.",
+    "facts": [
+      {
+        "claim": "Audited and consolidated our tokens and settled a naming convention. Defined shadows, 14 gradients, spacing and corner radius scales and dark mode tokens, and named the type styles after talking with 5 designers.",
+        "source": "facts.md (Things I worked on: Mint 2.0 foundations with Anna)"
+      },
+      {
+        "claim": "About 20 components refactored, including Button, Snackbar, Tabs, Date Picker, Sliders and Screen Templates.",
+        "source": "facts.md; content.ts p4-tokens"
+      },
+      {
+        "claim": "Jun 11: decided on the token naming convention with Anna and Graham.",
+        "source": "research.md journal W5"
+      },
+      {
+        "claim": "Jun 18: token analyzer tool for web that works across all pages; Jul 7: edits colours and tokens inside prod and shows them across the app in light and dark mode.",
+        "source": "research.md journal W6, W9"
+      },
+      {
+        "claim": "Jul 14: finished token work on dark mode.",
+        "source": "research.md journal W10; content.ts p4-tokens (2026-07-14)"
+      },
+      {
+        "claim": "Built a token analyzer and a Figma colour plugin (beyond scope).",
+        "source": "facts.md rubric"
+      },
+      {
+        "claim": "461 tokens across six categories (Primitives 190, Core semantic 132, Data viz 98, Marketing 4, Typography 21, Spacing 16); 313 duplicates, 55 failing contrast, 221 linked. NOT in facts.md: read off his Consolidated Tokens page.",
+        "source": "~/Desktop/Prototypes/Mint - Consolidated Tokens.html"
+      },
+      {
+        "claim": "Rename map: 267 tokens, 196 finalized, 24 working, 47 unmapped (v1: 147 mappings, 78 finalized). NOT in facts.md: read off the migration analyzer.",
+        "source": "~/Desktop/Prototypes/2mint-token-migration.html, mint-token-migration.html"
+      },
+      {
+        "claim": "Naming grammar Object · Concept · Property · Variant · State; merges Patchwork 1.0 and Foundations 2.0 into Mint DS.",
+        "source": "~/Desktop/Prototypes/mint-token-migration.html"
+      }
+    ],
+    "released": "Internal. Mint 2.0 is design-system foundation work and the token inspector is an internal dev tool; neither is a client feature, and no source says Mint 2.0 shipped to clients. The clips show the real app (an options table) through the inspector, with no account data.",
+    "clips": [
+      {
+        "id": "mint-inspector-open",
+        "src": "/media/features/mint/mint-inspector-open.mp4",
+        "file": "~/Desktop/Prototypes/Token-inspector.mp4",
+        "from": 0.5,
+        "to": 3.4,
+        "w": 1920,
+        "h": 1080,
+        "fps": 30,
+        "shows": "Zoomed in on a dark options table: click Token preview, the panel opens, flip Dark to Light and the whole page relights",
+        "platform": "web"
+      },
+      {
+        "id": "mint-picker-red",
+        "src": "/media/features/mint/mint-picker-red.mp4",
+        "file": "~/Desktop/Prototypes/Token-inspector.mp4",
+        "from": 11.4,
+        "to": 13.2,
+        "w": 1920,
+        "h": 1080,
+        "fps": 30,
+        "shows": "Inspector colour picker on a red token (#C82416, color.icon.status.negative), editing the hex field",
+        "platform": "web"
+      },
+      {
+        "id": "mint-picker-hue",
+        "src": "/media/features/mint/mint-picker-hue.mp4",
+        "file": "~/Desktop/Prototypes/Token-inspector.mp4",
+        "from": 16.6,
+        "to": 20.4,
+        "w": 1920,
+        "h": 1080,
+        "fps": 30,
+        "shows": "Dragging the hue slider: the token's colour goes from blue to purple live",
+        "platform": "web"
+      },
+      {
+        "id": "mint-gradient-buttons",
+        "src": "/media/features/mint/mint-gradient-buttons.mp4",
+        "file": "~/Desktop/Prototypes/Design Runway-2.mov",
+        "from": 0.5,
+        "to": 4.0,
+        "w": 1998,
+        "h": 1080,
+        "fps": 30,
+        "shows": "Slow pan across a Figma board of gradient-stroke 'Label' buttons in red, green and blue rows, every state",
+        "platform": "web"
+      }
+    ],
+    "stills": [
+      {
+        "id": "mint-token-count",
+        "src": "/media/features/mint/mint-token-count.png",
+        "file": "~/Desktop/Prototypes/Mint - Consolidated Tokens.html",
+        "w": 2280,
+        "h": 624,
+        "shows": "Header 'All 461 tokens across six categories' with category tabs and filters"
+      },
+      {
+        "id": "mint-ramps-cool",
+        "src": "/media/features/mint/mint-ramps-cool.png",
+        "file": "~/Desktop/Prototypes/Mint - Consolidated Tokens.html",
+        "w": 2280,
+        "h": 1006,
+        "shows": "Primitive ramps: Sky, Lilac, Aubergine (light)"
+      },
+      {
+        "id": "mint-ramps-cool-dark",
+        "src": "/media/features/mint/mint-ramps-cool-dark.png",
+        "file": "~/Desktop/Prototypes/Mint - Consolidated Tokens.html (Dark)",
+        "w": 2280,
+        "h": 1006,
+        "shows": "Same ramps in the dark theme, dashed swatch borders"
+      },
+      {
+        "id": "mint-ramps-warm",
+        "src": "/media/features/mint/mint-ramps-warm.png",
+        "file": "~/Desktop/Prototypes/Mint - Consolidated Tokens.html",
+        "w": 2280,
+        "h": 1130,
+        "shows": "Primitive ramps: Lemon, Apricot, Terracotta"
+      },
+      {
+        "id": "mint-ramps-all",
+        "src": "/media/features/mint/mint-ramps-all.png",
+        "file": "~/Desktop/Prototypes/Mint - Consolidated Tokens.html",
+        "w": 2280,
+        "h": 3156,
+        "shows": "Every primitive ramp, tall (for a slow vertical pan)"
+      },
+      {
+        "id": "mint-dataviz-linked",
+        "src": "/media/features/mint/mint-dataviz-linked.png",
+        "file": "~/Desktop/Prototypes/Mint - Consolidated Tokens.html (Data viz)",
+        "w": 2280,
+        "h": 610,
+        "shows": "Categorical data-viz tokens linked to primitives (LINKED tags)"
+      },
+      {
+        "id": "mint-rename-table",
+        "src": "/media/features/mint/mint-rename-table.png",
+        "file": "~/Desktop/Prototypes/2mint-token-migration.html",
+        "w": 2880,
+        "h": 1410,
+        "shows": "Analyzer v2: old name to new name with swatches; '267 tokens, 196 finalized, 24 working, 47 unmapped'"
+      },
+      {
+        "id": "mint-name-grammar",
+        "src": "/media/features/mint/mint-name-grammar.png",
+        "file": "~/Desktop/Prototypes/mint-token-migration.html (Name structure)",
+        "w": 1800,
+        "h": 348,
+        "shows": "Naming grammar: Object · Concept · Property · Variant · State"
+      },
+      {
+        "id": "mint-name-takeapart",
+        "src": "/media/features/mint/mint-name-takeapart.png",
+        "file": "~/Desktop/Prototypes/mint-token-migration.html (Name structure)",
+        "w": 1800,
+        "h": 212,
+        "shows": "component/input/border-hover taken apart into its parts"
+      },
+      {
+        "id": "mint-three-systems",
+        "src": "/media/features/mint/mint-three-systems.png",
+        "file": "~/Desktop/Prototypes/mint-token-migration.html (System differences)",
+        "w": 2040,
+        "h": 1004,
+        "shows": "Patchwork 1.0 vs Foundations 2.0 vs Mint DS (new), side by side"
+      }
+    ]
+  }
+}

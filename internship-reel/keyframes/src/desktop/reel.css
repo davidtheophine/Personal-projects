@@ -1,0 +1,182 @@
+/* The keyframes' app. The frames draw themselves (src/reel/); this is the page around them: the stage, the shot card
+   and the round's canvas, in the chrome's light or dark. */
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./fonts/geist-mono-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: block;
+}
+@font-face {
+  font-family: "Faculty Glyphic";
+  src: url("./fonts/faculty-glyphic-latin-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+:root {
+  --page: #ececec;
+  --card: #fff;
+  --ink: #0b0b0b;
+  --ink-2: #5a5a5a;
+  --ink-3: #8a8a8a;
+  --hair: rgb(0 0 0 / 0.07);
+}
+:root[data-frame-appearance="dark"] {
+  --page: #141414;
+  --card: #1e1e1e;
+  --ink: #f2f2f2;
+  --ink-2: #a9a9a9;
+  --ink-3: #7a7a7a;
+  --hair: rgb(255 255 255 / 0.08);
+}
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--page); color: var(--ink); font: 400 14px/1.45 "Geist Variable", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+/* inside a frame */
+.frame { position: relative; overflow: hidden; }
+.frame-box { position: relative; overflow: hidden; flex: none; }
+.geist { font-family: "Geist Variable", system-ui, sans-serif; }
+.mono { font-family: "Geist Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.glyphic { font-family: "Faculty Glyphic", Georgia, serif; font-weight: 400; }
+.tab { font-variant-numeric: tabular-nums; }
+
+/* a shot: the frame, and its card */
+.reel-page { height: 100%; display: flex; flex-direction: column; }
+.reel-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+.reel-card {
+  flex: none;
+  height: 232px;
+  box-sizing: border-box;
+  margin: 0 24px 24px;
+  padding: 20px 24px;
+  border-radius: 20px;
+  background: var(--card);
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr 1fr;
+  gap: 28px;
+  overflow: hidden;
+}
+.reel-col { min-width: 0; }
+.reel-col p { margin: 0 0 10px; color: var(--ink-2); font-size: 13px; line-height: 1.42; text-wrap: pretty; }
+.reel-col h2 { margin: 0 0 2px; font-size: 13px; font-weight: 500; color: var(--ink); }
+.reel-time { font-size: 12px; color: var(--ink-3); margin-bottom: 6px; }
+.reel-title { margin: 0 0 6px; font-size: 18px; font-weight: 500; letter-spacing: -0.01em; }
+.reel-rule { color: var(--ink-3); }
+
+/* the round's canvas */
+.reel-canvas { height: 100%; overflow-y: auto; padding: 40px 48px 80px; box-sizing: border-box; }
+.canvas-head h1 { margin: 0 0 6px; font-size: 26px; font-weight: 500; letter-spacing: -0.02em; }
+.canvas-head p { margin: 0 0 28px; max-width: 760px; color: var(--ink-2); }
+.canvas-dirs, .canvas-row { display: grid; gap: 16px; align-items: start; }
+.canvas-dirs { position: sticky; top: -40px; z-index: 1; padding: 12px 0; background: var(--page); font-weight: 500; }
+.canvas-post { margin-top: 40px; }
+.canvas-post h2 { margin: 0 0 16px; font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
+.canvas-post h2 span { margin-left: 10px; font-size: 15px; font-weight: 400; color: var(--ink-2); letter-spacing: 0; }
+.canvas-post h3 { margin: 36px 0 12px; font-size: 16px; font-weight: 500; }
+.canvas-row { margin-bottom: 16px; }
+.canvas-row .frame-box { border-radius: 6px; box-shadow: 0 0 0 1px var(--hair); }
+.canvas-label { display: flex; flex-direction: column; gap: 4px; padding-top: 2px; }
+.canvas-label strong { font-weight: 500; }
+.canvas-label .mono { font-size: 12px; color: var(--ink-3); }
+.canvas-cuts { display: grid; grid-template-columns: 220px 1fr; gap: 16px; margin-bottom: 20px; }
+.canvas-cuts-dir { font-weight: 500; padding-top: 2px; }
+.canvas-pairs { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 18px 20px; }
+.canvas-pair { margin: 0; }
+.canvas-pair-frames { display: flex; gap: 4px; }
+.canvas-pair-frames .frame-box { border-radius: 4px; box-shadow: 0 0 0 1px var(--hair); }
+.canvas-pair figcaption { margin-top: 6px; font-size: 12px; line-height: 1.4; color: var(--ink-2); }
+.canvas-pair figcaption strong { font-weight: 500; color: var(--ink); margin-right: 4px; }
+
+/* the film's player */
+.film-play { width: 36px; height: 36px; border-radius: 18px; border: 0; background: var(--ink); color: var(--card); display: grid; place-items: center; cursor: pointer; padding: 0; flex: none; }
+
+/* the review rig under the film: a set height, so picking or commenting never moves the stage */
+.rig { --label: 76px; flex: none; box-sizing: border-box; margin: 0 24px 24px; padding: 14px 18px 16px; border-radius: 20px; background: var(--card); display: flex; flex-direction: column; gap: 12px; }
+.rig-top { display: flex; align-items: center; gap: 14px; height: 38px; }
+.rig-time { font-size: 13px; color: var(--ink); white-space: nowrap; min-width: 112px; flex: none; }
+.rig-time span { color: var(--ink-3); }
+.rig-note { margin: 0; font-size: 13px; line-height: 1.4; color: var(--ink-2); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.rig-note strong { font-weight: 500; color: var(--ink); margin-right: 8px; }
+.rig-note .mono { color: var(--ink); margin-right: 4px; font-size: 12px; }
+.rig-lanes { position: relative; display: flex; flex-direction: column; gap: 5px; cursor: ew-resize; touch-action: none; user-select: none; }
+.rig-measure { position: absolute; left: var(--label); right: 0; top: 0; height: 0; }
+.rig-ruler { position: relative; height: 16px; margin-left: var(--label); flex: none; }
+.rig-ruler span { position: absolute; top: 0; transform: translateX(-50%); font-size: 10px; color: var(--ink-3); }
+.rig-ruler span:first-child { transform: none; }
+.rig-ruler span:last-of-type { transform: translateX(-100%); }
+.rig-beat { position: absolute; bottom: -2px; width: 2px; height: 5px; margin-left: -1px; border-radius: 1px; background: var(--ink-3); }
+.rig-beat[data-on] { background: var(--ink); }
+.rig-lane { display: flex; align-items: stretch; }
+.rig-label { width: var(--label); flex: none; font-size: 11.5px; line-height: 19px; color: var(--ink-2); }
+.rig-rows { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.rig-row { position: relative; flex: none; height: 19px; }
+.rig-strip .rig-row { flex: 1; height: 36px; border-radius: 6px; overflow: hidden; background: var(--page); }
+.rig-strip img { position: absolute; top: 0; height: 100%; object-fit: cover; pointer-events: none; }
+.rig-piece { position: absolute; top: 0; height: 19px; box-sizing: border-box; padding: 0 6px; border: 0; border-radius: 5px; background: var(--page); color: var(--ink-2); font: 500 10.5px/19px "Geist Variable", system-ui, sans-serif; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; box-shadow: inset 1px 0 0 var(--card); }
+.rig-piece:hover { color: var(--ink); }
+.rig-piece[data-now] { color: var(--ink); background: color-mix(in oklab, var(--page), var(--ink) 9%); }
+.rig-piece[data-on] { background: var(--ink); color: var(--card); }
+.rig-stretch { position: absolute; top: 18px; bottom: 0; border-radius: 6px; background: color-mix(in oklab, transparent, var(--ink) 8%); box-shadow: inset 0 0 0 1.5px var(--ink); pointer-events: none; }
+.rig-stretch span { position: absolute; top: -17px; left: 0; font-size: 10px; color: var(--ink); background: var(--card); padding-right: 4px; }
+.rig-head { position: absolute; top: 14px; bottom: 0; width: 2px; margin-left: -1px; border-radius: 1px; background: var(--ink); pointer-events: none; }
+.rig-head::before { content: ""; position: absolute; top: -5px; left: -4px; width: 10px; height: 6px; border-radius: 3px; background: var(--ink); }
+
+/* the sound: a bus a lane, a row each, thinner than the picture's; each clip its waveform. A lane's name mutes it */
+.rig-buses { display: flex; flex-direction: column; gap: 2px; }
+.rig-bus .rig-row { height: 15px; }
+.rig-mute { all: unset; box-sizing: border-box; width: var(--label); padding-right: 6px; cursor: pointer; font-size: 11.5px; line-height: 15px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rig-mute:hover { color: var(--ink); }
+.rig-bus[data-muted] .rig-mute { color: var(--ink-3); text-decoration: line-through; }
+.rig-bus[data-muted] .rig-clip { opacity: 0.35; }
+.rig-clip { height: 15px; min-width: 3px; padding: 0; background: color-mix(in oklab, var(--page), var(--ink) 3%); }
+.rig-clip svg { position: absolute; left: 0; top: 1px; width: 100%; height: 13px; pointer-events: none; }
+.rig-clip path { fill: color-mix(in oklab, var(--ink-3), var(--page) 15%); }
+.rig-clip:hover path, .rig-clip[data-now] path { fill: var(--ink-2); }
+.rig-clip[data-on] { background: var(--ink); }
+.rig-clip[data-on] path { fill: var(--card); }
+
+/* Sound Off | On, as DialKit's switch: the name, then the two words on a track, the picked one raised */
+.rig-sound { display: flex; align-items: center; gap: 8px; flex: none; }
+.rig-sound-name { font-size: 12px; color: var(--ink-2); }
+.rig-toggle { display: flex; padding: 2px; border-radius: 8px; background: var(--page); }
+.rig-toggle button { all: unset; box-sizing: border-box; min-width: 38px; height: 22px; padding: 0 8px; border-radius: 6px; text-align: center; font: 500 11.5px/22px "Geist Variable", system-ui, sans-serif; color: var(--ink-3); cursor: pointer; }
+.rig-toggle button:hover:not(:disabled) { color: var(--ink); }
+.rig-toggle button[data-on] { background: var(--card); color: var(--ink); box-shadow: 0 0 0 1px var(--hair), 0 1px 2px color-mix(in oklab, transparent, var(--ink) 8%); }
+.rig-toggle button:disabled { cursor: default; }
+
+/* the clip library (#/library): every usable clip by the post it suits, each looping its best seconds */
+.lib { height: 100%; overflow: auto; box-sizing: border-box; padding: 28px 28px 48px; }
+.lib-post + .lib-post { margin-top: 40px; }
+.lib-post h2 { margin: 0 0 14px; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+.lib-post h2 span { font-size: 14px; font-weight: 400; color: var(--ink-3); margin-left: 6px; }
+.lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.lib-card { background: var(--card); border-radius: 18px; padding: 10px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 0 0 1px var(--hair); }
+.lib-card[data-on] { box-shadow: 0 0 0 1.5px var(--ink); }
+.lib-card[data-wide] { grid-column: 1 / -1; }
+.lib-media { display: block; width: 100%; height: 340px; object-fit: contain; border-radius: 10px; background: var(--page); cursor: pointer; }
+.lib-missing { display: grid; place-items: center; font-size: 12px; color: var(--ink-3); cursor: default; }
+.lib-stills { display: flex; gap: 8px; height: 340px; overflow-x: auto; border-radius: 10px; }
+.lib-stills img { height: 100%; width: auto; border-radius: 10px; background: var(--page); flex: none; }
+.lib-text { padding: 0 4px 4px; display: flex; flex-direction: column; gap: 6px; }
+.lib-text h3 { margin: 0; font-size: 14px; font-weight: 500; display: flex; justify-content: space-between; gap: 8px; }
+.lib-text h3 span { font-size: 11px; font-weight: 400; color: var(--ink-2); }
+.lib-text p { margin: 0; font-size: 12.5px; line-height: 1.4; color: var(--ink-2); }
+.lib-windows { display: flex; flex-wrap: wrap; gap: 4px; }
+.lib-windows button { border: 0; border-radius: 7px; padding: 4px 7px; background: var(--page); color: var(--ink-2); font: 400 11.5px/1.3 "Geist Variable", system-ui, sans-serif; text-align: left; cursor: pointer; max-width: 100%; }
+.lib-windows button .mono { color: var(--ink); font-size: 11px; }
+.lib-windows button:hover { color: var(--ink); }
+.lib-windows button[data-on] { background: var(--ink); color: var(--card); }
+.lib-windows button[data-on] .mono { color: var(--card); }
+.lib-text p.lib-private { font-size: 11.5px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.lib-text p.lib-file { font-size: 10.5px; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* the lanes fold away to the frames (the button at the top row's end): the picture takes the room */
+.rig-fold { all: unset; box-sizing: border-box; flex: none; margin-left: auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; color: var(--ink-2); cursor: pointer; }
+.rig-fold:hover { color: var(--ink); background: var(--page); }
+.rig-fold:focus-visible { box-shadow: 0 0 0 1.5px var(--ink); }
+.rig-fold svg { transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1); }
+.rig-fold[aria-expanded="false"] svg { transform: rotate(180deg); }
+.rig-more { display: grid; grid-template-rows: 1fr; margin-top: -5px; transition: grid-template-rows 220ms cubic-bezier(0.23, 1, 0.32, 1); }
+.rig-more[data-folded] { grid-template-rows: 0fr; }
+.rig-more-in { min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 5px; padding-top: 5px; }
+@media (prefers-reduced-motion: reduce) { .rig-more, .rig-fold svg { transition: none; } }

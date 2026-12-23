@@ -1,0 +1,80 @@
+/* The canvas (Board.tsx), from the design harness's board: a dotted board in the panel, the live prototype in the
+   middle, the version's iterations under it. The frame's tokens throughout (public/frame.css), so it follows the
+   chrome's light and dark. Its classes keep the harness's hx- names, so a newer harness's change ports across. */
+/* clip, not hidden: a hidden box can still be scrolled (by focus, or scrollIntoView), which would shift every card off its place */
+.hx-board { position: absolute; inset: 0; overflow: clip; background-color: var(--card); background-image: radial-gradient(circle, var(--line) 1px, transparent 1.3px); background-size: 22px 22px; cursor: default; touch-action: none; }
+.hx-board.is-panning { cursor: grabbing; }
+/* a drag on empty canvas selects; Space held, or the middle button, pans */
+.hx-board.is-hand { cursor: grab; }
+.hx-board.is-hand.is-panning { cursor: grabbing; }
+.hx-board.is-selecting, .hx-board.is-panning { user-select: none; -webkit-user-select: none; }
+/* a page in a card doesn't take the pointer from a drag passing over it */
+.hx-board.is-selecting iframe, .hx-board.is-panning iframe { pointer-events: none !important; }
+.hx-marquee { position: absolute; top: 0; left: 0; z-index: 20; display: none; box-sizing: border-box; border: 1px solid color-mix(in srgb, var(--ink) 50%, transparent); border-radius: 2px; background: color-mix(in srgb, var(--ink) 6%, transparent); pointer-events: none; }
+/* a selected card: a ring just outside it, as thick on screen at any zoom (--hx-zi is the zoom's inverse), so nothing
+   moves or resizes */
+.hx-item.is-selected::after { content: ""; position: absolute; inset: calc(-3px * var(--hx-zi, 1)); border-radius: calc(20px + 3px * var(--hx-zi, 1)); box-shadow: 0 0 0 calc(2px * var(--hx-zi, 1)) var(--ink); pointer-events: none; }
+.hx-world { position: absolute; top: 0; left: 0; transform-origin: 0 0; will-change: transform; }
+.hx-central { position: absolute; top: 0; left: 0; cursor: default; }
+.hx-central .phone-area.is-board { position: absolute; inset: 0; display: grid; place-items: center; }
+.hx-central .desk-area { inset: 0; }
+.hx-item { position: absolute; top: 0; left: 0; cursor: default; transition: translate .34s var(--spring), opacity .2s ease, filter .2s ease; }
+.hx-item.is-dragging { z-index: 2; filter: drop-shadow(0 16px 32px rgb(0 0 0 / 18%)); transition: opacity .2s ease, filter .2s ease; }
+/* a card taking its first place appears there: it doesn't travel in from the corner */
+.hx-item.is-placing { transition: opacity .2s ease, filter .2s ease; }
+.hx-item-head { display: flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 12px; color: var(--ink-soft); font: 700 12px/16px var(--frame-font); letter-spacing: .18px; cursor: grab; user-select: none; }
+.hx-item.is-dragging .hx-item-head { cursor: grabbing; }
+@media (prefers-reduced-motion: reduce) { .hx-item { transition: none; } }
+
+/* the harness's pill: a small labelled button in the frame's look */
+.hx-pill { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 32px; padding: 0 14px; border: 0; border-radius: 56px; background: var(--fill); color: var(--ink); font: inherit; font-family: var(--frame-font); font-size: 12px; font-weight: 700; line-height: 16px; letter-spacing: .18px; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background .15s ease, opacity .15s ease; }
+.hx-pill:hover:not(:disabled) { background: var(--fill-strong); }
+.hx-pill.is-primary { background: var(--ink); color: var(--card); }
+.hx-pill.is-primary:hover:not(:disabled) { background: var(--ink); opacity: .86; }
+.hx-pill.is-small { height: 24px; padding: 0 10px; }
+.hx-pill:disabled { cursor: default; opacity: .5; }
+.hx-pill:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* the zoom and Fit, in the board's bottom right */
+.hx-board-tools { position: absolute; z-index: 11; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 1000px; background: var(--surface); box-shadow: var(--card-edge); font: 700 12px/16px var(--frame-font); color: var(--ink-soft); }
+.hx-board-tools .hx-board-fit { margin-left: 4px; }
+/* − and +: the icon alone, a round fill under the pointer; the zoom between them goes back to 100% */
+.hx-zoom-btn { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--ink); cursor: pointer; transition: background-color .1s ease-out; }
+.hx-zoom-btn:hover:not(:disabled) { background: var(--hover); }
+.hx-zoom-btn:disabled { color: var(--ink-soft); opacity: .45; cursor: default; }
+.hx-board-zoom { min-width: 48px; height: 28px; padding: 0 6px; border: 0; border-radius: 14px; background: none; color: var(--ink-soft); font: inherit; font-variant-numeric: tabular-nums; text-align: center; cursor: pointer; transition: background-color .1s ease-out, color .1s ease-out; }
+.hx-board-zoom:hover { background: var(--hover); color: var(--ink); }
+.hx-zoom-btn:focus-visible, .hx-board-zoom:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+:root[data-stage="full"] .hx-board-tools { opacity: 0; pointer-events: none; }
+/* the toast, out of the zoom's way while the canvas is open */
+html:has(.hx-board) .frame-toast { bottom: calc(var(--gutter, 16px) + 64px); }
+
+/* an empty canvas: where the iterations go */
+.hx-board-empty { position: absolute; top: 0; left: 0; box-sizing: border-box; padding: 20px; border: 1.5px dashed color-mix(in srgb, var(--ink) 18%, transparent); border-radius: 20px; background: color-mix(in srgb, var(--surface) 70%, transparent); font-family: var(--frame-font); cursor: default; }
+.hx-board-empty-text { margin: 0; color: var(--ink-soft); font-size: 13px; line-height: 18px; text-wrap: pretty; }
+/* the canvas broke (Boundary.tsx) */
+.hx-board-failed { margin: 96px auto 0; max-width: 360px; color: var(--ink-soft); font: 400 14px/20px var(--frame-font); text-align: center; }
+
+/* iterations: live phones (or windows) with their name, what they try, and what to do with them */
+.hx-iter { font-family: var(--frame-font); color: var(--ink); }
+.hx-iter-head { align-items: flex-start; justify-content: space-between; gap: 12px; min-height: 64px; margin-bottom: 8px; padding: 0 4px; }
+.hx-iter-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.hx-iter-label { color: var(--ink); font-size: 14px; font-weight: 700; line-height: 20px; }
+.hx-iter-note { color: var(--ink-soft); font-size: 12px; font-weight: 400; line-height: 16px; }
+.hx-iter-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; max-width: 260px; }
+.hx-iter-body { position: relative; }
+.hx-iter-body .phone-area.is-board { position: relative; display: grid; place-items: center; }
+.hx-iter.is-missing { padding: 12px; border-radius: 16px; background: var(--surface); box-shadow: var(--card-edge); }
+.hx-iter-tag { margin-left: 8px; padding: 2px 6px; border-radius: 6px; background: var(--fill); color: var(--ink-soft); font-size: 11px; font-weight: 700; line-height: 14px; vertical-align: 2px; }
+/* the app's window fills its box on the board, and an iteration's window matches it */
+.hx-central .browser, .hx-iter-window .browser { inset: 0; }
+.hx-iter-window { position: relative; height: 800px; }
+
+/* an iteration of one component (its `focus`): a window onto just the component */
+.hx-iter.is-crop { width: max-content; }
+.hx-iter.is-crop .hx-iter-head { min-height: 0; height: 64px; }
+.hx-iter-crop { position: relative; overflow: clip; border-radius: 16px; background: var(--surface); box-shadow: var(--menu-edge); }
+.hx-iter-crop-in { position: absolute; top: 0; left: 0; }
+.hx-iter-crop-in .phone-area.is-board { position: relative; display: block; }
+.hx-iter-crop-page { display: block; border: 0; background: #fff; }
+.hx-iter-missing-part { position: absolute; inset: 12px; z-index: 1; margin: 0; color: var(--ink-soft); font: 400 12px/16px var(--frame-font); }

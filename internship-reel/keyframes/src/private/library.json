@@ -1,0 +1,1798 @@
+[
+ {
+  "post": 4,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "design-runway",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Design Runway-2.mov",
+  "title": "Design Runway cut",
+  "shows": "Glowing gradient-stroke buttons on a Figma canvas, then a token inspector recolouring an options chain live.",
+  "format": "edit",
+  "ground": "dark",
+  "size": [
+   1998,
+   1080
+  ],
+  "dur": 33.13,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 4,
+    "what": "camera pans across glowing buttons"
+   },
+   {
+    "from": 8,
+    "to": 11,
+    "what": "token panel opens, dark to light"
+   },
+   {
+    "from": 24,
+    "to": 28,
+    "what": "colour picker turns the chips blue to purple"
+   }
+  ],
+  "private": [
+   {
+    "from": 14.5,
+    "to": 16,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   },
+   {
+    "from": 17,
+    "to": 18.5,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   },
+   {
+    "from": 21,
+    "to": 23.5,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   },
+   {
+    "from": 29.5,
+    "to": 32.5,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 3,
+  "rank": 9,
+  "personal": false,
+  "skip": null,
+  "id": "gyro-shop",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Gyro-shop.MP4",
+  "title": "Gyro wallet shop",
+  "shows": "A 3D phone wallet that tilts with the phone and swaps leather colours from the swatches.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   1206,
+   2622
+  ],
+  "dur": 19.2,
+  "fps": 60,
+  "windows": [
+   {
+    "from": 2,
+    "to": 6,
+    "what": "wallet catches the light as the phone tilts"
+   },
+   {
+    "from": 10,
+    "to": 15,
+    "what": "colour swaps: brown, purple, green"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 0.6,
+    "what": "Screen recording detected warning"
+   },
+   {
+    "from": 0,
+    "to": 19.2,
+    "what": "cash back balance $33.13 in the header; dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 3,
+  "rank": 5,
+  "personal": false,
+  "skip": null,
+  "id": "longpress-peek",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Long-pressToPeek.MP4",
+  "title": "Long-press peek",
+  "shows": "Long-pressing a stock row lifts a peek card that scrubs from row to row; rows also swipe to Watchlist or Buy.",
+  "format": "raw",
+  "ground": "dark",
+  "size": [
+   1206,
+   2622
+  ],
+  "dur": 23.12,
+  "fps": 60,
+  "windows": [
+   {
+    "from": 2.5,
+    "to": 5.5,
+    "what": "peek scrubs ONDS, SMCI, AAL, PATH, NVDA"
+   },
+   {
+    "from": 10,
+    "to": 13.5,
+    "what": "red SPCX peek, dismiss, NVDA peek"
+   },
+   {
+    "from": 15,
+    "to": 17.5,
+    "what": "swipe left to Watchlist"
+   },
+   {
+    "from": 20,
+    "to": 22,
+    "what": "swipe right to Buy"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 1,
+    "what": "Screen recording detected warning"
+   },
+   {
+    "from": 0,
+    "to": 23.12,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "post": 3,
+  "rank": 10,
+  "personal": false,
+  "skip": null,
+  "id": "movement-glance",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Movement glance.mov",
+  "title": "Movement glance",
+  "shows": "A headline sentence about the Mag 7 rewrites itself with rolling numbers as the timeframe changes.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   446,
+   974
+  ],
+  "dur": 25.41,
+  "fps": 56,
+  "windows": [
+   {
+    "from": 2,
+    "to": 5.5,
+    "what": "1D to 3M, headline cross-fades, list re-sorts"
+   },
+   {
+    "from": 6,
+    "to": 9,
+    "what": "1Y to 10Y, big numbers roll in"
+   },
+   {
+    "from": 13.5,
+    "to": 15,
+    "what": "digit roll back to 3M"
+   }
+  ],
+  "private": []
+ },
+ {
+  "screen": [
+   0.095,
+   0.14,
+   0.79,
+   0.82
+  ],
+  "post": 4,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "tokens-0617",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Screen Recording 2026-06-17 at 9.54.55 AM.mov",
+  "title": "Token consolidation page",
+  "shows": "A design-system token consolidation page scrolled in a browser: colour ramps and comparison tables.",
+  "format": "desktop",
+  "ground": "light",
+  "size": [
+   3836,
+   2138
+  ],
+  "dur": 53.55,
+  "fps": 27,
+  "windows": [
+   {
+    "from": 5.5,
+    "to": 9,
+    "what": "side panel opens over the colour ramps"
+   },
+   {
+    "from": 33,
+    "to": 37,
+    "what": "2.0 vs 1.0 comparison tables"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 53.55,
+    "what": "URL bar shows /Users/david.theophine/ path"
+   }
+  ]
+ },
+ {
+  "post": 4,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "token-inspector",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Token-inspector.mp4",
+  "title": "Token inspector",
+  "shows": "An in-page token inspector: inspect an element and recolour its tokens live with a colour picker.",
+  "format": "edit",
+  "ground": "light",
+  "size": [
+   1920,
+   1080
+  ],
+  "dur": 30.2,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 3.5,
+    "what": "dark chain opens the inspector"
+   },
+   {
+    "from": 11,
+    "to": 13.5,
+    "what": "chips turn red with the picker"
+   },
+   {
+    "from": 16.5,
+    "to": 21.5,
+    "what": "hue drag turns the chips blue, then purple"
+   }
+  ],
+  "private": [
+   {
+    "from": 7,
+    "to": 8.5,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   },
+   {
+    "from": 9.5,
+    "to": 11,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   },
+   {
+    "from": 13.5,
+    "to": 16,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   },
+   {
+    "from": 26,
+    "to": 30.2,
+    "what": "browser tabs (Gmail address, Internship Base, Brag Doc) and localhost URL"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 1,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "tradebtn-0929",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Trade Button/Screen Recording 2026-09-29 at 10.20.34 AM.mov",
+  "title": "Trade button v1",
+  "shows": "On the NVIDIA page, Trade blooms into an Options and Buy stack and turns into a close button.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   836,
+   1844
+  ],
+  "dur": 7.22,
+  "fps": 55,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 3,
+    "what": "Trade opens to Options and Buy, then closes"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "what": "second open"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 7.22,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 1,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "tradebtn-unfurl",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Trade Button/Trade button unfurl.mov",
+  "title": "Trade button unfurl lab",
+  "shows": "A lab of Trade button styles where Trade unfurls into Options, Sell and Buy, with a scrub slider.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   788,
+   1680
+  ],
+  "dur": 46.72,
+  "fps": 51,
+  "windows": [
+   {
+    "from": 6,
+    "to": 8.5,
+    "what": "Move Up: Trade to stack to X"
+   },
+   {
+    "from": 16,
+    "to": 20,
+    "what": "hand scrub from 0 to 100 percent"
+   },
+   {
+    "from": 31,
+    "to": 34.5,
+    "what": "colour slides with the stack"
+   }
+  ],
+  "private": [
+   {
+    "from": 2.5,
+    "to": 3,
+    "what": "his iPhone lock screen (wallpaper, widget, date)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "what": "Screen sharing detected warning"
+   },
+   {
+    "from": 0,
+    "to": 46.72,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 1,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "tradebtn-latest",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Trade Button/latest trade button interaction.mov",
+  "title": "Trade button, latest",
+  "shows": "The latest Trade button unfurl, first in light mode, then the app switches to dark and it repeats.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   814,
+   1786
+  ],
+  "dur": 36.53,
+  "fps": 52,
+  "windows": [
+   {
+    "from": 1,
+    "to": 3.5,
+    "what": "light unfurl and close"
+   },
+   {
+    "from": 15.5,
+    "to": 18.5,
+    "what": "whole app fades from light to dark"
+   },
+   {
+    "from": 20,
+    "to": 23,
+    "what": "dark unfurl, close, re-open"
+   }
+  ],
+  "private": [
+   {
+    "from": 15,
+    "to": 18.5,
+    "what": "settings sheet shows a feature-flag name"
+   },
+   {
+    "from": 0,
+    "to": 36.53,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 1,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "tradebtn-goo",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Trade Button/trade button interaction.mov",
+  "title": "Trade button goo",
+  "shows": "Trade necks out like a metaball into Sell, Buy and Options pills with icons.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   852,
+   1862
+  ],
+  "dur": 31.47,
+  "fps": 56,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 3.5,
+    "what": "goo open and close"
+   },
+   {
+    "from": 11,
+    "to": 14.5,
+    "what": "slow scrub shows the metaball necking out"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "what": "pills settle with icons"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 31.47,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "peek-tags",
+  "file": "/Users/david.theophine/Desktop/Prototypes/WECL8210.MP4",
+  "title": "Peek with tags",
+  "shows": "From Discover into Most active stocks, where peek cards carry sector tags and scrub quickly across rows.",
+  "format": "raw",
+  "ground": "dark",
+  "size": [
+   1206,
+   2622
+  ],
+  "dur": 14.57,
+  "fps": 60,
+  "windows": [
+   {
+    "from": 0,
+    "to": 1.5,
+    "what": "Discover to Most active"
+   },
+   {
+    "from": 5,
+    "to": 9,
+    "what": "rapid scrub across tagged peek cards"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 1,
+    "what": "his watchlist"
+   },
+   {
+    "from": 0,
+    "to": 14.57,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "wallet-web",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Wallet-web.mp4",
+  "title": "Wallet colours, web",
+  "shows": "A 3D phone wallet on a dark web page grows, then cycles through leather colours.",
+  "format": "desktop",
+  "ground": "dark",
+  "size": [
+   1920,
+   1080
+  ],
+  "dur": 17.7,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 3.5,
+    "to": 5,
+    "what": "wallet grows"
+   },
+   {
+    "from": 5,
+    "to": 8,
+    "what": "colour cycle"
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "what": "colours cycle back"
+   }
+  ],
+  "private": []
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "barchart",
+  "file": "/Users/david.theophine/Desktop/Prototypes/barChart-selection.MP4",
+  "title": "Portfolio bar selection",
+  "shows": "Tapping slices of a portfolio allocation bar highlights each one and expands its holding details.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   1206,
+   2622
+  ],
+  "dur": 33.04,
+  "fps": 59,
+  "windows": [
+   {
+    "from": 2.5,
+    "to": 4,
+    "what": "Holdings to Growth portfolio"
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "what": "highlight walks across the bar"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "what": "scroll and expand bond rows"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 1,
+    "what": "Screen recording detected warning"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "what": "TFSA $425.02 and June deposits $212.51, likely real"
+   },
+   {
+    "from": 2,
+    "to": 31,
+    "what": "portfolio holdings values, possibly real"
+   },
+   {
+    "from": 31,
+    "to": 33.04,
+    "what": "Control Center"
+   },
+   {
+    "from": 0,
+    "to": 33.04,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0,
+   0.12,
+   1,
+   0.2
+  ],
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "card-shader",
+  "file": "/Users/david.theophine/Desktop/Prototypes/card-shader.mov",
+  "title": "Living metal card",
+  "shows": "A brushed-metal card relights as the phone tilts and flips to a holographic dove on the back.",
+  "format": "raw",
+  "ground": "dark",
+  "size": [
+   896,
+   1962
+  ],
+  "dur": 18.52,
+  "fps": 57,
+  "windows": [
+   {
+    "from": 1,
+    "to": 5,
+    "what": "light slides across the metal"
+   },
+   {
+    "from": 8.5,
+    "to": 10.5,
+    "what": "tap flip to the back"
+   },
+   {
+    "from": 14,
+    "to": 18,
+    "what": "light sweeps over the dove"
+   }
+  ],
+  "private": []
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 3,
+  "rank": 7,
+  "personal": false,
+  "skip": null,
+  "id": "chevron-ring",
+  "file": "/Users/david.theophine/Desktop/Prototypes/chevron->ring swipe up to sell.mov",
+  "title": "Swipe up to buy",
+  "shows": "Swiping an order slab up turns the chevron into a progress ring, lands a check and sends the order.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   862,
+   1882
+  ],
+  "dur": 15.89,
+  "fps": 56,
+  "windows": [
+   {
+    "from": 1.5,
+    "to": 6.5,
+    "what": "swipe up, ring fills, check, Sending order"
+   },
+   {
+    "from": 10.5,
+    "to": 14,
+    "what": "second swipe"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 15.89,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "cc-flip",
+  "file": "/Users/david.theophine/Desktop/Prototypes/credit card flip.mov",
+  "title": "Credit card flip",
+  "shows": "The credit card flips in 3D from its balance screen to Manage card and back.",
+  "format": "raw",
+  "ground": "dark",
+  "size": [
+   904,
+   1950
+  ],
+  "dur": 9.09,
+  "fps": 56,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 2.5,
+    "what": "front, flip, back"
+   },
+   {
+    "from": 4.5,
+    "to": 6.5,
+    "what": "flip again"
+   }
+  ],
+  "private": [
+   {
+    "from": 1.3,
+    "to": 2.2,
+    "what": "card back: DAVID THEOPHINE, last four 8183"
+   },
+   {
+    "from": 2.9,
+    "to": 3.7,
+    "what": "card back: DAVID THEOPHINE, last four 8183"
+   },
+   {
+    "from": 5.3,
+    "to": 6.2,
+    "what": "card back: DAVID THEOPHINE, last four 8183"
+   },
+   {
+    "from": 6.9,
+    "to": 7.7,
+    "what": "card back: DAVID THEOPHINE, last four 8183"
+   },
+   {
+    "from": 0,
+    "to": 9.09,
+    "what": "real-looking card balances on the front"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0.045,
+   0.08,
+   0.78,
+   0.83
+  ],
+  "post": 3,
+  "rank": 8,
+  "personal": false,
+  "skip": null,
+  "id": "cc-shader",
+  "file": "/Users/david.theophine/Desktop/Prototypes/creditcard-shader.mp4",
+  "title": "Metal card shader",
+  "shows": "A physically lit black metal card turns under the cursor, from the chip side to a holographic dove on the back.",
+  "format": "desktop",
+  "ground": "green",
+  "size": [
+   1920,
+   1080
+  ],
+  "dur": 21.53,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 4,
+    "what": "front turns under a sweeping highlight"
+   },
+   {
+    "from": 13.5,
+    "to": 18,
+    "what": "close-up of the back and dove"
+   }
+  ],
+  "private": [
+   {
+    "from": 7,
+    "to": 20,
+    "what": "card back: his name, full card number, expiry, CVV"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0.325,
+   0.1,
+   0.35,
+   0.82
+  ],
+  "post": 3,
+  "rank": 1,
+  "personal": false,
+  "skip": null,
+  "id": "laser",
+  "file": "/Users/david.theophine/Desktop/Prototypes/laser-engraving.mov",
+  "title": "Laser engraving",
+  "shows": "Pressing Engrave throws a shower of laser sparks across the card and engraves it.",
+  "format": "mockup",
+  "ground": "dark",
+  "size": [
+   2034,
+   1892
+  ],
+  "dur": 8.9,
+  "fps": 56,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 4,
+    "what": "spark shower engraves the card"
+   },
+   {
+    "from": 6,
+    "to": 8,
+    "what": "card flips back to the front"
+   }
+  ],
+  "private": []
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "longpress-discover",
+  "file": "/Users/david.theophine/Desktop/Prototypes/longpress-discover.mov",
+  "title": "Radial shortcuts",
+  "shows": "Long-pressing the search tab fans out shortcut bubbles that jump to Earnings, Watchlist or Top movers.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   950,
+   2058
+  ],
+  "dur": 21.95,
+  "fps": 54,
+  "windows": [
+   {
+    "from": 1,
+    "to": 4,
+    "what": "fan out, slide to Earnings"
+   },
+   {
+    "from": 5.5,
+    "to": 9.5,
+    "what": "fan again to My watchlist"
+   },
+   {
+    "from": 10.5,
+    "to": 14.5,
+    "what": "fan to Top movers"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 3,
+    "what": "net worth $11,269.79 and balances, possibly real"
+   },
+   {
+    "from": 5.5,
+    "to": 8.5,
+    "what": "net worth and balances, possibly real"
+   },
+   {
+    "from": 8.5,
+    "to": 10,
+    "what": "his watchlist"
+   },
+   {
+    "from": 10.5,
+    "to": 12.5,
+    "what": "net worth and balances, possibly real"
+   },
+   {
+    "from": 14.5,
+    "to": 21.95,
+    "what": "net worth and balances, possibly real"
+   },
+   {
+    "from": 0,
+    "to": 21.95,
+    "what": "dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "post": 3,
+  "rank": 4,
+  "personal": false,
+  "skip": null,
+  "id": "receipt",
+  "file": "/Users/david.theophine/Desktop/Prototypes/receipt.mov",
+  "title": "Holdings receipt",
+  "shows": "A paper holdings receipt prints from a slot, shreds and reprints as new charts, then tears off to share.",
+  "format": "raw",
+  "ground": "dark",
+  "size": [
+   842,
+   1816
+  ],
+  "dur": 19.59,
+  "fps": 56,
+  "windows": [
+   {
+    "from": 1.5,
+    "to": 4.5,
+    "what": "receipt prints out of the slot"
+   },
+   {
+    "from": 5.5,
+    "to": 8.5,
+    "what": "shred, then bar-chart receipt prints"
+   },
+   {
+    "from": 10,
+    "to": 12.5,
+    "what": "shred, then gauge receipt prints"
+   },
+   {
+    "from": 14.5,
+    "to": 17.5,
+    "what": "paper sways and tears, share icons"
+   }
+  ],
+  "private": []
+ },
+ {
+  "screen": [
+   0,
+   0,
+   1,
+   0.975
+  ],
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "swipe-account",
+  "file": "/Users/david.theophine/Desktop/Prototypes/swipe-changeAccount.mov",
+  "title": "Swipe to change account",
+  "shows": "Swiping the account pill beside Trade switches between TFSA, Non-registered and RRSP, also in the buy form.",
+  "format": "raw",
+  "ground": "dark",
+  "size": [
+   902,
+   1968
+  ],
+  "dur": 25.91,
+  "fps": 54,
+  "windows": [
+   {
+    "from": 5,
+    "to": 8.5,
+    "what": "account swipes on the pill"
+   },
+   {
+    "from": 16.5,
+    "to": 21,
+    "what": "account swipes in the Buy keypad"
+   }
+  ],
+  "private": [
+   {
+    "from": 1,
+    "to": 1.5,
+    "what": "red dev error banner"
+   },
+   {
+    "from": 0,
+    "to": 25.91,
+    "what": "small account balances, possibly real; dev-build debug strip and dev-menu button"
+   }
+  ]
+ },
+ {
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "swipe-sell",
+  "file": "/Users/david.theophine/Desktop/Prototypes/swipe-to-sell.mov",
+  "title": "Swipe up to sell",
+  "shows": "Selling an option by swiping the sheet up, through Sending order to an Order sent toast.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   902,
+   1980
+  ],
+  "dur": 8.35,
+  "fps": 52,
+  "windows": [
+   {
+    "from": 1.5,
+    "to": 8.3,
+    "what": "whole gesture to confirmation"
+   },
+   {
+    "from": 3,
+    "to": 7,
+    "what": "tightest cut"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 8.35,
+    "what": "Non-registered, $9.36 CAD available, possibly real"
+   }
+  ]
+ },
+ {
+  "screen": [
+   0.41,
+   0.11,
+   0.2,
+   0.77
+  ],
+  "post": 3,
+  "rank": null,
+  "personal": false,
+  "skip": "webcam face throughout, phone too small",
+  "id": "swipe-demo",
+  "file": "/Users/david.theophine/Desktop/Prototypes/swipte interaction demo.mp4",
+  "title": "Swipe demo talk-through",
+  "shows": "A narrated desktop recording of the phone mirror with a webcam bubble of David.",
+  "format": "desktop",
+  "ground": "green",
+  "size": [
+   1920,
+   1080
+  ],
+  "dur": 33.57,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 13,
+    "to": 17,
+    "what": "Most active list"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 33.57,
+    "what": "David's face on webcam; menu bar date"
+   }
+  ]
+ },
+ {
+  "post": 3,
+  "rank": 3,
+  "personal": false,
+  "skip": null,
+  "id": "word-burst",
+  "file": "/Users/david.theophine/Desktop/Prototypes/word burst when delete.mov",
+  "title": "Word burst delete",
+  "shows": "Deleting a notification bursts its text into letters that fall and pile up at the bottom.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   858,
+   1872
+  ],
+  "dur": 43.3,
+  "fps": 47,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 4,
+    "what": "first delete, letters explode and fall"
+   },
+   {
+    "from": 5,
+    "to": 9.5,
+    "what": "several deletes, pile grows"
+   },
+   {
+    "from": 24.5,
+    "to": 28,
+    "what": "You're all caught up over the pile"
+   },
+   {
+    "from": 36,
+    "to": 39.5,
+    "what": "dark-mode bursts"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 5,
+    "what": "third-party name KRISTA JUNRUI CHEN"
+   },
+   {
+    "from": 33,
+    "to": 36,
+    "what": "third-party name KRISTA JUNRUI CHEN"
+   },
+   {
+    "from": 5,
+    "to": 20,
+    "what": "\"David RBC's account\""
+   },
+   {
+    "from": 37,
+    "to": 43.3,
+    "what": "\"David RBC's account\""
+   }
+  ]
+ },
+ {
+  "post": 4,
+  "rank": null,
+  "personal": false,
+  "skip": "HTML page, not a video",
+  "id": "html-token-analyzer-2",
+  "file": "/Users/david.theophine/Desktop/Prototypes/2mint-token-migration.html",
+  "title": "Token naming analyzer",
+  "shows": "Mint DS token naming analyzer page.",
+  "format": "desktop",
+  "ground": "light",
+  "size": [
+   0,
+   0
+  ],
+  "dur": 0,
+  "fps": 0,
+  "windows": [],
+  "private": []
+ },
+ {
+  "post": 4,
+  "rank": null,
+  "personal": false,
+  "skip": "HTML page, not a video",
+  "id": "html-consolidated-tokens",
+  "file": "/Users/david.theophine/Desktop/Prototypes/Mint - Consolidated Tokens.html",
+  "title": "Consolidated tokens page",
+  "shows": "Editable Mint consolidated tokens page.",
+  "format": "desktop",
+  "ground": "light",
+  "size": [
+   0,
+   0
+  ],
+  "dur": 0,
+  "fps": 0,
+  "windows": [],
+  "private": []
+ },
+ {
+  "post": 4,
+  "rank": null,
+  "personal": false,
+  "skip": "HTML page, not a video",
+  "id": "html-token-analyzer",
+  "file": "/Users/david.theophine/Desktop/Prototypes/mint-token-migration.html",
+  "title": "Token naming analyzer",
+  "shows": "Mint DS token naming analyzer page.",
+  "format": "desktop",
+  "ground": "light",
+  "size": [
+   0,
+   0
+  ],
+  "dur": 0,
+  "fps": 0,
+  "windows": [],
+  "private": []
+ },
+ {
+  "screen": [
+   0.405,
+   0.13,
+   0.19,
+   0.76
+  ],
+  "post": 3,
+  "rank": 2,
+  "personal": false,
+  "skip": null,
+  "id": "visualcard-ascii",
+  "file": "/Users/david.theophine/Downloads/VistualCard-ascii.mp4",
+  "title": "Virtual card dissolve",
+  "shows": "A metal card dissolves into glittering ASCII dust and re-forms as a silver temporary virtual card.",
+  "format": "mockup",
+  "ground": "green",
+  "size": [
+   3224,
+   1856
+  ],
+  "dur": 27.88,
+  "fps": 60,
+  "windows": [
+   {
+    "from": 2,
+    "to": 6,
+    "what": "card to dust to glass sweep to virtual card"
+   },
+   {
+    "from": 10.5,
+    "to": 14.5,
+    "what": "card materialises tilted, glass sweep"
+   },
+   {
+    "from": 20,
+    "to": 24,
+    "what": "dissolve variant"
+   }
+  ],
+  "private": []
+ },
+ {
+  "post": 1,
+  "rank": 6,
+  "personal": false,
+  "skip": null,
+  "id": "tradebtn-mockup",
+  "file": "/Users/david.theophine/Downloads/Trade button-mockup.mp4",
+  "title": "Trade button mockup",
+  "shows": "The dark Trade button unfurling on a stock page and in the lab, with camera zooms.",
+  "format": "mockup",
+  "ground": "light",
+  "size": [
+   1440,
+   1080
+  ],
+  "dur": 855.07,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 3.5,
+    "what": "zoomed stock page, Trade to Options and Buy"
+   },
+   {
+    "from": 831.5,
+    "to": 834.5,
+    "what": "close-up goo morph into three pills"
+   },
+   {
+    "from": 846,
+    "to": 849.5,
+    "what": "second close-up unfurl and close"
+   }
+  ],
+  "private": []
+ },
+ {
+  "post": 4,
+  "rank": null,
+  "personal": false,
+  "skip": "HTML page, not a video",
+  "id": "mint-intro",
+  "file": "/Users/david.theophine/Downloads/mint-intro.mp4",
+  "title": "Mint DS intro",
+  "shows": "An HTML page titled Mint DS Intro, saved with an .mp4 name.",
+  "format": "desktop",
+  "ground": "light",
+  "size": [
+   0,
+   0
+  ],
+  "dur": 0,
+  "fps": 0,
+  "windows": [],
+  "private": []
+ },
+ {
+  "post": 2,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "at2-screens",
+  "file": "/Users/david.theophine/Downloads/at2-all-23-screens",
+  "title": "Active Trader 2.0 screens",
+  "shows": "Twenty-three Active Trader 2.0 screens: status, benefits, rates, concierge and prize packs.",
+  "format": "stills",
+  "ground": "light",
+  "size": [
+   904,
+   1844
+  ],
+  "dur": 0,
+  "fps": 0,
+  "images": [
+   "/Users/david.theophine/Downloads/at2-all-23-screens/01-s1Profile.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/02-s2NotYet.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/03-s4Moment.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/04-s1ProfileAT.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/05-s3Opt.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/06-s8Book.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/07-s8Booked.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/08-s7Ipo.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/09-s6Futures.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/10-s10Crypto.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/11-s5On.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/12-s9Health.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/13-s11Settings.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/14-s5Progress.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/15-s3Grace.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/16-s3Lost.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/17-s5Ended.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/18-pkArrive.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/19-pkOpen.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/20-pkPrize.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/21-pkHome.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/22-pkFeed.png",
+   "/Users/david.theophine/Downloads/at2-all-23-screens/23-pkGift.png"
+  ],
+  "windows": [],
+  "private": []
+ },
+ {
+  "post": 2,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "at-medal",
+  "file": "/Users/david.theophine/Downloads/AT medal.png",
+  "title": "Active Trader medal",
+  "shows": "A gold hexagonal medal with an embossed dollar sign on a transparent ground.",
+  "format": "stills",
+  "ground": "transparent",
+  "size": [
+   617,
+   672
+  ],
+  "dur": 0,
+  "fps": 0,
+  "images": [
+   "/Users/david.theophine/Downloads/AT medal.png"
+  ],
+  "windows": [],
+  "private": []
+ },
+ {
+  "post": 2,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "candles-card",
+  "file": "/Users/david.theophine/Downloads/Card.png",
+  "title": "Glass candlesticks",
+  "shows": "Glass and gunmetal candlestick bars floating on a transparent ground with a noisy halo.",
+  "format": "stills",
+  "ground": "transparent",
+  "size": [
+   1864,
+   1546
+  ],
+  "dur": 0,
+  "fps": 0,
+  "images": [
+   "/Users/david.theophine/Downloads/Card.png"
+  ],
+  "windows": [],
+  "private": []
+ },
+ {
+  "post": 2,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "badge-rhodium",
+  "file": "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-rhodium-seigaiha-scales-tuned-ended",
+  "title": "Rhodium badge, ended",
+  "shows": "The Active Trader rosette badge cast in its ended state, front and back, light and dark.",
+  "format": "stills",
+  "ground": "transparent",
+  "size": [
+   1147,
+   1324
+  ],
+  "dur": 0,
+  "fps": 0,
+  "images": [
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-rhodium-seigaiha-scales-tuned-ended/renders/ended-back-dark.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-rhodium-seigaiha-scales-tuned-ended/renders/ended-back-light.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-rhodium-seigaiha-scales-tuned-ended/renders/ended-front-dark.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-rhodium-seigaiha-scales-tuned-ended/renders/ended-front-light.png"
+  ],
+  "windows": [],
+  "private": []
+ },
+ {
+  "post": 2,
+  "rank": null,
+  "personal": false,
+  "skip": null,
+  "id": "badge-silver",
+  "file": "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost",
+  "title": "Silver badge, ended and ghost",
+  "shows": "The sterling-silver rosette badge in its ended and ghost states, front and back, light and dark.",
+  "format": "stills",
+  "ground": "transparent",
+  "size": [
+   1147,
+   1324
+  ],
+  "dur": 0,
+  "fps": 0,
+  "images": [
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ended-back-dark.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ended-back-light.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ended-front-dark.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ended-front-light.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ghost-back-dark.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ghost-back-light.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ghost-front-dark.png",
+   "/Users/david.theophine/Downloads/active-trader-badge-cloisonne-rosette-in-sterling-silver-wave-guilloche-tuned-ended-ghost/renders/ghost-front-light.png"
+  ],
+  "windows": [],
+  "private": []
+ },
+ {
+  "screen": [
+   0.305,
+   0,
+   0.39,
+   1
+  ],
+  "post": null,
+  "rank": null,
+  "personal": true,
+  "skip": null,
+  "id": "letters-mockup",
+  "file": "/Users/david.theophine/Downloads/Email-polished mockup.mp4",
+  "title": "Letter Shelf mockup",
+  "shows": "A mail app as a shelf of envelopes: letters open and unfold, and deleted ones shred into paper.",
+  "format": "mockup",
+  "ground": "light",
+  "size": [
+   1440,
+   1080
+  ],
+  "dur": 44.57,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 6.5,
+    "to": 10,
+    "what": "envelope flap opens, letter rises"
+   },
+   {
+    "from": 10.5,
+    "to": 15,
+    "what": "letter unfolds"
+   },
+   {
+    "from": 21.5,
+    "to": 24,
+    "what": "shred-delete paper burst"
+   },
+   {
+    "from": 26.5,
+    "to": 29,
+    "what": "stack switches category"
+   },
+   {
+    "from": 40,
+    "to": 44,
+    "what": "Tide envelope opens, then shreds"
+   }
+  ],
+  "private": []
+ },
+ {
+  "post": null,
+  "rank": null,
+  "personal": true,
+  "skip": null,
+  "id": "letters-handheld",
+  "file": "/Users/david.theophine/Downloads/email_prototype.mp4",
+  "title": "Letter Shelf on phone",
+  "shows": "The envelope mail app filmed on a real phone in his hand: open, shred and switch stacks.",
+  "format": "raw",
+  "ground": "dark",
+  "size": [
+   1080,
+   1920
+  ],
+  "dur": 52.21,
+  "fps": 60,
+  "windows": [
+   {
+    "from": 5,
+    "to": 9.5,
+    "what": "open an envelope, read the statement"
+   },
+   {
+    "from": 10.5,
+    "to": 13.5,
+    "what": "shred into paper bits"
+   },
+   {
+    "from": 15.5,
+    "to": 18,
+    "what": "stack switches to orange"
+   },
+   {
+    "from": 25,
+    "to": 30.5,
+    "what": "energy bill opens and unfolds"
+   },
+   {
+    "from": 34.5,
+    "to": 37,
+    "what": "another shred"
+   }
+  ],
+  "private": []
+ },
+ {
+  "screen": [
+   0.365,
+   0.11,
+   0.27,
+   0.79
+  ],
+  "post": null,
+  "rank": null,
+  "personal": true,
+  "skip": null,
+  "id": "sand-mockup",
+  "file": "/Users/david.theophine/Downloads/Screen Recording 2026-11-10 at 3.04.38 PM-mockup.mp4",
+  "title": "Sand drawing mockup",
+  "shows": "Drawing in wet sand, then a wave washes it away.",
+  "format": "mockup",
+  "ground": "dark",
+  "size": [
+   1440,
+   1080
+  ],
+  "dur": 634.03,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 568.5,
+    "to": 572,
+    "what": "zoomed scribble as the wave washes"
+   },
+   {
+    "from": 620.5,
+    "to": 624,
+    "what": "maze drawing, zoomed"
+   },
+   {
+    "from": 627.5,
+    "to": 632,
+    "what": "the wash"
+   }
+  ],
+  "private": []
+ },
+ {
+  "screen": [
+   0.37,
+   0.11,
+   0.26,
+   0.78
+  ],
+  "post": null,
+  "rank": null,
+  "personal": true,
+  "skip": null,
+  "id": "beer-mockup",
+  "file": "/Users/david.theophine/Downloads/Screen Recording 2026-12-16 at 11.57.42 AM-mockup.mp4",
+  "title": "Beer Island mockup",
+  "shows": "Tapping the lock screen grows the Dynamic Island into a circle with a spinning beer-bottle compass.",
+  "format": "mockup",
+  "ground": "light",
+  "size": [
+   1440,
+   1080
+  ],
+  "dur": 30.43,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 0.5,
+    "to": 3.5,
+    "what": "island blooms, bottle spins"
+   },
+   {
+    "from": 8.5,
+    "to": 12,
+    "what": "phone tilts, needle holds"
+   },
+   {
+    "from": 15,
+    "to": 20,
+    "what": "close-up of the needle"
+   }
+  ],
+  "private": []
+ },
+ {
+  "post": null,
+  "rank": null,
+  "personal": true,
+  "skip": null,
+  "id": "beer-handheld",
+  "file": "/Users/david.theophine/Downloads/20261215_183717.mp4",
+  "title": "Beer Island on phone",
+  "shows": "The beer compass filmed on a phone in his hand outdoors, needle pointing as he turns.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   2160,
+   3840
+  ],
+  "dur": 33.73,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 1.5,
+    "to": 5,
+    "what": "tap, island blooms"
+   },
+   {
+    "from": 15,
+    "to": 18,
+    "what": "close-up of the needle"
+   },
+   {
+    "from": 30.5,
+    "to": 33.5,
+    "what": "closes to the lock screen"
+   }
+  ],
+  "private": []
+ },
+ {
+  "post": null,
+  "rank": null,
+  "personal": true,
+  "skip": null,
+  "id": "sand-handheld-1",
+  "file": "/Users/david.theophine/Downloads/IMG_8775.MOV",
+  "title": "Sand drawing on phone",
+  "shows": "Drawing in sand on a phone in his hand outdoors and pulling the sea down to wash it.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   1080,
+   1920
+  ],
+  "dur": 51.94,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 1,
+    "to": 6,
+    "what": "drawing"
+   },
+   {
+    "from": 10.5,
+    "to": 14,
+    "what": "wave washes it"
+   },
+   {
+    "from": 17,
+    "to": 19.5,
+    "what": "two-finger pull-down"
+   },
+   {
+    "from": 38,
+    "to": 41,
+    "what": "the wash"
+   }
+  ],
+  "private": [
+   {
+    "from": 43,
+    "to": 44.5,
+    "what": "Control Center"
+   },
+   {
+    "from": 0,
+    "to": 51.94,
+    "what": "GPS location in file metadata"
+   }
+  ]
+ },
+ {
+  "post": null,
+  "rank": null,
+  "personal": true,
+  "skip": null,
+  "id": "sand-handheld-2",
+  "file": "/Users/david.theophine/Downloads/IMG_8776.MOV",
+  "title": "Sand drawing, take two",
+  "shows": "A second handheld take: writing in sand, a settings sheet, a figure drawing and wave washes.",
+  "format": "raw",
+  "ground": "light",
+  "size": [
+   1080,
+   1920
+  ],
+  "dur": 51.94,
+  "fps": 30,
+  "windows": [
+   {
+    "from": 15,
+    "to": 19.5,
+    "what": "wave washes the writing"
+   },
+   {
+    "from": 36.5,
+    "to": 40,
+    "what": "drawing the figure"
+   },
+   {
+    "from": 40,
+    "to": 44,
+    "what": "wash with foam"
+   }
+  ],
+  "private": [
+   {
+    "from": 0,
+    "to": 51.94,
+    "what": "GPS location in file metadata"
+   }
+  ]
+ }
+]

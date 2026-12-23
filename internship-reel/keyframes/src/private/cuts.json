@@ -1,0 +1,282 @@
+[
+  {
+    "id": "swipe-watch",
+    "label": "Swipe to watch",
+    "file": "/Users/david.theophine/Desktop/Prototypes/Long-pressToPeek.MP4",
+    "from": 15.1,
+    "to": 16.7,
+    "w": 850,
+    "h": 1800,
+    "ground": "dark",
+    "motion": {
+      "dir": "left",
+      "at": [
+        0.8,
+        0.37
+      ],
+      "peak": 0.5
+    },
+    "notes": "The SMCI row slides left into a blue Watchlist panel and its star fills and pops with a sparkle burst.",
+    "src": "/media/cuts/swipe-watch.mp4"
+  },
+  {
+    "id": "word-burst",
+    "label": "Words burst on delete",
+    "file": "/Users/david.theophine/Desktop/Prototypes/word burst when delete.mov",
+    "from": 6.35,
+    "to": 8.15,
+    "w": 826,
+    "h": 1800,
+    "ground": "light",
+    "motion": {
+      "dir": "left",
+      "at": [
+        0.5,
+        0.24
+      ],
+      "peak": 0.4
+    },
+    "notes": "A notification swiped left to Delete bursts into loose letters that rain onto the pile at the bottom; a second row bursts near the end.",
+    "src": "/media/cuts/word-burst.mp4"
+  },
+  {
+    "id": "receipt",
+    "label": "Receipt prints",
+    "file": "/Users/david.theophine/Desktop/Prototypes/receipt.mov",
+    "from": 1.85,
+    "to": 3.75,
+    "w": 834,
+    "h": 1800,
+    "ground": "dark",
+    "motion": {
+      "dir": "down",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "peak": 0.5
+    },
+    "notes": "A cream paper holdings receipt feeds down out of the slot over the dark holdings list, donut chart and totals printing in.",
+    "src": "/media/cuts/receipt.mp4"
+  },
+  {
+    "id": "peek",
+    "label": "Long-press to peek",
+    "file": "/Users/david.theophine/Desktop/Prototypes/Long-pressToPeek.MP4",
+    "from": 2.55,
+    "to": 4.6,
+    "w": 850,
+    "h": 1800,
+    "ground": "dark",
+    "motion": {
+      "dir": "down",
+      "at": [
+        0.5,
+        0.25
+      ],
+      "peak": 0.3
+    },
+    "notes": "Holding a stock row lifts a peek card (mini chart, Buy / Options / Watchlist / Alert), then the finger scrubs down so the card jumps ONDS, SMCI, NVDA, AAL, PATH.",
+    "src": "/media/cuts/peek.mp4"
+  },
+  {
+    "id": "bar-select",
+    "label": "Select a holding",
+    "file": "/Users/david.theophine/Desktop/Prototypes/barChart-selection.MP4",
+    "from": 10.35,
+    "to": 12.45,
+    "w": 916,
+    "h": 1800,
+    "ground": "light",
+    "motion": {
+      "dir": "right",
+      "at": [
+        0.4,
+        0.29
+      ],
+      "peak": 0.48
+    },
+    "notes": "The highlight walks right along the allocation bar (US, Canadian, EAFE, Global factor) and the holding card under it swaps each time.",
+    "src": "/media/cuts/bar-select.mp4"
+  },
+  {
+    "id": "laser",
+    "label": "Laser engraving",
+    "file": "/Users/david.theophine/Desktop/Prototypes/laser-engraving.mov",
+    "from": 1.05,
+    "to": 3.25,
+    "w": 718,
+    "h": 1570,
+    "ground": "dark",
+    "motion": {
+      "dir": "right",
+      "at": [
+        0.22,
+        0.3
+      ],
+      "peak": 0.45
+    },
+    "notes": "Engrave fires a shower of laser sparks that travels left to right across the card, burning in the dove, name and digits (placeholder JOHN DOE).",
+    "src": "/media/cuts/laser.mp4"
+  },
+  {
+    "id": "ascii-card",
+    "label": "Card forms from dust",
+    "file": "/Users/david.theophine/Downloads/VistualCard-ascii.mp4",
+    "from": 4.5,
+    "to": 6.1,
+    "w": 638,
+    "h": 1388,
+    "ground": "dark",
+    "motion": {
+      "dir": "right",
+      "at": [
+        0.45,
+        0.28
+      ],
+      "peak": 0.55
+    },
+    "notes": "A bright line sweeps left to right through a field of glittering ASCII dust (the dissolved metal card) and re-forms it as the silver temporary virtual card.",
+    "src": "/media/cuts/ascii-card.mp4"
+  },
+  {
+    "id": "metal-card",
+    "label": "Living metal card",
+    "file": "/Users/david.theophine/Desktop/Prototypes/card-shader.mov",
+    "from": 1.4,
+    "to": 3.2,
+    "w": 852,
+    "h": 1800,
+    "ground": "dark",
+    "motion": {
+      "dir": "right",
+      "at": [
+        0.6,
+        0.18
+      ],
+      "peak": 0.5
+    },
+    "notes": "The brushed-metal front relights as the phone tilts: the light pool slides right and catches the W, then drifts down toward VISA.",
+    "src": "/media/cuts/metal-card.mp4"
+  },
+  {
+    "id": "card-flip",
+    "label": "Card flip",
+    "file": "/Users/david.theophine/Desktop/Prototypes/credit card flip.mov",
+    "from": 1.12,
+    "to": 2.5,
+    "w": 834,
+    "h": 1800,
+    "ground": "dark",
+    "motion": {
+      "dir": "right",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "peak": 0.38
+    },
+    "notes": "The credit card flips in 3D to its back (Manage card: Lock card, View PIN) and straight back to the front.",
+    "src": "/media/cuts/card-flip.mp4"
+  },
+  {
+    "id": "gyro-wallet",
+    "label": "Pick a colour",
+    "file": "/Users/david.theophine/Desktop/Prototypes/Gyro-shop.MP4",
+    "from": 10.1,
+    "to": 12.5,
+    "w": 850,
+    "h": 1800,
+    "ground": "light",
+    "motion": {
+      "dir": "tap",
+      "at": [
+        0.4,
+        0.8
+      ],
+      "peak": 0.4
+    },
+    "notes": "Tapping the swatches re-skins the 3D magnetic wallet as it tilts with the phone: black to brown, then purple.",
+    "src": "/media/cuts/gyro-wallet.mp4"
+  },
+  {
+    "id": "glance",
+    "label": "Numbers roll",
+    "file": "/Users/david.theophine/Desktop/Prototypes/Movement glance.mov",
+    "from": 7.95,
+    "to": 9.5,
+    "w": 444,
+    "h": 972,
+    "ground": "light",
+    "motion": {
+      "dir": "tap",
+      "at": [
+        0.88,
+        0.43
+      ],
+      "peak": 0.48
+    },
+    "notes": "Switching 1Y to 10Y rewrites the Mag 7 headline: NVDA's digits roll up to +13,572% and the list re-sorts. Small source (444 px wide), kept at its own size.",
+    "src": "/media/cuts/glance.mp4"
+  },
+  {
+    "id": "trade-bloom",
+    "label": "Trade blooms open",
+    "file": "/Users/david.theophine/Desktop/Prototypes/Trade Button/Trade button unfurl.mov",
+    "from": 5.85,
+    "to": 7.65,
+    "w": 786,
+    "h": 1624,
+    "ground": "light",
+    "motion": {
+      "dir": "tap",
+      "at": [
+        0.79,
+        0.76
+      ],
+      "peak": 0.42
+    },
+    "notes": "Tapping Trade blooms it up into a stack of Options, Sell and Buy with an X where Trade was, then folds back.",
+    "src": "/media/cuts/trade-bloom.mp4"
+  },
+  {
+    "id": "swipe-account",
+    "label": "Swipe to switch account",
+    "file": "/Users/david.theophine/Desktop/swipe-account(dark).mov",
+    "from": 0.95,
+    "to": 3.15,
+    "w": 854,
+    "h": 1800,
+    "ground": "dark",
+    "motion": {
+      "dir": "up",
+      "at": [
+        0.27,
+        0.95
+      ],
+      "peak": 0.45
+    },
+    "notes": "On the NVIDIA page, swiping the account pill beside Trade rolls it TFSA to Non-registered to RRSP and back.",
+    "src": "/media/cuts/swipe-account.mp4"
+  },
+  {
+    "id": "swipe-up",
+    "label": "Swipe up to buy",
+    "file": "/Users/david.theophine/Desktop/Prototypes/chevron->ring swipe up to sell.mov",
+    "from": 4.15,
+    "to": 6.25,
+    "w": 846,
+    "h": 1800,
+    "ground": "light",
+    "motion": {
+      "dir": "up",
+      "at": [
+        0.5,
+        0.8
+      ],
+      "peak": 0.55
+    },
+    "notes": "Dragging the order slab up closes the progress ring into a check; on release the sheet flies off and the slab fills the screen with Sending order.",
+    "src": "/media/cuts/swipe-up.mp4"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "deep-teal",
+    "src": "grounds/deep-teal.jpg",
+    "w": 675,
+    "h": 1200,
+    "tone": "dark",
+    "ink": "#fff",
+    "hue": "teal",
+    "notes": "Near-black navy with a soft teal light coming in from the left edge (upper middle, the busiest part); calmest in the lower half and right side. Small source, so it upscales a lot in a 16:9 crop. Source: blue.webp"
+  },
+  {
+    "id": "flower-blur",
+    "src": "grounds/flower-blur.jpg",
+    "w": 1920,
+    "h": 1080,
+    "tone": "dark",
+    "ink": "#fff",
+    "hue": "green",
+    "notes": "Horizontally motion-blurred pink, white and red flowers over dark green; busiest along the bottom third (pale flowers lower left), calmest in the top corners. Source: blurry-green-background.webp"
+  },
+  {
+    "id": "blue-wave",
+    "src": "grounds/blue-wave.jpg",
+    "w": 1291,
+    "h": 2797,
+    "tone": "dark",
+    "ink": "#fff",
+    "hue": "blue",
+    "notes": "Grainy blue and cyan S-curve glow on black (the most synthetic keeper); brightest cyan in the lower middle, calmest in the black pockets centre left and lower left. Source: bluye woomp.webp"
+  },
+  {
+    "id": "leaf-shadow",
+    "src": "grounds/leaf-shadow.jpg",
+    "w": 736,
+    "h": 1308,
+    "tone": "dark",
+    "ink": "#fff",
+    "hue": "green",
+    "notes": "Dappled leaf shadows on a green textured wall; busiest at the bottom and centre (sunlit yellow-green patches, where dark ink reads better), calmest in the deep shade upper right. Small source with fine texture, so it softens when upscaled. Source: e2e5faeb-1313-4b7b-afd8-88fcb9a90bc3.webp"
+  },
+  {
+    "id": "daisy-sky",
+    "src": "grounds/daisy-sky.jpg",
+    "w": 2500,
+    "h": 2500,
+    "tone": "light",
+    "ink": "#0b0b0b",
+    "hue": "blue",
+    "notes": "One motion-blurred white daisy (small orange centre) on a dark stem rising from the bottom, centre left; sky deep blue at the top fading to pale grey-blue at the bottom; calmest at the top and right (white ink reads on the deep-blue top third). Source: flower-white.jpeg"
+  },
+  {
+    "id": "teal-blur",
+    "src": "grounds/teal-blur.jpg",
+    "w": 720,
+    "h": 1280,
+    "tone": "light",
+    "ink": "#0b0b0b",
+    "hue": "teal",
+    "notes": "Soft out-of-focus aqua and teal with violet-grey patches and even heavy grain, no focal point; slightly paler top right and lower left. Small source. Source: gradient.webp"
+  },
+  {
+    "id": "grass-dusk",
+    "src": "grounds/grass-dusk.jpg",
+    "w": 2000,
+    "h": 1334,
+    "tone": "light",
+    "ink": "#0b0b0b",
+    "hue": "green",
+    "notes": "Wind-blurred grass silhouetted across the bottom 40% (busiest and dark, white ink there) under a blue-grey dusk sky with a peach glow at the horizon and a tiny crescent moon top centre; calmest in the upper sky. Source: grassy.webp"
+  },
+  {
+    "id": "misty-green",
+    "src": "grounds/misty-green.jpg",
+    "w": 1280,
+    "h": 720,
+    "tone": "dark",
+    "ink": "#fff",
+    "hue": "green",
+    "notes": "Grainy defocused green: pale grey-green mist on the left third (dark ink there), deep forest green over the right two thirds, no detail; calmest on the right. Source: green-gradient.png"
+  }
+]

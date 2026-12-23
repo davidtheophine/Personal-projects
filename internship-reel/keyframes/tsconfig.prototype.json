@@ -1,0 +1,7 @@
+// This prototype's own TypeScript settings, laid over the frame's (tsconfig.starter.json): tsconfig.app.json reads
+// both, this one last, so a setting here wins. A setting here replaces the frame's whole rather than adding to it:
+// "paths" can drop the frame's "@/*", say, as nothing in the frame imports through it.
+{
+  // the stills' sizes come from a JSON file scripts/media.mjs writes
+  "compilerOptions": { "resolveJsonModule": true }
+}

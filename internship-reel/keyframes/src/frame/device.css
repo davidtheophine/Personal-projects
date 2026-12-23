@@ -1,0 +1,38 @@
+/* An iPhone 17 around the screen, drawn as David's Mockup Studio draws its iPhone 17, whose proportions match the real
+   71.5 × 149.6 mm body: the 402 × 874 pt screen with the display's 62 pt corners, a 9.5 pt black border, a 5 pt
+   natural-titanium rail, the Dynamic Island and the side buttons. It scales as a whole to fit the panel and is never
+   cropped, so the screen always keeps the phone's own shape */
+.device-fit { position: relative; flex: none; }
+.device { position: absolute; left: 0; top: 0; width: 431px; height: 903px; transform-origin: 0 0; }
+.device-body {
+  position: absolute; inset: 0; box-sizing: border-box; padding: 5px; border-radius: 76.5px;
+  background: linear-gradient(135deg, #cbc8bf 0%, #aaa69c 18%, #bfbbb1 50%, #a39f96 82%, #8a867e 100%);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.16), inset 0 -1px 1px rgba(0, 0, 0, 0.18),
+    0 1px 2px rgba(0, 0, 0, 0.16), 0 28px 64px rgba(0, 0, 0, 0.2);
+}
+.device-bezel { position: relative; box-sizing: border-box; width: 100%; height: 100%; padding: 9.5px; border-radius: 71.5px; background: #050506; }
+.device .phone { width: 402px; height: 874px; max-height: none; border-radius: 62px; box-shadow: none; isolation: isolate; }
+/* The Dynamic Island: 125 × 37, 11 below the top of the screen, over everything on it */
+.device-island { position: absolute; z-index: 1; left: 50%; top: 20.5px; width: 125px; height: 37px; margin-left: -62.5px; border-radius: 999px; background: #000; pointer-events: none; }
+/* The buttons, where Mockup Studio puts them: Action and volume on the left, the side button and Camera Control on the
+   right. They tuck under the rail, 3 proud of it */
+.device-btn { position: absolute; width: 5px; border-radius: 2px; }
+.device-btn.is-left { left: -3px; background: linear-gradient(90deg, #8f8b83, #b9b5ab 60%, #a6a298); }
+.device-btn.is-right { right: -3px; background: linear-gradient(90deg, #a6a298, #b9b5ab 40%, #8f8b83); }
+.device-btn.is-action { top: 131px; height: 41px; }
+.device-btn.is-volume-up { top: 226px; height: 77px; }
+.device-btn.is-volume-down { top: 316px; height: 77px; }
+.device-btn.is-side { top: 208px; height: 122px; }
+/* Camera Control sits nearly flush: a darker sapphire strip, 1 proud */
+.device-btn.is-camera { top: 514px; height: 54px; width: 3px; right: -1px; background: linear-gradient(90deg, #7d7a73, #5f5c57); }
+
+/* On a phone itself: just the screen, filling the panel (no phone around it, and no Back and Next: the sidebar's drawer
+   picks the screens) */
+@media (max-width: 720px) {
+  .frame .phone-wrap, .frame .device-fit { width: 100% !important; height: 100% !important; }
+  .frame .device { position: static; width: 100%; height: 100%; transform: none !important; clip-path: none !important; }
+  .frame .device-body, .frame .device-bezel { position: static; width: 100%; height: 100%; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+  .frame .device-btn, .frame .device-island, .frame .frame-steps { display: none; }
+  .frame .device .phone { width: 100%; height: 100%; border-radius: 0; }
+}

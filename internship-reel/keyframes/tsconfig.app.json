@@ -1,0 +1,6 @@
+// What `npm run typecheck` and the editor read: the frame's settings, then the prototype's own over them (TypeScript's
+// extends list, where a later file wins). tsconfig.starter.json is the frame's; the prototype's settings go in
+// tsconfig.prototype.json.
+{
+  "extends": ["./tsconfig.starter.json", "./tsconfig.prototype.json"]
+}

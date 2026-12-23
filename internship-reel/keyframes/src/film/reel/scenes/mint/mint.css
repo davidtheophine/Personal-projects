@@ -1,0 +1,1321 @@
+/* =============================================================================
+   Mint components, rebuilt for this site.
+
+   The values here are the real ones. They were read out of the Mint docs
+   bundle at mint.wealthsimple.com, which ships the library as styled-
+   components with the token file inline — so the metrics, the colours, the
+   springs and the switch's squish-glide-settle are the shipped ones, not an
+   approximation of them. Only what these five components need was taken.
+
+   Scoped under .mint so the portfolio's own tokens are never touched.
+
+   ONE theme branch. Every value that differs between light and dark is a
+   custom property declared twice and nowhere else: once in `.mint`, once in
+   the dark block below. Components then reference the property and never
+   mention a theme, which is the whole point of the system this case study is
+   about — and it is what lets a single gallery be flipped to dark while the
+   page around it stays light.
+   ============================================================================= */
+
+.mint {
+  /* --- Foundations, from the Mint token file --- */
+  --fg-primary: #000;
+  --fg-secondary: #000000b3;
+  --fg-tertiary: #00000080;
+  --fg-muted: #00000052;
+  --fg-inverted: #fff;
+  --bg-app: #f2f2f2;
+  --bg-primary: #fff;
+  --bg-secondary: #0000000d;
+  --bg-inverted: #0d0d0d;
+  --border-default: #0000000d;
+  --border-strong: #00000024;
+  --states-bg-hover: #0000000a;
+  --states-bg-pressed: #00000014;
+  --states-bg-hover-inverted: #ffffff29;
+  --states-bg-pressed-inverted: #ffffff14;
+  --input-bg: rgb(255 255 255 / 0.32);
+  --border-heavy: #c1c1c1;
+  --border-heavy-hover: #a8a8a8;
+  --control-mark: #f6f6f6;
+  --switch-track: rgb(0 0 0 / 0.12);
+  --switch-track-hover: rgb(0 0 0 / 0.16);
+
+  /* David asked for #F1F1F1 as the gallery surface throughout the site; Mint's
+     own app background is #F2F2F2. His wins — it is his page. */
+  --surface-sunken: #f1f1f1;
+  --surface-raised: #fff;
+  --shadow-card: 0 8px 24px rgb(0 0 0 / 0.05), 0 2px 6px rgb(0 0 0 / 0.04);
+  --shadow-lift: 0 9px 32px rgb(0 0 0 / 0.08);
+
+  /* The inner stroke every raised Mint surface carries. 146.26deg, and dark
+     in light mode — not the white top-to-bottom one this file used to guess. */
+  --button-stroke: linear-gradient(
+    146.26deg,
+    rgb(0 0 0 / 0.16) 0%,
+    rgb(0 0 0 / 0.03) 25%,
+    rgb(0 0 0 / 0.16) 100%
+  );
+  --mint-blur: blur(28px);
+
+  /* --- Accents --- */
+  --accent-info: #305faa;
+  --accent-positive: #409652;
+  --accent-negative: #ed4f3c;
+  --accent-warning: #7e6812;
+
+  /* --- Button variants, as data rather than as rules --- */
+  --v-primary-fill: #000;
+  --v-primary-ink: #fff;
+  --v-primary-hover: var(--states-bg-hover-inverted);
+  --v-primary-pressed: var(--states-bg-pressed-inverted);
+  --v-secondary-fill: #ffffffcc;
+  --v-secondary-ink: #000;
+  --v-tertiary-fill: #00000014;
+  --v-tertiary-ink: #000;
+  --v-transparent-ink: #000;
+  --v-info-fill: #c3d0ee99;
+  --v-info-ink: #305faa;
+  --v-warning-fill: #ece2a280;
+  --v-warning-ink: #7e6812;
+  --v-positive-fill: #409652a6;
+  --v-positive-ink: #fff;
+  --v-negative-fill: #ed4f3ce6;
+  --v-negative-ink: #fff;
+
+  /* --- Controls --- */
+  --switch-on: #409652;
+  --seg-selected: #00000014;
+  --seg-border: #0000001a;
+  --seg-track-inset: #00000014;
+  --seg-track-ring: transparent;
+  --seg-raised: #fff;
+  --seg-raised-shadow: rgb(0 0 0 / 0.1);
+  --seg-edge: #dee2e6;
+  --seg-edge-gradient: linear-gradient(
+    317.27deg,
+    #fff 0.65%,
+    rgb(255 255 255 / 0) 25.1%,
+    #fff 100%
+  );
+  --seg-indent: 0 -0.5px 0 rgb(0 0 0 / 0.1), 0 1px 0 #fff;
+  --shadow-large: 0 12px 24px 0 #0000000f;
+  --range-track: rgb(169 192 238 / 0.22);
+
+  /* --- Toast: a gradient fill, a gradient stroke, and a tinted shadow --- */
+  --toast-fg: #305faa;
+  --toast-bg-0: #dbe2f5;
+  --toast-bg-100: #c3d0ee;
+  --toast-br-0: #ffffff;
+  --toast-br-100: #ffffff52;
+  --toast-shadow: #ffffff00;
+  --toast-alert-fg: #c02416;
+  --toast-alert-bg-0: #f6dedb;
+  --toast-alert-bg-100: #efc7c3;
+  --toast-alert-br-0: #ffffff;
+  --toast-alert-br-100: #ffffff52;
+  --toast-alert-shadow: #ffffff00;
+}
+
+/* The only theme branch in the file.
+   - Page is dark and this gallery has not been forced light → dark.
+   - This gallery has been forced dark → dark, whatever the page is doing.
+   Everything else falls through to the light values above, which covers both
+   "page is light" and "page is dark but this gallery is pinned to light". */
+[data-theme='dark'] .mint:not([data-mode='light']),
+.mint[data-mode='dark'] {
+  --fg-primary: #fff;
+  --fg-secondary: #ffffffb3;
+  --fg-tertiary: #ffffff80;
+  --fg-muted: #ffffff52;
+  --fg-inverted: #000;
+  --bg-app: #0d0d0d;
+  --bg-primary: #181716;
+  --bg-secondary: #ffffff1a;
+  --bg-inverted: #f2f2f2;
+  --border-default: #ffffff1a;
+  --border-strong: #ffffff24;
+  --states-bg-hover: #ffffff14;
+  --states-bg-pressed: #ffffff0a;
+  --states-bg-hover-inverted: #00000014;
+  --states-bg-pressed-inverted: #0000000a;
+  --input-bg: rgb(255 255 255 / 0.06);
+  --border-heavy: #4a4a4a;
+  --border-heavy-hover: #666;
+  --control-mark: #f6f6f6;
+  --switch-track: rgb(255 255 255 / 0.14);
+  --switch-track-hover: rgb(255 255 255 / 0.2);
+
+  --shadow-card: 0 8px 24px rgb(0 0 0 / 0.4);
+  --shadow-lift: 0 9px 32px rgb(0 0 0 / 0.45);
+
+  --button-stroke: linear-gradient(
+    146.26deg,
+    rgb(255 255 255 / 0.32) 0%,
+    rgb(255 255 255 / 0.06) 25%,
+    rgb(255 255 255 / 0.32) 100%
+  );
+
+  --accent-info: #a9bce5;
+  --accent-positive: #6dc382;
+  --accent-negative: #ed4f3c;
+  --accent-warning: #f5dd56;
+
+  --v-primary-fill: #f2f2f2;
+  --v-primary-ink: #000;
+  --v-secondary-fill: #ffffff24;
+  --v-secondary-ink: #fff;
+  --v-tertiary-fill: #ffffff1a;
+  --v-tertiary-ink: #fff;
+  --v-transparent-ink: #fff;
+  --v-info-fill: #557cbe4d;
+  --v-info-ink: #a9bce5;
+  --v-warning-fill: #ceb7462e;
+  --v-warning-ink: #f5dd56;
+  --v-positive-fill: #40965259;
+  --v-positive-ink: #6dc382;
+  --v-negative-fill: #e22b1854;
+  --v-negative-ink: #ed4f3c;
+
+  --switch-on: #409652;
+  --seg-selected: #ffffff14;
+  --seg-border: #ffffff1a;
+  /* Reference: the track reads *darker* than the panel with a hairline ring
+     around it, and the selection is a clear step lighter with white ink. A
+     light-mode track inverted to 8% white gave a pale smear instead. */
+  --seg-track-inset: #1c1c1c;
+  --seg-track-ring: rgb(255 255 255 / 0.1);
+  --seg-raised: #3a3a3a;
+  --seg-raised-shadow: rgb(0 0 0 / 0.5);
+  --seg-edge: #3e3f40;
+  --seg-edge-gradient: linear-gradient(
+    336.4deg,
+    #3e3f40 14.76%,
+    rgb(62 63 64 / 0.3) 51.14%,
+    #3e3f40 93.14%
+  );
+  --seg-indent: 0 -0.5px 0 #000, 0 1px 0 rgb(255 255 255 / 0.16);
+  --shadow-large: 0 12px 24px 0 #0000001f;
+  --range-track: rgb(169 192 238 / 0.16);
+
+  --toast-fg: #a9bce5;
+  --toast-bg-0: #3b537880;
+  --toast-bg-100: #1f252e4d;
+  --toast-br-0: #557cbe99;
+  --toast-br-100: #557cbe33;
+  --toast-shadow: #305faa47;
+  --toast-alert-fg: #f27868;
+  --toast-alert-bg-0: #7e373580;
+  --toast-alert-bg-100: #321b1b66;
+  --toast-alert-br-0: #d1797166;
+  --toast-alert-br-100: #f278681a;
+  --toast-alert-shadow: #901b134d;
+
+  /* Literal, not var(--surface-panel): that token switches on the document's
+     theme, so a gallery pinned to dark inside a light page kept a light
+     surface and only its controls changed. This branch is the per-gallery
+     one, and everything it sets has to be able to disagree with the page. */
+  --surface-sunken: #1c1c1c;
+  --surface-raised: #2a2a2a;
+}
+
+/* Tiago's stylesheet keys dark off a `.dark` class. The gallery adds it when
+   its own control says dark; this adds it when the page does and the gallery
+   has not been pinned light, so one class drives both paths and his
+   selectors never had to be rewritten. */
+[data-theme='dark'] .mint-tc:not([data-mode='light']) .btn,
+[data-theme='dark'] .mint-tc:not([data-mode='light']) .inner-stroke {
+  --tc-dark: 1;
+}
+
+/* A dark gallery on a light page is an inversion, so it needs its own skin —
+   otherwise the controls float on the page's background instead of a surface. */
+.mint[data-mode='dark'] {
+  color-scheme: dark;
+}
+.mint[data-mode='light'] {
+  color-scheme: light;
+}
+
+/* No glass: a transparent button is a text target until you hover it. The
+   one variant Tiago's set has no equivalent for, so it needs its own rule —
+   without one it inherited, and inherited black on a dark gallery. */
+/* Tertiary is not glass. In the library it is a flat fill at 5% ink with no
+   rim, no lift and no blur — the quietest filled button there is. Running it
+   through the glass recipe gave it an edge and a shadow it has never had. */
+.mint-tc .btn--flat {
+  background: var(--v-tertiary-fill);
+  box-shadow: none;
+  color: var(--v-tertiary-ink);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.mint-tc .btn--flat::before {
+  display: none;
+}
+
+.mint-tc .btn--bare {
+  background: transparent;
+  box-shadow: none;
+  color: var(--fg-primary);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.mint-tc .mint-btn.btn--bare {
+  min-width: 0;
+}
+
+/* Glass lives in tiago-glass.css now, ported from the source rather than
+   translated by hand. What stays here is geometry: the two buttons' sizes,
+   and the state overlay, which his demo has no need for because it has no
+   variants that tint on hover. */
+.mint-tc .btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  background: transparent;
+  transition: background-color 140ms ease;
+  pointer-events: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .mint-tc .btn:hover:not(:disabled)::after {
+    background: var(--states-bg-hover);
+  }
+}
+.mint-tc .btn--dark:hover:not(:disabled)::after,
+.mint-tc .btn--green:hover:not(:disabled)::after,
+.mint-tc .btn--red:hover:not(:disabled)::after {
+  background: var(--states-bg-hover-inverted);
+}
+/* Everything except the inner stroke. This rule is here so a label sits
+   above the state overlay, but `> *` also caught `.inner-stroke` — same
+   specificity as Tiago's `.mint-tc .inner-stroke`, in a file imported after
+   his, so it won and turned an absolutely-positioned overlay into an
+   in-flow grid item. That is what pushed every icon off-centre and made the
+   small buttons oval. */
+.mint-tc .btn > :not(.inner-stroke) {
+  position: relative;
+  z-index: 4;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mint-tc .btn:hover,
+  .mint-tc .btn:active {
+    transform: none;
+  }
+}
+
+/* --- Icon button -------------------------------------------------------------
+   40 (large) / 28 (small), fully round, a 16px glyph at both. Fill, shadow,
+   ink and both strokes come from .mint-glass. */
+.mint-iconbtn {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: var(--mint-size, 40px);
+  height: var(--mint-size, 40px);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.mint-iconbtn svg {
+  position: relative;
+  z-index: 4;
+  width: 16px;
+  height: 16px;
+}
+.mint-iconbtn[data-size='small'] {
+  --mint-size: 28px;
+}
+
+/* --- Key action button -------------------------------------------------------
+   The library's scale: 54 / 40 / 28 tall, min-widths 180 / 120 / 60 so a row
+   of them lines up, 16 / 14 / 12 labels, 16px glyphs throughout. */
+.mint-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  height: var(--mint-h, 54px);
+  min-width: var(--mint-minw, 180px);
+  padding: 0 var(--mint-px, 20px);
+  gap: var(--mint-gap, 6px);
+  border: none;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: var(--mint-fs, 16px);
+  font-weight: 500;
+  letter-spacing: -0.006em;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.mint-btn svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.mint-btn[data-size='default'] {
+  --mint-h: 40px;
+  --mint-minw: 120px;
+  --mint-px: 16px;
+  --mint-fs: 14px;
+}
+.mint-btn[data-size='small'] {
+  --mint-h: 28px;
+  --mint-minw: 60px;
+  --mint-px: 8px;
+  --mint-fs: 12px;
+  --mint-gap: 4px;
+}
+/* transparent carries no fill, so a min-width would only pad dead space. */
+.mint-btn[data-variant='transparent'] {
+  min-width: 0;
+}
+.mint-btn:disabled,
+.mint-iconbtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.mint-btn:focus-visible,
+.mint-iconbtn:focus-visible {
+  outline: 2px solid var(--fg-primary);
+  outline-offset: 2px;
+}
+
+/* --- Switch ------------------------------------------------------------------
+   The shipped metrics: 40 x 22 track, an 18px knob inset by 2, so the travel
+   is 18. The knob is an SVG circle rather than a div, because the motion
+   squashes it along one axis and a scaled circle stays a clean ellipse where
+   a scaled border-radius does not. */
+.mint-switch {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  /* 52 x 28: the library's 40 x 22 at 1.3, with the knob and both insets
+     scaled with it, so every proportion is the shipped one. At 40 it read as
+     a detail on a 513-tall stage rather than as the subject. */
+  width: 52px;
+  height: 28px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--switch-track);
+  /* An outline pulled half a pixel inward, which is how the proof draws it:
+     a border would eat the track's width, an inset shadow sits under the
+     knob's own shadow and muddies it. */
+  outline: 1px solid var(--border-heavy);
+  outline-offset: -0.5px;
+  cursor: pointer;
+  transition:
+    background-color 300ms ease,
+    outline-color 300ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .mint-switch:hover:not(:disabled) {
+    background-color: var(--switch-track-hover);
+    outline-color: var(--border-heavy-hover);
+  }
+}
+.mint-switch[data-checked] {
+  background-color: var(--switch-on);
+  outline-color: var(--switch-on);
+}
+/* The hit area Mint gives it, without changing the drawn size. */
+.mint-switch::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+}
+.mint-switch__knob {
+  position: absolute;
+  display: block;
+  /* The circle fills its viewBox edge to edge, so the SVG viewport clipped
+     it flat wherever the squish pushed it. Both halves of the fix: let the
+     element draw outside its viewport, and leave a unit of margin in the
+     geometry (see r=88 of a 90 radius in the markup). */
+  overflow: visible;
+  top: 2.6px;
+  left: 2.6px;
+  width: 23.4px;
+  height: 23.4px;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 2px rgb(0 0 0 / 0.28));
+  fill: var(--control-mark);
+}
+.mint-switch:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mint-switch {
+    transition: none;
+  }
+}
+
+
+/* --- Checkbox and radio ------------------------------------------------------
+   Both are a 22px control with a 28px SVG hung 3px outside it, so the stroke
+   and the focus ring have somewhere to go without changing the layout box.
+   Unchecked they are a near-transparent fill inside a 1px heavy border;
+   checked they flood to full ink.
+
+   The marks are the part worth getting right. The tick is a 14-unit path
+   drawn on with `stroke-dashoffset`, 100ms after the box has started to
+   fill, so it is written rather than revealed. The radio's dot scales from
+   zero in 70ms, which is the library's "instant". */
+.mint-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--fg-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  letter-spacing: -0.006em;
+  cursor: pointer;
+}
+.mint-check__control {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  overflow: visible;
+}
+/* The hit area the library gives it, without changing the drawn size. */
+.mint-check__control::before {
+  content: '';
+  position: absolute;
+  /* The library gives these an 11px reach. A 22px box with a 3px margin is
+     a 28px target, which is under every guideline there is. */
+  inset: -11px;
+}
+.mint-check__box {
+  position: absolute;
+  display: block;
+  top: -3px;
+  left: -3px;
+  width: 28px;
+  height: 28px;
+  pointer-events: none;
+  transform-origin: center;
+  fill: var(--input-bg);
+  stroke: var(--border-heavy);
+  stroke-width: 1px;
+  transition:
+    fill 300ms ease,
+    stroke 300ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .mint-check:hover:not(:disabled) .mint-check__box {
+    stroke: var(--border-heavy-hover);
+  }
+}
+.mint-check[data-on='true'] .mint-check__box {
+  fill: var(--fg-primary);
+  stroke: var(--fg-primary);
+}
+.mint-check__tick {
+  position: absolute;
+  display: block;
+  top: 6px;
+  left: 5px;
+  width: 12px;
+  height: 10px;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--control-mark);
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 14px;
+  stroke-dashoffset: 14px;
+  transition: stroke-dashoffset 100ms ease;
+}
+.mint-check[data-on='true'] .mint-check__tick {
+  stroke-dashoffset: 0;
+  transition-delay: 100ms;
+}
+.mint-check__dot {
+  position: absolute;
+  display: block;
+  top: 4px;
+  left: 4px;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  fill: var(--control-mark);
+  stroke: none;
+  transform: scale(0);
+  transform-origin: center;
+  transition: transform 70ms ease;
+}
+.mint-check[data-on='true'] .mint-check__dot {
+  transform: scale(1);
+}
+.mint-check:focus-visible .mint-check__control::before {
+  outline: 2px solid var(--fg-primary);
+  outline-offset: 1px;
+  border-radius: 8px;
+}
+.mint-check[data-shape='radio']:focus-visible .mint-check__control::before {
+  border-radius: 50%;
+}
+.mint-check:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mint-check__box,
+  .mint-check__tick,
+  .mint-check__dot {
+    transition: none;
+  }
+}
+
+/* --- Segmented control ------------------------------------------------------
+   Two variants, both real:
+
+   elevated — a raised white track with a 1px gradient edge, and the selected
+              item marked by a recessed grey indicator.
+   inset    — a sunken grey track with the selected item raised out of it in
+              white, with its own shadow.
+
+   40px tall, 4px padding, 14/20 bold labels. The indicator animates its left
+   and right edges on different springs so it stretches towards where it is
+   going and gathers up behind itself. */
+.mint-seg {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 42px;
+  padding: 4px;
+  border-radius: 999px;
+  isolation: isolate;
+}
+.mint-seg[data-variant='elevated'] {
+  background: var(--bg-primary);
+  box-shadow: var(--shadow-large);
+}
+/* The 1px edge highlight. A border is the fallback; where masks work it
+   becomes the gradient the library actually uses. */
+.mint-seg[data-variant='elevated']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid var(--seg-edge);
+  pointer-events: none;
+  user-select: none;
+}
+@supports (mask: linear-gradient(#000 0 0)) and (mask-composite: exclude) {
+  .mint-seg[data-variant='elevated']::after {
+    border: 0;
+    padding: 1px;
+    background: var(--seg-edge-gradient);
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+}
+.mint-seg[data-variant='inset'] {
+  background: var(--seg-track-inset);
+  /* Light mode gets this from the indent alone; dark needs a full ring,
+     because an etch reads as an etch only against a lighter surround. */
+  outline: 1px solid var(--seg-track-ring);
+  outline-offset: -1px;
+  /* The indent: 0.5px of shade on the top edge and a full pixel of light on
+     the bottom, which is what makes a track look cut into the surface
+     rather than drawn on it. The library and Tiago's proof agree exactly. */
+  box-shadow: var(--seg-indent);
+}
+
+.mint-seg__opt {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  min-width: 72px;
+  padding: 7px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--fg-tertiary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  cursor: pointer;
+  outline: none;
+  transition: color 100ms ease;
+}
+.mint-seg__opt[data-on='true'] {
+  color: var(--fg-primary);
+}
+@media (hover: hover) and (pointer: fine) {
+  .mint-seg__opt:not([data-on='true']):hover {
+    color: var(--fg-secondary);
+  }
+}
+.mint-seg__opt:focus-visible {
+  outline: 2px solid var(--fg-primary);
+  outline-offset: 2px;
+}
+
+.mint-seg__pill {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  z-index: 0;
+  border-radius: 999px;
+  pointer-events: none;
+}
+.mint-seg[data-variant='elevated'] .mint-seg__pill {
+  background: var(--seg-selected);
+}
+.mint-seg[data-variant='inset'] .mint-seg__pill {
+  background: var(--seg-raised);
+  box-shadow: 0 1px 4px var(--seg-raised-shadow);
+}
+
+/* --- Chip --------------------------------------------------------------------
+   Unselected chips carry the backdrop blur and the inner gradient stroke;
+   selected ones drop both and take a solid fill, which is what makes the
+   selection read as a state change rather than a colour change. */
+.mint-chip {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: none;
+  height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--bg-secondary);
+  color: var(--fg-secondary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.006em;
+  line-height: 1;
+  white-space: nowrap;
+  max-width: 100%;
+  cursor: pointer;
+  -webkit-backdrop-filter: var(--mint-blur);
+  backdrop-filter: var(--mint-blur);
+  transition:
+    color 100ms ease,
+    background-color 100ms ease;
+}
+.mint-chip::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: var(--button-stroke);
+  pointer-events: none;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+.mint-chip::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: transparent;
+  transition: background-color 100ms ease;
+  pointer-events: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .mint-chip:hover:not(:disabled)::after {
+    background: var(--states-bg-hover);
+  }
+}
+.mint-chip:active:not(:disabled)::after {
+  background: var(--states-bg-pressed);
+}
+.mint-chip[data-on='true'] {
+  background-color: var(--fg-primary);
+  color: var(--fg-inverted);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.mint-chip[data-on='true']::before {
+  display: none;
+}
+.mint-chip[data-on='true']:hover:not(:disabled)::after {
+  background: var(--states-bg-hover-inverted);
+}
+.mint-chip > * {
+  position: relative;
+  z-index: 1;
+}
+.mint-chip svg {
+  width: 14px;
+  height: 14px;
+}
+/* The tick's cell. Its width is animated from 0, so it has to clip — and it
+   was carrying these as inline styles with no rule behind the class, which
+   is exactly what the new build check is for. */
+.mint-chip__tick {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.mint-chip:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* --- Progress bar -----------------------------------------------------------
+   8px track, segments split with a 3px gap, width eased over 300ms so a jump
+   to a new value reads as movement rather than a cut. */
+.mint-progress {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+}
+.mint-progress__track {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--bg-secondary);
+  box-shadow: inset 0 0 0 1px var(--border-default);
+}
+.mint-progress__fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background-color: var(--accent-info);
+  transition: width 300ms ease;
+}
+.mint-progress[data-color='green'] .mint-progress__fill {
+  background-color: var(--accent-positive);
+}
+.mint-progress__segments {
+  display: flex;
+  gap: 3px;
+  width: 100%;
+  height: 8px;
+}
+.mint-progress__segment {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 999px;
+  background-color: var(--bg-secondary);
+  box-shadow: inset 0 0 0 1px var(--border-default);
+}
+.mint-progress__segment span {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-color: var(--accent-info);
+  transform-origin: left center;
+  transition: transform 300ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mint-progress__fill,
+  .mint-progress__segment span {
+    transition: none;
+  }
+}
+
+/* --- Toast -------------------------------------------------------------------
+   16px radius, content at 12/16 with an 8px gap, a gradient fill, a gradient
+   stroke and a tinted shadow in two tones.
+
+   The timeout is the part everyone gets wrong: it is not a bar under the
+   text, it is the whole body draining. A fill at `inset: 0` in currentColor
+   at 12%, scaling X to zero over the toast's life from the left edge. */
+.mint-toaststage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  min-height: 132px;
+}
+.mint-toast {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  max-width: 100%;
+  min-height: 48px;
+  border-radius: 16px;
+  background-image: linear-gradient(146.26deg, var(--t-bg-0), var(--t-bg-100));
+  box-shadow: 0 12px 24px var(--t-shadow);
+  color: var(--t-fg);
+  -webkit-backdrop-filter: var(--mint-blur);
+  backdrop-filter: var(--mint-blur);
+  --t-fg: var(--toast-fg);
+  --t-bg-0: var(--toast-bg-0);
+  --t-bg-100: var(--toast-bg-100);
+  --t-br-0: var(--toast-br-0);
+  --t-br-100: var(--toast-br-100);
+  --t-shadow: var(--toast-shadow);
+}
+.mint-toast[data-tone='alert'] {
+  --t-fg: var(--toast-alert-fg);
+  --t-bg-0: var(--toast-alert-bg-0);
+  --t-bg-100: var(--toast-alert-bg-100);
+  --t-br-0: var(--toast-alert-br-0);
+  --t-br-100: var(--toast-alert-br-100);
+  --t-shadow: var(--toast-alert-shadow);
+}
+.mint-toast::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(146.26deg, var(--t-br-0), var(--t-br-100));
+  pointer-events: none;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+/* The drain. */
+.mint-toast__timeout {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.mint-toast__timeout span {
+  position: absolute;
+  inset: 0;
+  transform-origin: left center;
+  background-color: color-mix(in srgb, currentColor 12%, transparent);
+  animation-name: mint-toast-drain;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@keyframes mint-toast-drain {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mint-toast__timeout {
+    display: none;
+  }
+}
+.mint-toast__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px 16px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.006em;
+  line-height: 20px;
+}
+.mint-toast__content > svg {
+  flex-shrink: 0;
+}
+.mint-toast__action {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  padding: 0 16px;
+  border: none;
+  border-left: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  background: none;
+  color: inherit;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  cursor: pointer;
+  transition: background-color 100ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .mint-toast__action:hover {
+    background: color-mix(in srgb, currentColor 10%, transparent);
+  }
+}
+
+/* --- Range -------------------------------------------------------------------
+   Track 10px, radius 2, tinted and noised. Fill is a horizontal blue gradient.
+   Head is a 29x18 white pill that lifts while held. */
+.mint-range {
+  position: relative;
+  flex: 1;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  touch-action: none;
+  cursor: pointer;
+}
+.mint-range__track {
+  position: relative;
+  width: 100%;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--range-track);
+  box-shadow: inset 0 0 0 1px var(--border-default);
+  overflow: hidden;
+}
+/* The noise overlay: a tiny SVG turbulence, tiled. */
+.mint-range__track::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.4;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='60' height='60' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+.mint-range__fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 2px;
+  background: linear-gradient(to right, #a9c0ee, #4a74c9);
+}
+.mint-range[data-color='red'] .mint-range__fill {
+  background: linear-gradient(to right, #f0a79f, #c02416);
+}
+/* Each dot is placed on its stop (see `at()` in MintComponents) rather than
+   spread edge to edge: spacing them evenly across the track put them a few
+   pixels off every value the head can actually stop on. */
+.mint-range__dots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.mint-range__dots span {
+  position: absolute;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.75);
+  translate: -50% -50%;
+}
+.mint-range__head {
+  position: absolute;
+  top: 50%;
+  width: 29px;
+  height: 18px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px var(--border-default),
+    0 2px 6px rgb(0 0 0 / 0.06);
+  translate: -50% -50%;
+  transition:
+    box-shadow 140ms ease,
+    scale 140ms cubic-bezier(0.23, 1, 0.32, 1);
+  pointer-events: none;
+}
+.mint-range[data-holding='true'] .mint-range__head {
+  box-shadow:
+    0 0 0 1px var(--border-default),
+    0 4px 12px rgb(0 0 0 / 0.14);
+  scale: 1.04;
+}
+.mint-range:focus-visible {
+  outline: none;
+}
+.mint-range:focus-visible .mint-range__head {
+  outline: 2px solid var(--fg-primary);
+  outline-offset: 2px;
+}
+
+.mint-readout {
+  min-width: 48px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: 0.18px;
+  color: var(--fg-secondary);
+}
+
+.mint-row {
+  display: flex;
+  gap: 12px; /* s1-50 */
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.mint-row--wide {
+  gap: 8px; /* s1 */
+  /* Was 320 under a 1.4x stage, which rendered at 448. The range is a
+     control, not a panel; this is the width it has in the app. */
+  width: min(260px, 100%);
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+.mint-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+.mint-stage > .mint-row + .mint-row,
+.mint-stage > .mint-row + .mint-stack {
+  margin-top: 16px; /* s2 */
+}
+
+/* --- Presentation -----------------------------------------------------------
+   How the Mint docs frame a component: the live thing sits directly on the
+   sunken grey with no card under it. One tab per component, so the stage
+   below holds exactly one — ten specimens stacked down the column was a list,
+   not a gallery. The stage carries the same shape as a story asset, so the
+   gallery and the images above it read as the same size of object.
+
+   The light/dark control drives this gallery alone, through a `data-mode`
+   every token in this file already knows how to read. Flipping it is the
+   fastest way to show what the case study is actually about: the components
+   never change, only the values underneath them. */
+.mint-gallery {
+  margin-top: var(--gap-body-asset);
+  border-radius: var(--radius-asset);
+  background: var(--surface-sunken);
+  overflow: hidden;
+}
+
+.mint-gallery__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 12px 12px 14px;
+  border-bottom: 1px solid var(--border-default);
+}
+.mint-gallery__tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  /* The row can be longer than the gallery, and a scrollbar under a tab strip
+     reads as a defect. */
+  -webkit-overflow-scrolling: touch;
+}
+.mint-gallery__tabs::-webkit-scrollbar {
+  display: none;
+}
+.mint-gallery__tab {
+  position: relative;
+  flex: none;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--fg-tertiary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: -0.006em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 100ms ease;
+}
+.mint-gallery__tab[data-on='true'] {
+  color: var(--fg-primary);
+}
+@media (hover: hover) and (pointer: fine) {
+  .mint-gallery__tab:not([data-on='true']):hover {
+    color: var(--fg-secondary);
+  }
+}
+.mint-gallery__tabpill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 10px;
+  background: var(--seg-selected);
+}
+.mint-gallery__tab:focus-visible {
+  outline: 2px solid var(--fg-primary);
+  outline-offset: -2px;
+}
+
+/* The gallery's theme control is a real MintSegmented, shrunk to fit a
+   toolbar: the same track, indent, indicator and springs as the component
+   two rows below it. A bespoke pill here would have been the one piece of
+   chrome on a design-system gallery that was not from the design system. */
+.mint-modeswitch .mint-seg {
+  height: 30px;
+  padding: 3px;
+}
+.mint-modeswitch .mint-seg__opt {
+  min-width: 0;
+  width: 30px;
+  padding: 0;
+}
+.mint-modeswitch .mint-seg__opt svg {
+  position: relative;
+  z-index: 1;
+  width: 15px;
+  height: 15px;
+}
+.mint-modeswitch .mint-seg__pill {
+  top: 3px;
+  bottom: 3px;
+}
+
+/* The same shape as a story asset, so the gallery sits in the column as a
+   peer of the images rather than as a panel of its own kind. */
+.mint-gallery__stage {
+  display: grid;
+  place-items: center;
+  justify-items: center;
+  padding: 24px;
+  aspect-ratio: 871 / 513;
+}
+/* Shown at 1.4x. Scaling the stage keeps every component at its shipped
+   size and every shadow, stroke and radius in its real ratio to the thing
+   it sits on — retyping the numbers bigger, which this did before, breaks
+   exactly those ratios and is why it read as approximate. */
+/* The components shown at 1.25x, and the blur switched off to pay for it.
+
+   A `transform` makes an element the backdrop root for its descendants, so a
+   scale here leaves `backdrop-filter` on the glass sampling an empty box —
+   nothing paints until a hover forces a repaint, which is the bug this
+   gallery had. (`overflow: hidden` on the gallery does the same.)
+
+   So the blur is disabled inside the stage, deliberately and only here. It
+   costs nothing: the gallery surface is a flat #F1F1F1, and blurring a flat
+   colour returns that same flat colour. Every fill, rim, highlight and
+   shadow is untouched, so nothing about the glass actually changes — the
+   port stays faithful everywhere it has a real backdrop to sample.
+
+   1.25, not the 1.4 this had before: the ranges were visibly too wide at
+   1.4, and they are the widest thing in here. */
+.mint-gallery__stage > * {
+  /* Laid out at 1/1.25 of the stage, so scaling up lands on exactly the
+     stage width and a long row still wraps in the right place. */
+  width: calc(100% / 1.25);
+  transform: scale(1.25);
+  transform-origin: center;
+}
+.mint-gallery__stage .btn,
+.mint-gallery__stage .mint-chip,
+.mint-gallery__stage .mint-toast {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+@media (max-width: 720px) {
+  .mint-gallery__stage > * {
+    width: 100%;
+    transform: none;
+  }
+}
+
+.mint-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 720px) {
+  .mint-gallery__bar {
+    padding: 10px;
+  }
+  .mint-gallery__stage {
+    padding: 16px;
+    aspect-ratio: 4 / 3;
+  }
+  .mint-seg__opt {
+    min-width: 44px;
+    padding: 7px 12px;
+  }
+}
+
+/* --- Specimen row ------------------------------------------------------------
+   How Tiago lays his out: one row, every variant, named underneath. Reading
+   which fill is which stops being a counting exercise. */
+.mint-specrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px 16px;
+}
+.mint-specrow__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.mint-specrow__name {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--fg-tertiary);
+}
+
+/* =============================================================================
+   The film's overrides (scenes/mint, not the portfolio's copy above).
+
+   Every frame of the film is a pure function of t, so nothing here may run on
+   the wall clock: no CSS transition or keyframe animation. The components in
+   Components.tsx set each value that would have transitioned (fills, colours,
+   widths, the knob, the pill, the tick) inline from t, on the same curves and
+   durations as the rules above.
+
+   The blur goes too, as it does in the portfolio's gallery stage: the
+   components are scaled with a transform, which leaves backdrop-filter
+   sampling an empty box, and blurring flat paper returns flat paper.
+   ============================================================================= */
+.mint-film,
+.mint-film *,
+.mint-film *::before,
+.mint-film *::after {
+  transition: none !important;
+  animation: none !important;
+}
+.mint-film .mint-chip,
+.mint-film .mint-toast,
+.mint-film .btn {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.mint-film {
+  --font-sans: "WS Display", "Geist Variable", system-ui, sans-serif;
+}
+/* The range track's noise is a 60 px tile: under the film's scale it would be blown up with the control, so it is
+   drawn at its own pixel size on screen (Place sets --film-s, the scale it draws the component at) */
+.mint-film .mint-range__track::after { background-size: calc(60px / var(--film-s, 1)) calc(60px / var(--film-s, 1)); }

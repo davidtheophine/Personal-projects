@@ -1,0 +1,12 @@
+node_modules
+dist
+# the dev server's comment backups and the checks' scratch copy (vite-prototype-files.ts)
+.prototype
+# lockfiles: a work Mac's npm mirror writes its own URLs into them
+package-lock.json
+pnpm-lock.yaml
+
+# (public/media/ and src/private/ are in git since 2026-12-23: David's call, "nothing is confidential", so the work
+# outlives the work Mac. scripts/media.mjs, sfx.mjs and music-bank.mjs can still make them again)
+# the TypeScript build's own cache
+*.tsbuildinfo
